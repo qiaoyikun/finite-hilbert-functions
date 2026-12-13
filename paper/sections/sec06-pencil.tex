@@ -1,0 +1,559 @@
+\subsection{A pencil through four points}\label{subsec:four-points}
+
+In this subsection we treat the family $n=3$, $m=h_2=4$, $1\le b=h_3\le3$. The
+graded algebra of the canonical presentation is the coordinate ring of a
+complete intersection of two quadrics in $\PP^2$, and the further relations
+are deformations supported at a pencil of four points. The main result is the
+following proposition; together with the reductions of
+\S\ref{subsec:quadratic-relation} it covers the case $m=4$, $1\le h_3\le3$ of
+the general theorem.
+
+\begin{proposition}\label{prop:four-points}
+Let $H$ be an admissible Hilbert function with $n=h_1=3$, $h_2=4$ and
+$1\le b:=h_3\le3$. Then $|X(H)|=|\C|$; that is, there are continuum many
+isomorphism classes of algebras with Hilbert function $H$.
+\end{proposition}
+
+Throughout, $H=(1,3,4,b,h_4,h_5,\dots,h_e)$ is fixed as in
+Proposition~\ref{prop:four-points}, with $b=h_3$ and $c=h_4$ (if $e=3$ put
+$c=0$). Since $h_1=3$ and $h_2=4<N_2(3)=6$, the first defective degree of $H$ is
+$d=2$. Since $h_2=4\ge3$ and $h_3=b\le3<4$, the last degree with
+$h_i\ge i+1$ is $L=2$, and $r=h_3=b$. By the nonincrease after $L$
+(\S\ref{subsec:reduction}) the sequence $h_3,h_4,\dots,h_e$ is nonincreasing.
+Every admissible $H$ with $n=3$, $h_2=4$ and $1\le h_3\le3$ arises in this way
+for some $e\ge3$.
+
+\medskip
+\noindent\emph{The pencil of quadrics.} Put
+\[
+  Q_1=x(y-z),\qquad Q_2=y(z-x)\quad\in S_2=\Sym^2V,
+\]
+where $x,y,z$ is a basis of $V$; we regard elements of $S$ as polynomial
+functions on $V^*$ (equivalently, as homogeneous coordinates on
+$\PP(V^*)$), so that a form $F$ is evaluated at the covector of coordinates
+of a point. We use the convention $(gF)(p)=F(p\circ g)$ for the linear
+transport by $g\in\GL(V)$. The following lemma records the geometry of the
+pencil $\langle Q_1,Q_2\rangle$.
+
+\begin{lemma}\label{pen:pencil}
+Let $R=S/(Q_1,Q_2)$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The common projective zero locus of $Q_1,Q_2$ is the set of four points
+\[
+  P_1=(1:0:0),\quad P_2=(0:1:0),\quad P_3=(0:0:1),\quad
+  P_4=(1:1:1),
+\]
+and no three of them are collinear.
+\item At each $P_k$ the two gradient vectors $\nabla Q_1(P_k)$,
+$\nabla Q_2(P_k)$ are linearly independent and transverse to the ray of
+$P_k$, i.e.\ $\nabla Q_1(P_k),\nabla Q_2(P_k),P_k$ are linearly independent.
+\item $Q_1,Q_2$ form a regular sequence in $S$. The Koszul relation
+$Q_2\cdot Q_1-Q_1\cdot Q_2=0$ is the only relation among them, and the
+resolution
+\[
+  0\longrightarrow S(-4)\overset{(Q_2,-Q_1)}{\longrightarrow}
+  S(-2)^{\oplus2}\overset{(Q_1,Q_2)}{\longrightarrow}S\longrightarrow R
+  \longrightarrow0
+\]
+is exact. In particular
+\[
+  \mathrm{Hilb}_R(t)=\frac{(1-t^2)^2}{(1-t)^3}=\frac{(1+t)^2}{1-t}
+  =1+3t+4t^2+4t^3+\cdots,
+\]
+so that $\dim_\C R_j=4$ for every $j\ge2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Both $Q_1$ and $Q_2$ vanish at $P_1,P_2,P_3,P_4$ by direct substitution:
+$Q_1(P_1)=0\cdot(0-0)=0$, $Q_2(P_1)=0\cdot(0-1)=0$, etc.; at $P_4=(1:1:1)$
+both factors vanish because $y-z=0$ and $z-x=0$. Conversely, if
+$(x:y:z)\ne(0:0:0)$ satisfies $x(y-z)=y(z-x)=0$, then either two of
+$x,y,z$ vanish, giving one of $P_1,P_2,P_3$, or all three are nonzero, in
+which case $y=z$ and $z=x$, giving $P_4$. The four points are distinct and no
+three are collinear: for instance the coordinate points are not collinear, and
+$P_4$ lies on none of the three coordinate lines.
+
+(ii) The gradients are
+\[
+  \nabla Q_1=(y-z,\;x,\;-x),\qquad \nabla Q_2=(-y,\;z-x,\;y).
+\]
+At $P_1$ they are $(0,1,-1)$ and $(0,-1,0)$; at $P_2$, $(1,0,0)$ and
+$(-1,0,1)$; at $P_3$, $(-1,0,0)$ and $(0,1,0)$; at $P_4$, $(0,1,-1)$ and
+$(-1,0,1)$. In each case the two vectors are independent and, together with
+the corresponding point, span a three-dimensional space.
+
+(iii) $Q_1=x(y-z)$ and $Q_2=y(z-x)$ have no common factor, so they form a
+regular sequence in the polynomial ring $S$; a regular sequence of two
+homogeneous elements generates a complete intersection, and the Koszul
+complex is exact. Explicitly, if $aQ_1+bQ_2=0$ with $a,b\in S$, then $Q_1$
+divides $bQ_2$ and, since $Q_1$ and $Q_2$ are coprime, $Q_1$ divides $b$, so
+$(a,b)=(cQ_2,-cQ_1)$; the Koszul syzygy has coefficient degree $2$ and is
+unique up to a scalar. The Hilbert series and $\dim R_j=4$ ($j\ge2$) follow
+from the resolution.
+\end{proof}
+
+\begin{lemma}\label{pen:quotient}
+For every $j\ge2$ the evaluation map
+\[
+  \mathrm{ev}_j\colon R_j\longrightarrow \C^4,\qquad
+  \bar f\longmapsto (f(P_1),f(P_2),f(P_3),f(P_4)),
+\]
+is an isomorphism. Moreover, for every $j\ge2$, every nonempty subset
+$T\subset\{P_1,\dots,P_4\}$ and every $q\in T$ there is a form $g\in S_j$ of
+degree $j$ with $g(q)=1$ and $g(q')=0$ for all $q'\in T\setminus\{q\}$.
+\end{lemma}
+
+\begin{proof}
+The domain has dimension $4$ by Lemma~\ref{pen:pencil}(iii), so it suffices
+to prove surjectivity. In degree $2$ the classes of the monomials
+$x^2,xy,y^2,z^2\in S_2$ have values
+\[
+  x^2\mapsto(1,0,0,1),\quad xy\mapsto(0,0,0,1),\quad
+  y^2\mapsto(0,1,0,1),\quad z^2\mapsto(0,0,1,1);
+\]
+these four vectors are a basis of $\C^4$. (Here we used the relations
+$xy\equiv xz\equiv yz\pmod{(Q_1,Q_2)}$, so that all mixed quadratic monomials
+have the same values on the four points; consistency with the displayed values
+is immediate at each point.) Hence $\mathrm{ev}_2$ is an isomorphism, and for
+each point $q$ there is a quadratic form $e_q$ with $e_q(q)=1$ and
+$e_q(q')=0$ for $q'\ne q$; explicitly
+\[
+  e_{P_1}=x^2-xy,\quad e_{P_2}=y^2-xy,\quad e_{P_3}=z^2-xy,\quad
+  e_{P_4}=xy .
+\]
+For $j>2$ multiply $e_q$ by $(x+y+z)^{j-2}$, which is nonzero at every $P_k$
+(its values are $1,1,1,3^{j-2}$); rescaling by the inverse gives the required
+selector of degree $j$. In particular the evaluation map is onto, hence an
+isomorphism, in every degree $j\ge2$.
+\end{proof}
+
+\begin{remark}\label{pen:frame}
+Let $g\in\GL(V)$, and let $(gF)(p)=F(p\circ g)$ be the induced action on
+forms; the corresponding projectivity of $\PP(V^*)$ sends $[p]$ to $[p\circ
+g]$. If $g$ preserves the pencil $\langle Q_1,Q_2\rangle$, then this
+projectivity maps the common zero set onto itself and hence permutes the four
+frame points $P_1,\dots,P_4$. Since the four points are a projective frame of
+$\PP^2$, a projectivity is determined by the induced permutation, and only
+finitely many permutations occur; thus the group of projective linear parts
+preserving the pencil is finite (a subgroup of $\mathfrak S_4$). The linear
+group itself is the product of this finite group with the scalars
+$\lambda I$, $\lambda\in\C^*$; the scalars act trivially on $\PP(V^*)$ and
+multiply every form of degree $d$ by $\lambda^d$.
+\end{remark}
+
+\medskip
+\noindent\emph{The graded quotient and its word basis.} The following
+construction produces the graded quotient $G^0=T/I^0$ which serves as the
+starting point for both deformations, exactly as in the reduction of
+\S\ref{subsec:first-relation}. The only difference from
+Proposition~\ref{gen:reduction} is that the roles of the two quadrics are
+played by the pencil above.
+
+\begin{lemma}\label{pen:base}
+Let $e\ge3$ and let $c=h_4$ (with $c=0$ if $e=3$). Let
+$\varnothing\subseteq D_e\subseteq D_{e-1}\subseteq\cdots\subseteq D_3
+\subseteq\{P_1,\dots,P_4\}$ be subsets with $|D_j|=h_j$ for $3\le j\le e$;
+they exist because $h_j$ is nonincreasing for $j\ge3$, $h_3=b\le3$ and
+$h_j\ge1$. Let
+\[
+  I^0_1=0,\qquad I^0_2=\langle Q_1,Q_2\rangle,\qquad
+  I^0_j=\{f\in S_j:\ f(q)=0\text{ for all }q\in D_j\},\qquad 3\le j\le e,
+\]
+and $G^0=T/I^0$. Then:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $I^0=\bigoplus_j I^0_j$ is a homogeneous ideal of $T$ with
+  $I^0\cap T_1=0$, and $(Q_1,Q_2)\subset I^0$;
+\item $G^0$ is a graded quotient of $T$ with $G^0_j$ the image of the
+  evaluation $S_j\to\C^{D_j}$ for $j\ge3$ (and the image of $S_2\to\C^4$ at
+  the four frame points for $j=2$), so $\dim G^0_j=h_j$; in particular
+  $H_{G^0}=H$;
+\item there is a set $B$ of monomials of $S$ whose classes form a $\C$-basis of
+  $G^0_j$ for every $j$, and the classes of the monomials of degree $j$ span
+  $G^0_j$; in particular $B$ is a word basis in the sense of
+  Lemma~\ref{lem:relations}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) For $j\ge3$ we have $(Q_1,Q_2)_j\subset I^0_j$, because both quadrics
+vanish at all four points and hence at $D_j$. If $y\in T_1$ and $f\in I^0_j$
+with $j\ge3$, then $f$ vanishes on $D_j\supset D_{j+1}$, so $yf$ vanishes on
+$D_{j+1}$, i.e.\ $yf\in I^0_{j+1}$; and clearly $y\,(Q_1,Q_2)\subset
+(Q_1,Q_2)$. Hence $T_1I^0\subset I^0$. Since $I^0_1=0$ and $I^0_2$ contains no
+linear forms, $I^0\cap T_1=0$.
+
+(ii) For $j\ge3$ the quotient $G^0_j=S_j/I^0_j$ is the image of the
+evaluation map $S_j\to\C^{D_j}$, and by Lemma~\ref{pen:quotient} (applied to
+the four points) every function on the subset $D_j$ is the restriction of a
+polynomial of degree $j$, so the evaluation map is onto. Hence
+$\dim G^0_j=|D_j|=h_j$. For $j=2$ the same argument with $D_2$ replaced by the
+full frame gives $\dim G^0_2=4=h_2$.
+
+(iii) For $j\ge2$ the values of the monomials of degree $j$ span the image of
+the evaluation map: for $j\ge3$ this follows from the selector functions
+$e_q$ of Lemma~\ref{pen:quotient} multiplied by powers of a linear form
+avoiding the four points, and for $j=2$ from the displayed quadratic
+selectors. Choose for each $j$ a maximal subset $B_j$ of monomials of degree
+$j$ whose classes are linearly independent in $G^0_j$; then $B_j$ is a basis,
+and $|B_j|=h_j$. The union $B=\bigcup_jB_j$ is a set of words whose classes
+form a basis of $G^0_j$ in every degree; moreover every word of degree $j$ is
+congruent to a combination of $B$-words of degree at least $j$, since its
+class lies in the span of $B_j$.
+\end{proof}
+
+\begin{remark}\label{pen:base-scope}
+The references to ``the graded algebra'' and to the relation change of
+Lemma~\ref{lem:relations} in the next two lemmas always mean the quotient
+$G^0=T/I^0$ of Lemma~\ref{pen:base} with its word basis $B$. Since the
+ideals $I^0_j$ depend only on the nested sets $D_j$ and on the two quadrics,
+they are intrinsic objects of the construction.
+\end{remark}
+
+\medskip
+\noindent\emph{The two deformations.} We distinguish the cases $c<b$ and
+$c=b$.
+
+\begin{lemma}\label{pen:shallow}
+Assume $c<b$. Then $|X(H)|=|\C|$.
+\end{lemma}
+
+\begin{proof}
+Choose nested subsets
+$\varnothing\subseteq D_e\subseteq\cdots\subseteq D_4\subseteq
+\{P_1,\dots,P_4\}$ with $|D_j|=h_j$ for $4\le j\le e$; they exist since
+$h_4=c$ and $h_j$ is nonincreasing for $j\ge4$, so $h_j\le c$ for $j\ge4$.
+Define
+\[
+  I^0_1=0,\quad I^0_2=\langle Q_1,Q_2\rangle,\quad
+  I^0_j=\{f\in S_j:\ f(q)=0\ \forall q\in D_j\}\quad(4\le j\le e).
+\]
+For every choice of a $(4-b)$-dimensional subspace
+$K\subseteq\{f\in S_3:\ f(q)=0\ \forall q\in D_4\}$ modulo $(Q_1,Q_2)$, let
+\[
+  I(K)_1=0,\quad I(K)_2=\langle Q_1,Q_2\rangle,\quad
+  I(K)_3=\bigl(Q_1,Q_2\bigr)_3+\widetilde K,\quad
+  I(K)_j=I^0_j\quad(4\le j\le e),
+\]
+where $\widetilde K$ is the inverse image of $K$ in $S_3$. Then
+$I(K)\subset T$ is a homogeneous ideal: it suffices to check
+$T_1I(K)_2\subset I(K)_3$ and $T_1I(K)_3\subset I(K)_4$, the remaining
+inclusions being those of $I^0$ (Lemma~\ref{pen:base}). The first is clear;
+for the second, an element of $\widetilde K$ vanishes on $D_4$, so its
+product with any linear form vanishes on $D_4$ too and lies in $I^0_4$.
+Moreover $I(K)\cap T_1=0$.
+
+We claim that $A(K)=T/I(K)$ has Hilbert function $H$. Since $I(K)$ is
+homogeneous, $A(K)$ is graded; moreover $A(K)_2=S_2/(Q_1,Q_2)_2$ has
+dimension $4$, $A(K)_3\cong R_3/K$ has dimension $4-(4-b)=b$, and
+$A(K)_j=S_j/I^0_j$ has dimension $h_j$ for $j\ge4$ by
+Lemma~\ref{pen:base}(ii). As $T$ is generated in degree one and
+$I(K)\subset T_+^2$ is homogeneous, the maximal ideal of $A(K)$ is the image
+of $T_+$ and its powers are the images of $F^jT$; hence the actual power
+dimensions are the numbers $h_j$, and the residue field is $\C$.
+
+The parameter variety is the Grassmannian $\mathrm{Gr}(4-b,4-c)$: the space of
+cubic classes vanishing on the $c$ retained points $D_4$ has dimension
+$4-c$, and we choose a $(4-b)$-dimensional subspace of it. Its dimension is
+$(4-b)(b-c)>0$ (here $1\le b\le3$ and $c<b$); only the frame and the flags
+$D_4,D_5,\dots$ together with the pencil are fixed, and no choice of a
+degree-three point set enters.
+
+It remains to see that different orbits give nonisomorphic algebras and that
+the identifications are finite. Let $g\in\GL(V)$ be the linear part of an
+isomorphism $A(K)\to A(K')$. Since both algebras are graded and generated in
+degree one, $g$ preserves the initial ideals, which here are the ideals
+$I(K)$ and $I(K')$ themselves; in particular $g$ preserves
+$I_2=\langle Q_1,Q_2\rangle=I^0_2$, hence induces a projectivity of
+$\PP(V^*)$ preserving the pencil. By Lemma~\ref{pen:pencil} and
+Remark~\ref{pen:frame}, $g$ permutes the four frame points, and the possible
+projective parts form a finite group $\Gamma$. Moreover $g$ preserves each
+$I^0_j$ ($j\ge4$) and therefore permutes the nested sets $D_4,D_5,\dots$: the
+zero set of $I^0_j$ is $D_j$, because the common zeros of all forms of $S_j$
+vanishing on $D_j$ are exactly $D_j$ (Lemma~\ref{pen:quotient} separates
+points). Finally, $g$ carries $I(K)_3/(Q_1,Q_2)_3\cong K$ to
+$I(K')_3/(Q_1,Q_2)_3\cong K'$, so $g(K)=K'$: the linear part acts on the
+Grassmannian through its projectivity. A scalar $\lambda I$ multiplies every
+cubic by $\lambda^3$, hence acts trivially on the Grassmannian. Thus, after
+fixing the frame and the flags, the finite group $\Gamma$ acts on the
+positive-dimensional Grassmannian, and a finite group acting on a
+positive-dimensional variety has $|\C|$ orbits. Each orbit consists of
+parameters giving isomorphic algebras, and parameters in different orbits
+give nonisomorphic algebras. Therefore $|X(H)|=|\C|$.
+\end{proof}
+
+\begin{remark}\label{pen:shallow-note}
+The argument of Lemma~\ref{pen:shallow} is the usual twisting of the
+$c$-point evaluation tail: the quadrics and the $c$ retained points are fixed,
+and only the space of cubic relations is moved inside the
+$(4-c)$-dimensional space of classes vanishing at those points. The finiteness
+of the projective action is the only place where the special pencil is used.
+\end{remark}
+
+\medskip
+\noindent\emph{The case $c=b$: selectors at the four frame points.} We now
+treat the deeper case in which the degree-$3$ value $b$ equals the degree-$4$
+value $c$; the $b$ points then survive in higher degree and give rise to
+selector relations. In this part we write $D_j$ for the nested sets of
+retained points, reserving the letter $S_j$ for the space of forms of degree
+$j$; thus $D_3=D_4$ below. The stronger assertion that the individual
+components of a logarithmic comparison vector vanish is false
+(Remark~\ref{pen:radial}); what is true, and what the proof uses, is that the
+whole tuple of selectors is preserved.
+
+\begin{lemma}\label{pen:deep}
+Assume $c=b$. Then $|X(H)|=|\C|$.
+\end{lemma}
+
+\begin{proof}
+Choose nested subsets
+$\varnothing\subseteq D_e\subseteq\cdots\subseteq D_4=D_3
+\subseteq\{P_1,\dots,P_4\}$ with $|D_j|=h_j$ for $3\le j\le e$; this is
+possible since $h_3=h_4=b$ and $h_j$ is nonincreasing for $j\ge3$. For
+$i=1,\dots,b$ define the length
+\[
+  \ell_i=\max\{j:\ P_i\in D_j\}\qquad(\ell_i\ge4),
+\]
+so that $h_j=\#\{i:\ell_i\ge j\}$ for $j\ge3$: the $b$ points survive from
+degree $3$ on and drop out at their respective lengths, all at least $4$.
+
+Let $G^0=T/I^0$ be the graded quotient of Lemma~\ref{pen:base} for these sets,
+with word basis $B$, and put
+\[
+  W'=I^0_3,\qquad W=W'/VI_2 .
+\]
+The space $W$ has dimension $4-b$: indeed $\dim S_3=10$,
+$\dim I^0_3=10-b$, and $(Q_1,Q_2)_3=VI_2$ has dimension
+$10-\dim R_3=6$ because $\dim R_3=4$ by Lemma~\ref{pen:pencil}(iii).
+
+For $i=1,\dots,b$ choose a selector $w_i\in G^0_{\ell_i}$ with
+\[
+  w_i(P_i)=1,\qquad w_i(q)=0\quad\text{for all }
+  q\in D_{\ell_i}\setminus\{P_i\}.
+\]
+Such a class exists by Lemma~\ref{pen:base}(ii) and
+Lemma~\ref{pen:quotient}: take a form of degree $\ell_i$ with value $1$ at
+$P_i$ and $0$ at the other three frame points, and use the identification
+$G^0_{\ell_i}\cong\C^{D_{\ell_i}}$. The class $w_i$ lies in the socle
+$\Soc(G^0)$: the set $D_{\ell_i+1}$ is contained in
+$D_{\ell_i}\setminus\{P_i\}$ (several points may drop out together), so the
+product $T_1w_i\in G^0_{\ell_i+1}$ vanishes at every point of
+$D_{\ell_i+1}$; since evaluation identifies $G^0_{\ell_i+1}$ with the
+functions on $D_{\ell_i+1}$ (Lemma~\ref{pen:base}(ii)), this product is zero.
+
+Now let $\mu=(\mu_1,\dots,\mu_b)\in(W^*)^b$ and define
+\[
+  \theta_\mu\colon W'=I^0_3\longrightarrow
+  \bigoplus_{i=1}^b\bigl(\Soc(G^0)\cap G^0_{\ell_i}\bigr),
+  \qquad
+  \theta_\mu(f)=\sum_{i=1}^b\mu_i(\bar f)\,w_i,
+\]
+where $\bar f$ is the class of $f$ in $W$. This is well defined, and
+$\theta_\mu(VI_2)=0$: the image of $VI_2$ in $W$ is zero by construction. Thus
+the hypotheses of the graph lemma (Lemma~\ref{lem:relations}) hold with
+$I=I^0$, $a=3$, output degrees $\ell_1,\dots,\ell_b$ and word basis $B$: the
+outputs $w_i$ are homogeneous socle classes and the homogeneity condition
+$\Theta(VI_{a-1})=0$ is satisfied. Let $J_\mu\subset T$ be the relation ideal
+of the lemma. Then $A_\mu=T/J_\mu$ is a local $\C$-algebra with residue field
+$\C$ and Hilbert function $H$; in $A_\mu$ the relations
+\begin{equation}\label{eq:pen-selector}
+  f\equiv\sum_{i=1}^b\mu_i(\bar f)\,w_i\qquad(f\in W')
+\end{equation}
+hold, the quadrics are kept exactly ($I^0_2$ is unchanged), and the higher
+evaluation kernels $I^0_j$ ($j\ge4$) are unchanged. Since $W$ has dimension
+$4-b$, the parameter space $(W^*)^b$ has dimension $b(4-b)\ge3$ for
+$1\le b\le3$ (the values are $3,4,3$).
+\end{proof}
+
+\begin{lemma}\label{pen:coefficient}
+Let $\nu\in(W^*)^b$, let $J_\nu$ be the relation ideal of $A_\nu$, fix
+$i\in\{1,\dots,b\}$, and let $h\in J_\nu$. Let $h_3$ be the ordinary
+homogeneous cubic part of $h$, and let $\bar h_3$ be its class in $W$. Then
+\begin{equation}\label{eq:pen-coefficient}
+  h(uP_i)\equiv-\nu_i(\bar h_3)\,u^{\ell_i}
+  \pmod{u^{\ell_i+1}} .
+\end{equation}
+In particular the coefficient can be zero, and the congruence holds for
+arbitrary lifts of the selectors.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:relations} the ideal $J_\nu$ is generated by the homogeneous
+generators of $I^0$ in degrees $\ne3$ together with the rows
+$f-\sum_k\nu_k(\bar f)\tilde w_k$ ($f\in W'$), where $\tilde w_k\in
+S_{\ell_k}$ are the chosen lifts. Write $h=\sum_s a_sg_s$ as a combination of
+these generators with polynomial coefficients $a_s\in T$.
+
+If $g_s$ is a homogeneous generator of degree $d\ne3$, then
+$g_s(uP_i)=u^dg_s(P_i)$: for $d=2$ the quadrics vanish at all four frame
+points; for $3\le d\le\ell_i$ we have $P_i\in D_d$, so $g_s(P_i)=0$; and for
+$d>\ell_i$ the order is $d>\ell_i$. If $g_s$ is the row of $f\in W'$, then
+\[
+  g_s(uP_i)=u^3f(P_i)-\sum_k\nu_k(\bar f)\,u^{\ell_k}w_k(P_i)
+  =-\nu_i(\bar f)\,u^{\ell_i},
+\]
+because $f(P_i)=0$ and $w_k(P_i)=\delta_{ik}$. Multiplying by $a_s$ and
+summing, the terms of order exactly $\ell_i$ can only arise from the rows,
+since the homogeneous generators contribute orders different from $\ell_i$
+and a coefficient of positive degree from a row raises its order. The sum of
+the coefficients contributed by the rows is
+$-\nu_i\bigl(\overline{\sum_s a_s(0)f_s}\bigr)=-\nu_i(\bar h_3)$, because the
+degree-$3$ component of a row is its form $f_s$ and the cubic part of $h$ is
+$\sum_s a_s(0)f_s$ plus terms from degree-$2$ generators times linear
+coefficients, whose classes in $W$ vanish (they lie in $VI_2$). This proves
+\eqref{eq:pen-coefficient}.
+\end{proof}
+
+\begin{lemma}\label{pen:tangent}
+Let $\sigma\colon T\to T$ be a substitution with invertible linear part equal
+to the identity on $V$ and with $\sigma(J_\mu)\subseteq J_\nu$. Then
+$\mu=\nu$.
+\end{lemma}
+
+\begin{proof}
+Fix $i$ and the retained point $P_i$. Write
+\[
+  \sigma(x_j)(uP_i)=u\,U_j(u),\qquad U(u)=(U_1,U_2,U_3)(u),
+\]
+so that $U(0)=P_i$ is the covector of coordinates of $P_i$.
+
+\emph{The estimate at $uP_i$.} Since $Q_j\in J_\mu$ and $\sigma$ maps $J_\mu$
+into $J_\nu$, the element $\sigma(Q_j)$ lies in $J_\nu$; moreover
+$\sigma(Q_j)(uP_i)=Q_j(uU(u))=u^2Q_j(U(u))$. Lemma~\ref{pen:coefficient}
+applied to $\sigma(Q_j)$ gives $Q_j(U(u))=O(u^{\ell_i-2})$ for $j=1,2$: the
+degree-$(\ell_i-2)$ coefficient is a scalar $-(\nu_i(h_{3,j})\cdot\ldots)$
+times $u^{\ell_i-2}$ after dividing by $u^2$, and the congruence is modulo
+$u^{\ell_i+1}$ before dividing. The gradients $\nabla Q_1(P_i)$,
+$\nabla Q_2(P_i)$ are independent and annihilate $P_i$ by Euler's relation,
+so their common kernel is $\C P_i$. Suppose $U(u)=v(u)P_i+E(u)$ with $v(0)=1$
+and $E$ in a fixed complement of $\C P_i$, and let $E_r\ne0$ be the first
+nonzero transverse term, of order $r$. Expanding at $vP_i$, using
+$Q_j(P_i)=0$ and $\nabla Q_j(P_i)\cdot P_i=0$, and noting that the quadratic
+remainder has order at least $2r$, we find $\nabla Q_j(P_i)\cdot E_r=0$ for
+$j=1,2$ whenever $r<\ell_i-2$; this contradicts $E_r\notin\C P_i$. Hence
+\begin{equation}\label{eq:pen-U}
+  E(u)=O(u^{\ell_i-2}),\qquad\text{that is}\qquad
+  U(u)=v(u)P_i+O(u^{\ell_i-2}).
+\end{equation}
+
+\emph{The comparison.} For every $f\in W'$ we have
+$\sigma(f)(uP_i)=f(uU(u))=u^3f(U(u))$, and
+$f(U(u))=v^3f(P_i)+O(u^{\ell_i-2})=O(u^{\ell_i-2})$ because $f$ is
+homogeneous of degree $3$ with $f(P_i)=0$ and
+$\nabla f(P_i)\cdot P_i=3f(P_i)=0$. Hence
+\[
+  \sigma(f)(uP_i)=O(u^{\ell_i+1}),\qquad f\in W'.
+\]
+For the selectors, $\sigma(\tilde w_k)(uP_i)=u^{\ell_k}w_k(U(u))$. For $k=i$
+we have $w_i(U(u))=v^{\ell_i}+O(u^{\ell_i-2})=1+O(u^{\ell_i-2})$, so
+$\sigma(\tilde w_i)(uP_i)=u^{\ell_i}+O(u^{2\ell_i-2})$. For $k\ne i$ we have
+$w_k(vP_i)=0$ and, by Euler's relation on the homogeneous form $w_k$,
+\[
+  w_k(U(u))=\nabla w_k(P_i)\cdot\bigl((v-1)P_i+O(u^{\ell_i-2})\bigr)
+  +O(u^{\ell_i-2})=O(u^{\ell_i-2}),
+\]
+hence $\sigma(\tilde w_k)(uP_i)=O(u^{\ell_k+\ell_i-2})$; this is
+$O(u^{\ell_i+1})$ when $\ell_k\le\ell_i$ (as $\ell_k\ge4$), and the degree
+suffices when $\ell_k>\ell_i$.
+
+Now apply Lemma~\ref{pen:coefficient} to
+\[
+  h=\sigma\Bigl(f-\sum_{j=1}^b\mu_j(\bar f)\tilde w_j\Bigr)\in J_\nu .
+\]
+Its cubic part is $f$: the substitution $\sigma$ has linear part the identity,
+so it fixes the degree-three component of $f$, while the selectors have
+degree at least $4$ and contribute nothing in degree three. Direct
+substitution at $uP_i$ gives
+\[
+  h(uP_i)=O(u^{\ell_i+1})-\mu_i(\bar f)\,u^{\ell_i}
+  \equiv-\mu_i(\bar f)\,u^{\ell_i}\pmod{u^{\ell_i+1}},
+\]
+where the diagonal selector contributes $u^{\ell_i}$ and all off-diagonal
+ones contribute higher order. Comparing with \eqref{eq:pen-coefficient}
+gives $\mu_i(\bar f)=\nu_i(\bar f)$ for every $f\in W'$, hence $\mu_i=\nu_i$;
+as $i$ was arbitrary, $\mu=\nu$.
+\end{proof}
+
+\begin{remark}\label{pen:radial}
+The stronger assertion that the individual components of a logarithmic
+comparison vector vanish is false, and the proof above avoids it. Let $D_i$ be
+the degree-$(\ell_i-2)$ part of $\log\sigma$ acting on $V$; its values on
+variables have degree $\ell_i-2$. The substitution $\sigma$ preserves the
+kernel of the evaluation $T\to\C[u]/(u^{\ell_i-1})$ at $uP_i$, because the
+substituted tuple agrees with $uv(u)P_i$ modulo $u^{\ell_i-1}$; consequently
+also $\log\sigma$ preserves that kernel. Applying this to every linear form
+vanishing at $P_i$ and reading the coefficient of $u^{\ell_i-2}$ shows that
+the vector $(D_i(x_j)(P_i))_j$ is radial, so that $D_i(f)(P_i)=0$ for every
+homogeneous $f$ vanishing at $P_i$ by Euler's identity. The vector itself can
+be nonzero: for a linear form $L$ with $L(P_i)=1$, the substitution
+$x_j\mapsto x_j(1+L^{\ell_i-3})$ (for every variable $x_j$) preserves every
+$J_\mu$: it is a radial substitution with the common unit $B=1+L^{\ell_i-3}$
+of constant term one, it multiplies a cubic graph row by $B^3$ and the
+correction terms are positive-degree multiples of the socle selectors, hence
+lie in $I^0\subset J_\mu$. For this substitution the first positive increase
+of the logarithm agrees with that of $\sigma-1$, so $D_i(P_i)=P_i\ne0$. This
+already occurs for $b=2$, lengths $(4,4)$, $L=x$, and $P_i=(1:0:0)$; for
+lengths $(4,6)$ the length-four selector contributes at order at least
+$4+6-2=8$ on the longer ray. Thus the tuple invariance is proved by the exact
+coefficient formula \eqref{eq:pen-coefficient} and not by componentwise
+vanishing.
+\end{remark}
+
+\begin{remark}\label{pen:normalization}
+If a vanishing representative is desired, let $uB_i(u)$ invert $uv_i(u)$ by
+composition modulo $u^{\ell_i-1}$ on the $i$-th ray (this is possible since
+$v_i(0)=1$). As $b\le3$ and the retained points are independent, choose linear
+forms $L_i$ with $L_i(P_j)=\delta_{ij}$; take
+$B=1+\sum_i(B_i(L_i)-1)$ with truncated polynomial representatives and apply
+the target substitution $\tau(x_j)=Bx_j$. Then
+$(\tau\circ\sigma)(x_j)(uP_i)=uP_{ij}+O(u^{\ell_i-1})$ for all $i$; as $\tau$
+preserves $J_\nu$ by the radial argument above, this normalization achieves a
+stronger vanishing without changing the target. It is not used in the proof.
+\end{remark}
+
+\begin{proof}[Completion of the proof of Lemma~\ref{pen:deep}]
+Let $g\in\GL(V)$ be the linear part of an isomorphism $A_\mu\to A_{\mu'}$. It
+identifies the initial ideals, hence preserves $I^0_2=\langle Q_1,Q_2\rangle$
+and each $I^0_j$ with $j\ne3$; in particular it preserves the frame and the
+flags $D_j$ with their lengths. The graph of $\mu$ transported by $g$ is the
+graph of the parameter
+\[
+  \nu_i=\rho_i^{\ell_i}\,\mu_{\pi(i)}\circ\bar g_3^{-1},
+\]
+where $i$ indexes a target point, $\pi(i)$ is its source point,
+$p_i\circ g=\rho_i\,p_{\pi(i)}$ on the chosen covector representatives, and
+$\bar g_3$ is the induced map on $W$; this is an immediate verification from
+Definition~\eqref{eq:pen-selector} and the values of the transported
+selectors. After this transport the two graphs have the same input, so the
+substitution between them is tangent to the identity and
+Lemma~\ref{pen:tangent} forces equality. Conversely, every linear transport of
+this form realizes an isomorphism $A_\mu\to A_\nu$. A scalar $\alpha I$ acts
+from source to target by $\mu_i\mapsto\alpha^{\ell_i-3}\mu_i$. Hence the
+isomorphism classes of the family are the orbits of the finite group of frame
+projectivities, extended by the one-dimensional scalar group, acting on the
+parameter space $(W^*)^b$ of dimension $b(4-b)\ge3$. The acting group has
+dimension at most one, so its orbits cannot fill a positive-dimensional
+parameter space; hence there are $|\C|$ of them. Each orbit gives one
+isomorphism class, and parameters in different orbits give nonisomorphic
+algebras, so $|X(H)|=|\C|$. For $b=1$ a nonzero tuple has infinitely many
+scalar translates, so the finite-group description is replaced by the
+projectivized one; the conclusion is the same.
+\end{proof}
+
+\begin{remark}\label{pen:deep-note}
+The comparison in Lemma~\ref{pen:tangent} is the precise form of the
+statement that tangent-identity substitutions preserve the whole tuple of
+selectors: it includes all shorter selectors and all tied lengths in one
+equation, and it needs no induction through successively longer graph outputs
+and no multi-output analogue of the transport lemma. The estimates are
+uniform in $i$: the order $\ell_i$ is the last degree in which the $i$-th
+point is retained, and the other selectors are killed to the higher order
+$\ell_j+\ell_i-2$.
+\end{remark}
+
+\medskip
+\noindent\emph{End of the proof of Proposition~\ref{prop:four-points}.}
+By Lemma~\ref{pen:shallow} the case $c<b$ has continuum many classes, and by
+Lemma~\ref{pen:deep} the case $c=b$ has continuum many classes. These are the
+only two possibilities for the admissible function $H$ with $n=3$, $h_2=4$
+and $1\le h_3\le3$. Hence $|X(H)|=|\C|$.

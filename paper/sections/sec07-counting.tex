@@ -1,0 +1,113 @@
+\section{Counting Hilbert functions of finite type}\label{sec:counting}
+
+\begin{theorem}[Counting]\label{thm:counting}
+Here the length of $H=(1,h_1,\dots,h_e)$ is
+$\ell(H)=\dim_\C A=1+h_1+\cdots+h_e$. Let $\mathrm{FT}(\ell)$ be the number
+of admissible Hilbert functions of length $\ell$ which are of finite type, and let $\mathrm{A}(\ell)$ be the number of all
+admissible Hilbert functions of length $\ell$. Then
+\[
+  \mathrm{FT}(\ell)=\frac54\,\ell+O(\log\ell),\qquad
+  \frac{\mathrm{FT}(\ell)}{\mathrm{A}(\ell)}\longrightarrow 0
+  \quad(\ell\to\infty).
+\]
+\end{theorem}
+
+
+\begin{proof}
+We count the finite type functions from the list
+Table~\ref{tab:classification}.
+
+\emph{The lower bound.} For $1\le n\le\ell-1$, the sequence
+$H_n=(1,n,1^{[\ell-1-n]})$ has length $\ell$ and is admissible: $h_2=1\le n(n+1)/2=h_1^{\langle1\rangle}$,
+and $h_{i+1}=1\le h_i^{\langle i\rangle}=1$ for $i\ge2$. It is of finite type: for
+$n=1$ and $n=\ell-1$ it is a full truncation (row~1), and for
+$2\le n\le\ell-2$ it is row~2. These are $\ell-1$ distinct functions.
+
+Next, in row~4, $H=(1,2,2^{[t]},1^{[s]})$ has length
+$\ell=1+2+2t+s=3+2t+s$ with $t\ge1$. The finite range is $s\in\{0,1\}$ or
+$s\ge2t$. If $s\ge2t$, then $3+2t+s\ge3+4t$, so $t\le(\ell-3)/4$; each such
+$t$ with $t\ge1$ gives one function of length $\ell$, namely $s=\ell-3-2t$
+(and $s\ge2t$ is then automatic). Thus we get $\lfloor(\ell-3)/4\rfloor$
+functions (if $(\ell-3)/4\ge1$). The cases $s=0,1$ give at most one further
+function (exactly one of $t=(\ell-3)/2$, $t=(\ell-4)/2$ is an integer). Hence
+\[
+  \mathrm{FT}(\ell)\ \ge\ (\ell-1)+\Bigl\lfloor\frac{\ell-3}{4}\Bigr\rfloor
+  \ =\ \frac54\ell-O(1).
+\]
+
+\emph{The upper bound.} Every finite type function is in one of the rows of
+Table~\ref{tab:classification}, and we bound the number of functions of a given
+length $\ell$ row by row.
+
+Row~2, $H=(1,n,1^{[s]})$ with $n\ge2$ and $s\ge1$, has length $1+n+s$; for a
+fixed length $\ell$ the value $s=\ell-1-n$ is determined by $n$, and $n$ ranges
+over $2\le n\le\ell-2$, so there are at most $\ell-3$ such functions (and none
+for $\ell<4$).
+
+Rows~3, 5, 6, 7, 8, 9, 10, 12 each have at most one function of a fixed length.
+For row~3 the length $1+n+N_2(n)$ is strictly increasing in $n$; in rows~5, 6,
+7, 8, 9, 10, 12 the length is a strictly increasing function of the single
+parameter $s$ or $u$ or $t$, namely $6+s$, $10+s$, $8+s$, $6+3u$, $6+s$, $4+2t$,
+$10+s$ (for row~7 the admitted values $s=2$ and $s\ge4$ give at most one
+function per length). Row~11 contributes exactly two functions, of lengths $8$
+and $16$.
+
+It remains to bound rows~1 and~4. Row~4 was already treated: the number of
+functions of length $\ell$ there is at most
+$\lfloor(\ell-3)/4\rfloor+2$.
+
+For row~1, the full truncations $(1,N_1(n),\dots,N_e(n))$ have length
+\[
+  \ell=\sum_{i=0}^{e}N_i(n)=\binom{n+e}{e}.
+\]
+For $n,e\ge2$ we have $\binom{n+e}{e}\ge2^{\min(n,e)}$: indeed if $n\ge e$,
+then $\binom{n+e}{e}\ge\binom{2e}{e}\ge2^{e}$. Hence $\min(n,e)\le\log_2\ell$.
+For each $n\le\log_2\ell$ the value of $e$ is determined by the strictly
+increasing function $e\mapsto\binom{n+e}{e}$, and for each $e\le\log_2\ell$
+the value of $n$ is determined; hence there are at most $2\log_2\ell$ pairs
+$(n,e)$ with $n,e\ge2$. The pairs with $n=1$ or $e=1$ contribute exactly the
+functions $(1,1^{[\ell-1]})$ and $(1,\ell-1)$, which are two for $\ell\ge3$ and
+one for $\ell=2$. Thus row~1 contributes
+$O(\log\ell)$ functions.
+Adding up (the second row contributes at most $\ell-3$, rows~3, 5--10, 12 at
+most one each, row~11 at most two, row~4 at most
+$\lfloor(\ell-3)/4\rfloor+2$, and row~1 at most $O(\log\ell)$ functions),
+\[
+  \mathrm{FT}(\ell)\ \le\ (\ell-3)+\Bigl\lfloor\frac{\ell-3}{4}\Bigr\rfloor
+  +12+O(\log\ell)\ =\ \frac54\ell+O(\log\ell).
+\]
+Together with the lower bound this gives the first assertion.
+
+\emph{The proportion.} For every nonincreasing triple of positive integers
+$(a\ge b\ge c\ge1)$ with $a+b+c=\ell-1$, the sequence $H=(1,a,b,c)$ is
+admissible: $h_2=b\le a$ (and $h_1^{\langle1\rangle}=\binom{a+1}{2}\ge b$); for
+$b\ge2$ we have $h_2^{\langle2\rangle}\ge b\ge c$,
+and for $b=1$ we have $c=1=h_2^{\langle2\rangle}$. The number of such triples is the number
+of partitions of $\ell-1$ into at most three parts, which is at least
+$\binom{\ell-2}{2}/6$. Hence $\mathrm{A}(\ell)\ge\binom{\ell-2}{2}/6$, and
+\[
+  \frac{\mathrm{FT}(\ell)}{\mathrm{A}(\ell)}
+  \le\frac{\frac54\ell+O(\log\ell)}{\binom{\ell-2}{2}/6}
+  \longrightarrow0.
+\]
+\end{proof}
+
+\begin{remark}\label{rem:counting-conditional}
+The asymptotic statements do not depend on the finer completeness question
+recorded in Remark~\ref{rem:bin-drop-17}: even if additional isomorphism types
+existed in those strata, they would concern finitely many rows and change the
+enumeration by a bounded number of functions for each length, hence would not
+affect either asymptotic. Only an exact tabulation at fixed length would be
+affected.
+\end{remark}
+
+\begin{remark}
+The lists can be checked by direct enumeration. Using
+Definition~\ref{def:admissible} and the decision procedure of
+Table~\ref{tab:classification}, one finds $762$ admissible functions through
+length $15$, of which $178$ are of finite type, and $3933$ admissible functions
+through length $20$, of which $315$ are of finite type; the per-length values
+are consistent with Theorem~\ref{thm:counting}. This is a consistency check of
+the table, not an ingredient of the proof; the enumeration is discussed in
+Appendix~\ref{app:status}.
+\end{remark}

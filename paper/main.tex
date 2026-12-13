@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{claim}[theorem]{Claim}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\m}{\mathfrak{m}}
+\newcommand{\Soc}{\operatorname{Soc}}
+\newcommand{\rank}{\operatorname{rk}}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\ann}{ann}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\id}{id}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\ini}{in}
+\newcommand{\X}{X}
+
+\title{Hilbert functions of finite type over Artinian local algebras}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $A$ be a finite-dimensional commutative unital local $\C$-algebra with
+maximal ideal $\m$ and residue field $\C$, and let
+$H=(1,h_1,\dots,h_e)$, where $h_i=\dim_{\C}\m^i/\m^{i+1}$, be its Hilbert
+function. We determine exactly for which admissible sequences $H$ the set of
+isomorphism classes of such algebras is finite. This set is either finite or of
+cardinality $|\C|$; we list the twelve rows of the classification with finitely many classes
+(families and isolated cases) and construct continuum many pairwise non-isomorphic
+algebras for every other admissible sequence. The proof compares graded
+presentations of the algebras under arbitrary (not necessarily graded)
+isomorphisms, constructs explicit families with independently varying
+parameters, and produces finite normal forms in the remaining cases. As an
+application, the number $f(l)$ of Hilbert functions of length $l$ with
+finitely many realizations satisfies $f(l)=\frac54 l+O(\log l)$. The paper also
+records the status of each step of the argument and the open bibliographic
+questions; all cardinality assertions are proved, and the single finer
+completeness question that is left open is stated explicitly in
+Appendix~\ref{app:status}.
+\end{abstract}
+
+\medskip
+\noindent\textit{2020 Mathematics Subject Classification.} 13E10, 13D40.
+
+\medskip
+\noindent\textit{Key words and phrases.} Hilbert function; Artinian local
+algebra; isomorphism classes; Macaulay growth; deformation of relations.
+
+\tableofcontents
+
+\input{sections/sec01-intro}
+\input{sections/sec02-prelim}
+\input{sections/sec03-basic}
+\input{sections/sec04-binary}
+\input{sections/sec05-twos}
+\input{sections/sec06-higher}
+\input{sections/sec07-counting}
+
+\appendix
+\input{sections/appA-status}
+
+\bibliographystyle{alpha}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,1433 @@
+\section{The binary case}\label{sec:binary}
+
+This section determines the Hilbert functions of finite type whose first two
+values are $h_1=2$ and $h_2=3$.  Together with the two elementary families of
+Proposition~\ref{prop:one-quadratic} (restricted to $n=2$) and the truncations
+of Theorem~\ref{thm:truncation}, the results below give the following complete
+answer.
+
+\begin{theorem}\label{thm:binary-two}
+Let $t\ge 2$, $s\ge0$ and $H=(1,2^{[t]},1^{[s]})$, where the entry $2$ is
+counted from $h_1$, i.e.\ $h_1=\dots=h_t=2$, $h_{t+1}=\dots=h_{t+s}=1$, and
+$e=t+s$ is the top degree.  Then the set $X(H)$ of isomorphism classes of
+finite-dimensional commutative unital local $\C$-algebras with Hilbert function
+$H$ is
+\begin{itemize}
+\item finite if $s=0$, if $s=1$, or if $s\ge 2t-2$;
+\item of cardinality $|\C|$ if $2\le s\le 2t-3$.
+\end{itemize}
+\end{theorem}
+
+\begin{theorem}\label{thm:binary-full}
+Let $H$ be an admissible Hilbert function with $h_1=2$ and $h_2=3$.  When
+$H$ is not a full truncation, let $d=\min\{j:h_j<j+1\}$ be the first
+defective degree and put $p=h_d\ge1$.  Then $X(H)$ is finite exactly in the
+following cases:
+\begin{enumerate}
+\item $H=(1,2,3,\dots,d)$ for some $d\ge3$ (empty tail, i.e.\ $h_j=0$ for
+$j\ge d$), in which case $A$ is the full truncation
+$\C[x,y]/(x,y)^{d}$ of Theorem~\ref{thm:truncation};
+\item $d=3$, $h_3=1$, and the tail is $1^{[s]}$ with $s\ge1$, i.e.\
+$H=(1,2,3,1^{[s]})$;
+\item $d=4$, $h_4=1$, and the tail is $1^{[s]}$ with $s\ge2$, i.e.\
+$H=(1,2,3,4,1^{[s]})$;
+\item $d=3$, $h_3=2$, and the tail is $2,1^{[s]}$ with $s=2$ or $s\ge4$, i.e.\
+$H=(1,2,3,2,1^{[s]})$;
+\item $d=3$, $h_3=3$, and the tail is $3^{[u]}$ with $1\le u\le3$, i.e.\
+$H=(1,2,3,3^{[u]})$.
+\end{enumerate}
+In every other case $|X(H)|=|\C|$.
+\end{theorem}
+
+\begin{corollary}\label{cor:binary}
+Among admissible Hilbert functions $H$ with $h_1=2$, the finite ones are
+exactly the restrictions to $n=2$ of the first two rows of
+Table~\ref{tab:classification}, that is, the truncations
+$(1,2,\dots,d)$ of Theorem~\ref{thm:truncation} and the one-quadratic-output
+functions $(1,2,1^{[e-1]})$ of Proposition~\ref{prop:one-quadratic}, together
+with the five rows $4$--$8$ of Table~\ref{tab:classification}.  Every other
+admissible $H$ with $h_1=2$ satisfies $|X(H)|=|\C|$.
+\end{corollary}
+
+\subsection*{Conventions for this section}
+
+Put $T=\C[x,y]/(x,y)^{e+1}$ and let $A=T/J$ be a quotient with
+$\dim_\C A<\infty$, $\m=(x,y)A$ and residue field $\C$.  We write
+$S_j=\C[x,y]_j$ for the space of forms of degree $j$ and $W_j=\m^j/\m^{j+1}$,
+so $h_j=\dim W_j$.  The initial ideal $\ini(J)$ is then a monomial ideal in
+$\C[x,y]$, and Hilbert functions of quotients of $T$ are the same as Hilbert
+functions of quotients of the power series ring $\C[[x,y]]$ truncated in
+degree $e$; in particular Macaulay's theorem \cite{MerminPeeva2007} applies
+(see \cite{Brenti1998,EliasValla2011} for the form used in
+Theorem~\ref{thm:macaulay}).  When we write down a quotient
+$\C[x,y]/(F,G,\dots)$ in this section, the implicit ideal is
+$(F,G,\dots)+(x,y)^{e+1}$.
+
+By Theorem~\ref{thm:macaulay} and Proposition~\ref{prop:presentation} we may
+regard $\m/\m^2$ as a two-dimensional vector space with basis the images of
+$x,y$, and by Proposition~\ref{prop:isomorphism} every isomorphism
+$A\to A'$ is the composition of a $\C$-linear change of generators with a map
+that is the identity on $\m/\m^2$ plus higher order terms; in particular every
+isomorphism induces a linear map $\varphi_1\colon V\to V'$ on
+$V=\m/\m^2$.  We shall use without further comment that each displayed model
+is a commutative unital local $\C$-algebra: this is clear since it is a
+quotient of the local ring $\C[x,y]_{(x,y)}$ (or of $T$).
+
+\begin{remark}[Translation to Table~\ref{tab:classification}]
+\label{rem:binary-translation}
+In Table~\ref{tab:classification} row~$4$, the parameter $t_4\ge1$ counts only
+the twos occurring \emph{after} $h_1=2$.  Thus row~$4$ with parameter $t_4$
+corresponds to Theorem~\ref{thm:binary-two} with source parameter
+$t=t_4+1$.  Consequently the finite range of the theorem,
+$s=0,1$ or $s\ge2t-2$, reads $s=0$, $s=1$ or $s\ge 2t_4$ in the parameter of
+row~$4$.  This is the form recorded in Table~\ref{tab:classification}.  In
+particular for $t_4=1$ (the row $(1,2,[2],1^{[s]})$) the range
+$2\le s\le 2t_4-1=1$ of the theorem is empty, so all these functions are
+finite; for $t_4=2$ the infinite range is $2\le s\le 3$.
+\end{remark}
+
+\subsection{Two generators and one quadratic relation: proof of
+Theorem~\ref{thm:binary-two}}\label{bin:one-quadratic}
+
+Throughout this subsection $t\ge2$, $s\ge0$, $e=t+s$, and
+$H=(1,2^{[t]},1^{[s]})$.  We fix a quotient $A=T/J$ of
+$T=\C[x,y]/(x,y)^{e+1}$ with Hilbert function $H$ and put
+$V=\m/\m^2$, $W_j=\m^j/\m^{j+1}$.
+
+\paragraph{Step 1: the quadratic relation.}  Since $h_1=2$ the images of
+$x,y$ form a basis of $V$, and since $h_2=2$ the kernel
+$K_2=\ker(S_2\to W_2)$ is a line $K_2=\C Q$ for a nonzero quadratic form $Q$;
+in other words $A$ has exactly one quadratic relation, with leading form $Q$.
+For $2\le j\le t$ we have $h_j=2$, hence
+$\dim K_j=(j+1)-2=j-1$; since $Q S_{j-2}\subseteq K_j$ is a subspace of
+dimension $j-1$, we get
+\begin{equation}\label{eq:bin-Kj}
+K_j=Q S_{j-2}\qquad (2\le j\le t).
+\end{equation}
+If $s\ge1$, then for $j=t+1$ we have $\dim K_{t+1}=t+1$ while $\dim QS_{t-1}=t$, so
+$K_{t+1}=QS_{t-1}\oplus\C U$ for a form $U$ of degree $t+1$; this is the
+``extra kernel'' of the introduction.  In particular the ideal $J$ has a
+presentation by a single relation $F$ of degree two together with relations of
+degree $\ge t+1$ (this is Proposition~\ref{prop:presentation} applied to the
+Hilbert function: the quotient of $T$ by the single lift $F$ of $Q$ has
+Hilbert function $(1,2^{[e]})$ by \eqref{eq:bin-Kj}, and the remaining
+relations cut the extra outputs).
+
+Thus $A\cong T/(F,G_1,\dots)$ where $F=Q+(\text{terms of degree}\ge3)$.
+Substitutions with invertible linear part are isomorphisms by
+Proposition~\ref{prop:isomorphism}, and the standard normal-form argument then
+shows that, up to an isomorphism, one of the following holds:
+\begin{enumerate}
+\item[(a)] $Q=xy$ and $F=xy$;
+\item[(b)] $Q=y^2$ and $F=y^2-f(x)$ with $f\in\C[x]/(x^{e+1})$, where
+$f=0$ or $f=x^d$ with $3\le d\le e$.
+\end{enumerate}
+Indeed, in case (a) a degree-$j$ error $xP+yR$ is removed through degree $j$ by
+replacing $x,y$ by $x-R,y-P$; in case (b) solving $F_y(x,b(x))=0$ with
+$b\in(x^2)$ (one coefficient at a time, the multiplier being $2$) and
+translating $y$ by $b$ leaves $y^2U-f(x)$ with $U$ a unit, after which
+$y\mapsto y\sqrt U$ (the square root exists in the truncated ring) and the
+extraction of a $d$-th root of a unit in the $x$-coordinate normalise $f$.
+All substitutions have invertible linear part, so they are isomorphisms by
+Proposition~\ref{prop:isomorphism}.
+
+\paragraph{Step 2: $s=0$.}  Here $e=t$ and $A\cong T/(F)$, of Hilbert function
+$(1,2^{[e]})$.  The models in (a) and (b) are
+\[
+B_{a}=\C[x,y]/(xy),\qquad
+B_{b,0}=\C[x,y]/(y^2),\qquad
+B_{b,d}=\C[x,y]/(y^2-x^d),\quad 3\le d\le e,
+\]
+each truncated in degree $e+1$.  Their spanning words are
+$1,x,\dots,x^e,y,\dots,y^e$ (split) and $1,x,\dots,x^e,y,\dots,x^{e-1}y$
+(double), respectively; each reduction ($xy\mapsto0$, $y^2\mapsto0$ or
+$y^2\mapsto x^d$) never lowers total degree, so by the criterion of
+Proposition~\ref{prop:presentation} the actual powers are spanned by the words
+of degree $\ge j$, giving $h_j=2$ for $1\le j\le e$.  This confirms that the
+models realise $H$; by Step 1 they exhaust the isomorphism classes, so
+$X(H)$ is finite.
+
+\paragraph{Step 3: $s=1$.}  Here $e=t+1$, $H=(1,2^{[t]},1)$ and $A$ is a
+quotient of $T/(F)$ by one relation of degree $e=t+1$; equivalently one
+chooses a line $L$ in the two-dimensional space $S_e/(QS_{e-2})$, which is the
+space of the two ``extra outputs'' in degree $e$.  In case (a) the quotient
+$S_e/(QS_{e-2})$ has basis the classes of $x^e,y^e$, and the diagonal
+substitutions $x\mapsto ax$, $y\mapsto by$ act on them by $(a^e,b^e)$; the
+action is transitive on nonzero ratios, so the lines fall into three orbits
+(the two coordinate axes and the class of $x^e+y^e$).  In case (b) with
+$F=y^2-x^d$, $3\le d\le e$, the two-dimensional space of extra outputs has
+basis $x^e,x^{e-1}y$; the substitutions $x\mapsto a^2x$, $y\mapsto a^dy$
+preserve $F$ up to a unit and act with weights $2e$ and $2e-2+d$, which are
+distinct because $d\ge3$; hence there are finitely many line orbits.  For $f=0$ the equation is $y^2=0$ and the same substitutions with $d=3$ act with
+the distinct weights $2e$ and $2e+1$, so the possible lines again fall into
+finitely many orbits.  All models obtained
+have spanning words $1,x,\dots,x^e$, $y,xz$-type words as in Step 2 with one
+degree-$e$ word removed, and the reductions never lower degree; hence the
+actual powers have $h_j=2$ for $j\le t=e-1$ and $h_e=1$.  Thus $X(H)$ is
+finite.
+
+\paragraph{Step 4: $s\ge2$ and the pure-power lemma.}  From now on $s\ge2$, so
+$t+2\le e$ and $W_{t+2}\ne0$.  The multiplication tensors
+$\mu_j\colon V\otimes W_j\to W_{j+1}$ satisfy $\mu_j\ne0$.
+
+\begin{lemma}[Pure power]\label{lem:bin-pure-power}
+For $j\ge t+1$ there is a nonzero linear form $\ell\in V^*$ such that
+$W_j=\C\ell^j$ and the multiplication map is $u\cdot\ell^j=\ell(u)\ell^{j+1}$.
+Moreover $\ell$ is isotropic for $Q$: $Q(\ell)=0$.
+\end{lemma}
+
+\begin{proof}
+The map $\mu_t\colon V\otimes W_t\to W_{t+1}$ is a nonzero bilinear map onto a
+one-dimensional space, so $\mu_t(u,w)=\varphi(u)\psi(w)$ with
+$\varphi\in V^*$, $\psi\in W_t^*$ nonzero.  The $(t+1)$-fold product
+$\Phi\colon V^{\otimes(t+1)}\to W_{t+1}$ is symmetric, and for
+$u_1,\dots,u_{t+1}\in V$ we have
+$\Phi(u_1,\dots,u_{t+1})=\varphi(u_1)\psi(u_2\cdots u_{t+1})$; by symmetry the
+right-hand side does not depend on the chosen slot, so
+$\varphi(u_1)\psi(u_2\cdots u_{t+1})=\varphi(u_2)\psi(u_1u_3\cdots u_{t+1})$
+for all choices.  Fixing $u_3,\dots,u_{t+1}$ with
+$\psi(u_3\cdots u_{t+1})\ne0$, this shows that the linear forms
+$u\mapsto\Phi(u,u_3,\dots,u_{t+1})$ and $\varphi$ are proportional, so
+$\Phi=\varphi^{\,t+1}$ up to a nonzero scalar; taking $\ell=\varphi$ gives the
+case $j=t+1$.  Next, because $W_{t+2}\ne0$ (here $s\ge2$ is used), the map
+$\mu_{t+1}\colon V\otimes W_{t+1}\to W_{t+2}$ is a nonzero bilinear map onto a
+one-dimensional space; hence $u\cdot\ell^{t+1}=\ell(u)\ell^{t+2}$ after naming
+the generator of $W_{t+2}$.  Comparing the two factorisations of the
+$(t+2)$-fold product shows that the two linear forms coincide, and induction
+on $j$ gives the first assertion.  Finally, $Q\ell^{t-1}\in K_{t+1}=0$ because
+$Q\in K_2$ and $K$ is an ideal.  If $Q(\ell)\ne0$, then $\ell^2\notin
+\C Q=K_2$, i.e.\ $\ell^2\notin\ker(S_2\to W_2)$; but then the class of
+$\ell^{t+1}$ in $W_{t+1}$ is $\ell^{t-1}\ell^2\equiv0$ modulo the ideal
+generated by $Q$, a contradiction.  Hence $Q(\ell)=0$.
+\end{proof}
+
+Since $Q$ is a nonzero quadratic form on the two-dimensional space $V$ and
+$Q(\ell)=0$, the form $Q$ has rank $1$ (case (b)) or $Q$ is the split form
+$xy$ (case (a)) and $\ell$ is one of the two coordinate lines.  We treat the
+two cases separately.
+
+\paragraph{Step 5: the split case.}  Here $Q=xy$, and after exchanging $x,y$ we
+may assume $\ell=x$, so $W_j=\C x^j$ for $j\ge t+1$.  Then $xy\in K_2=\C Q$ is
+the quadratic relation, so $xy=0$ in $A$.  Also $y^{t+1}\in W_{t+1}=\C x^{t+1}$
+and, more generally, the actual power $\m^{t+1}$ is spanned by
+$x^{t+1},\dots,x^e$ (the associated graded is generated by these and the same
+induction as in Step 2 applies, no reduction lowering the degree).  Writing
+$y^{t+1}=\lambda x^e+\sum_{i=t+1}^{e-1}c_ix^i$ and multiplying by $x$ gives
+$\sum_{i=t+1}^{e-1}c_ix^{i+1}=0$; the elements $x^{i+1}$, $i\le e-1$, are
+linearly independent, so $c_i=0$ and $y^{t+1}=\lambda x^e$.  The algebra
+\[
+B_{\rm sp}(\lambda)=\C[x,y]/(xy,\ y^{t+1}-\lambda x^e),\qquad
+3\le t+1,
+\]
+truncated in degree $e+1$, has spanning words $1,x,\dots,x^e,y,\dots,y^t$
+(count $e+1+t=\dim A$) and reductions $xy\mapsto0$, $y^{t+1}\mapsto\lambda x^e$
+(degree increasing), $x^{e+1}\mapsto0$; hence its actual powers are
+$(1,2^{[t]},1^{[s]})$.  The substitutions $x\mapsto ax,\ y\mapsto by$ act by
+$\lambda\mapsto\lambda a^eb^{-(t+1)}$ and are transitive on $\C^*$, so the
+nonzero-$\lambda$ models form one class, and $\lambda=0$ is the second class.
+Every algebra in the split case is isomorphic to one of these by Step 4 and
+the presence of the transversal $y$: the classes of $x^{t+1},\dots,x^e$ span
+$\m^{t+1}$ and $y\notin\m^2$ gives the complementary direction, so the
+relations $xy=0$, $y^{t+1}=\lambda x^e$ and the truncation exhaust $J$ by the
+dimension count.  Thus finitely many classes.
+
+\paragraph{Step 6: the double case.}  Here $Q=y^2$ (rank one) and $\ell=x$;
+hence $\m^{t+1}=\C x^{t+1}\oplus\cdots\oplus\C x^e$ in the associated graded.
+The product $x^ty$ lies in the actual power $\m^{t+2}$, which is spanned by
+$x^{t+2},\dots,x^e$; write $x^ty=\sum_{i=t+2}^ec_ix^i$.  Replacing the generator
+$y$ by $z=y-\sum_{i=t+2}^ec_ix^{i-t}$ gives a generator congruent to $y$ modulo
+$\m^2$ with $x^tz=0$.  The remaining relations can be put in the form
+\begin{equation}\label{eq:bin-double}
+x^{e+1}=0,\qquad x^tz=0,\qquad z^2=p(x)z+q(x),
+\end{equation}
+with $p\in x^2\C[x]/(x^t)$ and $q\in x^{s+1}\C[x]/(x^{e+1})$.  Indeed
+$z^2\in\m^3$ (the class of $z^2$ in $W_2=S_2/\C y^2$ is zero because
+$z^2\equiv y^2$ modulo $\m^3$), which accounts for the order of $p$; and
+multiplying $z^2=pz+q$ by $x^t$ and using $x^tz=0$ gives $x^tq=0$, i.e.\
+$q\in x^{e+1-t}\C[x]$, and $e+1-t=s+1$.
+
+Conversely, for any such $p,q$ the algebra
+$B_{\rm d}(p,q)=\C[x,z]/(x^{e+1},x^tz,z^2-pz-q)$ has actual powers
+$(1,2^{[t]},1^{[s]})$: over $R=\C[x]/(x^{e+1})$ it is a free $R$-module with
+basis $1,z$ (monic relation), the span of $x^tz,\dots,x^ez$ is an ideal by
+$x^tq=0$, and the basis is $1,x,\dots,x^e,z,xz,\dots,x^{t-1}z$
+(count $e+1+t$); the reductions $z^2\mapsto pz+q$ (degree increasing, since
+$p$ has order $\ge2$ and $q$ order $\ge s+1\ge3$), $x^tz\mapsto0$,
+$x^{e+1}\mapsto0$ never lower the degree, so the actual powers are the spans
+of words of degree $\ge j$, as claimed.
+
+If $p=0$ put $r=\infty$; otherwise write $p=x^rP$ with $2\le r\le t-1$ and
+$P$ a unit.  If $q=0$ put $d=\infty$; otherwise $q=x^dD$ with
+$d\ge s+1$ and $D$ a unit.
+
+\medskip
+\noindent\emph{The long finite range $s\ge2t-2$.}  Then
+$d\ge s+1\ge2t-1>2r$ whenever $p\ne0$.  Choose units $U,V$ with
+$U^{d-2r}=D/P^2$ (an exp/log argument in the truncated ring) and
+$V=U^r/P$, and replace $x,z$ by $X=xU$, $Z=zV$.  A direct computation gives
+$Z^2=X^rZ+X^d$ and $X^tZ=0$, so the model is isomorphic to
+$B_{\rm d}(x^r,x^d)$ (with the obvious convention when $p=0$ or $q=0$).
+When one of $p,q$ vanishes, a unit scaling of $z$ (taking a square root in
+the case of $q$) normalises the remaining coefficient.  Hence every algebra in
+this range is isomorphic to one of the finitely many models
+\[
+\begin{gathered}
+B_{\rm d}(0,0),\qquad B_{\rm d}(x^r,0)\ (2\le r\le t-1),\qquad
+B_{\rm d}(0,x^d)\ (s+1\le d\le e),\\
+B_{\rm d}(x^r,x^d)\ (2\le r,\ 2r<d\le e),
+\end{gathered}
+\]
+each of which realises $H$.  (The identifications among this finite list do
+not affect finiteness.)  This proves finiteness in the range $s\ge2t-2$.
+
+\medskip
+\noindent\emph{The continuous interval $2\le s\le2t-3$.}  Put
+$r=\lfloor s/2\rfloor+1$, so that $2\le r\le t-1$, $r\le s$ and
+$s+1\le2r\le e$.  For $c\in\C$ set
+\[
+A_c=\C[x,z]/(x^{e+1},\ x^tz,\ z^2-x^rz-cx^{2r}).
+\]
+This is the double-case model with $p=x^r$, $q=cx^{2r}$; since
+$p\in x^2\C[x]/(x^t)$ and $q\in x^{s+1}\C[x]/(x^{e+1})$, the computation above
+shows that $A_c$ has actual powers $H$.  We show that $A_c\cong A_{c'}$
+implies $c=c'$; by the cardinality bound of Proposition~\ref{prop:upper-bound}
+this gives $|X(H)|=|\C|$.
+
+\emph{Auxiliary grading.}  Give $x$ weight $1$ and $z$ weight $r$.  The three
+relations are weighted homogeneous of weights $e+1$, $t+r$ and $2r$
+respectively (here $e+1>t+r$ and $t+r>2r$), so $A_c$ is the quotient of the
+weighted polynomial ring by a weighted homogeneous ideal; in particular its
+Hilbert function with respect to the weight grading is
+$1,$ $(e+1)+t$ words, matching the count above (words $x^a$, $0\le a\le e$,
+of weight $a$, and $x^az$, $0\le a\le t-1$, of weight $a+r$; the weight grading is used
+only to organize the count).
+
+\emph{Injectivity.}  Let $\varphi\colon A_{c'}\to A_c$ be an isomorphism.  The
+kernel of the multiplication map $\operatorname{Sym}^2V\to\m^2/\m^3$ is the line
+$\C Q$ with $Q=z^2$, and $Q$ has rank one; hence the ``tangent line of $z$'',
+i.e.\ the line spanned by the linear form $z$ (equivalently the isotropic line
+of $Q$), is intrinsically attached to the isomorphism class.  Therefore
+\[
+Z=w(x)+zB(x),\qquad B(0)=b\ne0,
+\]
+with $w\in\C[x]/(x^{e+1})$, $B\in\C[x]/(x^t)$, and the images of the generators
+are $X,Z$ with $X$ a generator.  Subtracting a multiple of $Z$ we may assume
+$X=ax+(\text{terms of weight}>1)$, $a\ne0$.
+
+Let $i$ be the order of the lowest nonzero term of $w$.  If $i\le r$, then in
+$X^tZ$ the component of weight $t+i$ equals $a^t[x^i]w\cdot x^{t+i}$: indeed
+the $z$-part $zB(x)$ is annihilated by $x^t$, and only the weight-$i$ part of
+$w$ can contribute, while higher weight parts contribute in higher weight.
+Since $t+i\le t+r\le e$, the monomial $x^{t+i}$ is a nonzero basis element,
+contradicting $X^tZ=0$.  Hence $\operatorname{ord}w\ge r+1$, and the lowest
+term of $Z$ is $bz$.
+
+Comparing the weight-$2r$ components of
+$Z^2-X^rZ-c'X^{2r}=0$ gives
+\[
+(b^2-a^rb)\,x^rz+(cb^2-c'a^{2r})\,x^{2r}=0 .
+\]
+The words $x^rz$ (of weight $r+1<2r$... here $r\ge2$ so $r+1<2r$) and $x^{2r}$
+are independent basis elements (they are part of the basis
+$x^a,x^az$; note $r<t$ and $2r\le e$), so both coefficients vanish:
+$b=a^r$ and $c'=c$.  No grading or filtration preservation was used: the
+comparison is between the images of the two relations, expanded along the
+actual basis.  Hence the classes $[A_c]$, $c\in\C$, are pairwise distinct,
+and $X(H)$ has cardinality $|\C|$.
+
+\paragraph{Step 7: conclusion.}  Combining Steps 2--6, $X(H)$ is finite for
+$s=0,1$ and $s\ge2t-2$, and has cardinality $|\C|$ for
+$2\le s\le2t-3$.  This proves Theorem~\ref{thm:binary-two}.  The translation
+to Table~\ref{tab:classification} is Remark~\ref{rem:binary-translation}.
+
+\subsection{Two generators and a full quadratic layer: proof of
+Theorem~\ref{thm:binary-full}}\label{bin:two-generators}
+
+Throughout this subsection $h_1=2$, $h_2=3$; $d=\min\{j:h_j<j+1\}$ is the
+first defective degree, $p=h_d\ge1$, $e$ is the top degree, and
+$A=T/J$ with $T=\C[x,y]/(x,y)^{e+1}$.  Since $h_j=j+1$ for $j<d$, the leading
+kernels $K_j=J\cap S_j$ vanish for $j<d$.  If $K_e=0$ then
+$J=(x,y)^{e+1}$ and $A$ is the full truncation; otherwise denote by $d$ the
+first degree with $K_d\ne0$.
+
+\paragraph{Step 1: elementary facts.}  The kernels satisfy
+$S_1K_j\subseteq K_{j+1}$ (the ideal is homogeneous in the truncated ring),
+$\operatorname{codim}K_j=h_j$ and $\dim S_j=j+1$.  We shall use the following
+standard consequences.
+
+\begin{lemma}[Growth and equality]\label{lem:bin-rank}
+Let $W\subseteq S_j$ be a nonzero subspace of dimension $k$.  Then
+$\dim S_1W\ge k+1$.  Consequently, if $K_j\ne0$, then $h_{j+1}\le h_j$.  Moreover, if
+$h_j=h_{j+1}=:k$ and $K_j\ne0$, then $K_j=gS_{j-k}$ and
+$K_{j+1}=gS_{j+1-k}$ for a form $g$ of degree $k$.
+\end{lemma}
+
+\begin{proof}
+Fix a monomial order and let $\ini(W)$ be the space of initial monomials; it
+has dimension $k$ and its monomials have $k$ distinct $x$-exponents $A$.
+Multiplication by $x$ and $y$ raises the $x$-exponent by $1$ or keeps it, so
+$\ini(S_1W)\supseteq S_1\ini(W)$ contains monomials with exponents
+$A\cup(A+1)$, whose cardinality is at least $k+1$; hence
+$\dim S_1W\ge k+1$.  For the consequence,
+$K_{j+1}\supseteq S_1K_j$ gives
+$h_{j+1}=j+2-\dim K_{j+1}\le j+2-\dim S_1K_j\le j+1-\dim K_j=h_j$.
+
+If $h_j=h_{j+1}=k$, then $\dim K_j=j+1-k$ and
+$\dim K_{j+1}=j+2-k=\dim K_j+1$; by the growth bound
+$\dim S_1K_j=\dim K_j+1=\dim K_{j+1}$, so $K_{j+1}=S_1K_j$.  Next,
+$xK_j\cap yK_j=xyW_0$, where
+$W_0=\{h\in S_{j-1}:xh\in K_j,\ yh\in K_j\}$: indeed $xw=yw'$ in the UFD
+$\C[x,y]$ implies $w=yw_1$, $w'=xw_1$.  Since
+$\dim(xK_j\cap yK_j)=2\dim K_j-\dim S_1K_j=\dim K_j-1$, we get
+$\dim W_0=\dim K_j-1$, and $S_1W_0\subseteq K_j$ with
+$\dim S_1W_0\ge\dim W_0+1=\dim K_j$, so $S_1W_0=K_j$.  Iterating, we reach a
+one-dimensional $W_r=\C g$ with $S_1^r\C g=K_j$, i.e.\ $K_j=gS_r$; here
+$r=\dim K_j-1=j-k$, so $g$ has degree $k$ and $K_{j+1}=gS_{j+1-k}$.
+\end{proof}
+
+In our situation the flag is $0=K_1=\cdots=K_{d-1}\subset K_d\subset\cdots$,
+every admissible sequence with $h_1=2,h_2=3$ is realised by a quotient of $T$
+(Proposition~\ref{prop:presentation}), isomorphisms are substitutions with
+invertible linear part (Proposition~\ref{prop:isomorphism}), and we use
+Lemma~\ref{lem:transport} to move presentations between isomorphic algebras.
+
+\paragraph{Step 2: the empty tail and the scalar tails.}  \emph{Empty tail:} if
+$h_d=0$ then $J=(x,y)^d$ and $A$ is the truncation, finite by
+Theorem~\ref{thm:truncation} (case (1) of the theorem).
+
+In the remainder of this step the tail is scalar: $h_j=1$ for $d\le j\le e$,
+where $e\ge d$.  We first treat the case $e=d$ (where the algebra is graded),
+then the case $e\ge d+1$, in which the normal form has a quadratic leading
+correction.
+
+\emph{The case $e=d$.}  Here $T=\bigoplus_{j\le d}S_j$ has no degrees above
+$d$, and $J$ has no elements of degree $<d$; hence $J$ is a subspace of the
+top piece $S_d$, namely the hyperplane $K_d$.  Thus $A=T/K_d$, the quotient of
+$T$ by a hyperplane of its top piece, and the Hilbert function is
+$H=(1,2,3,\dots,d,1)$.  Every hyperplane of $S_d$ arises in this way, and the
+corresponding algebra has exactly the Hilbert function $H$: the graded pieces
+are $S_j$ for $j<d$ and $S_d/K_d\cong\C$.
+
+Let $\varphi\colon A\to A'$ be an isomorphism of two such algebras.  By
+Proposition~\ref{prop:isomorphism} it is induced by a substitution whose
+linear part $L\in\GL(V)$ is invertible.  For $f\in K_d$ we have $\varphi(f)=0$
+in $A'$.  Since $\deg f=d$ and there are no degrees above $d$, the degree-$d$
+part of $\varphi(f)=f(\varphi(x),\varphi(y))$ is simply $f(L)$, the form $f$
+evaluated at the linear forms $L(x),L(y)$; hence $f(L)\in J'\cap S_d=K'_d$.
+Thus $L(K_d)\subseteq K'_d$, and since both spaces have dimension $d$, in fact
+$L(K_d)=K'_d$.
+
+Consequently the isomorphism classes of algebras with this $H$ are exactly the
+orbits of $\GL(V)$ on the projective space $\PP S_d$ of hyperplanes of $S_d$:
+a hyperplane is the kernel of a nonzero linear form, i.e.\ the class of a
+nonzero binary form of degree $d$ in the dual space, and a linear map $L$ acts
+on forms by $f\mapsto f\circ L$.  We obtain:
+
+\begin{itemize}
+\item for $d=3$ a nonzero binary cubic has one of the three root multiplicity
+patterns $(1,1,1)$, $(2,1)$, $(3)$, so there are exactly three orbits and
+$X(H)$ has three elements for $H=(1,2,3,1)$; this is the case $s=1$ of
+family~(2) of Theorem~\ref{thm:binary-full};
+\item for $d\ge4$ the forms with $d$ distinct roots form a nonempty open
+subset of $\PP S_d$ on which $\PGL_2(\C)$ acts with finite stabilisers, so the
+orbit space has dimension $d-3>0$; by Lemma~\ref{lem:transcendence} (with
+$a=\dim\PP S_d=d>3=\dim\PGL_2$, so that finitely many orbits would force
+$a\le g$) there are $|\C|$ classes.  In particular $H=(1,2,3,4,1)$ has $|\C|$
+isomorphism classes.
+\end{itemize}
+This settles the case $e=d$.
+
+\emph{The kernels when $e\ge d+1$.}  The presentation of $A$ is not determined
+by $K_d$ alone; we first show that the kernels and a natural line in $V$ are
+forced.
+
+\begin{lemma}[Kernels of a scalar tail]\label{lem:bin-scalar-kernels}
+Let $A$ have $h_1=2$, $h_2=3$ and $h_j=1$ for $d\le j\le e$, where $d\ge3$
+and $e\ge d+1$.  Then, after a linear change of coordinates, $K_j=yS_{j-1}$
+for every $d\le j\le e$.
+\end{lemma}
+\begin{proof}
+The spaces $W_d=m^d/m^{d+1}$ and $W_{d+1}=m^{d+1}/m^{d+2}$ are
+one-dimensional.  The product on $W_d$ is a nonzero symmetric $d$-linear form
+$C$ on $V$: for $u_1,\dots,u_d\in V$, $C(u_1,\dots,u_d)$ is the image of
+$u_1\cdots u_d$ in $W_d$.  Multiplication $V\otimes W_d\to W_{d+1}$ is, after
+identifying $W_d$ and $W_{d+1}$ with $\C$, given by a nonzero covector
+$\ell\in V^*$, so that $u\cdot w=\ell(u)w$.
+
+Because the product of $d+1$ vectors is commutative, the form
+$(u_1,\dots,u_{d+1})\mapsto u_1\cdots u_{d+1}$ is symmetric; on the other
+hand it equals $C(u_1,\dots,u_d)\ell(u_{d+1})$.  Fix
+$u_1,\dots,u_{d-1}$ and $y\in\ker\ell$ and compare the last two slots for an
+arbitrary $u$; as $\ell(y)=0$ this gives
+\[
+C(u_1,\dots,u_{d-1},y)\,\ell(u)
+=C(u_1,\dots,u_{d-1},u)\,\ell(y)=0 ,
+\]
+hence $C(u_1,\dots,u_{d-1},y)=0$ because $\ell\ne0$.  Thus each partial
+functional $C(u_1,\dots,u_{d-1},\cdot)$ vanishes on $\ker\ell$, so is a
+multiple of $\ell$; iterating, $C=c\ell^d$ for some $c\ne0$.
+
+Choose coordinates $x,y$ with $\ell(x)=1$, $\ell(y)=0$; then $\ker\ell=\C y$.
+The class of $f\in S_d$ in $W_d$ is the evaluation of $f$ on the product
+functional, i.e.\ a nonzero linear functional on $S_d$ whose kernel is $K_d$.
+Under the standard nondegenerate apolar pairing on binary forms this functional
+is (up to a nonzero scalar) the coefficient of $x^d$.  Since $C=c(x^*)^d$,
+the kernel $K_d$ is the hyperplane of forms whose $x^d$-coefficient vanishes.
+Over $\C$ a binary $d$-form has zero $x^d$-coefficient exactly when it is
+divisible by $y$; hence $K_d=yS_{d-1}$, and
+$\dim yS_{d-1}=d=\dim S_d-1$ confirms the dimension.
+For $j>d$ we have $yS_{j-1}=S_1(yS_{j-2})\subseteq S_1K_{j-1}\subseteq K_j$
+by induction on $j$, and $\dim yS_{j-1}=j=\dim S_j-h_j=\dim K_j$; hence
+$K_j=yS_{j-1}$ for all $j\ge d$.
+\end{proof}
+
+\emph{The distinguished line is intrinsic.}
+
+\begin{lemma}[The point cut out by the powers of $m$]
+\label{lem:bin-intrinsic-line}
+In the situation of Lemma~\ref{lem:bin-scalar-kernels} the line $\C y$ is
+intrinsic, and $m^j=\C x^j+m^{j+1}$ for every $d\le j\le e$.  In particular
+the actual powers $x^d,\dots,x^e$ form a basis of $m^d$, and $x^j\ne0$ for
+$j\le e$.
+\end{lemma}
+\begin{proof}
+For $v\in V$ the products $vS_{d-1}$ depend only on the class of $v$ in
+$V=m/m^2$, and Lemma~\ref{lem:bin-scalar-kernels} gives
+$yS_{d-1}=K_d$; hence the line $\C y$ is the set of vectors $v$ with
+$vS_{d-1}\subseteq K_d$, which is described in terms of $K_d$ alone.
+Moreover $x^j\notin K_j=yS_{j-1}$, so the class of $x^j$ in
+$W_j=S_j/K_j\cong m^j/m^{j+1}$ is nonzero and spans the one-dimensional space
+$W_j$; hence $m^j=\C x^j+m^{j+1}$.  Iterating this identity from $j=e$ down to
+$j=d$ gives $m^d=\C x^d+\cdots+\C x^e$, and the summands are nonzero because
+their images in the successive quotients are nonzero.
+\end{proof}
+
+\emph{Normal forms when $e\ge d+1$.}  For $e\ge d+1$ and
+$t=(t_1,\dots,t_d)\in\C^d$ put
+\begin{equation}\label{eq:bin-scalar}
+T:=\C[x,y]/(x,y)^{e+1},\qquad
+J_t:=(x^{d-i}y^i-t_ix^e,\ 1\le i\le d)\subset T,\qquad
+A_t:=T/J_t,
+\end{equation}
+where $J_t\subset T$ is the ideal generated by the $d$ displayed elements.
+
+\begin{lemma}[Normal forms for a scalar tail]\label{lem:bin-normal-form}
+Let $H$ be a scalar-tail Hilbert function with $h_1=2$, $h_2=3$, first
+defective degree $d\ge3$ and top degree $e\ge d+1$.
+\begin{enumerate}
+\item Every algebra with Hilbert function $H$ is isomorphic to $A_t$ with
+$t=(0,t_2,\dots,t_d)$.
+\item Conversely, for every tuple $t\in\C^d$ the algebra $A_t$ of
+\eqref{eq:bin-scalar} is a local commutative $\C$-algebra with Hilbert
+function $H$ and with actual power dimensions those of $H$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Choose coordinates as in Lemma~\ref{lem:bin-scalar-kernels}.  By
+Lemma~\ref{lem:bin-intrinsic-line} the class of $x^{d-1}y$ in $W_d$ is zero, so
+$x^{d-1}y\in\m^{d+1}$; since the monomials $x^{d+1},\dots,x^e$ form a basis of
+$\m^{d+1}$, there are $b_j\in\C$ with
+$x^{d-1}y=\sum_{j=d+1}^e b_jx^j$ in $A$.  Put
+$P(x)=\sum_{j=d+1}^e b_jx^{j-d+1}$; then $P$ has no terms of degree $\le1$,
+the substitution $x\mapsto x$, $y\mapsto y-P(x)$ is invertible, and after it
+(renaming $y$) we have $x^{d-1}y=\sum b_jx^j-\sum b_jx^j=0$.
+For every $i\ge1$ the form $x^{d-i}y^i$ is divisible by $y$, hence belongs to
+$K_d=yS_{d-1}$; therefore $x^{d-i}y^i\in\m^{d+1}$ in $A$.  Thus the elements
+$r_i=x^{d-i}y^i$ all lie in $\m^{d+1}=\C x^{d+1}\oplus\cdots\oplus\C x^e$, and
+multiplication by $x$ on $\m^{d+1}=\C x^{d+1}\oplus\cdots\oplus\C x^e$
+has kernel $\C x^e$.  For $r_i=x^{d-i}y^i$ we have $r_1=0$ and $xr_i=yr_{i-1}$;
+inductively $xr_2=0$ gives $r_2=t_2x^e$, then $xr_3=yr_2=t_2yx^e=0$ (as
+$yx^e=0$) gives $r_3=t_3x^e$, and so on: $r_i=t_ix^e$ for $2\le i\le d$, with
+$t_1=0$.  Thus the $d$ elements $x^{d-i}y^i-t_ix^e$ lie in $J$, so the ideal
+$J_t$ is contained in $J$ and the algebra $A_t=T/J_t$ (in the coordinates just
+chosen) maps onto $A=T/J$.  By part (2) the quotient $A_t$ has dimension
+$\ell(H)=\dim A$, so this surjection is an isomorphism.
+
+(2) The $d$ displayed generators of $J_t$ have distinct leading monomials
+$x^{d-i}y^i$, $1\le i\le d$, namely all degree-$d$ monomials except $x^d$.
+For the lexicographic order with $y>x$ these are the leading monomials, and
+every $S$-pair reduces to zero in $T$: the $S$-pair of the $i$-th and $j$-th
+relation ($i<j$) is $-t_iy^{j-i}x^e+t_jx^{e+j-i}$, a combination of monomials
+of degree $>e$, hence zero in $T$.  Therefore the generators form a
+Gr\"obner basis and the standard words, i.e.\ the monomials of degree $<d$
+together with $x^d,\dots,x^e$, form a $\C$-basis of $A_t$; in particular
+$\dim A_t=d(d+1)/2+(e-d+1)=\ell(H)$.  Since the standard words of degree $j$
+are the $j+1$ monomials of degree $j$ for $j<d$ and the single word $x^j$ for
+$d\le j\le e$, the Hilbert function is $H$.  For the actual powers we check
+hypothesis (iii) of Lemma~\ref{lem:powers}: multiplying a standard word by $x$
+either gives a standard word of degree one higher (for $x^a y^c$ with
+$a+c+1<d$, or for $x^j$ with $j<e$) or is zero (for $x^e$), or the word has
+degree $d-1$ and $c\ge1$, in which case
+$x^{a+1}y^c=x^c\,(x^{d-c}y^c)\equiv t_cx^{c+e}$ by the $c$-th relation, a
+multiple of $x^e$ of strictly larger degree.  Hence Lemma~\ref{lem:powers}
+applies and the actual powers of $A_t$ are those of $H$.
+\end{proof}
+
+\begin{lemma}[Removing the linear coefficient]\label{lem:bin-kill-linear}
+Let $e\ge d+1$ and $t=(t_1,\dots,t_d)\in\C^{d}$.  In the notation of
+\eqref{eq:bin-scalar}, the substitution $\sigma(x)=x$,
+$\sigma(y)=y+t_1x^{e-d+1}$ induces an isomorphism $A_t\to A_{t'}$, where
+$t'_1=0$ and $t'_i=t_i$ for $i\ge2$.
+\end{lemma}
+\begin{proof}
+Since $e-d+1\ge2$, $\sigma$ is an automorphism of $T$ with inverse
+$y\mapsto y-t_1x^{e-d+1}$.  Let $r_i=x^{d-i}y^i-t_ix^e\in J_t$,
+$1\le i\le d$.  Then
+\[
+\sigma(r_i)=\sum_{k=0}^{i}\binom ik t_1^k x^{d-i+k(e-d+1)}y^{i-k}-t_ix^e .
+\]
+The term with $k=0$ is $r_i$, and the terms with $k\ge2$ have degree
+$d+k(e-d)>e$ and vanish in $T$.  For $i=1$ the term with $k=1$ equals
+$t_1x^e$ and cancels against $-t_1x^e$, so $\sigma(r_1)=x^{d-1}y\in J_{t'}$
+because $t'_1=0$.  For $i\ge2$ the term with $k=1$ is
+$it_1x^{e-i+1}y^{i-1}$, and
+\[
+x^{e-i+1}y^{i-1}=x^{e-d}\,x^{d-i+1}y^{i-1}
+\in x^{e-d}\,J_{t'}\subseteq J_{t'},
+\]
+since for $i=2$ the form $x^{d-1}y$ is one of the generators of $J_{t'}$ (as
+$t'_1=0$) and for $i\ge3$ the relation $x^{d-i+1}y^{i-1}=t_{i-1}x^e+r_{i-1}$
+holds with $r_{i-1}\in J_{t'}$, the term $x^{2e-d}$ vanishing in $T$.  Thus
+$\sigma(J_t)\subseteq J_{t'}$; since by Lemma~\ref{lem:bin-normal-form}(2)
+both quotients have dimension $\ell(H)$, equality holds and $\sigma$ induces
+an isomorphism $A_t\to A_{t'}$.
+\end{proof}
+
+\emph{Linear substitutions.}  The effect of a linear change of coordinates on
+the normal forms is as follows.
+
+\begin{lemma}[Linear substitutions]\label{lem:bin-F-transform}
+Let $e\ge d+1$, let $\alpha,w\in\C^*$ and $\tau\in\C$, and let $\Phi$ be the
+substitution $\Phi(x)=\alpha(x+\tau y)$, $\Phi(y)=\alpha wy$.  Let
+$t=(t_1,\dots,t_d)\in\C^d$, and let $t'\in\C^d$ be the unique solution of
+the triangular system
+\begin{equation}\label{eq:bin-system}
+\sum_{j=0}^{d-i}\binom{d-i}{j}\tau^jt'_{i+j}
+=\alpha^{e-d}w^{-i}t_i,\qquad 1\le i\le d .
+\end{equation}
+Then $\Phi$ induces an isomorphism $A_t\to A_{t'}$.  Moreover, with
+\begin{equation}\label{eq:bin-F}
+F_t(z):=\sum_{j=0}^{d-2}\binom{d-2}{j}t_{j+2}z^j,
+\end{equation}
+one has
+\begin{equation}\label{eq:bin-Ftransform}
+F_{t'}(z)=\alpha^{e-d}w^{-2}F_t\Big(\frac{z-\tau}{w}\Big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Substituting into $x^{d-i}y^i-t_ix^e$ gives
+$\alpha^dw^i(x+\tau y)^{d-i}y^i-t_i\alpha^e(x+\tau y)^e$.  Expanding
+$(x+\tau y)^{d-i}=\sum_j\binom{d-i}{j}\tau^jx^{d-i-j}y^j$ and using the
+relations $x^{d-k}y^k=t'_kx^e$ of $A_{t'}$ for $k\ge1$ together with
+$(x+\tau y)^e=x^e$ (valid since $e>d$ and $x^{e-k}y^k=0$ for $k\ge1$; note
+$x^{e-k}y^k=t'_kx^{2e-d}=0$), the image becomes
+$\alpha^dw^ix^e\sum_j\binom{d-i}{j}\tau^jt'_{i+j}-t_i\alpha^ex^e$, which is
+zero by \eqref{eq:bin-system}.  Hence $\Phi(J_t)\subseteq J_{t'}$, and since
+both ideals have the same codimension, $\Phi(J_t)=J_{t'}$; thus $\Phi$ induces
+an isomorphism $A_t\to A_{t'}$.
+
+For \eqref{eq:bin-Ftransform}, solve \eqref{eq:bin-system}: it gives
+$t_i=\alpha^{d-e}w^i\sum_k\binom{d-i}{k-i}\tau^{k-i}t'_k$.  Substituting into
+$F_t$, collecting coefficients and using the binomial identity
+\[
+\binom{d-2}{k-2}z^{k-2}
+=\sum_{i}\binom{d-2}{i-2}\binom{d-i}{k-i}\tau^{k-i}(z-\tau)^{i-2},
+\]
+which is Vandermonde's identity after multiplying, gives
+$F_t((z-\tau)/w)=\alpha^{d-e}w^2F_{t'}(z)$, i.e.\ \eqref{eq:bin-Ftransform}.
+\end{proof}
+
+\emph{Rigidity.}  Isomorphisms with trivial linear part are trivial; this is
+the point where the normal forms interact with the transport lemma for
+relation changes.
+
+\begin{lemma}[Rigidity]\label{lem:bin-rigidity}
+Let $e\ge d+1$ and let $\varphi\colon A_s\to A_t$ be an isomorphism of normal
+forms with $s_1=t_1=0$ whose induced linear map $V\to V$ is the identity.
+Then $s=t$.
+\end{lemma}
+\begin{proof}
+Let $I=\bigoplus_{j\ge d}yS_{j-1}\subset T$; then $G=T/I$ is the graded
+algebra with Hilbert function $h_j=j+1$ for $j<d$ and $h_j=1$ for
+$d\le j\le e$, and its socle in degree $e$ is $G_e=\C x^e$.  Let
+$\theta_t\colon I_d=yS_{d-1}\to\C x^e$ be the linear map
+$\theta_t(x^{d-i}y^i)=t_ix^e$.  The graph ideal $J_{\theta_t}$ of
+Lemma~\ref{lem:relations} equals $J_t$: it contains the generators
+$x^{d-i}y^i-t_ix^e$, and it contains the higher relations
+$yS_{j-1}=x^{j-d}yS_{d-1}\subseteq J_t$ for $j>d$.  Its hypothesis
+$\Theta(VI_{d-1})=0$ holds because $I_{d-1}=0$.  By
+Proposition~\ref{prop:isomorphism}(iii), $\varphi$ is induced by a substitution
+$\sigma$ tangent to the identity with $\sigma(J_s)\subseteq J_t$.  Apply
+Lemma~\ref{lem:transport} with $a=d$, $b=e$: for every $k\in I_d$,
+\[
+\tilde\theta_t(k)-\sigma(\tilde\theta_s(k))\equiv-D(k)
+\pmod{I_e},
+\]
+where $D\colon V\to S_{e-d+1}$ is the degree-$(e-d)$ part of the logarithm of
+$\sigma$, extended by the product rule.  Take $k=x^{d-i}y^i=y^{i-1}x^{d-i}y$
+with $i\ge2$.  The partial derivatives of $k$ with respect to $x$ and $y$ are
+divisible by $y$ (for $i=2$: $\partial_xk=(d-2)x^{d-3}y^2$ and
+$\partial_yk=2x^{d-2}y$; for larger $i$ this is clear).  As $I_e=yS_{e-1}$,
+every product of such a derivative with an element of $S_{e-d+1}$ lies in
+$I_e$; hence $D(k)\equiv0$.  Also $\sigma(x^e)=x^e$, since $\sigma$ is
+tangent to the identity and all monomials in $\sigma(x^e)-x^e$ have degree
+$>e$.  Taking lifts $\tilde\theta_t(k)=t_ix^e$ and
+$\tilde\theta_s(k)=s_ix^e$ we get
+$t_ix^e\equiv\sigma(s_ix^e)=s_ix^e\pmod{I_e}$, hence $t_i=s_i$ for $i\ge2$;
+and $t_1=s_1=0$ by hypothesis.  Therefore $s=t$.
+\end{proof}
+
+\emph{Completeness of $F$.}
+
+\begin{proposition}[The invariant of a scalar tail]\label{prop:bin-scalar-F}
+Let $H$ be the Hilbert function of a scalar tail with $h_1=2$, $h_2=3$,
+$d\ge3$ and $e\ge d+1$.
+\begin{enumerate}
+\item Every isomorphism $A_s\to A_t$ between normal forms satisfies
+\eqref{eq:bin-Ftransform} for some $\alpha\in\C^*$, $w\in\C^*$, $\tau\in\C$.
+Consequently algebras whose invariants $F_s,F_t$ are not related by
+\eqref{eq:bin-Ftransform} are not isomorphic.
+\item The map $t\mapsto A_t$ induces a bijection between the orbits of the
+group of transformations
+\begin{equation}\label{eq:bin-Fgroup}
+F(z)\longmapsto \alpha^{e-d}w^{-2}F\Big(\frac{z-\tau}{w}\Big),
+\qquad \alpha,w\in\C^*,\ \tau\in\C ,
+\end{equation}
+acting on the space of polynomials $F=F_t$ of \eqref{eq:bin-F}, and the
+isomorphism classes of algebras with Hilbert function $H$.  In particular
+$X(H)$ is finite in the following cases, with the indicated number of
+classes:
+\begin{itemize}
+\item $d=3$: $F$ is a linear polynomial, and there are exactly three classes,
+represented by $F=0$, $F=1$ and $F=z$;
+\item $d=4$: $F$ is at most quadratic, and there are exactly five classes,
+represented by $F=0$, $F=1$, $F=z$, $F=z^2$ and $F=z(z-1)$;
+\item $d\ge5$: $F$ has degree at most $d-2$ and $|X(H)|=|\C|$.
+\end{itemize}
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Let $\varphi\colon A_s\to A_t$ be an isomorphism and $L$ its linear part.
+By Lemma~\ref{lem:bin-intrinsic-line} the line $\C y$ is intrinsic, so
+$L(y)\in\C y$; write $L(y)=by$ and $L(x)=ax+cy$ with $a,b\ne0$.  Let $\Phi$ be
+the substitution of Lemma~\ref{lem:bin-F-transform} with $\alpha=a$, $w=b/a$
+and $\tau=c/a$; its linear part is $L$.  By that lemma $\Phi$ induces an
+isomorphism $A_s\to A_{s'}$ for the unique $s'$ determined by
+\eqref{eq:bin-system}, and $\psi:=\varphi\circ\Phi^{-1}\colon A_{s'}\to A_t$
+has identity linear part.  By Lemma~\ref{lem:bin-kill-linear} there is an
+isomorphism $A_{s'}\to A_{s''}$ with $s''_1=0$ and $s''_i=s'_i$ for $i\ge2$.
+Then $\psi$ followed by the inverse of this isomorphism is an isomorphism
+$A_{s''}\to A_t$ with identity linear part, so
+Lemma~\ref{lem:bin-rigidity} gives $s''=t$.  Since $F$ does not involve
+$t_1$, we get $F_t=F_{s''}=F_{s'}$, and
+Lemma~\ref{lem:bin-F-transform} gives \eqref{eq:bin-Ftransform} with the above
+$\alpha,w,\tau$.
+
+(2) By Lemma~\ref{lem:bin-normal-form}(1) every class contains a normal form
+$A_t$ with $t_1=0$, and by part (1) two such normal forms are isomorphic only
+if their invariants are related by \eqref{eq:bin-Ftransform}.  Conversely, if
+$F_{t'}$ is obtained from $F_t$ by \eqref{eq:bin-Ftransform} for some
+$\alpha,w,\tau$, the corresponding linear substitution $\Phi$ maps $A_t$ to
+$A_{t''}$ with $F_{t''}=F_{t'}$; by Lemma~\ref{lem:bin-kill-linear} the algebra
+$A_{t''}$ is isomorphic to $A_{t'''}$ with $t'''_1=0$ and $t'''_i=t''_i$ for
+$i\ge2$.  As $F$ determines $t_2,\dots,t_d$ and both $t'$ and $t'''$ have zero
+first entry, $t'''=t'$, so $A_t\cong A_{t'}$.  Hence the classes
+with Hilbert function $H$ correspond bijectively to the orbits of the
+transformation group \eqref{eq:bin-Fgroup} on the space of polynomials
+$F_t$.  Note that for $e>d$ the scalar $\alpha^{e-d}w^{-2}$ ranges over all of
+$\C^*$ as $\alpha$ varies.
+
+The polynomial $F_t$ determines and is determined by $t_2,\dots,t_d$, and the
+group \eqref{eq:bin-Fgroup} is the group of affine changes of the variable
+combined with a nonzero scaling.  For $d=3$ we have $F=t_2+t_3z$, and the
+affine changes together with the scaling carry every linear polynomial to
+$0$, to $1$ or to $z$, according to whether it is zero, a nonzero constant or
+nonconstant: three classes.  For $d=4$ the invariant is
+$F=t_2+2t_3z+t_4z^2$, at most quadratic, and the same group acts transitively
+on the polynomials with a fixed root multiplicity pattern; the five patterns
+are zero, a nonzero constant, a linear nonconstant form, a quadratic with a
+double root and a quadratic with two distinct roots.  For $d\ge5$ the
+invariant has degree $d-2\ge3$; the orbit space of the three-dimensional
+group on the $(d-1)$-dimensional space of polynomials has dimension $d-4>0$,
+so Lemma~\ref{lem:transcendence} (with $a=d-1>3=g$) gives $|\C|$ orbits and
+hence $|X(H)|=|\C|$.
+\end{proof}
+
+\begin{remark}[Normal forms and the raw equations]\label{rem:bin-scalar-gap}
+The argument of this step proves, without any extra hypothesis, that a scalar
+tail with $d\ge3$ has normal forms $A_t$ in every degree $e\ge d+1$: the
+triangular change of Lemma~\ref{lem:bin-normal-form}(1) replaces the equations
+of an arbitrary presentation by the $d$ relations
+$x^{d-i}y^i-t_ix^e$, and the two model algebra computations underlying the
+argument are the following.  After a substitution $y\mapsto y-P(x)$ with
+$P(x)=\sum_{j\ge d+1}c_jx^{j-d+1}$, the raw right side of the $i$-th equation
+of the transformed presentation is
+\begin{equation}\label{eq:bin-raw}
+q_i(x)=t_ix^e-x^{d-i}P(x)^i\pmod{x^{e+1}},\qquad 1\le i\le d,
+\end{equation}
+(the substitution sends $y+P(x)$ to $y$, hence the sign); conversely every
+tuple $t$ and every polynomial $P$ of the above shape occur, and the
+triangular change absorbs $P$.  For
+$(d,e)=(3,5)$ the presentation $x^2y=x^4$, $xy^2=y^3=0$ is isomorphic to
+$A_{(0,-1,0)}$: the substitution $y\mapsto y+x^2$ gives the relations
+$x^2y=0$, $xy^2=-x^5$, $y^3=0$, i.e.\ the raw right sides
+$-x^5$ and $0$ of the normal form with $t=(0,-1,0)$ and $F_t(z)=-1$.  For $(d,e)=(3,6)$ or
+$(4,7)$ the raw form of the second equation is
+$q_2(x)=t_2x^e-A^2x^{e-1}-2ABx^e$ when $P(x)=Ax^2+Bx^3+\cdots$, and the
+coefficient of $x^{e-1}$ is removed by the change of coordinates; these
+computations show that the normal forms and the invariant $F$ capture all the
+free data of a scalar tail.  The class counts for $d=3$ (three classes) and
+$d=4$ (five classes) are therefore unconditional; for $d=3$ the three classes
+agree with the three root patterns of the leading cubic in the graded count of
+the case $e=d$ treated before.
+\end{remark}
+
+\paragraph{Step 3: first defect $d\ge4$ with $p=h_d\ge2$.}  Put $q=h_{d+1}$
+(allow $q=0$ past the end).  Choose $q$ distinct projective directions
+represented by nonzero vectors $P_1,\dots,P_q\in\C^2$; in degrees $j\ge d+1$
+take for $K_j$ the kernels of evaluation at nested subsets of size $h_j$, and
+in degree $d$ take any $(d+1-p)$-plane in the space of forms vanishing on the
+$q$ points.  These choices are homogeneous (the subsets decrease) and
+interpolation gives the required ranks; the points are recovered from
+$K_{d+1}$ as its common zeros, so the data are intrinsic.  The number of
+parameters is
+\begin{equation}\label{eq:bin-params1}
+q+(p-q)(d+1-p).
+\end{equation}
+If $p\ge4$ this is at least $p\ge4$; if $q<p$ it is at least $d\ge4$.
+The group acting is at most the projective linear group of dimension three,
+the exact dimension of the family is computed in Remark~\ref{rem:bin-params},
+and in the two regimes the generic orbit has codimension $a-3>0$; hence
+Lemma~\ref{lem:transcendence} produces a continuum of classes.
+
+It remains to treat $p=q\in\{2,3\}$.  Fix the $p$ directions as coordinate
+points, and also fix $[1:1]$ when needed; let $f$ be their squarefree
+vanishing form of degree $p$.  Let $\ell_i\ge d+1$ be the last degree in
+which the point $P_i$ is retained, and choose selectors $w_i\in S_{\ell_i}$
+with $w_i(P_j)=\delta_{ij}$.  Keep the homogeneous higher kernels and replace
+the degree-$d$ kernel by the relations
+\begin{equation}\label{eq:bin-pq}
+fg=\sum_i\theta_i(g)w_i,\qquad g\in S_{d-p},
+\end{equation}
+for arbitrary $\theta_i\in S_{d-p}^*$.  Each $w_i$ is killed by both
+variables in the quotient by the higher kernels, so these rows and the higher
+kernels span an ideal with exactly the indicated flag; every choice realises
+$H$.
+
+\emph{Tangent computation.}  Consider an arrow tangent to the identity.  On
+the target side, let $\pi_i$ be the projection on the ray $P_i$: on forms of
+degree $j$ it is evaluation at the point $zP_i$, and it is used modulo
+$z^{\ell_i+1}$.  Concretely, the substituted source relation reads
+$f(X,Y)g(X,Y)=\sum_j\theta_{j,\rm source}(g)w_j(X,Y)$; the target relations
+identify the degree-$d$ form $H_dg$, where $H_d$ is the degree-$d$ part of
+$f(X,Y)$, with $\sum_j\theta_{j,\rm target}(g)w_j$, and applying $\pi_i$ to
+the difference one obtains
+\begin{equation}\label{eq:bin-tangent1}
+\begin{multlined}
+\theta_{i,\rm target}(g)z^{\ell_i}+z^d f(U)g(U)\\
+=\sum_j\theta_{j,\rm source}(g)z^{\ell_j}w_j(U)
+\pmod{z^{\ell_i+1}},
+\end{multlined}
+\end{equation}
+where $(X,Y)(zP_i)=zU(z)$ and $U(0)=P_i$.  The term
+$z^df(U)g(U)$ is the evaluation of $f(X,Y)g(X,Y)$, which factors because
+$\deg f=p$ and $\deg g=d-p$.
+
+We now compare $z$-orders.  Suppose that $g(P_i)\ne0$.  If
+$\operatorname{ord}_z f(U)\ge\ell_i-d$, then the left-hand side of
+\eqref{eq:bin-tangent1} has order $\ell_i$ (the first summand) or at least
+$\ell_i$ (the second), while for $j\ne i$ the term
+$\theta_{j,\rm source}(g)z^{\ell_j}w_j(U)$ has order at least
+$\ell_j+\operatorname{ord}_zw_j(U)$; since $w_j(U)$ is divisible by $f(U)$ in
+$\C[[z]]$ (here $w_j$ vanishes on the line $P_i$ while the other factors of
+$f$ are units there), this order is at least
+$\ell_j+\ell_i-d>\ell_i$.  Hence all off-diagonal terms vanish modulo
+$z^{\ell_i+1}$, and comparing the coefficient of $z^{\ell_i}$ on both sides
+(the first summand of the left-hand side and the diagonal term of the
+right-hand side) gives
+\[
+\theta_{i,\rm target}(g)-\theta_{i,\rm source}(g)
+=-g(P_i)\,[z^{\ell_i-d}]f(U),
+\]
+a multiple of the evaluation at $P_i$; for $g$ with $g(P_i)=0$ both sides
+vanish.  Hence, in the decomposition
+$S_{d-p}^*=S_{d-p}^*/\C\,\mathrm{ev}_{P_i}\oplus\C\,\mathrm{ev}_{P_i}$
+the non-evaluation coordinates of $\theta_i$ are unchanged by every
+isomorphism: together with the group element relating the configurations they
+are recovered from the equivalence class.
+
+If $\operatorname{ord}_z f(U)<\ell_i-d$, then the term $z^df(U)g(U)$ has
+order $d+\operatorname{ord}_z f(U)<\ell_i$, and $g(P_i)\ne0$ makes it
+nonzero at that order; every other term has strictly larger order: the two
+$\theta$-terms of the diagonal have order $\ge\ell_i$, and for $j\ne i$ the
+form $w_j$ vanishes at $P_i$, hence $w_j=l_1h_j$ with $l_1$ the linear factor
+of $f$ vanishing there and
+$\operatorname{ord}_z w_j(U)\ge\operatorname{ord}_z l_1(U)
+=\operatorname{ord}_z f(U)$, so that term has order
+$\ge\ell_j+\operatorname{ord}_z f(U)\ge d+1+\operatorname{ord}_z f(U)$.
+This is a contradiction.  Hence
+$\operatorname{ord}_zf(U)\ge\ell_i-d$ always.
+
+\emph{Parameter count.}  The tangent group permutes the points preserving
+their lengths; for $p=2$ it has at most two scalar parameters, for $p=3$ at
+most one.  Any such linear change preserves the construction, since the
+selectors transform modulo the higher kernels by permutation and scaling and
+$f$ is preserved up to scale; hence arbitrary arrows reduce to the tangent
+calculation.  Choosing the $\theta_i$ in fixed rational complements to the
+respective evaluation lines gives $p(d-p)$ free parameters, recoverable from
+an equivalent member and its tangent map.  Since $p(d-p)>4-p$ for $p=2,3$ and
+$d\ge4$, Lemma~\ref{lem:transcendence} gives a continuum of classes.
+
+\begin{remark}[The exact parameter count]\label{rem:bin-params}
+The number \eqref{eq:bin-params1} is the dimension of the family of
+$q$-point configurations and planes \emph{before} projective equivalence, not
+the number of parameters left after changes of coordinates; the two differ by
+the orbit dimensions computed here.  Choose $q$ ordered distinct points of
+$\PP^1$ and let $F_q$ be the product of the corresponding vanishing linear
+forms, $F_0=1$; the later nested subsets involve finitely many discrete
+choices, so they do not contribute to the dimension.  The kernel $K_d$ is a
+$(d+1-p)$-plane contained in the space $F_qS_{d-q}$ of forms vanishing on the
+$q$ points, which has dimension $d+1-q$; for $q>0$ the points are recovered
+from $K_{d+1}$ and the plane is $K_d$ itself, while for $q=0$ nothing has to
+be recovered.  Hence, up to finite labelling, the exact dimension before
+projective equivalence is
+\[
+a=q+\dim\operatorname{Gr}(d+1-p,d+1-q)
+ =q+(p-q)(d+1-p)=p+(p-q)(d-p),
+\]
+where $\operatorname{Gr}(k,n)$ denotes the Grassmannian of $k$-planes in a
+fixed $n$-dimensional space.  Then $a\ge p\ge4$ when $p\ge4$, and
+$a\ge p+(d-p)=d\ge4$ when $q<p$.  An isomorphism induces an action of
+$\PGL_2$ (of dimension three; simultaneous scalar multiplications act
+trivially) on these data; hence in the two regimes the codimension
+$a-3$ is positive, and Lemma~\ref{lem:transcendence} gives $|\C|$ classes,
+provided that the generic orbit has dimension exactly three.  That is the case:
+for $p\ge3$ take $K_d=F_pS_{d-p}$ where $F_p$ has $p$ distinct roots
+containing the marked ones; its stabilizer preserves at least three distinct
+points as a set, hence is finite.  For $p=2$ and $q=0,1$ take $K_d=LH$, where
+$L$ vanishes at the marked point if there is one and where
+$H\subset S_{d-1}$ is a hyperplane whose dual binary form has $d-1\ge3$
+distinct roots; the forms in $H$ then have no common root, since otherwise
+the annihilator of $H$ would be a pure power, so the common factor recovers
+$L$ up to scale and the stabilizer preserves $H$, hence the roots of its dual
+form.  Thus the stabilizer is finite in all these cases.  The rank of the
+infinitesimal projective action is three on a nonempty open set, and the
+incidence space is irreducible once the pattern of nested labels is fixed;
+this gives the generic dimension assertion.  No coarse moduli space is needed
+for the cardinality statement.
+
+Normalizing the point configuration alone would give the expression
+$\max(0,q-3)+(p-q)(d+1-p)$, but the stabilizer of a configuration of $q<3$
+points still has dimension $3-q$, which is why the count above is the correct
+one.  At $(p,q)=(4,3)$ the exact dimension is $a=d$ and the generic excess is
+$d-3$; at $d=4$ one fixes three points, the degree-four generator is their
+product times a varying linear factor, and the fourth root has only finitely
+many identifications.  In particular the Grassmannian alone does not always
+contribute $d-1$ dimensions.
+
+\emph{The boundary $p=q=2,3$.}  Here the homogeneous configurations have no
+continuous freedom modulo projectivities, and the argument is the filtered one
+of the preceding paragraph; its tangent computation \eqref{eq:bin-tangent1}
+uses the graph row of the ideal, in which the leading degree-$d$ part $fg$ of
+the substituted relation is subtracted, so that
+$\theta_i^{\rm tar}(g)z^{\ell_i}+z^df(U)g(U)$ is compared with
+$\sum_j\theta_j^{\rm src}(g)z^{\ell_j}w_j(U)$ modulo $z^{\ell_i+1}$.  Choosing
+$g(P_i)\ne0$ forces $\operatorname{ord}_zf(U)\ge\ell_i-d$, and comparing the
+coefficients for \emph{all} $g$ shows that the difference of the two
+functionals is $-[z^{\ell_i-d}]f(U)$ times evaluation at $P_i$.  Hence the
+classes of the $\theta_i$ modulo the evaluation lines are invariant under
+substitutions with identity tangent; fixed complements give $p(d-p)$
+parameters.  General linear parts preserving the points have dimension at
+most $4-p$ including the scalars, with finite permutations, and the inequality
+$p(d-p)>4-p$ already holds for $d=4$.  This accounts for both small
+equal-rank cases.
+\end{remark}
+
+\subsection{A cubic relation followed by a drop}\label{bin:cubic-drop}
+
+We now consider Hilbert functions with $h_3=3$ and with a drop after a range
+of threes.  Thus $d=3$, $K_3=\C f$ for a nonzero cubic form $f$, and
+$h_3=\dots=h_t=3$ for some $t\ge3$, $h_{t+1}=q\in\{1,2\}$,
+$h_{t+2}=r\le q$, the remaining tail being nonincreasing (with $h_j=0$ past
+the top degree).  For $3\le j\le t$ we have $K_j=fS_{j-3}$: indeed
+$\dim K_j=j-2=\dim S_{j-3}$ and the nonzero products $fS_{j-3}$ lie in $K_j$.
+
+Since we only need to exhibit $|\C|$ pairwise non-isomorphic algebras for
+each such $H$, it is enough to work in the open stratum where $f$ has three
+distinct roots and, after a change of coordinates, $f=xy(x-y)$; the three
+roots define three points of $\PP^1$, and we write $D=t+1\ge4$, so that
+$h_3=\dots=h_{D-1}=3$, $h_D=q$, $h_{D+1}=r$.  Isomorphism classes are the
+orbits of $\GL_2$ on the canonical presentations
+(Propositions~\ref{prop:presentation} and \ref{prop:isomorphism}); we use
+this for the bookkeeping of parameters.
+
+\emph{Case $r<q$.}  Choose $r$ of the three points and prescribe the kernels
+in degrees $\ge D+1$ as the spaces of forms vanishing on nested subsets of
+those $r$ points, of size $h_j$.  In degree $D$ the space $S_D$ has
+dimension $D+1$ and contains the $(D-2)$-dimensional space $fS_{D-3}$; the
+forms vanishing at the chosen $r$ points form, modulo $fS_{D-3}$, a space of
+dimension $3-r$, and we choose in it a $(3-q)$-plane $\Pi$.  Then
+\[
+\dim K_D=(D-2)+(3-q)=D+1-q=h_D,
+\]
+and the codimension of $K_D$ in $S_D$ is $q$, as it should be.  These
+homogeneous data form an ideal by interpolation: the kernels decrease with
+$j$ because the subsets do, and the monomial dimension count gives exactly
+the prescribed ranks.  Hence every such choice realises $H$, and it does so
+by a homogeneous ideal, so that the resulting algebras are the graded
+quotients $T/I$ and two of them are isomorphic if and only if their ideals
+are related by a linear substitution.  The parameters are a cubic form
+$f\in S_3$ (the open squarefree condition), a point of the Grassmannian
+$\Gr(3-q,\,3-r)$ and the choice of $r$ of the three roots; the resulting
+family of ideals is irreducible of dimension $4+(3-q)(q-r)>4$, the group
+$\GL_2$ has dimension $4$, and
+Lemma~\ref{lem:transcendence} gives $|X(H)|=|\C|$.
+
+\emph{Case $r=q$: the corrected relations.}  Here two consecutive ranks are
+equal to $q$, and the freedom is not a free Grassmannian plane.  Choose $q$
+of the three roots in degrees $D$ and $D+1$, with nested subsets
+$\mathcal P_j$ of cardinality $h_j$ for $j\ge D$, and let $\ell_i\ge D+1$ be
+the last degree in which the point $P_i$ is retained.  Put
+\[
+W=\ker\bigl(\operatorname{ev}_{\mathcal P_D}\colon S_D\to\C^q\bigr),
+\qquad \bar W=W/fS_{D-3},
+\]
+the vanishing space of the $q$ retained points, and choose selectors
+$w_i\in S_{\ell_i}$ with $w_i(P_j)=\delta_{ij}$ for the three roots.  The
+vanishing space $W$ is \emph{forced} once the next evaluation kernel is
+fixed: in the notation of the previous paragraph the plane $\Pi$ is not a
+free parameter, because it is the degree-$D$ subspace of the evaluation
+kernel, not an arbitrary $(3-q)$-plane modulo $fS_{D-3}$.  For instance, for
+$D=4$, $q=1$ and the retained point $(1:0)$, choosing a plane containing the
+class of $x^4$ would force $x^5$ to vanish in degree five, contradicting
+$h_5=1$.
+
+Define $J_\theta$ as the vector-space sum of the following rows, with
+$\theta_i\in\bar W^*$ arbitrary:
+\begin{equation}\label{eq:bin-drop}
+\begin{array}{ll}
+3\le j<D & fS_{j-3},\\[2pt]
+j=D & w-\sum_i\theta_i(\bar w)\,w_i\qquad(w\in W),\\[2pt]
+D<j\le e & \ker\bigl(\operatorname{ev}_{\mathcal P_j}\colon S_j\to\C^{h_j}\bigr).
+\end{array}
+\end{equation}
+There are no other corrections in this family: all inputs from below lie in
+$fS_{D-3}$, and the selectors vanish on the points surviving their last
+degrees.  The rows form a filtered ideal with homogeneous initial ideal;
+indeed, the graded ideal $I=\bigoplus_j K_j$ generated in each degree by the
+kernels of evaluation (and by $fS_{j-3}$ for $j<D$) has the prescribed
+pieces, the classes of $w_i$ in $G=T/I$ lie in the socle, and
+$\Theta(\bar w)=\sum_i\theta_i(\bar w)w_i$ maps $W$ to
+$\bigoplus_j\Soc(G)\cap G_j$ with $\Theta(S_1fS_{D-4})=0$; hence
+Lemma~\ref{lem:relations} shows that $J_\theta$ is an ideal with the same
+leading kernels, and Lemma~\ref{lem:powers} then gives that $T/J_\theta$ is a
+local commutative $\C$-algebra with actual power dimensions $H$.  In
+particular the relation $f=0$ holds exactly, and the $q(3-q)=2$ parameters
+are values of functionals on the fixed space $\bar W$.
+
+\emph{Comparison including the degree-$D$ correction.}  Let $\sigma$ be a
+substitution with identity tangent which carries the source ideal into the
+target.  For $h\in J_{\theta^{\rm tar}}$ the degree-$D$ component $h_D$ lies
+in $W$, and evaluating at $zP_i$ gives
+\begin{equation}\label{eq:bin-drop-16}
+h(zP_i)\equiv-\theta_i^{\rm tar}(\bar h_D)\,z^{\ell_i}
+\pmod{z^{\ell_i+1}}.
+\end{equation}
+This is the corrected form of the comparison: the term $\theta_i^{\rm
+tar}(H_D)z^{\ell_i}$ is retained.  Write $(X,Y)(zP_i)=zU(z)$ for the
+substitution and $H_D=(f(X,Y))_D$; applying \eqref{eq:bin-drop-16} to
+$f(X,Y)$ gives
+\[
+0\equiv z^3f(U)+\theta_i^{\rm tar}(\bar H_D)z^{\ell_i}
+\pmod{z^{\ell_i+1}},
+\qquad\text{hence}\qquad
+\operatorname{ord}_z f(U)\ge\ell_i-3.
+\]
+Every binary form vanishing at $P_i$ is divisible by the linear factor of
+$f$ through $P_i$, so its value on $U$ is a multiple of $f(U)$ in
+$\C[[z]]$, the other two factors being units.  For $w\in W$ the term
+$z^Dw(U)$ therefore vanishes through degree $\ell_i$, because $D\ge4$ and
+$\operatorname{ord}_zw(U)\ge\operatorname{ord}_zf(U)\ge\ell_i-3$.  The
+off-diagonal selector terms vanish as well, and using
+\eqref{eq:bin-drop-16} on the substituted graph row for $w$, whose
+degree-$D$ part is $w$, the diagonal term gives
+\[
+\theta_i^{\rm tar}(\bar w)=\theta_i^{\rm src}(\bar w)\qquad\text{for all
+}w\in W .
+\]
+Thus substitutions with identity tangent leave the functionals unchanged
+modulo the evaluation lines.  All linear parts permute the three roots
+compatibly with the lengths, up to one scalar, and they carry the rows
+\eqref{eq:bin-drop} to graphs of the same kind; a scalar $\alpha I$ acts by
+$\alpha^{\ell_i-D}$ on the $i$-th functional.
+
+\emph{The degree-$D$ term cannot be omitted.}  Take $D=4$, one retained
+point $(1:0)$, $\ell=5$ and $\theta(w)=w(0,1)$, so that the relation is
+$y^4=x^5$.  For $X=x+y^2$, $Y=y+x^3$ the terms $-y^4+x^5$ in $f(X,Y)$
+cancel in the quotient and the new mixed terms vanish; the degree-four graph
+rows persist, since only $Y^4$ has the nonzero endpoint value $X^5$, and the
+excluded degree-five words still vanish.  But $f(X,Y)(z,0)$ has a nonzero
+$z^5$ term, so omitting $H_D$ in \eqref{eq:bin-drop-16} would give a false
+stronger estimate on $\operatorname{ord}_zf(U)$.
+
+\emph{Counting.}  Fix $q$ and the lengths.  The functionals $\theta_i$ lie in
+the $q(3-q)$-dimensional space $\bar W^{*\oplus q}$, where $\bar W$ is the
+space of degree-$D$ forms vanishing at the retained points.  The
+identity-tangent part of the group of isomorphisms acts trivially on them,
+the scalar part acts by the characters $\alpha^{\ell_i-D}$ (all with positive
+exponent, since $D<\min_i\ell_i$), and the remaining linear parts form a
+finite group (permutations of the three roots compatible with the lengths).
+For $q=1$ the scalar orbits on the two-dimensional space $\bar W^*$ are the
+origin together with the lines, hence $|\C|$ orbits.  For $q=2$ the orbit of
+$(\theta_1,\theta_2)\ne(0,0)$ retains the invariant
+$\theta_1^{m_2}/\theta_2^{m_1}$, $m_i=\ell_i-D$, when both entries are
+nonzero, and this invariant takes $|\C|$ values; if one entry vanishes the
+orbit space is finite.  Isomorphic algebras have functionals in the same
+orbit, so distinct orbits give distinct classes and $|X(H)|=|\C|$.
+
+\begin{remark}[Non-exhaustiveness of \eqref{eq:bin-drop}]\label{rem:bin-drop-gap}
+The family \eqref{eq:bin-drop} is not exhaustive, even within the stratum of
+a squarefree leading cubic.  For $H=(1,2,3,3,2,2,1,1)$ and $\beta\ne0$
+consider
+\[
+A_\beta=\C[x,y]\big/\bigl((x,y)^8,\ xy(x-y),\ xyS_2,\ x^6-\beta y^7\bigr).
+\]
+Its power basis, grouped by degree, is
+\[
+1\ \big|\ x,y\ \big|\ x^2,xy,y^2\ \big|\ x^3,x^2y,y^3\
+\big|\ x^4,y^4\ \big|\ x^5,y^5\ \big|\ y^6\ \big|\ y^7 ;
+\]
+indeed all mixed words from degree four on vanish, and the new degree-six row
+kills $x^7$ on multiplication by $x$.  The line of tangent vectors with
+seventh power zero is intrinsically $\C x$: every lift of a nonzero vector on
+it has sixth power $\alpha^6\beta y^7\ne0$, since $x^5\mathfrak m^2=0$.  In
+\eqref{eq:bin-drop} for this same $H$ every lift of a nonzero vector on that
+line has sixth power zero, since $x^6=0$ and again $x^5\mathfrak m^2=0$.
+Hence $A_\beta$ is absent from the family even for the same squarefree
+leading flag through degree five; what \eqref{eq:bin-drop} establishes is the lower bound
+$|X(H)|=|\C|$, not an exhaustion of the stratum.
+\end{remark}
+
+\begin{remark}[Completeness in the squarefree stratum]
+\label{rem:bin-drop-17}
+The family \eqref{eq:bin-drop} is not exhaustive within the squarefree
+stratum (Remark~\ref{rem:bin-drop-gap}), and a complete list of the further
+rows is a finer question than the cardinality statement proved above.  The
+following description is stated here for reference, but it is not established
+in this paper.  After straightening a lift to $f$
+one passes to the evaluation selectors $E_{ij}=x^{j-2}E_{i2}$ of the three
+points in one affine chart $P_i=(1:\rho_i)$; in the remaining case $q=2$,
+$s\ge D+1$, $s<e$, it asserts that all excluded words vanish except
+\[
+E_{1,s+1}=BE_{2,e},\qquad
+E_{3,D}=AE_{1,s}+KE_{2,e-1}+CE_{2,e},\qquad
+E_{3,D+1}=(AB+K)E_{2,e},
+\]
+with $K=-AB(\rho_1-\rho_3)/(\rho_2-\rho_3)$ and $A,B,C\in\C$, and that the
+comparison under substitutions reduces to the transported entries
+$B^{g}=(\lambda_2/\lambda_1)^e/B$,
+$A^{g}=\lambda_1^sK/\lambda_3^D$,
+$C^{g}=\lambda_1^eB^{g}C/\lambda_3^D$ together with the scalar action
+$(A,B,C)\mapsto(\alpha^{s-D}A,\alpha^{e-s-1}B,\alpha^{e-D}C)$.
+Three steps of this description are not justified here: the straightening of a
+lift $f+F_4+\cdots$ by changes of order $j-2$ must account for the quadratic
+terms of a second-order change in degree four (the linear map
+$(A,B)\mapsto f_xA+f_yB$ is onto only after these terms are included), the
+invariance of the nested kernel subspaces under
+$\operatorname{diag}(\rho_1,\rho_2,\rho_3)$ at consecutive equal ranks needs a
+separate argument, and the transport formulas are stated without proof.  The
+cardinality conclusions of this subsection use only \eqref{eq:bin-drop} and
+\eqref{eq:bin-drop-16} and do not depend on the proposed list; no exhaustion
+claim is made for repeated-root cubics either.  This is the finer point
+collected in Appendix~\ref{app:status}, \S\ref{app:flagged}(A).
+\end{remark}
+
+\subsection{A single cubic equation through the last degree}\label{bin:single-cubic}
+
+Next let $H=(1,2,3,3,\dots,3)$: $h_3=\dots=h_e=3$ with $e=t\ge3$ the last
+degree.  Thus $K_j$ is a line for $3\le j\le e$, and the ideal is generated by
+a single lift $F=f+F_4+\dots+F_e$ of its cubic relation: the multiples of $f$
+give in degree $j$ the space $fS_{j-3}$ of dimension $j-2$, so the remaining
+degree-$j$ kernel is one-dimensional and is spanned by $F_j$ once the lower
+parts are fixed; subtracting multiples of $F$ successively exhausts the
+ideal, while conversely every lift has the required ranks (the leading form
+of any nonzero product is that of its lowest factor, so the dimensions cannot
+drop).
+
+\emph{The finite cases $e\le5$.}  A change of generators of order $j-2$
+changes the degree-$j$ part of $F$ by $f_xA+f_yB$ with $A,B\in S_{j-2}$ after
+the earlier parts have been fixed, for $j=4,5$.  If $f$ has three distinct
+factors then $f_x$ and $f_y$ are coprime quadratics and the map
+$S_{j-2}\oplus S_{j-2}\to S_j$, $(A,B)\mapsto f_xA+f_yB$, is surjective by
+the elementary two-generator Bezout identity; hence the parts $F_4$ and then
+$F_5$ can be killed and $F=f$.  If $f=xy^2$ the surviving terms are the pure
+ones $x^4,x^5$ (the images of $f_x=y^2$ and $f_y=2xy$ contain no pure power
+$x^j$ with $j\ge4$), and diagonal substitutions
+$(x,y)\mapsto(\alpha x,\beta y)$ multiply the value of $y^3$ by
+$\alpha\beta^2$; dividing the equation by this scalar, the coefficients of
+$x^4$ and $x^5$ carry the independent characters $(\alpha^3\beta^{-2})$ and
+$(\alpha^4\beta^{-2})$, whose image in $(\C^*)^2$ is all of $(\C^*)^2$; after
+taking roots all coefficients can be normalised to one.  If $f=y^3$ write $F=y^3+bx^4+cx^3y+dx^4y+ax^5$, omitting terms
+beyond the cutoff.  If $b\ne0$ the shear $x\mapsto x+ky$, $k=-c/(4b)$, kills
+$c$, and a quadratic change $y\mapsto y+A_2$ with an arbitrary binary quadratic
+$A_2$ removes the terms of the quartic part divisible by $y^2$; the remaining fifth part is then removable
+by quadratic changes of $x$ using $4bx^3$ and cubic changes of $y$ using
+$3y^2$.  If $b=0$ and $c\ne0$, the substitution $x\mapsto x+kx^2$ kills $d$,
+and the weights of $c,a$ under diagonal substitutions are $(3,-2)$ and
+$(5,-3)$; if $b=c=0$ the weights of $d,a$ are $(4,-2)$ and $(5,-3)$.  Both
+pairs are linearly independent, so the remaining coefficients can be
+normalised by root extraction and $F$ has finitely many normal forms.  This
+proves finiteness for $e\le5$; for $e<5$ the same argument drops the
+nonexistent higher parts.
+
+\emph{The case $e\ge6$.}  For $h\in\C$ put
+\begin{equation}\label{eq:bin-single-cubic}
+F_h=y^3+h\,x^4y+x^6,
+\end{equation}
+regarded as a relation through degree $e$ (the parts in degrees $>6$ are
+zero; the multiples of $F_h$ fill exactly the required dimensions for
+$j\ge3$).  Every arrow lifts to a substitution carrying the source equation
+to a unit multiple of the target equation modulo the cutoff, by comparison of
+the cubic terms.  With weights $1,2$ on $x,y$ the leading substituted pair is
+$\alpha x,\ \beta y+kx^2$, since the cubic $y^3$ fixes the tangent line; the
+weight-six part survives the ordinary cutoff, its $x^2y^2$ coefficient
+forces $k=0$, and the pure terms give $\alpha^6=\beta^3$.  The remaining
+comparison fixes $h^3$: members of the family with different $h^3$ are not
+isomorphic, and each class has at most three members.  Hence $|X(H)|=|\C|$,
+completing the case $(1,2,3,3,\dots,3)$.
+
+\subsection{A repeated two-dimensional layer beginning in degree three}
+\label{bin:repeated-layer}
+
+Let $h_3=\dots=h_t=2$ with $t\ge4$, followed by $s\ge0$ ones and
+$e=t+s$.  For $h\in\C$ consider the algebra with relations
+\begin{equation}\label{eq:bin-repeated}
+x^ty=0,\qquad xy^2=x(cy+d),\qquad y^3=Uy+W,
+\end{equation}
+where the polynomials are as in the following two rows:
+\begin{center}
+\begin{tabular}{c|c|c|c|c}
+Range & $c$ & $d$ & $U$ & $W$\\\hline
+$0\le s\le t-2$ & $0$ & $x^{t-1}$ & $hx^{t-1}$ & $0$\\
+$s\ge t-1$ & $x^{t-2}$ & $x^{e-2}$ & $0$ & $hx^e$
+\end{tabular}
+\end{center}
+The words
+$1,x,\dots,x^e,y,xy,\dots,x^{t-1}y,y^2$ are a basis.  For independence take
+the $\C[x]$-module
+\begin{equation}\label{eq:bin-repeated-module}
+\C[x]/(x^{e+1})\ \oplus\ (\C[x]/(x^t))y\ \oplus\ \C w,\qquad xw=0,
+\end{equation}
+and define an $x$-linear operator $Y$ by $Y1=y$, $Yy=w+cy+d$,
+$Yw=Uy+W-cYy-dy$.  This is well defined because $x^td=0$ and
+$x((U-c^2-d)y+W-cd)=0$; the cubic reductions in \eqref{eq:bin-repeated}
+increase the ordinary degree and decrease the $y$-degree, the first row needs
+$2t-1>e$, the second needs $t\ge4$ and $e\ge2t-1$, and the relations hold on
+the generator $1$, while all words above the cutoff are killed by the same
+degree-increasing reductions and the truncations in $x$.  Hence
+\eqref{eq:bin-repeated-module} is a faithful model of the algebra and the
+actual powers have the prescribed ranks (the listed words map to a basis and
+the reductions never lower the ordinary degree).
+
+In both rows the leading cubic kernel has gcd $y^2$, so every arrow has
+$X_1=\alpha x+\gamma y$ and $Y_1=\beta y$; write $Y=uy+D(x)$ with $u$ a unit
+and $\operatorname{ord}D\ge2$.
+
+\emph{First row.}  Pass to the intrinsic quotient through degree $t$; every
+word of degree at least four containing at least two $y$'s vanishes there.
+From $XY^2=X^t$ the coefficients of $x^{j+1}y$ force $[x^j]D=0$ successively
+for $2\le j\le t-3$; the new multiplier is $2\alpha\beta$, and the square of
+the remaining pure part starts too late.  Thus $D$ starts at least at $t-2$,
+even when $t=4$.  Terms using two pure replacements have degree at least
+$2t-3>t$.  Comparing $x^t$ in $XY^2$ and $x^{t-1}y$ in
+$Y^3=h_{\rm source}X^{t-1}Y$ gives
+\begin{equation}\label{eq:bin-repeated-invariant}
+\alpha\beta^2=\alpha^t,\qquad
+\beta^3h_{\rm target}=\alpha^{t-1}\beta h_{\rm source},
+\end{equation}
+hence $h_{\rm target}=h_{\rm source}$: the parameter $h$ is fixed.
+
+\emph{Second row.}  Here $\m^ty=0$, $\m^2y^2\subseteq\C x^e$ and
+$\m^3y^2=0$.  Hence $X^tY=0$ forces $D$ to start at least at $s+1\ge t$ (the
+first pure product of $X^tD$ cannot be cancelled by a mixed one).  Comparing
+$XY^2=X^{t-1}Y+X^{e-1}$ modulo $\m^e$, the only surviving terms are
+\[
+\alpha\beta^2(x^{t-1}y+x^{e-1})
+=\alpha^{t-1}\beta x^{t-1}y+\alpha^{e-1}x^{e-1};
+\]
+here $X^{t-1}D$ starts in degree $e$ and corrections involving $Y^2$ or
+$y^2$ in degrees at least four vanish modulo $\m^e$.  Thus
+$\beta=\alpha^{t-2}$ and $\alpha^{e-2t+2}=1$.  In the top equation
+$\beta^3h_{\rm target}=\alpha^eh_{\rm source}$ all corrections vanish since
+$\m^3y^2=0$ and $D$ starts at $s+1$; hence
+$h_{\rm target}/h_{\rm source}=\alpha^{e-3t+6}$ with
+$\alpha^{e-2t+2}=1$, so the ratio lies in the finite group
+$\mu_{e-2t+2}^{e-3t+6}$ and only finitely many values of $h$ are equivalent
+to a given one.  For $t=5$, $e=10$ the substitution $(x,y)\mapsto(-x,-y)$
+identifies $h$ and $-h$, so the invariant is the pair $\{h,-h\}$.
+
+Hence in both rows the members of the family \eqref{eq:bin-repeated} with
+distinct $h$ are pairwise non-isomorphic, and $|X(H)|=|\C|$ for every
+$H=(1,2,3,2,\dots,2,1,\dots,1)$ with $t\ge4$ and $s\ge0$ (the case of a
+single two will be treated in the next subsection).
+
+\subsection{A single two-dimensional layer in degree three}\label{bin:single-layer}
+
+It remains to treat $H=(1,2,3,2,1,\dots,1)$ and $H=(1,2,3,2)$: exactly one
+drop to rank $2$ in degree three.
+
+\emph{The two short cases.}  Let $H=(1,2,3,2)$, so $e=3$ and
+$J\cap S_3=K_3$ is an arbitrary two-dimensional subspace $\Pi\subset S_3$,
+while $J\supseteq(x,y)^4$.  Every $\Pi$ gives an algebra
+$A_\Pi=\C[x,y]/(\Pi+(x,y)^4)$ with $h=(2,3,2)$.  If $\varphi\colon
+A_\Pi\to A_{\Pi'}$ is an isomorphism with linear part $\Phi$ and higher part
+$u$, then for $g\in\Pi$ the degree-three part of $\varphi(g)$ is
+$\Phi(g)$ (the corrections have degree at least four, since $u$ has order at
+least two), hence $\Pi'=\Phi(\Pi)$, and $\Phi$ ranges over $\PGL_2$.
+Thus classes correspond to $\PGL_2$-orbits in $\Gr(2,4)$ up to the finitely
+many liftings, and $\dim\Gr(2,4)=4>3=\dim\PGL_2$, so
+Lemma~\ref{lem:transcendence} gives $|X(H)|=|\C|$.
+
+Let $H=(1,2,3,2,1)$, so $e=4$.  Take a nonzero linear functional
+$\lambda\in S_4^*$ and put $K_4=\ker\lambda$, $K_3=K_\lambda=\{g\in S_3:
+xg,\,yg\in K_4\}$ and $A_\lambda=\C[x,y]/(K_3+K_4+(x,y)^5)$; for generic
+$\lambda$ the two contractions $\lambda\circ m_x$, $\lambda\circ m_y$ are
+independent, so $\dim K_3=2$, $\dim K_4=4$, and the algebra has
+$h=(2,3,2,1)$; moreover $K_4=xK_3+yK_3$ for generic $\lambda$, so $\lambda$
+is determined by $K_3$ up to scalar.  An isomorphism $A_\lambda\to
+A_{\lambda'}$ with linear part $\Phi$ again satisfies $\Phi(K_3)=K_3'$ on
+degree three and $\Phi(K_4)=K_4'$ on degree four, and no higher part can
+contribute in these degrees; hence the classes correspond to $\PGL_2$-orbits
+in the four-dimensional space of data $\lambda$.  Since $4>3$,
+$|X(H)|=|\C|$.
+
+\emph{The case $e\ge5$.}  Now $K_3\subset S_3$ is a plane and, from degree
+four on, the kernels $K_j$ are hyperplanes with $S_1K_j\subseteq K_{j+1}$.
+The common factor of these hyperplane kernels is a linear form, say $y$, so
+$K_4=yS_3$.  Since $S_1K_3\subseteq K_4$: for
+$g=ax^3+bx^2y+cxy^2+dy^3\in K_3$ the product $xg$ has $x^4$-coefficient
+$a$, while $yS_3$ contains no multiple of $x^4$; hence $a=0$ and
+$g\in yS_2$.  Thus $K_3=yP$ with $P\subseteq S_2$ a plane after a change of
+coordinates.  (The space $S_1K_3$ need not be a hyperplane; it can have
+dimension three, for instance for $K_3=y^2S_1$.)  The
+symmetric form annihilating $P$ up to scalar has rank one or two.  If its
+value on $(y,y)$ is nonzero, shifting $x$ removes the cross value and then a
+diagonal scaling normalises the diagonal; otherwise one distinguishes whether
+the cross value vanishes, eliminating the first diagonal entry when it does
+not.  Up to the exchange of variables in the last row one obtains four
+cubic planes, with the displayed further cubic, fourth and higher relations:
+\begin{center}
+\begin{tabular}{c|l}
+Plane & Relations\\\hline
+R & $x^2y=0,\quad y^3=b x^{e-1}+c x^e$\\
+O & $x^2y+y^3=0,\quad xy^2=b x^{e-1}+c x^e$\\
+C & $x^2y=0,\quad xy^2=B x^e,\quad y^4=C x^e$\\
+D & $x^3=a y^e,\quad x^2y=b y^{e-1}+c y^e,\quad xy^3=0$
+\end{tabular}
+\end{center}
+Here are the filtered reductions leading to the table.  In R and C one
+translates $y$ by a polynomial in $x$ of order at least two, which kills the
+full value of $x^2y$; then $x^2y^3=0$ in R leaves only the last two
+coefficients, while in C the relations $x(xy^2)=0$ and $xy^4=0$ leave the top
+coefficients.  In D one translates $x$ by a polynomial in $y$ of order at
+least two to kill $xy^3$; then $y^2(x^2y)=0$ and $yx^3=0$ give the asserted
+values, and $y^2P_0$ with $P_0=x^2y$ produces the fourth relation.  In O one
+eliminates each coefficient of $x^2y+y^3$ in degree $j=4,\dots,e$ by
+subtracting the corresponding multiple of $x^{j-2}$ from $y$; the other
+linear contribution is divisible by $y^2$ in degree $j$ and has zero leading
+value, and higher contributions start later.  For $P_0=xy^2$ one has
+$x^3y=-yP_0$, $x^2y^2=xP_0$ and $y^4=-xP_0$, and the two evaluations of
+$xy^4$ give $x^2P_0+P_0^2/x=0$; since $P_0$ starts at least in degree four,
+the factor $1+P_0/x^3$ is a unit, so $x^2P_0=0$ and $x^3y=0$.  All divisions
+here shift pure polynomial coefficients.
+
+In every row one keeps all words below degree three, the pure chain from
+degree three on, and one further cubic, namely $xy^2$ in R and D or $y^3$ in
+O and C.  The only possibly nonzero fourth words outside this basis are
+\[
+{\rm R}:\ xy^3=bx^e,\qquad
+{\rm O}:\ x^2y^2=-y^4=bx^e,\qquad
+{\rm C}:\ y^4=Cx^e,\qquad
+{\rm D}:\ x^2y^2=by^e;
+\]
+they follow by multiplying the displayed relations.  All excluded words of
+higher degree vanish, and conversely the displayed cubic, fourth and higher
+rows span an ideal: the two multiples of each cubic row reduce to zero by the
+fourth rules, and the fourth corrections are terminal.  Hence the listed
+words are a basis for all choices of the parameters, including $e=5$.
+
+For R the weights of $b,c$ under diagonal substitutions are $(1-e,3)$ and
+$(-e,3)$, and for C those of $B,C$ are $(1-e,2)$ and $(-e,4)$; each pair is
+independent.  In O the simultaneous scaling weights are $4-e$ and $3-e$,
+both nonzero.  When $b\ne0$, the substitution $X=x+kx^2$, $Y=y$ preserves the
+first equation and changes the second coefficient $c$ to $c-(e-2)kb$ while
+retaining $b$, so the parameters can be normalised; this gives finitely many
+classes in all three planes.  In D and $b\ne0$ the substitution
+$X=x+vxy$, $Y=y$ shifts $c$ by $2vb$ and leaves $a,b$ unchanged, while
+diagonal substitutions act on $a,b$ with weights $(3,-e)$, $(2,2-e)$, whose
+determinant is $6-e$; for $b=0$ the weights of $a,c$ have determinant
+$3-e$.  This proves finiteness for $e\ne6$, in particular for all $e\ge7$ and
+for $e=5$.
+
+Finally let $e=6$ in D.  An arbitrary arrow has $X_1=\alpha x$,
+$Y_1=\gamma x+\beta y$ by the scalar condition on the cubic direction.  In
+$XY^3=0$ the pure $y^5$ coefficient forces $[y^2]X=0$, since the only
+exceptional fourth product (namely $x^2y^2=by^6$) contributes in degree six;
+hence no quadratic replacement in $X^3$ can use that fourth product.
+Comparing $y^6$ in $X^3$ and $y^5$ in $X^2Y$ gives
+\[
+a_{\rm source}=\alpha^3\beta^{-6}a_{\rm target},\qquad
+b_{\rm source}=\alpha^2\beta^{-4}b_{\rm target}.
+\]
+On $b\ne0$ the ratio $a^2/b^3$ takes $|\C|$ values, so $|X(H)|=|\C|$ for
+$H=(1,2,3,2,1,1,1)$.  This completes the classification of the case $h_1=2$,
+$h_2=3$.
+
+\subsection{Assembly of the classification}\label{bin:assembly}
+
+We now prove Theorem~\ref{thm:binary-full} by assembling the cases.  Let $H$
+be admissible with $h_1=2$, $h_2=3$, let $d=\min\{j:h_j<j+1\}$ and
+$h_d=p\ge1$; if no such $j$ exists then $H=(1,2,\dots,d)$ has empty tail and
+case (1) applies.
+
+Suppose $d\ge4$.  If $p=1$ the tail is scalar.  For $e=d$ the leading
+kernel is a binary form of degree $d$ up to linear changes, a projective
+space of dimension $d>3$, so $|X(H)|=|\C|$ for $d\ge4$.  For $e\ge d+1$,
+Lemmas~\ref{lem:bin-normal-form} and \ref{lem:bin-F-transform} identify the
+classes with the orbits of the group \eqref{eq:bin-Fgroup} on the polynomials
+$F_t$ of degree at most $d-2$; by Proposition~\ref{prop:bin-scalar-F} there
+are finitely many (respectively $|\C|$) orbits for $d=4$ (the five types of
+case~(3)) and $d\ge5$.  If $p\ge2$, Step~3 applies and $|X(H)|=|\C|$.
+
+Suppose $d=3$, so $h_3=1,2$ or $3$.  If $h_3=1$, the scalar-tail analysis of Step~2 applies: the invariant $F$ is
+linear, and Proposition~\ref{prop:bin-scalar-F} gives exactly three classes
+for every $e\ge4$, whether $e=d$ or $e\ge d+1$.  This is case (2).  If $h_3=2$, either $h_4=2$, in which case $t\ge4$ and
+the repeated two-dimensional layer of \S\ref{bin:repeated-layer} gives a
+continuum, or $h_4=1$ or $0$, and \S\ref{bin:single-layer} gives finiteness
+exactly for $s=2$ and $s\ge4$ in $H=(1,2,3,2,1^{[s]})$ (the short cases
+$s=0,1$ give a continuum); this is case (4).
+If $h_3=3$, either the tail continues with threes through the last degree, in
+which case \S\ref{bin:single-cubic} gives finiteness exactly for
+$e=2+u\le5$, i.e.\ $1\le u\le3$ (case (5)), or the threes are followed by a
+drop to a positive number, and \S\ref{bin:cubic-drop} gives a continuum
+(the drop to zero gives a truncation, already counted in case (1)).
+
+This proves Theorem~\ref{thm:binary-full}: in the listed five cases $X(H)$ is
+finite, and in every remaining case $|X(H)|=|\C|$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:binary}]
+Let $H$ be admissible with $h_1=2$.  If $h_2=0$, then $H=(1,2)$ is the
+truncation of degree one.  If $h_2=1$, then $H=(1,2,1^{[s]})$ with $s\ge1$
+is one of the functions $(1,2,1^{[e-1]})$ of
+Proposition~\ref{prop:one-quadratic}.  If $h_2=2$, then the tail consists of
+twos and ones, and $H$ is either a truncation $(1,2,\dots,e)$, or
+$(1,2,1^{[e-1]})$, or one of the functions $(1,2,2^{[t]},1^{[s]})$: in the
+last case $H$ is the restriction of row~4 with $t_4=t-1$, and
+Theorem~\ref{thm:binary-two} shows that $H$ is finite exactly in the range
+recorded in row~4 (see Remark~\ref{rem:binary-translation}).  The functions
+$h_2=2$ with an infinite class set are the remaining row~4 functions.
+If $h_2=3$, Theorem~\ref{thm:binary-full} identifies the five finite families:
+case (1) is row~1, and cases (2)--(5) are rows $5$--$8$ of
+Table~\ref{tab:classification}.  Every other admissible $H$ with $h_1=2$ has
+$|X(H)|=|\C|$ by the two theorems.
+\end{proof}

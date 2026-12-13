@@ -1,0 +1,1054 @@
+\subsection{Three or four cubic outputs}\label{subsec:three-cubic}
+
+In this subsection we settle the cases $h_1=h_2=3$, $h_3\in\{3,4\}$ of the
+reduction of \S\ref{subsec:quadratic-relation}: we prove that every admissible
+$H$ with these values and $h_4\le3$ has $|\C|$ isomorphism classes.  By
+Macaulay growth a layer of dimension at most its degree is followed by a layer
+of no larger dimension, so once $h_4\le3\le4$ the layers $h_j$, $j\ge4$, are
+nonincreasing; this is the only shape of the tail we use.
+
+\begin{theorem}\label{thm:three-cubic}
+Let $H$ be admissible with $h_1=h_2=3$, $h_3\in\{3,4\}$ and $h_4\le3$.  Then
+$|X(H)|=|\C|$.
+\end{theorem}
+
+The upper bound $|X(H)|\le|\C|$ holds for every admissible $H$ by
+Proposition~\ref{prop:upper-bound}.  For the lower bound we construct $|\C|$
+pairwise non-isomorphic algebras with Hilbert function $H$.  The proof has two
+parts, according as $h_3=3$ or $h_3=4$; both use the same model, which we
+record first.
+
+\medskip
+\noindent\emph{Step 1: the model $A=B\oplus\C z$.}
+\begin{lemma}\label{ter:model}
+Let $B$ be a graded local binary algebra, i.e.\ $B=\C[x,y]/I_B$ for a
+homogeneous ideal $I_B\subset\C[x,y]$ with $I_{B,1}=0$, and assume
+\begin{equation}\label{eq:ter-F-binary}
+h_1(B)=2,\quad h_2(B)=3,\quad h_3(B)\in\{3,4\},
+\quad\text{and }h_j(B)=h_j\ \text{for } j\ge4 .
+\end{equation}
+Let $f,g\in\bigoplus_{j\ge3}B_j$ be sums of homogeneous pieces of degrees at
+least three and suppose that $m_Bf=m_Bg=0$.  Write $A=B\oplus\C z$ and define a multiplication
+by the rules
+\[
+z^2=0,\qquad z x=f,\qquad z y=g,\qquad z\cdot m_B^2=0,\qquad
+z\cdot b=0\quad(b\in B_{\ge3}),
+\]
+and by $B\cdot z=z\cdot B$ and the multiplication of $B$.  Equivalently,
+$z\cdot u=0$ for $u\in m_B^2$ and $z\cdot(ax+by)=af+bg$ for $(a,b)\in\C^2$.
+
+Assume in addition that $B_j=0$ for $j>e$, so that $m_B^{e+1}=0$.  Under
+these hypotheses $A$ is a commutative associative local $\C$-algebra with
+identity, $m_A=m_B\oplus\C z$, $m_A^{e+1}=m_B^{e+1}=0$, and
+\[
+m_A^j=m_B^j\quad\text{for all }j\ge2,\qquad
+h_1(A)=3,\qquad h_j(A)=h_j(B)\ (j\ge2).
+\]
+The degree-two kernel $K_2=\ker(\operatorname{Sym}^2V_A\to m_A^2/m_A^3)$ equals
+$\langle xz,yz,z^2\rangle=zV_A$; consequently the line $\C z\subset V_A$ is an
+invariant of $A$, and dividing by it recovers the binary tangent space
+$V_A/\C z\cong m_B/m_B^2$.
+\end{lemma}
+
+\begin{proof}
+The product is visibly commutative, and the only triples whose
+associativity needs checking are those in which at least one factor is $z$.
+For $u,v\in m_B$ we have $(zu)v=0$, because $zu\in\C f+\C g$ lies in $m_B^3$
+and $f,g$ are killed by $m_B$, while $z(uv)=0$ since $uv\in m_B^2$; hence
+$(zu)v=z(uv)$.  For $u\in m_B$ we have $z(zu)=z^2u=0=z^2\cdot u$ and
+$z(z^2)=0$, and $z^2m_B=0$ because $z^2=0$.  So $A$ is associative, and it is
+clearly unital and commutative.
+
+Since $m_B^2\supset m_B^3\ni f,g$ and $z^2=0$, we have
+$m_A^2=m_B^2+z m_B=m_B^2$.  Suppose $m_A^j=m_B^j$ for some $j\ge2$.  Then
+\[
+m_A^{j+1}=m_A^j\,m_A=(m_B^j+z m_B^{j-1})(m_B+\C z)
+=m_B^{j+1}+z\,m_B^j+m_B^{j-1}f+m_B^{j-1}g .
+\]
+Here $z\,m_B^j=0$ for $j\ge2$ by the rule $z\cdot m_B^2=0$, and
+$m_B^{j-1}f\subset m_B^{j+2}\subset m_B^{j+1}$ because $f\in m_B^3$ (and
+similarly for $g$).  Hence $m_A^{j+1}=m_B^{j+1}$, and induction gives
+$m_A^j=m_B^j$ for all $j\ge2$.  In particular $h_j(A)=h_j(B)$ for $j\ge2$.
+
+The residue field is $\C$ because $A=\C\oplus m_A$ with $m_A$ nilpotent
+($m_A^{e+1}=m_B^{e+1}=0$), so $A$ is local.  For $h_1$, the quotient
+$m_A/m_A^2=(m_B\oplus\C z)/m_B^2$ has dimension $2+1=3$, since $z\notin m_A^2$
+(as $z\notin m_B^2+\C z$ would force $z\in m_B^2$).
+
+Finally $V_A=m_A/m_A^2$ has basis $x,y,z$.  The images of the quadratic
+monomials in $m_A^2/m_A^3=m_B^2/m_B^3$ are the classes of $x^2,xy,y^2$, which
+form a basis; $xz$ maps to $f\in m_B^3$, $yz$ maps to $g\in m_B^3$, and $z^2$
+maps to $0$.  Hence $K_2=\langle xz,yz,z^2\rangle=zV_A$.  The common divisor of
+the elements of $K_2$ is the linear form $z$ (up to scalar): indeed
+$K_2\subset z\cdot\operatorname{Sym}^1V_A$, and a linear form dividing all of
+$zV_A$ must be proportional to $z$.  So the line $\C z$ is intrinsic, and
+$V_A/\C z\cong m_B/m_B^2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:three-cubic}, first part]
+We now fix $H$ as in the theorem and construct $B$ separately in the two cases.
+In both cases $B$ is the same graded algebra for all members of the family; only
+$f$ and $g$ vary.
+
+\medskip
+\noindent\emph{Step 2: the case $h_3=3$.}
+Let $P_1=[1:0]$, $P_2=[0:1]$, $P_3=[1:1]\in\PP^1$ and let
+$\ell_1\ge\ell_2\ge\ell_3\ge3$ be the conjugate partition of the tail
+$(h_3,h_4,\ldots)$: this means $\#\{i:\ell_i\ge j\}=h_j$ for all $j\ge1$.  Such
+a partition exists because $h_3=3$ forces $\ell_i\ge3$, and the layers
+$h_j$, $j\ge4$, are nonincreasing and at most three.  Set
+$D_j=\{P_i:\ell_i\ge j\}$, so that $|D_j|=h_j$ and the $D_j$ are nested.  Let
+$e$ be the largest $j$ with $h_j\ne0$, put $K_1=K_2=0$,
+\[
+K_j=\{F\in\C[x,y]_j: F|_{D_j}=0\}\quad(3\le j\le e),\qquad
+K_j=\C[x,y]_j\quad(j>e),
+\]
+and $B=\C[x,y]\big/\sum_{j\ge1}K_j$.  For $3\le j\le e$, induction gives
+$\dim K_j=j+1-h_j$ (evaluation at the $h_j\le3$ points is surjective in
+degree $j\ge h_j-1$, and $j\ge3$), so $B$ satisfies
+\eqref{eq:ter-F-binary} with $h_1(B)=2$, $h_2(B)=3$, $h_j(B)=h_j$ for
+$3\le j\le e$, and $B_j=0$ for $j>e$.  In particular $K_3$ is
+one-dimensional, spanned by $\rho=xy(x-y)$, since $\rho$ vanishes at
+$P_1,P_2,P_3$ and no other binary cubic does.
+
+For $1\le i\le3$ choose $\varphi_i\in\C[x,y]_{\ell_i}$ with
+$\varphi_i(P_j)=\delta_{ij}$ (interpolation at three points in degree
+$\ell_i\ge3$) and let $w_i\in B_{\ell_i}$ be its class.  Then
+\begin{equation}\label{eq:ter-selectors}
+w_i(P_j)=\delta_{ij} \ \ \text{whenever } P_j\in D_{\ell_i},
+\qquad w_i\,m_B=0 .
+\end{equation}
+Indeed $xw_i$ and $yw_i$ have degree $\ell_i+1$ and vanish at every point of
+$D_{\ell_i+1}$: at $P_j$ with $j\ne i$ because $w_i(P_j)=0$, and $P_i$ does
+not belong to $D_{\ell_i+1}$.  Hence $xw_i,yw_i\in K_{\ell_i+1}$, i.e.\ they
+are zero in $B$.
+
+For $C=(C_1,C_2,C_3)$ with $C_i=(C_{i1},C_{i2})\in\C^2$ define
+\begin{equation}\label{eq:ter-F-family}
+f_C=\sum_{i=1}^3 C_{i1}w_i,\qquad g_C=\sum_{i=1}^3 C_{i2}w_i,
+\qquad d_i(C)=\det(P_i,C_i),
+\end{equation}
+where $P_i$ is viewed as the vector $(1,0)$, $(0,1)$ or $(1,1)$.  By
+\eqref{eq:ter-selectors} the elements $f_C,g_C$ are sums of homogeneous
+pieces of degrees at least three and are killed by $m_B$, so
+Lemma~\ref{ter:model} applies and
+\begin{equation}\label{eq:ter-A_C}
+A_C=B\oplus\C z\quad (zx=f_C,\ zy=g_C,\ z^2=0)
+\end{equation}
+is a local algebra with Hilbert function $H$.  For every $d\in\C^3$ there is
+$C$ with $d_i(C)=d_i$: choose $C_i$ with $\det(P_i,C_i)=d_i$, which is
+possible because $P_i\ne0$.
+
+\end{proof}
+
+\begin{lemma}\label{ter:iso-three}
+Let $\varphi\colon A_C\to A_{C'}$ be an isomorphism, with source parameters
+$C$ and target parameters $C'$; the lengths are determined by $H$ and are
+therefore the same for source and target.  Then there are $b\ne0$, a matrix
+$P\in\GL_2(\C)$ permuting $\{P_1,P_2,P_3\}$, nonzero scalars $\kappa_i$ and a
+permutation $\pi$ of $\{1,2,3\}$ with
+\[
+PP_i=\kappa_iP_{\pi(i)},\qquad \ell_{\pi(i)}=\ell_i\qquad(i=1,2,3),
+\]
+such that the invariants $d_i(C)=\det(P_i,C_i)$ satisfy
+\begin{equation}\label{eq:ter-iso-three}
+\kappa_i^{\ell_i+1}\,d_{\pi(i)}(C)=b\det(P)\,d_i(C')
+\qquad(i=1,2,3).
+\end{equation}
+Moreover $P=\mu R$ with $R$ one of the six matrices representing a permutation
+projectivity and $\kappa_i=\mu$ for all $i$, so that
+\[
+d_{\pi(i)}(C)=b\det(R)\,\mu^{1-\ell_i}\,d_i(C')\qquad(i=1,2,3),
+\]
+and the comparison of the $d$-triples involves, beyond $\pi$ and $R$, only the
+two nonzero scalars $b\det(P)$ and $\mu$.
+\end{lemma}
+
+\begin{proof}
+Let $X,Y,Z$ be the images of $x,y,z$ under $\varphi$.  By
+Proposition~\ref{prop:isomorphism} the linear parts of $X,Y,Z$ form a basis
+of $V_t$, and by Lemma~\ref{ter:model} the line $\C z$ is intrinsic and maps
+to itself.  Hence
+\[
+X=P_1(x,y)+vz+p,\qquad Y=P_2(x,y)+wz+q,\qquad Z=bz+D,
+\]
+where $P=(P_{ij})\in\GL_2(\C)$, $p,q,D\in m_B^2$, $b\ne0$ and $v,w\in\C$.
+Put $L=P_{11}x+P_{12}y$, $M=P_{21}x+P_{22}y$ and $T=(L,M)+(p,q)$.  Write
+$f=f_C$, $g=g_C$ for the source data and $f'=f_{C'}$, $g'=g_{C'}$ for the
+target data.
+
+\smallskip\noindent\emph{The exact identity.}
+In $A_C$ we have $zx=f$.  Applying $\varphi$ gives $ZX=(bz+D)X=bzT_1+DT_1$:
+the terms $bz\cdot p$ and $Dvz$ vanish, and $zT_1=P_{11}zx+P_{12}zy$ because
+$z\cdot m_B^2=0$ (here $z$ now denotes the target generator).  On the left,
+$\varphi(f)=f(X,Y,Z)=f(T)$ because every homogeneous piece of $f$ has degree
+at least three, so its derivative lies in $m_B^2$, and $z\cdot m_B^2=0$.
+Thus, exactly and with no error term,
+\begin{equation}\label{eq:ter-relation-three}
+f(T)=b(P_{11}f'+P_{12}g')+DT_1,\qquad
+g(T)=b(P_{21}f'+P_{22}g')+DT_2 .
+\end{equation}
+The corrections are exact consequences of the rules of the model.
+
+\smallskip\noindent\emph{The induced substitution and the lengths.}
+The substitution $T$ is the degree-$j$ part of the map induced by $\varphi$ on
+the associated graded of $B$, and that map is $\operatorname{Sym}^j(P)$: the
+$z$-parts and the $m_B^2$-parts contribute only terms of higher degree, and
+the factors $z$ that occur kill $m_B^2$.  Since $K_j$ is the kernel of
+$\operatorname{Sym}^jV_B\to B_j$, the map $P$ carries $K_j$ onto itself, and
+hence carries the finite set $D_j$ of common zeros of $K_j$ onto itself.
+Thus $P_i\in D_j$ if and only if $P_{\pi(i)}\in D_j$ for every permutation
+$\pi$ with $PP_i=\kappa_iP_{\pi(i)}$; that is, $\ell_{\pi(i)}=\ell_i$.
+
+\smallskip\noindent\emph{The cubic relation.}
+The cubic $\rho$ spans $K_3$, and $\varphi(\rho)=\rho(P(x,y))$ lies in the
+target $K_3=\C\rho$, so $P^*\rho=c'\rho$ with $c'\ne0$: that is, $P$ permutes
+the three points.  Hence $PP_i=\kappa_iP_{\pi(i)}$ for a permutation $\pi$
+and nonzero scalars $\kappa_i$.  Since $P$ permutes the three points of
+$\PP^1$, it is a scalar multiple $P=\mu R$ of a matrix $R$ representing a
+permutation projectivity, and then $\kappa_i=\mu$ for all $i$.
+
+\smallskip\noindent\emph{Jets on the three rays.}
+For each index $i$ define
+$\psi_i\colon B\to\C[u]/(u^{\ell_i+1})$ by $\psi_i(F)=F(uP_i)$; this is a
+well-defined homomorphism: for $j\le\ell_i$ the kernel $K_j$ consists of
+forms vanishing at $D_j\ni P_i$, and for $j>\ell_i$ we have $u^j\equiv0$.
+Let $U(u)=u^{-1}\psi_i(T_1,T_2)\in\C[u]^2$, so that
+$U(0)=L(P_i)=PP_i=\kappa_iP_{\pi(i)}$.  Since $\rho(T)=0$ in $B$ and $\psi_i$
+is a homomorphism, $0=\psi_i(\rho(T))=\rho(uU)=u^3\rho(U)$; hence
+$\rho(U)=O(u^{\ell_i-2})$.  The conic $\rho$ has a simple zero at
+$P_{\pi(i)}$: in linear coordinates based at that point $\rho=YH$ with $H$ a
+unit, and then $\rho(U)=U_2H(U)$ forces $U_2=O(u^{\ell_i-2})$; equivalently
+\begin{equation}\label{eq:ter-vertex-expansion}
+U(u)=v(u)P_{\pi(i)}+O(u^{\ell_i-2}),\qquad v(0)=\kappa_i ,
+\end{equation}
+where $v(u)\in\C[[u]]$ collects the $P_{\pi(i)}$-component.
+
+\smallskip\noindent\emph{The coefficient of $u^{\ell_i}$.}
+Applying $\psi_i$ to the first relation of \eqref{eq:ter-relation-three}, the
+left side is $\sum_{j}C_{j1}\psi_i(w_j(T))$.  If $\varphi_j$ denotes the
+polynomial representative of $w_j$ fixed in \eqref{eq:ter-selectors}, then
+$\psi_i(w_j(T))=\varphi_j(uU)$, a value independent of the representative in
+$\C[u]/(u^{\ell_i+1})$.  For $j=\pi(i)$,
+$\varphi_{\pi(i)}(U)=v(u)^{\ell_i}+O(u^{\ell_i-2})$, because
+$\varphi_{\pi(i)}(vP_{\pi(i)})=v^{\ell_i}\varphi_{\pi(i)}(P_{\pi(i)})=v^{\ell_i}$
+and $U-vP_{\pi(i)}=O(u^{\ell_i-2})$; hence the contribution is
+$\kappa_i^{\ell_i}+O(u^{\ell_i-2})$ at this order.  For $j\ne\pi(i)$ we have
+$\varphi_j(vP_{\pi(i)})=v^{\ell_j}\varphi_j(P_{\pi(i)})=0$, and Taylor
+expansion at $vP_{\pi(i)}$ gives $\varphi_j(U)=O(u^{\ell_i-2})$; hence
+$u^{\ell_j}\varphi_j(U)=O(u^{\ell_j+\ell_i-2})=O(u^{\ell_i+1})$ because
+$\ell_j\ge3$ (if $\ell_j>\ell_i$ the factor $u^{\ell_j}$ alone already
+vanishes in the truncation).  Therefore
+\[
+\sum_{j}C_{j1}\psi_i(w_j(T))
+=\kappa_i^{\ell_i}C_{\pi(i),1}u^{\ell_i}+O(u^{\ell_i+1}),
+\]
+and the selector part of the right side is
+$b(PC')_{i1}u^{\ell_i}+O(u^{\ell_i+1})$, because
+$\psi_i(f')=C'_{i1}u^{\ell_i}$ and $\psi_i(g')=C'_{i2}u^{\ell_i}$.  For the
+term $DT_1$ we have $\psi_i(DT_1)=\psi_i(D)\psi_i(T_1)$ with
+$\psi_i(D)=\sum_{m\ge2}u^mD_m(P_i)$ and $\psi_i(T_1)=uU_1(u)$; its
+coefficient of $u^{\ell_i}$ is
+$\sum_{m\ge2}D_m(P_i)\,[u^{\ell_i-m-1}]U_1(u)$.  The occurring indices
+satisfy $\ell_i-m-1\le\ell_i-3$, and for such indices
+\eqref{eq:ter-vertex-expansion} gives
+$[u^{\ell_i-m-1}]U_1=P_{\pi(i),1}[u^{\ell_i-m-1}]v$; hence the whole
+$DT_1$-coefficient is parallel to $P_{\pi(i)}$, and similarly for the second
+coordinate.  Comparing the coefficients of $u^{\ell_i}$ in both coordinates
+gives
+\begin{equation}\label{eq:ter-d-relation}
+\kappa_i^{\ell_i}C_{\pi(i)}=bPC'_i+\eta_iP_{\pi(i)}
+\end{equation}
+for a scalar $\eta_i$.
+
+\smallskip\noindent\emph{Determinants.}
+Taking determinants against $P_{\pi(i)}$ and using
+$P_{\pi(i)}=\kappa_i^{-1}PP_i$, we have
+\[
+\det(P_{\pi(i)},PC'_i)=\kappa_i^{-1}\det(P)\det(P_i,C'_i),
+\]
+and hence
+\[
+\kappa_i^{\ell_i}d_{\pi(i)}(C)=b\kappa_i^{-1}\det(P)d_i(C'),
+\]
+which is \eqref{eq:ter-iso-three}.  Substituting $P=\mu R$ gives
+$d_{\pi(i)}(C)=b\det(R)\mu^{1-\ell_i}d_i(C')$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:three-cubic}, continued]
+\emph{Step 3: counting in the case $h_3=3$.}
+Keep $H$ fixed.  The family $\{A_C\}$ is parametrised by the triple
+$C=(C_1,C_2,C_3)\in(\C^2)^3$, and the parametrization is linear and
+injective: selectors of equal length are linearly independent in $B$, and
+selectors of different lengths lie in different graded pieces.  Hence the
+six coordinates of $C$ are independent algebraic parameters.
+
+By Lemma~\ref{ter:iso-three}, if $A_C\cong A_{C'}$ then, for some permutation
+$\pi$ of the three indices and nonzero scalars $\lambda,\mu$,
+\begin{equation}\label{eq:ter-count}
+d_i(C')=\lambda\,\mu^{\ell_i-1}\,d_{\pi(i)}(C)\qquad(i=1,2,3),
+\qquad d_i(C)=\det(P_i,C_i).
+\end{equation}
+Since $d\colon(\C^2)^3\to\C^3$ is linear and onto (each $d_i$ is a nonzero
+linear functional of $C_i$), the set of triples $C'$ for which such an
+identity holds is the preimage under $d$ of a constructible subset of
+dimension at most two (the image of the two scalars $\lambda,\mu$ together
+with the finitely many permutations), hence is a constructible subset of
+dimension at most $2+3=5$.  The set of pairs $(C,C')$ with
+$A_C\cong A_{C'}$ is constructible, so every isomorphism class is
+constructible and has dimension at most five; its closure is a proper closed
+subset of the six-dimensional affine space.
+
+The parameter space $(\C^2)^3\cong\C^6$ is affine space, and the argument at
+the end of the proof of Theorem~\ref{thm:quadrics} shows that positive-
+dimensional affine space over $\C$ cannot be covered by fewer than $|\C|$
+proper closed subsets.  If the number of isomorphism classes were strictly
+smaller than $|\C|$, the closures of the classes would give such a covering,
+which is impossible.  Therefore there are $|\C|$ classes.  The upper bound
+$|\C|$ is immediate because the parameter space has cardinality $|\C|$.
+This proves the theorem in the case $h_3=3$.
+
+\medskip
+\noindent\emph{Step 4: the case $h_3=4$ (four cubic outputs).}
+Now $h_2=3$, $h_3=4$ and $h_4\le3$.  Let $d=h_4\in\{0,1,2,3\}$ and choose
+nested subsets $D_j$, $j\ge4$, of $\PP^1$ with $|D_j|=h_j$ and
+$D_4\subset\{P_1,P_2,P_3\}$; this is possible because $h_4\le3$ and the tail is
+nonincreasing.  Put $K_j=\{F\in\C[x,y]_j: F|_{D_j}=0\}$ for $j\ge4$,
+$K_1=K_2=K_3=0$, and $B=\C[x,y]/\sum_jK_j$.  Then $B$ satisfies
+\eqref{eq:ter-F-binary} with $h_3(B)=4$ and $h_j(B)=h_j$ for $j\ge4$, since
+evaluation in degree $j\ge h_j-1$ is onto.
+
+Let $\gamma$ be the product of linear forms vanishing on $D_4$ (with $\gamma=1$
+when $d=0$), so $\gamma$ divides $xy(x-y)=\rho$.  For $\lambda\in\C\setminus
+\{0,1\}$ put
+\[
+Q_\lambda=xy(x-y)(x-\lambda y)=\gamma\,\eta_\lambda,
+\qquad \eta_\lambda\in\C[x,y]_{4-d}.
+\]
+Since the map $(f',g')\mapsto yf'-xg'$ from $\C[x,y]_{3-d}^{\oplus2}$ to
+$\C[x,y]_{4-d}$ is onto (its image contains $y\C[x,y]_{3-d}$ and
+$x\C[x,y]_{3-d}$, which span), there exist $f',g'\in\C[x,y]_{3-d}$ with
+$yf'-xg'=\eta_\lambda$.  Set
+\[
+f_\lambda=\gamma f',\qquad g_\lambda=\gamma g',\qquad
+\text{so } yf_\lambda-xg_\lambda=Q_\lambda .
+\]
+Then $f_\lambda,g_\lambda\in B_3=\C[x,y]_3$ and $m_Bf_\lambda=m_Bg_\lambda=0$:
+for instance $xf_\lambda=\gamma(xf')$ with $xf'\in\C[x,y]_{4-d}$, and a form of
+degree four divisible by $\gamma$ vanishes on $D_4$, hence lies in $K_4$.  By
+Lemma~\ref{ter:model} the algebra
+\begin{equation}\label{eq:ter-four-family}
+A_\lambda=B\oplus\C z,\qquad zx=f_\lambda,\quad zy=g_\lambda,\quad z^2=0,
+\end{equation}
+has Hilbert function $H$ for every $\lambda\in\C\setminus\{0,1\}$.
+
+\end{proof}
+
+\begin{lemma}\label{ter:iso-four}
+If $A_\lambda\cong A_\mu$, then there is a matrix $P\in GL_2(\C)$ and a scalar
+$c\ne0$ with
+\begin{equation}\label{eq:ter-quartic-identity}
+Q_\lambda(P(x,y))=c\,Q_\mu(x,y).
+\end{equation}
+Consequently $\lambda$ and $\mu$ lie in the same orbit of the anharmonic group
+$\{\lambda\mapsto\lambda,\ \lambda^{-1},\ 1-\lambda,\ (1-\lambda)^{-1},\
+\lambda/(\lambda-1),\ (\lambda-1)/\lambda\}$.
+\end{lemma}
+
+\begin{proof}
+Keep the notation of the proof of Lemma~\ref{ter:iso-three}:
+$X=P(x,y)+vz+p$, $Z=bz+D$, $T=(L,M)+(p,q)$, with $p,q,D\in m_B^2$ and
+$L=P_{11}x+P_{12}y$, $M=P_{21}x+P_{22}y$.  The relation $ZX=0$ now reads
+\begin{equation}\label{eq:ter-relation-four}
+f_\lambda(T)=b(P_{11}f_\mu+P_{12}g_\mu)+DT_1,\qquad
+g_\lambda(T)=b(P_{21}f_\mu+P_{22}g_\mu)+DT_2,
+\end{equation}
+an identity in $B$.  In the graded algebra $B$ the pieces of degree at most
+three are the full polynomial spaces, so we may compare degree-three parts.
+Since $f_\lambda$ is a cubic polynomial and $p,q\in m_B^2$, we have
+$f_\lambda(T)\equiv f_\lambda(L,M)\pmod{m_B^4}$; similarly $g_\lambda(T)\equiv
+g_\lambda(L,M)$, and $DT_i\equiv D_2T_i$ modulo $m_B^4$, where $D_2$ is the
+quadratic part of $D$.  No degree-three correction is lost: a $z$-part of a
+lift multiplied by a quadratic part is zero in $A$ (because $z\,m_B^2=0$),
+and $D\in m_A^2=m_B^2$ has no $z$-component at all; the only degree-three
+contributions are those displayed.  As $T_i\equiv$ (linear part) modulo
+$m_B^2$, the degree-three parts of \eqref{eq:ter-relation-four} give
+\[
+f_\lambda(L,M)=b(P_{11}f_\mu+P_{12}g_\mu)+D_2L,\qquad
+g_\lambda(L,M)=b(P_{21}f_\mu+P_{22}g_\mu)+D_2M .
+\]
+Multiplying the first identity by $M$ and the second by $L$ and subtracting,
+the terms $MD_2L$ and $LD_2M$ cancel, and
+$MP_{11}-LP_{21}=\det(P)\,y$, $MP_{12}-LP_{22}=-\det(P)\,x$ by Cramer's rule.
+We obtain the identity of binary quartics
+\[
+Q_\lambda(L,M)=Mf_\lambda(L,M)-Lg_\lambda(L,M)
+=b\det(P)\bigl(yf_\mu-xg_\mu\bigr)(x,y)=b\det(P)Q_\mu(x,y).
+\]
+This is \eqref{eq:ter-quartic-identity} with $c=b\det P\ne0$; it is an identity
+of homogeneous quartics, obtained from cubic identities by multiplication, and
+no quartic quotient is involved.  The sign is $+$ and is forced by the
+orientation: the comparison \eqref{eq:ter-relation-four} is obtained by
+applying the isomorphism to $zx=f_\lambda$ and then to $zy=g_\lambda$, and
+Cramer's rule for the ordered pair $(L,M)$ produces $+\det(P)$.  The roots of $Q_\lambda$ are
+$P_1,P_2,P_3,P_\lambda$, where $P_\lambda=[\lambda:1]$, and the same four
+points with $\mu$ in place of $\lambda$ are the roots of $Q_\mu$.  A linear
+change of coordinates carrying the zero set of $Q_\lambda$ to that of $Q_\mu$
+carries the ordered quadruple $(P_1,P_2,P_3,P_\lambda)$ to a permutation of
+$(P_1,P_2,P_3,P_\mu)$; hence the cross-ratio of $P_1,P_2,P_3,P_\lambda$ is one
+of the six values obtained from $\lambda$ by the anharmonic group.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:three-cubic}, concluded]
+\emph{Step 5: counting in the case $h_3=4$.}
+The anharmonic group is finite, so it has $|\C|$ orbits on
+$\C\setminus\{0,1\}$.  Picking one $\lambda$ in each orbit, the algebras
+$A_\lambda$ give $|\C|$ pairwise non-isomorphic algebras with Hilbert function
+$H$, and Proposition~\ref{prop:upper-bound} gives the matching upper bound.
+The theorem is proved.
+\end{proof}
+
+\begin{remark}\label{ter:rem-three-cubic-count}
+The invariant carried by an isomorphism in the case $h_3=3$ is the triple
+$d(C)=(\det(P_1,C_1),\det(P_2,C_2),\det(P_3,C_3))$, compared by
+\eqref{eq:ter-iso-three}: a permutation of its three entries, dictated by the
+permutation $\pi$ of the points, and the two nonzero scalars $b\det(P)$ and
+$\mu$.  No linear relation between the parameter vectors $C_1,C_2,C_3$
+themselves is asserted; the determinant identity records exactly the part of
+the comparison that survives the conic condition, the non-matching selector
+contributions having been pushed above the relevant jet order.  Since the map
+$C\mapsto d(C)$ is onto $\C^3$, the comparison singles out in the
+six-dimensional parameter space a constructible set of dimension at most
+five; the covering argument of Step 3 then gives $|\C|$ classes.
+\end{remark}
+
+\begin{remark}\label{ter:rem-two-constructions}
+The two constructions differ in where the varying data enter: for $h_3=3$
+the three vectors $C_1,C_2,C_3$ are the parameters, and the comparison is the
+determinant identity \eqref{eq:ter-iso-three}; for $h_3=4$ the binary cubic
+space is full and the invariant is the projective class of the auxiliary
+quartic $Q_\lambda=yf_\lambda-xg_\lambda$, whose four roots are the fixed three
+points together with one moving point, the residual symmetry being the
+anharmonic group.  In both cases the comparison is exact: no grading
+condition is imposed on the isomorphism, and no unproved linear relation
+between the parameters is used.
+\end{remark}
+
+%% =====================================================================
+%% 6.5  Two cubic outputs
+%% =====================================================================
+\subsection{\texorpdfstring{The family $(1,3,3,2^{[t]},1^{[s]})$}{The family (1,3,3,2,...,2,1,...,1)}}\label{subsec:two-cubic}
+
+We now prove that the two-cubic family always has continuum many classes,
+with no restriction on the length.  Write $a^{[s]}$ for $s$ copies of $a$;
+thus $2^{[t]}$ contributes $t$ layers equal to $2$ and $1^{[s]}$ contributes
+$s$ layers equal to $1$.
+
+\begin{theorem}\label{thm:two-cubic}
+Let $t,s\ge0$ and let
+\[
+H=(1,3,3,2^{[t]},1^{[s]}),
+\]
+that is $h_0=1$, $h_1=h_2=3$, $h_j=2$ for $3\le j\le t+2$, $h_j=1$ for
+$t+3\le j\le t+2+s$ and $h_j=0$ afterwards.  Then $H$ is realised by
+complex algebras and has $|\C|$ isomorphism classes.
+\end{theorem}
+
+\medskip\noindent
+We separate the case of length two, which is a statement about quadratic
+kernels, from the constructions with a surviving $y$-chain.
+
+\smallskip\noindent\textbf{Step 1: the case $t=s=0$.}
+Here $H=(1,3,3)$: the quotient is $\C[x,y,z]/(K,\mathfrak m^3)$ with
+$K\subset\Sym^2V$ a three-dimensional kernel, and two kernels give
+isomorphic algebras exactly when they are in the same orbit of
+$\GL_3$, or equivalently of $\PGL_3=\GL_3/\C^*$.  The parameter space is
+the Grassmannian $\Gr(3,\Sym^2V)$: it has dimension
+$3\cdot(6-3)=9$.  The group $\PGL_3$ has dimension $9-1=8$ and acts
+algebraically.  An orbit is constructible of dimension at most $8$, so
+$\Gr(3,\Sym^2V)$ is covered by fewer than $|\C|$ such orbits only if it
+is covered by fewer than $|\C|$ constructible sets of dimension at most
+eight, which is impossible: on an affine chart of the Grassmannian one
+may choose nine algebraically independent coordinates over any subfield
+generated by fewer than $|\C|$ elements, while an orbit is described by
+at most eight rational parameters per chart.  Hence there are $|\C|$
+orbits.  This proves the theorem for $t=s=0$.
+
+\smallskip\noindent\textbf{Step 2: the model with a surviving $y$-chain.}
+Assume from now on $(t,s)\ne(0,0)$; put $k=t+2\ge2$ and $e=k+s\ge3$.
+For $\tau\in\C$ let $A_\tau$ be the quotient
+\begin{equation}\label{eq:ter-two-cubic-model}
+A_\tau=\C[x,y,z]\big/\bigl(xz-y^e,\ yz,\ x^2+z^2-\tau y^e,\ xy^k,\ \mathfrak m^{e+1}\bigr),
+\end{equation}
+where $\mathfrak m=(x,y,z)$ and $\mathfrak m^{e+1}$ is the ideal generated
+by all words of degree $e+1$.  (The relations are not homogeneous; the
+algebra is filtered by the powers of $\mathfrak m$, and the claim is
+about the dimensions of the quotients of consecutive powers.)
+
+\begin{lemma}\label{ter:lem-two-cubic-model}
+The algebra $A_\tau$ is finite-dimensional and local with Hilbert
+function $H$.  Its normal words are
+\[
+1,\,y,\,\dots,\,y^e;\qquad x,\,xy,\,\dots,\,xy^{k-1};\qquad z,\,x^2,
+\]
+and the product table on them is: the pure $y$-chain $y^a\cdot y^b
+=y^{a+b}$ (zero when $a+b\ge e+1$); its action on the $x$-chain by
+index addition, $y^a\cdot xy^j=xy^{a+j}$ for $a+j\le k-1$ and zero
+otherwise; the products involving $z$ equal to $z\cdot x=y^e$,
+$z\cdot z=\tau y^e-x^2$, $z\cdot 1=z$, and $z\cdot w=0$ for every other
+positive normal word $w$; all remaining products are zero, except that
+$x^2$ acts by $x^2\cdot1=x^2$ and $x^2\cdot w=0$ for positive $w$.
+\end{lemma}
+
+\begin{proof}
+Let $B$ be the vector space with basis
+\[
+\mathcal B=\{1\}\cup\{y^a:1\le a\le e\}\cup\{xy^b:0\le b\le k-1\}
+\cup\{x^2,z\},
+\]
+so that $\dim B=1+3+3+2t+s=2t+s+7$.  Define a commutative product on $B$ by the
+rules
+\[
+\begin{aligned}
+&y\cdot y^a=y^{a+1}\ (a<e),\quad y\cdot y^e=0,\quad
+y\cdot xy^b=xy^{b+1}\ (b<k-1),\quad y\cdot xy^{k-1}=0,\\
+&y\cdot x^2=y\cdot z=0,\qquad
+x\cdot y^a=xy^a\ (a<k),\quad x\cdot y^a=0\ (a\ge k),\quad
+x\cdot xy^b=0,\\
+&x\cdot x=x^2,\quad x\cdot x^2=0,\quad x\cdot z=y^e,\qquad
+z\cdot x=y^e,\quad z\cdot z=\tau y^e-x^2,
+\end{aligned}
+\]
+and $z\cdot1=z$, $z\cdot y^a=z\cdot xy^b=z\cdot x^2=0$ for $a,b\ge1$;
+all products of positive basis words not listed are declared to be zero.
+
+\emph{Associativity.}  Products in which no factor is $z$ form the monomial
+quotient
+\[
+B_0=\C[x,y]/(y^{e+1},xy^k,x^2y,x^3),
+\]
+whose multiplication table is the one displayed (the relations $x^2y=0$
+and $x^3=0$ are exactly the vanishings $x\cdot xy^b=0$ for $b\ge1$ and
+$x\cdot x^2=0$), hence are associative.  Products in which a $z$ occurs
+reduce, by commutativity, to the following cases.
+(i) If $u,v\in B_0$ and neither is $1$, then $uv\in\mathfrak m^2$, where
+$\mathfrak m^2$ is spanned by $y^a$ ($2\le a\le e$), $xy^b$ ($1\le b\le k-1$)
+and $x^2$; the element $z$ annihilates all of these.  So $(uv)z=0$, while
+$zu$ is $y^e$ if $u=x$ and $0$ otherwise, and $y^e v=0$ for every positive
+basis word $v$ (for $v=y^a$ this is $y^{e+a}=0$, for $v=xy^b$ it is
+$xy^{e+b}=0$ since $e+b\ge k$, and the products with $x^2,z$ vanish on the
+nose).  If one of $u,v$ is $1$, the two sides are equal by the defining
+rules.
+(ii) If two factors are $z$, then $(zz)v=(\tau y^e-x^2)v$ equals $z(zv)$:
+for $v=1$ this is the definition, and for positive $v$ we have
+$(\tau y^e-x^2)v=0$ because $y^e\mathfrak m=x^2\mathfrak m=0$, while $zv=0$
+unless $v=x$, in which case $zv=y^e$ and $zy^e=0$.
+(iii) If all three factors are $z$, then $z^3=z(zz)=z(\tau y^e-x^2)=0$.
+So $B$ is an associative algebra.
+
+\emph{The relations hold in $B$.}  We have $xz=zx=y^e$, $yz=0$ and
+$x^2+z^2=x^2+(\tau y^e-x^2)=\tau y^e$ by the definitions, and $xy^k=0$.
+Every word of length $e+1$ in $x,y,z$ vanishes: if it contains two letters
+among $x,z$, then it has a factor $z^2$, $xz$ or $x^2$ (possibly after
+commuting), and multiplying the corresponding relation or the derived
+identity $x^2\mathfrak m=0$ by a positive word gives zero; if it contains at
+most one letter among $x,z$, then it is $y^{e+1}$ or a word containing
+$xy^e=0$ or $zy^a=0$ with $a\ge1$.  Hence the presentation of
+\eqref{eq:ter-two-cubic-model} maps onto $B$.
+
+\emph{Counting the normal forms.}  Conversely, every monomial is congruent
+modulo the relations to a linear combination of elements of $\mathcal B$.
+Indeed, in a monomial of length $>1$:
+if some factor $z^2$ occurs, replace it by $\tau y^e-x^2$; the resulting
+terms are $y^e$ times a shorter word, hence zero unless the shorter word is
+$1$, and $x^2$ times a shorter word, hence zero unless the shorter word is
+$1$ (we use $y^e\mathfrak m=0$ and $x^2\mathfrak m=0$, the latter following
+from $x^2y=0$, $x^3=0$, $x^2z=0$, which are obtained from
+$(x^2+z^2-\tau y^e)y$, $(x^2+z^2-\tau y^e)x$ and $x(xz-y^e)$, using
+$yz=0$, $y^ez=0$ and $xy^e=0$); if no $z^2$ but an $xz$ occurs, use $xz=y^e$, again with
+$y^e\mathfrak m=0$; if no $z^2$ and no $xz$ but an $x^2$ occurs, use
+$x^2\mathfrak m=0$.  The remaining monomials have at most one of $x,z$ and
+are the powers $y^a$, the words $xy^b$ (which vanish for $b\ge k$ by
+$xy^k=0$) and $z$; all lie in $\mathcal B$.  A descending induction on the
+length makes the reduction rigorous.  Hence the presentation has dimension
+at most $|\mathcal B|$, and, being a quotient onto $B$, exactly $|\mathcal
+B|$: the algebra $A_\tau$ is isomorphic to $B$, with normal words
+$\mathcal B$.
+
+\emph{Hilbert function.}  In $B$ one computes $\mathfrak m^1$ as the span
+of all positive basis words, $\mathfrak m^2$ as the span of $y^a$
+($2\le a\le e$), $xy^b$ ($1\le b\le k-1$) and $x^2$, and, for $j\ge3$,
+\begin{equation}\label{eq:ter-two-cubic-powers}
+\mathfrak m^j=\langle y^a:\ j\le a\le e\rangle
+\oplus\langle xy^{j-1},\dots,xy^{k-1}\rangle ,
+\end{equation}
+with the second summand absent for $j>k$; this follows by induction from
+the product rules (multiplication by $y$ raises the index, multiplication
+by $x$ turns $y^a$ into $xy^a$, and $x^2\mathfrak m=0$).  For instance
+$\mathfrak m^{e+1}=0$, and the successive dimensions are
+\[
+\dim\mathfrak m^2=(e-1)+(k-1)+1,\qquad
+\dim\mathfrak m^j=(e-j+1)+(k-j+1)\quad(3\le j\le k),
+\]
+\[
+\dim\mathfrak m^j=e-j+1\quad(k<j\le e).
+\]
+Consequently $h_1=3$, $h_2=3$ (also when $k=2$, where
+$\dim\mathfrak m^3=e-2$), $h_j=2$ for $3\le j\le k=t+2$ and $h_j=1$
+for $k<j\le e=k+s$: the Hilbert function is $H$.  Combining this with the
+two inclusions above proves the lemma.
+\end{proof}
+
+\begin{lemma}\label{ter:lem-two-cubic-iso}
+Let $\varphi\colon A_\tau\to A_{\tau'}$ be an isomorphism of local
+algebras.  Then, after a scalar rescaling of the target coordinates, the
+tangent part of $\varphi$ has the form
+\[
+x'=bx+V_2 ,\qquad z'=\varepsilon bz+W ,\qquad y'=ay+ux+U ,
+\qquad
+\varepsilon=\pm1,\quad ab\ne0,\quad U,V_2,W\in\mathfrak m^2 ,
+\]
+in the associated graded of the target, and the higher parts can be
+chosen with $V_2,W$ of order $>e/2$ (that is $v^2=w^2=vw=0$ for the
+pure parts $v,w$ of $V_2,W$ in the $y$-variable), and
+\[
+\varepsilon b^2=a^e ,\qquad b^2\tau=\tau'a^e .
+\]
+In particular $\tau'=\pm\tau$, and both signs occur.
+\end{lemma}
+
+\begin{proof}[Proof of the tangent form]
+The leading quadratic kernel of $A_\tau$ is
+$K=\langle xz,yz,x^2+z^2\rangle\subset\Sym^2V$.  Its unique projective
+zero is the covector dual to $y$: indeed $xz$, $yz$ and $x^2+z^2$ have
+as common projective zeros only $[y]$ (for $[a:b:c]$ with the three
+forms zero, $ac=bc=0$ and $a^2+c^2=0$ force $a=c=0$).  So the covector
+$y$, and hence $E=\ker y=\langle x,z\rangle$, is intrinsic.  The
+projection of $K$ modulo $\Sym^2E$ is spanned by $yz$ and marks the line
+of $z$ in $E$.  Comparing the images of $xz$, $x^2+z^2$, $yz$ in $K$
+under the induced isomorphism of quadratic spaces forces
+$x'=bx+V_2$, $z'=\varepsilon bz+W$, $y'=ay+ux+U$ with
+$\varepsilon=\pm1$, $ab\ne0$ and $U,V_2,W\in\mathfrak m^2$: a nonzero
+$z$-component of $x'$ would produce a lone $z^2$ in $x'z'$ in degree two,
+and a nonzero $z$-component of $y'$ would do the same in $y'z'$; the two
+surviving scales on $E$ must have equal squares, which gives
+$\varepsilon$.
+\end{proof}
+
+\begin{proof}[Proof of the order estimates]
+Let $v(y)$ and $w(y)$ be the pure parts of $V_2$ and $W$.  In
+$y'z'=0$ the pure terms of degree below $e$ vanish, and the only
+contributions are $a y\cdot w(y)$ up to higher terms: hence
+$\ord_y(w)\ge e-1$.  In $(x')^2+(z')^2=\tau'(y')^e$ the mixed
+coefficients of $xy^j$ for $2\le j<\min(k,e-1)$ successively force the
+corresponding coefficients of $v$ to vanish: in these degrees the mixed
+part is twice $v$ times $x$ times a unit, because
+$x^2\mathfrak m=z\mathfrak m^2=0$.  The pure part of $x'(y')^k=0$ forces
+$v$ to have order at least $s+1$: no product on the left involving $x$
+or $z$ contributes a pure term.  Hence
+$\ord_y(v)\ge\max(\min(k,e-1),s+1)>e/2$, and therefore
+$v^2=w^2=vw=0$.  Comparing pure degree-$e$ coefficients in
+$x'z'=(y')^e$ and in the square relation gives $\varepsilon b^2=a^e$ and
+$b^2\tau=\tau'a^e$, that is $\tau'=\pm\tau$.  Both signs occur: the
+diagonal changes $x'=x$, $z'=\varepsilon z$, $y'=ay$ with $a^e=\varepsilon$
+are automorphisms passing from $\tau$ to $\varepsilon\tau$.
+\end{proof}
+
+\begin{remark}\label{ter:rem-two-cubic-count}
+The point of the order estimates is that they leave only finitely many
+possibilities: $a^e$ and $b^2$ are determined by $\varepsilon$, $u$ is
+determined by the quadratic image of $y$, and the higher parts are
+determined at the first order at which they can contribute, so that for
+fixed $\tau'$ the set of tangent data is finite modulo the intrinsic
+data.  Consequently $A_\tau\cong A_{\tau'}$ forces $\tau'=\pm\tau$.
+Choosing one representative from each pair $\{\tau,-\tau\}$ produces
+$|\C|$ pairwise non-isomorphic algebras with the same Hilbert function
+$H$.
+\end{remark}
+
+\begin{proof}[Completion of the theorem]
+For $t,s\ne(0,0)$ the family $\{A_\tau:\tau\in\C\}$ has $|\C|$ classes by
+Lemma~\ref{ter:lem-two-cubic-iso} and Remark~\ref{ter:rem-two-cubic-count}; and
+for $t=s=0$ this was Step 1.  All algebras have Hilbert function $H$ by
+Lemma~\ref{ter:lem-two-cubic-model}.
+\end{proof}
+
+%% =====================================================================
+%% 6.6  Ternary quadrics
+%% =====================================================================
+\subsection{Ternary quadrics}\label{subsec:quadrics}
+
+Throughout this subsection $h_1=3$ and $h_2\in\{4,5\}$, $e\ge3$ and
+$h_4\le4$.  The point evaluations below are made on a projective line or
+on a smooth conic.
+
+\begin{theorem}\label{thm:quadrics}
+\mbox{}
+\begin{enumerate}[label=(\alph*)]
+\item If $h_2=4$ and $h_3\in\{4,5\}$, then $H$ has $|\C|$ isomorphism
+classes.
+\item If $h_2=5$, then $H$ has $|\C|$ isomorphism classes, except for
+$(1,3,5,7)$, which has only finitely many.
+\end{enumerate}
+\end{theorem}
+
+\subsubsection*{Point evaluation in a tail}
+
+By Macaulay growth a layer of dimension at most its degree can only be
+followed by a layer of dimension at most its own; hence all layers from
+degree four on are nonincreasing in the cases at hand.  A tail on a
+projective line or on a smooth conic consists of nested finite subsets
+$D_i$ of the curve, and one uses fixed nonzero representatives of their
+points.  By a \emph{selector} of degree $i$ at a point $p$ we mean a
+homogeneous form of degree $i$ which takes the value one at $p$ and zero
+at the other marked points.
+
+\begin{lemma}\label{ter:lem-point-evaluation}
+\mbox{}
+\begin{enumerate}[label=(\roman*)]
+\item On a projective line, let $D_i$ be nested sets of $h_i$ points.
+The space of degree-$i$ forms modulo the forms vanishing on $D_i$ has
+dimension $h_i$; evaluation at the points of $D_i$ identifies it with the
+space of values.  A form of degree at least $|D_i|$ can separate a point
+outside $D_i$ from the whole set, and a form of degree at least
+$|D_i|-1$ can interpolate all values on $D_i$.
+\item On the conic $q=xz-y^2=0$, substitution of $(u^2,uv,v^2)$
+identifies the degree-$i$ component of $R=\C[x,y,z]/(q)$ with the space
+of binary forms of degree $2i$, of dimension $2i+1$.  Hence the same two
+assertions hold on the conic, with selectors of degree $i$ for $i\ge|D_i|$.
+\item The stabilizer of the smooth conic in $\PGL_3$ is $\PGL_2$, of
+dimension $3$.  The restriction is faithful, because four distinct points
+of a conic form a projective frame.  The induced action on the parameter
+line has degree one, since it is invertible, and every such action extends
+to the conic through the symmetric square.  Requiring a fixed set of
+$d\le3$ distinct points to be preserved as a set leaves a group of
+dimension $3-d$, including the finite choice of permutation.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) A nonzero form of degree $i$ vanishing on $i+1$ points of the line is
+zero on the whole line, so the evaluation map is onto and the kernel is
+the expected one.  Multiplication by linears preserves the kernels
+because the sets $D_i$ are nested.  For (ii), substitution of
+$(u^2,uv,v^2)$ gives an isomorphism of $R_i$ with binary forms of degree
+$2i$; both spaces have dimension $2i+1$, and multiplicities are respected.
+The assertions about separating and interpolating are the same as (i) for
+binary forms.  For (iii) we use that a projectivity of the conic is
+determined by its action on four points; after choosing four distinct
+points as a frame the restriction is an injective algebraic homomorphism,
+and both groups have dimension three, so it is an isomorphism onto
+$\PGL_2$; the statement about extensions and stabilizers is then the
+elementary description of the M\"obius action on $\PP^1$.
+\end{proof}
+
+\subsubsection*{Two quadratic relations}
+
+We first treat $h_2=4,h_3\in\{4,5\}$.
+
+\begin{lemma}\label{ter:lem-two-quadratic}
+Let $h_2=4$, $h_3\in\{4,5\}$, and let $H$ be any admissible Hilbert
+function with this data and $h_4\le4$.  Then $H$ is realised by
+algebras, and the family has $|\C|$ classes.
+\end{lemma}
+
+\begin{proof}[Construction]
+Keep all binary words in $x,y$ through degree three, then use a binary
+evaluation tail from degree four.  Adjoin $z,z^2$, and also $z^3$ exactly
+when $h_3=5$; use the ordinary truncated products of this $z$-chain.  The
+two leading quadratic relations are
+\begin{equation}\label{eq:ter-two-quadratic}
+xz=yz=0 ,
+\end{equation}
+so the common factor $z$ recovers the line of $z$ and division by it
+recovers the plane of $x,y$.
+
+First suppose $d=4$.  Then $f=g=0$ by degree reasons: use zero mixed
+products, so that \eqref{eq:ter-two-quadratic} holds, and take the binary
+part to be the evaluation tail at a set $D_4$ of four points of a projective
+line.  All reductions preserve or raise degree, and all retained elements of
+degree $i$ are spanned by $i$-fold products, so the actual powers are exactly
+those given by the retained words: the Hilbert function is $H$.  The four
+points of $D_4$ can vary.
+
+Now suppose $d\le3$.  Choose a binary quartic $F$ with four distinct roots
+and let $D_4$ be a set of $d$ of its roots.  Let $\gamma$ be the product of
+the corresponding $d$ linear factors, with $\gamma=1$ for $d=0$.  Write
+\[
+F=yf-xg ,\qquad f,g\in\gamma\,\C[x,y]_{3-d} .
+\]
+This is possible because $F/\gamma$ is a binary form of degree $4-d\ge1$,
+hence lies in the maximal ideal $(x,y)$ of $\C[x,y]$, and every element of
+$(x,y)$ can be written as $y f'-x g'$ with $f',g'$ of degree $3-d$.  Set
+\begin{equation}\label{eq:ter-two-quadratic-model}
+xz=f ,\qquad yz=g ,
+\end{equation}
+and set all other products between positive binary words and positive
+$z$-powers equal to zero; keep $q=0$ exactly.  The binary cubics $f,g$ are
+divisible by $\gamma$, hence vanish on $D_4$ and on every later tail set;
+they are killed by $x,y$ because $xf,yf,xg,yg$ are degree-four binary forms
+divisible by $\gamma$, hence lie in the tail kernel, and they are killed by
+$z$ by the mixed rules.  So every mixed triple of positive elements is zero
+in either association, and the quartic consistency relation
+$yf-xg=F$ vanishes on $D_4$, as it must.  This verifies associativity.  All
+reductions preserve or raise degree, and all retained elements of degree $i$
+are spanned by $i$-fold products, so the actual powers are exactly those
+given by the retained words: the Hilbert function is $H$.
+\end{proof}
+
+\begin{proof}[Isomorphism analysis]
+First suppose $d=4$.  Then the two mixed relation spaces are zero, and the
+binary plane is recovered from $A$ as $V_B=V_A/\C z$, with $\C z$ the
+intrinsic line found above.  Since $m_A^j=m_B^j$ for $j\ge2$, the graded
+piece $m_A^4/m_A^5=B_4$ is intrinsic as well, so the multiplication map
+$\Sym^4V_B\to m_A^4/m_A^5$ and its kernel $K_4$ are intrinsic.  The kernel is
+one-dimensional, spanned by the quartic vanishing on $D_4$; an isomorphism
+preserves the line $\C z$, the spaces $m_A^j$ and the multiplication, hence
+carries $K_4$ onto $K_4$ and induces a projectivity between the two binary
+planes that sends the zero set $D_4$ of the target kernel to the zero set of
+the source.  Thus the cross-ratio of the four points of $D_4$ is an invariant
+of the isomorphism class up to permutation, and choosing points with
+different cross-ratios gives $|\C|$ classes.
+
+Now suppose $d\le3$.
+Let $\varphi$ be an isomorphism from a source with subscript $s$ to a
+target with subscript $t$.  Its tangent part sends $(x,y)^T$ to
+$(L,M)^T=A(x,y)^T$ with $A\in\GL_2$ and $z$ to $\alpha z$ with
+$\alpha\det A\ne0$.  The tangent part of the image of $x$ has no
+$z$-component: if $\varphi(x)\equiv L+\beta z$ modulo $m_A^2$, then
+$\varphi(zx)=\varphi(z)\varphi(x)\equiv\alpha\beta z^2$ modulo $m_A^3$,
+while $z^2\not\equiv0$ in $m_A^2/m_A^3$ (as $h_2=4$), so $\beta=0$; the same
+argument applies to $y$.  Modulo the fourth power, project the two mixed
+relation comparisons to the four-dimensional binary cubic space.  If $B$
+is the binary quadratic part of the higher image of $z$, the equations are
+\[
+\binom{f_s(L,M)}{g_s(L,M)}
+=\alpha A\binom{f_t}{g_t}+\binom{LB}{MB} .
+\]
+Indeed a quadratic lift of $x$ or $y$ multiplied by $z$ gives no binary
+cubic (it enters the fourth power), a $z^2$ term in the lift of $z$ gives
+none either, and all other higher contributions enter the fourth power.
+Multiplying the first row by $M$ and subtracting $L$ times the second row,
+the correction terms $LB$ and $MB$ cancel, and Cramer's rule gives
+$MA_{11}-LA_{21}=\det(A)y$ and $MA_{12}-LA_{22}=-\det(A)x$; hence the
+polynomial identity
+\begin{equation}\label{eq:ter-quartic-identity-aux}
+F_s(L,M)=\alpha\det(A)\,F_t(x,y) ,
+\end{equation}
+where $F_t=yf_t-xg_t$ is the auxiliary quartic of the target.  The plus sign
+is forced: the comparison is obtained by applying the isomorphism to
+$x_s$ times the target relation and to $y_s$ times the target relation, and
+Cramer's rule for the ordered pair $(L,M)$ produces $+\det(A)$.  The
+identity is an identity of homogeneous quartics, obtained from the two
+cubic identities by multiplication; no quartic quotient is involved.  The
+cross-ratio of
+the four roots of $F_t$ is therefore an invariant of the isomorphism
+class: $A$ acts by a projective transformation of the parameter line and
+preserves cross-ratios up to permutation.  Choosing quartics $F$ with
+different cross-ratios of their roots, up to permutation, gives $|\C|$
+classes.  Together with the case $d=4$ this proves the claimed dichotomy.
+\end{proof}
+
+\subsubsection*{The full cubic endpoint}
+
+\begin{proposition}\label{ter:prop-full-cubic-endpoint}
+The Hilbert function $(1,3,5,7)$ has only finitely many classes.
+\end{proposition}
+
+\begin{proof}
+The unique quadratic relation has three independent linear multiples,
+whence $h_3\le7$.  At $(1,3,5,7)$ take a lift $Q+F_3$ of the leading
+quadric in the truncation by all fourth-degree words.  Its three
+multiples account for the entire cubic kernel, so this single lift
+generates the full truncated kernel.  Write $Q$ as a sum of squares of
+$r\le3$ linear variables.  Quadratic changes of these variables remove
+every cubic term divisible by one of them, since the derivative image is
+exactly the degree-three part of their ideal.  All other terms form a
+cubic in $3-r\le2$ variables.  In at most two variables there are only
+finitely many cubic types: by root multiplicity, by transitivity on
+ordered triples of distinct points of a projective line, and by scalar
+changes; the zero cubic is included.  The quadratic rank $r$ has only
+three choices, so only finitely many algebras occur.
+\end{proof}
+
+\subsubsection*{The case $h_2=5$}
+
+For all remaining cases with $h_2=5$ take the smooth quadric
+$q=xz-y^2=0$ and work in $R=\C[x,y,z]/(q)$, with $q$ kept exact.
+
+\smallskip\noindent\textbf{The subcase $h_4=4$.}
+Choose four arbitrary distinct points of the conic for $D_4$ and use a
+nested evaluation tail thereafter.  In $R_3$ choose any
+$(7-h_3)$-plane vanishing on $D_4$; it fits because $h_3\ge4$ by growth,
+so $7-h_3\le3=7-4$.  This is a homogeneous ideal together with the tail
+kernels.  The degree-four base points give a cross-ratio up to
+permutation, so there are $|\C|$ classes.
+
+\smallskip\noindent\textbf{The subcase $h_4\le3$.}
+Put $j=3$ if $h_3<7$ and $j=4$ otherwise.  Then
+\[
+b=h_j>0 ,\qquad d=h_{j+1}\le\min(b,3) ,\qquad k=2j+1-b>0 .
+\]
+For $j=4$ this uses the exclusion of the full cubic endpoint.  Start with
+$R$ through degree $j-1$.
+
+\emph{When $d<b$}, choose the evaluation tail from degree $j+1$,
+beginning with a fixed set of $d$ points.  In $R_j$ use any
+$k$-dimensional relation space inside the $\bigl((2j+1)-d\bigr)$-dimensional
+space of forms vanishing at those points; this again gives a homogeneous
+ideal.  The Grassmannian of choices has dimension
+\begin{equation}\label{eq:ter-conic-grassmannian}
+k(b-d)>3-d .
+\end{equation}
+Indeed for $b\ge4$ the left side is at least $1\cdot1$ and $d\le3$, while
+for $b\le3$ we have $k\ge4$ and $b-d\ge1$; in both cases the inequality
+holds.  Any isomorphism preserves the conic and its $d$ marked points as
+a set, so its possible actions on the Grassmannian form a family of
+dimension at most $3-d$ by Lemma~\ref{ter:lem-point-evaluation}(iii).  As an
+affine Grassmannian chart of dimension $k(b-d)$ cannot be covered by
+fewer than $|\C|$ closed sets of smaller dimension, there are $|\C|$
+classes.
+
+\emph{When $d=b$}, use the same set $D$ of $b\le3$ distinct conic points
+in degrees $j$ and $j+1$, and nested subsets $D_i\subset D$ with
+$|D_i|=h_i$ for $j+1\le i\le e$.  Such subsets exist: $h_{j+1}=b$, and
+Macaulay's inequality (Definition~\ref{def:admissible},
+Theorem~\ref{thm:macaulay}) gives $h_{i+1}\le h_i^{\langle i\rangle}=h_i$
+for $i\ge j+1$, because $h_i\le b\le3<i+1$ and the canonical binomial
+expansion of such an $h_i$ consists of $h_i$ terms $\binom{t}{t}$.
+Let $K\subset S_j$ be the full space of degree-$j$ forms vanishing at $D$,
+and let $\bar K=K/qS_{j-2}$; it has dimension $k=2j+1-b$.  Fix one point
+$p$ of the nonempty last subset $D_e$, and let $\omega$ be the degree-$e$
+selector at $p$; it exists by Lemma~\ref{ter:lem-point-evaluation}(ii),
+since $e\ge|D_e|$.  Let
+$\bar K_i=\{G\in R_i:G\text{ vanishes on }D_i\}\subset R_i$ for
+$j\le i\le e$; each $\bar K_i$ has dimension $2i+1-h_i$ by
+Lemma~\ref{ter:lem-point-evaluation}(ii), and $\bar K_j=\bar K$.  In place
+of the degree-$j$ kernel impose the graph relations
+\begin{equation}\label{eq:ter-graph-relations}
+F=\mu(\bar F)\,\omega\qquad (F\in K),\qquad \mu\in\bar K^* ,
+\end{equation}
+keep $q=0$ exactly, keep the kernels $\bar K_i$ $(j+1\le i\le e)$, and
+kill all words of degree $e+1$.
+
+The relations are consistent as linear conditions: $\mu$ is well defined
+on $K/qS_{j-2}$, so for $F=qG$ the equation $F=\mu(\bar F)\omega$ reduces
+to the separately imposed condition $q=0$, and two lifts of the same class
+of $\bar K$ give the same relation.  Moreover the span of the imposed
+relations is already an ideal.
+
+\begin{lemma}\label{ter:lem-conic-graph-ideal}
+In the situation above let $V\subset R_j\oplus R_e$ be the span of the
+relations $F-\mu(\bar F)\omega$ $(F\in K)$, and put
+\[
+I=V+\bar K_{j+1}+\cdots+\bar K_e+R_{\ge e+1}\subset R .
+\]
+Then $I$ is an ideal of $R$, and $B=R/I$ is a finite-dimensional local
+$\C$-algebra with residue field $\C$, with $\m_B^{e+1}=0$ and $H_B=H$.
+\end{lemma}
+
+\begin{proof}
+Since $R$ is generated by $1$ and the linear forms, it suffices to show
+$\m_R I\subset I$.  For $G\in\bar K_i$ with $j+1\le i<e$ and a linear form
+$L$ the product $LG$ vanishes on $D_i$, hence on $D_{i+1}\subset D_i$, so
+$LG\in\bar K_{i+1}$; for $i=e$ we have $L\bar K_e\subset R_{e+1}$.  For a
+relation, $L(F-\mu(\bar F)\omega)=LF-\mu(\bar F)L\omega$ with
+$LF\in\bar K_{j+1}$ (it vanishes on $D_{j+1}=D$) and $L\omega\in R_{e+1}$.
+Finally $L\,R_{\ge e+1}\subset R_{\ge e+2}$.  Hence $\m_R I\subset I$.
+
+The graph relations are independent modulo the evaluation kernels: their
+degree-$j$ parts are lifts of a basis of $\bar K$, so an element of $V$
+whose degree-$j$ part vanishes is zero.  Thus the sum defining $I$ is
+direct, and for $i<j$ the ideal has no elements of degree $<j$, so
+$\m_B^i/\m_B^{i+1}\cong R_i$ has dimension $2i+1$.  For $i=j$ the degree-$j$
+part of $I$ is $\bar K$, giving dimension $b$.  For $j<i\le e$, an element
+of $I$ with no component in degrees $<i$ is a sum of elements of
+$\bar K_s$ with $s\ge i$ and of an element of $R_{\ge e+1}$, since the graph
+relations contribute a nonzero degree-$j$ component unless their
+coefficients vanish; hence the degree-$i$ part of $I\cap R_{\ge i}$ is
+$\bar K_i$, and this part has dimension $h_i$.  For $i>e$ the whole of
+$R_i$ lies in $I$.  As
+$\m_B^i/\m_B^{i+1}\cong\m_R^i/(\m_R^{i+1}+(I\cap\m_R^i))$, these dimensions
+are those of the successive quotients of the $\m_B$-adic filtration, so
+$H_B=H$.  Finally $\m_B^{e+1}=0$, since $R_{\ge e+1}\subset I$, and
+$\dim_\C B=\sum_i h_i$.
+\end{proof}
+
+Consequently the quotient is a filtered algebra realizing $H$; its
+successive leading spaces are $\bar K_j,\bar K_{j+1},\ldots,\bar K_e$,
+complementary words give bases, and their degree tails give the actual
+powers because reduction never lowers degree.  The varying data are the
+functionals $\mu\in\bar K^*$, an affine space of dimension $k$.
+
+It remains to bound the identifications of these $k$ parameters.  Let an
+arbitrary isomorphism have generator images $X=(X_1,X_2,X_3)$ with linear
+part $G(x,y,z)^T$.  The projective class of $G$ preserves the conic and
+$D$.  Set $m=e-j\ge1$ and
+\[
+v(T)=T^{-1}X(Tp) ,\qquad v_0=Gp ,
+\]
+where points are columns and $X$ is a column of polynomials.  In the
+target the degree-$j$ term of $F(X)$ contributes exactly
+$\mu_t(\overline{F\circ G})\omega$.  All parts of higher degree simply
+evaluate in their own layers, and the source right side is terminal.
+Comparing along $p$, which survives throughout, gives
+\begin{equation}\label{eq:ter-selector-comparison}
+[T^a]F(v(T))=0\quad(1\le a<m) ,\qquad
+\mu_t(\overline{F\circ G})+[T^m]F(v(T))=\lambda\mu_s(\bar F)
+\end{equation}
+for all $F\in K$, where $\lambda$ is the $p$-coordinate of the image of
+$\omega$.
+
+For every linear form $L$ vanishing at $v_0$, choose $H$ of degree $j-1$
+vanishing at the other $b-1$ points of $D$ but nonzero at $v_0$; products
+of lines suffice since $j-1\ge b-1$.  Apply the lower equations in
+\eqref{eq:ter-selector-comparison} to $LH$, including the vanishing constant
+term.  Since $H(v(T))$ is a unit, $L(v(T))$ is divisible by $T^m$.  Thus
+\begin{equation}\label{eq:ter-conic-vertex-expansion}
+v(T)=u(T)v_0+T^m w \bmod T^{m+1} ,\qquad u(0)=1 ,
+\end{equation}
+and it follows that $[T^m]F(v(T))=dF_{v_0}(w)$ depends only on the two
+coordinates of $w$ modulo $v_0$.  This also covers $m=1$, when there are
+no intermediate coefficients to test.
+
+For fixed $\mu_s$ the last equation of \eqref{eq:ter-selector-comparison}
+determines $\mu_t$ from the projective linear part, one scalar and at most
+two derivative parameters.  Indeed a scalar factor $a$ of $G$ can be
+removed by dividing the equation by $a^j$ and replacing $\lambda,w$ by
+$\lambda/a^j$, $w/a$.  Use a basis of lifts of $\bar K$ for these
+equations; any further constraints coming from the multiples of $q$ only
+shrink the possibilities.  On ordinary matrix charts the formula is
+rational, because $G$ acts invertibly on $\bar K$.  Here the functionals
+form an \emph{affine} space $\bar K^*$ of dimension $k$ (not a projective
+space): with the projective count the estimate would be inconclusive when
+$j=3$.  With the affine space the dimension of the closure of the
+possibilities is at most
+\begin{equation}\label{eq:ter-conic-dimension}
+(3-b)+1+2=6-b<2j+1-b=k .
+\end{equation}
+Hence even the full isomorphism relation leaves $|\C|$ classes; no
+grading-preservation condition was imposed on $X$.
+
+Finally, the two dimension arguments give continuum many classes because
+an affine space of positive dimension over $\C$ cannot be covered by
+fewer than $|\C|$ proper closed subsets: take for each subset a nonzero
+polynomial vanishing on it, induct on the dimension, and first choose a
+parallel coordinate hyperplane on which none of these polynomials vanishes
+identically.  Finite multiplication tables give the matching upper bound.
+This proves Theorem~\ref{thm:quadrics}.
+
+\begin{remark}\label{ter:remark-conic-gap}
+The graph relations \eqref{eq:ter-graph-relations} are not homogeneous:
+$F$ has degree $j$, while $\mu(\bar F)\omega$ has degree $e$.  Hence the
+quotient of Lemma~\ref{ter:lem-conic-graph-ideal} is filtered but not
+graded; its associated graded algebra is independent of $\mu$, while the
+filtered algebra, and with it the isomorphism class, depends on the
+functional.  The correction term $\mu(\bar F)L\omega$ obtained by
+multiplying a relation by a generator does not vanish at $p$ and is
+therefore not an element of a higher evaluation kernel; it is annihilated
+instead because it has degree $e+1$, the last degree killed by the
+truncation.  This is the only point at which the ideal closure could have
+failed, and it does not: $\m_R I\subset I$ is checked by separating the
+three types of generators in the proof of
+Lemma~\ref{ter:lem-conic-graph-ideal}.
+\end{remark}

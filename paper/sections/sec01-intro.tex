@@ -1,0 +1,220 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection*{The question}
+
+Let $A$ be a commutative local Artinian algebra with residue field $\C$,
+maximal ideal $\m$, and finite dimension over $\C$. The
+associated graded ring
+\[
+  \operatorname{gr}_\m A=\bigoplus_{i\ge0}\m^i/\m^{i+1}
+\]
+is generated in degree one, so the sequence of dimensions
+\[
+  H_A=(1,h_1,h_2,\dots),\qquad h_i=\dim_\C \m^i/\m^{i+1},
+\]
+satisfies Macaulay's numerical criterion: it is \emph{admissible} in the sense
+of Definition~\ref{def:admissible}. The sequence $H_A$ is the
+\emph{Hilbert function} (Definition~\ref{def:hilbert}); it has finite support,
+since $A$ is Artinian.
+
+For a fixed admissible sequence $H$, consider the set of isomorphism classes
+\[
+  X(H)=\{A:\ H_A=H\}/\cong .
+\]
+Its cardinality is the first gross invariant of the "moduli" of local algebras
+with a fixed Hilbert function. The following question is the subject of this
+paper: \emph{for which admissible $H$ is $X(H)$ finite?} We call such $H$ of
+\emph{finite type} (Definition~\ref{def:finite}).
+
+Because $\C$ is uncountable, the answer is a dichotomy: for every admissible
+$H$, the set $X(H)$ is either finite or of cardinality $|\C|$
+(Proposition~\ref{prop:upper-bound}, which is elementary: an algebra is
+determined by finitely many structure constants). Thus the question is really
+whether the variety of multiplication tables of Hilbert function $H$ is
+zero-dimensional modulo the action of a change of basis, and it is the
+possibility of deformation, rather than of algebraic moduli, that is at stake.
+
+\subsection*{Main results}
+
+The main theorem of the paper is the complete answer.
+
+\begin{theorem}[Classification of finite type]\label{thm:classification}
+An admissible sequence $H$ is of finite type if and only if either $H=(1)$ or
+$H$ occurs in Table~\ref{tab:classification}. In all cases of
+Table~\ref{tab:classification} the set $X(H)$ is finite; in rows~2 and~3 it has
+exactly $n$ elements (with $n$ as in those rows), classified by the rank of a
+quadratic form (Section~\ref{sec:basic}). Every admissible $H$ that does not
+occur in the table satisfies $|X(H)|=|\C|$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}clll@{}}
+\toprule
+No. & Hilbert function $H$ & Parameter range & Proved in \\
+\midrule
+1 & $(1,N_1(n),\dots,N_e(n))$ & $n,e\ge1$ & \S\ref{sec:basic} \\
+2 & $(1,n,1^{[s]})$ & $n\ge2$, $s\ge1$ & \S\ref{sec:basic} \\
+3 & $(1,n,N_2(n)-1)$ & $n\ge3$ & \S\ref{sec:basic} \\
+4 & $(1,2,2^{[t]},1^{[s]})$ & $t\ge1$, \ $s\in\{0,1\}$ or $s\ge2t$ & \S\ref{sec:binary} \\
+5 & $(1,2,3,1^{[s]})$ & $s\ge1$ & \S\ref{sec:binary} \\
+6 & $(1,2,3,4,1^{[s]})$ & $s\ge2$ & \S\ref{sec:binary} \\
+7 & $(1,2,3,2,1^{[s]})$ & $s=2$ or $s\ge4$ & \S\ref{sec:binary} \\
+8 & $(1,2,3,3^{[u]})$ & $1\le u\le3$ & \S\ref{sec:binary} \\
+9 & $(1,3,2,1^{[s]})$ & $s\ge0$ & \S\ref{sec:twos} \\
+10 & $(1,3,2^{[t]})$ & $t\ge2$, \ $t\not\equiv1\pmod3$ & \S\ref{sec:twos} \\
+11 & $(1,3,4)$;\ \ $(1,3,5,7)$ & --- & \S\ref{sec:basic}, \S\ref{sec:higher} \\
+12 & $(1,3,6,1^{[s]})$ & $s\ge2$ & \S\ref{sec:higher} \\
+\bottomrule
+\end{tabular}
+\caption{Hilbert functions of finite type. Here $N_i(n)=\binom{n+i-1}{i}$ and
+$a^{[j]}$ denotes $j$ copies of $a$; in row~4 the parameter $t$ counts only the
+twos occurring after the embedding dimension $h_1=2$. The rows are indexed so that rows~1--3 occur
+for arbitrary embedding dimension $n=h_1$, while rows~4--12 have $h_1\in\{2,3\}$;
+for $e=2$ Theorem~\ref{thm:degree-two} shows that the only finite type
+functions with $h_1\ge4$ are the specializations of rows~1--3, and for $e\ge3$
+the same conclusion follows from Theorem~\ref{thm:general}. Together with $H=(1)$, the table is the complete
+list of finite type functions.}
+\label{tab:classification}
+\end{table}
+
+\begin{remark}\label{rem:table}
+Several warnings concerning Table~\ref{tab:classification}.
+\begin{enumerate}[label=(\alph*)]
+\item The table lists Hilbert functions, not algebras: a finite entry means
+  finitely many isomorphism classes, and we do not claim that the
+  corresponding Hilbert function has a unique realization. For instance row~2
+  has exactly $n$ classes, and row~3 has exactly $n$ classes; for rows~4--12
+  we assert finiteness only, with exact counts within the normal-form families
+  stated in the text (three classes for row~5, five for row~6, and eight for
+  row~9 with $s=0$).
+\item The answer is not stable under truncating or extending the sequence: the
+  function $(1,2,2,2,1,1)$ is \emph{not} of finite type (it is row~4 with
+  $t=2$, $s=2$), while $(1,2,2,2,1,1,1,1)$ is (row~4 with $t=2$, $s=4$).
+\item For $n\ge4$ only rows~1--3 occur. The classification is therefore
+  essentially a phenomenon of embedding dimension at most three.
+\item Some finite entries hide a classification of binary forms: row~11
+  $(1,3,5,7)$ is finite for reasons involving the classification of ternary
+  cubics, while $(1,3,4)$ is finite by the classification of pencils of ternary
+  quadratic forms (Theorem~\ref{thm:pencils}).
+\end{enumerate}
+\end{remark}
+
+\subsection*{Strategy of proof}
+
+The proof is a case analysis organized around the exceptional cases of
+Macaulay's inequalities; the gap between the growth function $h\mapsto h^{<i>}$
+and $h_{i+1}$ controls how many \emph{homogeneous relations} the algebra can
+have, and each case is then treated by a direct classification of the
+corresponding relation spaces.
+
+Section~\ref{sec:prelim} develops the general tools. The basic device is the
+canonical presentation: after choosing lifts of a basis of $\m/\m^2$, an
+algebra $A$ is a quotient $T/I$ of the truncated polynomial ring $T$ by a
+homogeneous ideal $I$, and its Hilbert function records the dimensions of the
+homogeneous pieces $I_i$ (Definition~\ref{def:presentation},
+Proposition~\ref{prop:presentation}). An isomorphism of algebras need not
+preserve this presentation, but it lifts to a substitution of $T$ with
+invertible linear part (Proposition~\ref{prop:isomorphism}); this makes it
+legitimate to compare canonical presentations by arbitrary substitutions. Two
+further devices are used throughout:
+\begin{itemize}
+\item a construction replacing a homogeneous piece of the relation ideal by a
+  deformation with values in the socle, which changes the algebra while keeping
+  its Hilbert function (Lemma~\ref{lem:relations}); the deformation is
+  controlled through the \emph{transport lemma} (Lemma~\ref{lem:transport}),
+  which describes the effect of an arbitrary substitution tangent to the
+  identity on the deformed relations;
+\item transcendence arguments: a family with $a$ free parameters acted on by an
+  algebraic group of dimension $g$ has $|\C|$ orbits when $a>g$
+  (Lemmas~\ref{lem:transcendence} and \ref{lem:essential}).
+\end{itemize}
+Section~\ref{sec:basic} treats the functions with small first defect: full
+truncations, the field, one quadratic output, one quadratic relation, pencils
+of ternary quadratic forms, and Hilbert functions of top degree two. The
+classification of pencils of ternary quadratics
+(Theorem~\ref{thm:pencils}) is used again in later sections. Section~\ref{sec:binary}
+treats the binary case $h_1=2$: the two-generator algebras with $h_2=2$ and the full quadratic layer $h_2=3$.
+Section~\ref{sec:twos} treats $h_1\ge3$, $h_2=2$, where the last degree of
+value two determines a pencil of chains. Section~\ref{sec:higher} treats
+$h_1,h_2\ge3$: a first reduction (the last degree $L$ with $h_L\ge L+1$), the
+case where the first relation has degree at least three, and the case of
+quadratic relations, where a reduction to the ternary case, the family
+$(1,3,3,2^{[t]},1^{[s]})$ (\S\ref{subsec:two-cubic}), the quadrics
+(\S\ref{subsec:quadrics}), and a pencil through four points
+(\S\ref{subsec:four-points}) complete the argument.
+Section~\ref{sec:counting} proves the counting consequence.
+
+\subsection*{Relation with the literature and scope}
+
+The numerical criterion for Hilbert functions of local Artinian algebras is
+Macaulay's; we use the formulation of \cite{Brenti1998} (Theorem 2.3) and, for
+lex ideals, \cite{MerminPeeva2007}. Hilbert functions of
+homogeneous algebras generated by two elements were classified by Loginov
+\cite{Loginov2017} (Theorem~1 and Table~1 of the arXiv version), who formulates
+the broader question for local algebras and attributes it to Arzhantsev; the
+local (ungraded) two-generator case is genuinely different from the graded one,
+and the example $(1,2,2,2,1,1)$ illustrates the difference (see
+Section~\ref{sec:binary}). For algebras of rank at most six, Poonen
+\cite{Poonen2008} determines the structure of the moduli space; for the
+function $(1,3,2)$ his corrected version (28 April 2025) gives a list of eight
+classes in \cite[\S1]{Poonen2008}, and our Theorem~\ref{thm:pencils} supplies an
+independent finiteness proof. Almost stretched Gorenstein algebras were
+classified by Elias and Valla \cite{EliasValla2011} (Theorems 4.2--4.3 of the
+arXiv version), under a Gorenstein hypothesis which does not cover the whole
+continuous range of Section~\ref{sec:binary}; the precise relation between
+their classification and the family of row~4 is explained there. The paper \cite{EliasHoms2016} treats the
+analytic type of Artin algebras and is quoted only for this purpose. The
+bachelor thesis \cite{Chertolyas2024} announces the general problem in its
+abstract; we were not able to consult the full text, so no content of it is
+used here (see Appendix~\ref{app:status}).
+
+We count isomorphism classes over $\C$ up to unmarked algebra isomorphism,
+with no assertion about coarse moduli spaces, stabilizers, relative normal
+forms, or finite generation of any moduli structure, and no claim of priority.
+Appendix~\ref{app:status} records, with its precise scope, the single finer
+point that is left open, together with the bibliographic caveats.
+
+\subsection*{The number of finite type functions}
+
+A finite list of functions means that finite type is a rare property among
+admissible sequences. We prove the following count.
+
+\begin{theorem}[Counting]\label{thm:counting-intro}
+Let $\mathrm{FT}(\ell)$ be the number of admissible Hilbert functions of length
+$\ell$ (i.e.\ $\sum_i h_i=\ell$) which are of finite type. Then
+\[
+  \mathrm{FT}(\ell)=\frac54\,\ell+O(\log \ell)
+  \qquad(\ell\to\infty).
+\]
+In particular, the proportion of finite type functions among all admissible
+functions of length $\ell$ tends to zero.
+\end{theorem}
+
+The proof is given in Section~\ref{sec:counting}; the theorem is restated
+there as Theorem~\ref{thm:counting}. The leading contribution comes from two
+families: the functions $(1,n,1^{[\ell-1-n]})$ for $1\le n\le\ell-1$, and the
+binary row~4.
+
+\subsection*{Organization and conventions}
+
+All algebras are commutative, unital, local and finite-dimensional over $\C$,
+with residue field $\C$; all isomorphisms are unmarked $\C$-algebra
+isomorphisms. Sections~\ref{sec:prelim}--\ref{sec:counting} prove the
+classification, and Appendix~\ref{app:status} records the status of the
+argument. Throughout, $\C$ is the field of complex numbers, $\PP$ denotes
+projective space, and a sequence is written $(1,h_1,h_2,\dots)$ with the first
+entry $1=h_0$ always present. Table~\ref{tab:classification} uses
+$a^{[j]}$ for a block of $j$ equal entries and the reading convention
+concerning blocks after $h_1$ specified in its caption.
+
+\subsection*{Use of artificial intelligence}
+
+The research reported in this paper was carried out mainly by the large
+language models GPT-6.2 and GPT-6.3, and the writing was carried out mainly by
+DeepSeek-V4.1-Flash. The work was done within an agentic workflow that
+included automated review rounds and the exact computational checks described
+in Appendix~\ref{app:status}. The contribution of the human author was limited
+to the choice of the problem and supervision.
