@@ -1,6 +1,6 @@
 # Hilbert functions of finite type over Artinian local algebras
 
-Preprint, December 2026 — a 111-page manuscript with LaTeX sources, the compiled PDF, and the exact computational checks quoted in the paper.
+Revised preprint, December 2026. The repository includes the manuscript, its LaTeX sources, proof notes and exact computational checks.
 
 ## Overview
 
@@ -8,23 +8,18 @@ Let $A$ be a finite-dimensional commutative unital local algebra over
 $\mathbb{C}$ with maximal ideal $\mathfrak{m}$ and residue field $\mathbb{C}$,
 and let $H = (1,h_1,\dots,h_e)$, where
 $h_i = \dim_{\mathbb{C}} \mathfrak{m}^i/\mathfrak{m}^{i+1}$, be its Hilbert
-function. The paper determines exactly for which admissible sequences $H$ the
-set of isomorphism classes of such algebras is finite. This set is either finite
-or of cardinality $|\mathbb{C}|$: the finite cases form a classification with
-twelve rows (families and isolated cases), and for every other admissible
-sequence the paper constructs continuum many pairwise non-isomorphic algebras.
+function. The paper classifies the admissible $H$ for which only finitely many
+isomorphism classes occur. The finite cases consist of the field and the
+twelve rows of Table 1. Every other admissible sequence has continuum many
+realizations.
 
-As an application, the number $f(\ell)$ of Hilbert functions of length $\ell$
-with finitely many realizations satisfies
-$f(\ell) = \tfrac54\ell + O(\log \ell)$.
-The proof compares graded presentations of the algebras under arbitrary (not
-necessarily graded) isomorphisms, constructs explicit families with independently
-varying parameters, and produces finite normal forms in the remaining cases.
+The proof compares filtered presentations under arbitrary changes of
+generators. For example, $(1,3,2)$ has eight classes. Appending any positive
+number of ones gives exactly eighteen classes. The number of finite-type
+Hilbert functions of length $\ell$ is $\tfrac54\ell+O(\log\ell)$.
 
-All cardinality assertions are unconditional. The single finer completeness
-question that remains open is stated explicitly in Appendix A of the paper, and
-no cardinality assertion depends on it. The paper also records the status of each
-step of the argument and two bibliographic corrections.
+Appendix A explains the scope of the computations and the open question
+of finer normal forms in the binary cubic drop case.
 
 **Read the paper:** [`paper/main.pdf`](paper/main.pdf)
 
@@ -42,7 +37,7 @@ The same disclosure appears at the end of the introduction of the manuscript.
 
 | Path | Contents |
 |------|----------|
-| `paper/` | LaTeX sources (`main.tex`, `sections/`, `refs.bib`) and the compiled `main.pdf` (111 pages) |
+| `paper/` | LaTeX sources (`main.tex`, `sections/`, `refs.bib`) and the compiled `main.pdf` |
 | `notes/` | Detailed source-analysis notes (Parts A–G) on which the manuscript was built, with `Sources.md` on the role and scope of each cited source, and the bibliography |
 | `checks/` | Exact computational checks quoted in Appendix A: Macaulay-growth and classification test (`finite_type.py`), exhaustive table enumeration (`check_table.py`), and parameter-family witnesses in Macaulay2 (`witnesses.m2`) and Node.js (`word_check.js`), with their recorded outputs |
 
@@ -83,14 +78,12 @@ for the recorded outputs.
 
 ## Status and scope of the repository
 
-- The manuscript is the authoritative statement of the results; the notes in
-  `notes/` are the source-analysis material and may differ in numbering and
-  wording.
-- The paper is self-contained modulo the imported results stated in its
-  introduction and Appendix A (Macaulay's existence theorem, the lex-ideal
-  theorem, and the \((1,3,2)\) classification), each cited with its exact scope.
-- The computational checks are consistency checks for selected consequences and
-  examples; the general argument does not depend on them.
+- The manuscript gives the current statements and proofs. The notes in
+  `notes/` are the source material and may differ in notation and numbering.
+- The introduction and Appendix A describe the scope of the literature
+  references and the use of standard results.
+- The computational checks test selected consequences and examples.
+  The general argument is independent of these checks.
 
 ## License
 

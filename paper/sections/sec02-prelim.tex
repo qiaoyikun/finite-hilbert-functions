@@ -3,13 +3,10 @@
 Throughout, $\C$ is the field of complex numbers and an \emph{algebra} is a
 finite-dimensional commutative unital local $\C$-algebra $A$ with maximal ideal
 $\m$ and residue field $\C$. All isomorphisms are isomorphisms of unmarked
-$\C$-algebras. In this section we fix the notation, recall Macaulay's
-admissibility criterion, and prove the general tools that will be used in the
-case analysis: a presentation of $A$ by homogeneous relations on the tangent
-space, a device for changing one set of relations, the associated transport
-lemma, evaluation lemmas for kernels of multiplication maps, transcendence and
-dimension arguments for producing $|\C|$ isomorphism classes, and two reduction
-principles.
+$\C$-algebras. We use Macaulay's criterion to identify the possible Hilbert
+functions. To compare algebras with the same Hilbert function we keep track
+of the filtration by powers of $\m$ and the relations in the associated
+graded algebra.
 
 \subsection{The setting}
 
@@ -30,7 +27,8 @@ The \emph{Hilbert function} of $A$ is
 \[
   H_A=(1,h_1,h_2,\dots,h_e),\qquad h_i=\dim_\C \m^i/\m^{i+1},
 \]
-where $e\ge1$ is the largest index with $h_e>0$; thus $h_e>0$ and $h_i=0$ for
+where $e\ge0$ is the largest index with $h_e>0$. For $A=\C$ we have $e=0$
+and $H_A=(1)$. We set $h_i=0$ for
 $i>e$, so that $\m^{e+1}=0$. Equivalently, $H_A$ is the sequence of dimensions
 of the homogeneous components of the standard graded ring
 $\operatorname{gr}_\m A=\bigoplus_{i\ge0}\m^i/\m^{i+1}$.
@@ -39,25 +37,24 @@ $\operatorname{gr}_\m A=\bigoplus_{i\ge0}\m^i/\m^{i+1}$.
 \begin{definition}[Classes and admissible functions]\label{def:finite}
 For a sequence $H=(1,h_1,\dots,h_e)$ of nonnegative integers with $h_e>0$ let
 $X(H)$ be the set of isomorphism classes of algebras $A$ with $H_A=H$. We say
-that $H$ is \emph{admissible} if $X(H)\ne\emptyset$ and that $H$ is of
-\emph{finite type} if $X(H)$ is finite. For admissible $H$ we will show that
-$X(H)$ is finite or has cardinality $|\C|$; the phrase ``$|\C|$ classes'' below
-always means $|X(H)|=|\C|$.
+that $H$ is \emph{admissible} if $X(H)\ne\emptyset$. An admissible $H$ is of
+\emph{finite type} if $X(H)$ is finite.
 \end{definition}
 
 \begin{definition}\label{def:admissible}
 A sequence $H=(1,h_1,\dots,h_e)$ of positive integers is
-\emph{admissible in the sense of Macaulay} if for every $i\ge1$, writing the
-binomial expansion
+\emph{admissible in the sense of Macaulay} if the following condition holds
+for every $i\ge1$ with $h_i>0$. In the binomial expansion
 \[
   h_i=\binom{a_i}{i}+\binom{a_{i-1}}{i-1}+\dots+\binom{a_j}{j},
   \qquad a_i>\dots>a_j\ge j\ge1,
 \]
-one has
+we require
 \[
   h_{i+1}\le h_i^{\langle i\rangle}:=
   \binom{a_i+1}{i+1}+\binom{a_{i-1}+1}{i}+\dots+\binom{a_j+1}{j+1}.
 \]
+Extend $H$ by zeros and set $0^{\langle i\rangle}=0$.
 \end{definition}
 
 \begin{theorem}[Macaulay's criterion]\label{thm:macaulay}
@@ -101,89 +98,95 @@ construct an algebra by generators and relations, we verify its Hilbert
 function directly and do not appeal to the existence statement.
 \end{remark}
 
-\subsection{Presentations by homogeneous relations}\label{subsec:presentation}
+\subsection{Filtered presentations and leading relations}\label{subsec:presentation}
 
-\begin{definition}[Canonical presentation]\label{def:presentation}
-Let $A$ be an algebra, $V=\m/\m^2$ and $S=\Sym V=\bigoplus_{i\ge0}S_i$ the
-symmetric algebra of the tangent space, graded by $\deg V=1$; thus
-$S_1=V\cong\m/\m^2$. For $i\ge0$ let
+\begin{definition}[Presentations]\label{def:presentation}
+Write $V=\m/\m^2$, $S=\Sym V$ and $S_i=\Sym^i V$. Let
 \[
-  \pi_i\colon S_i\longrightarrow \m^i/\m^{i+1}
+ T=S/S_{\ge e+1},\qquad T_i=S_i\quad(0\le i\le e),\qquad
+ F^jT=\bigoplus_{i=j}^e T_i .
 \]
-be the surjection induced by multiplication in $A$; it is surjective because
-$\m^i$ is spanned by products of $i$ elements of $\m$. Let
-$I_i=\ker\pi_i$ and $I=\bigoplus_i I_i\subset S$. Then $I$ is a homogeneous
-ideal, $I_1=0$, and
+Choose a linear section $V\to\m$ of $\m\to V$. Denote the resulting
+homomorphism by $\pi:T\to A$ and put $J=\ker\pi$. Write $\operatorname{pr}_j$
+for projection to degree $j$. The \emph{leading ideal} of $J$ has components
 \[
-  \operatorname{gr}_\m A\;\cong\;S/I,\qquad
-  h_i=\dim_\C S_i/I_i .
+  I_j=\operatorname{pr}_j(J\cap F^jT),\qquad I=\bigoplus_{j=0}^e I_j .
 \]
-For $i>e$ one has $I_i=S_i$. We set $T=\bigoplus_{i=0}^{e}S_i$, so that
-$T$ is the truncation $S/S_{\ge e+1}$; then $I$ is the inverse image of a
-homogeneous ideal of $T$, still denoted $I$, with $I_i=0$ for $i>e$ and
-$h_i=\dim_\C T_i/I_i$. We call $(T,I)$ the \emph{canonical presentation} of
-$A$.
+We call $(T,J)$ a filtered presentation and $(T,I)$ the canonical graded
+presentation of $\operatorname{gr}_{\m} A$. For the field take $T=\C$
+and $I=J=0$.
 \end{definition}
 
 \begin{proposition}[Presentations]\label{prop:presentation}
 \begin{enumerate}[label=(\roman*)]
-\item Every algebra $A$ has a canonical presentation $(T,I)$, and $I$ is a
-  homogeneous ideal of $T$ with $I_1=0$ and $h_i=\dim_\C T_i/I_i$.
-\item Conversely, if $I\subset T$ is a homogeneous ideal with $I_1=0$, then
-  $A'=T/I$ is an algebra with $H_{A'}=(1,\dim T_i/I_i)_{i=0,\dots,e}$.
+\item The map $\pi$ is onto, $J\subset F^2T$, and
+\[
+ A\simeq T/J,\qquad \m^j=\pi(F^jT),\qquad
+ \operatorname{gr}_{\m} A\simeq T/I.
+\]
+The ideal $I$ is homogeneous and independent of the chosen section.
+\item Conversely, for any ideal $J\subset F^2T$, the algebra $T/J$ is local
+with the indicated powers and associated graded algebra. In particular
+a homogeneous ideal $I\subset F^2T$ realizes the Hilbert function
+$h_j=\dim T_j/I_j$ after trailing zeros are omitted.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-(i) is contained in Definition~\ref{def:presentation}. For (ii), $T/I$ is
-graded, $T_0=\C$ and $I_1=0$, so $(T/I)_0=\C$; the ideal generated by the image
-of $T_1$ is the whole positive part of $T/I$ because $T$ is generated in degree
-one. Every element with nonzero constant term is a unit in $T/I$ (its negative
-part is nilpotent, as $T$ is truncated), so the image of $T_1$ is the
-maximal ideal $\m_{A'}$. Since $T_+^j=T_{\ge j}$ and $I$ is homogeneous,
+Products of $j$ lifts span $\m^j/\m^{j+1}$ by definition of the powers.
+Descending from $\m^{e+1}=0$ gives $\pi(F^jT)=\m^j$ for every $j$, including
+$j=0$. The constant and linear parts of any relation vanish. Conversely
+$T/J$ is local since the positive part of $T$ is nilpotent with quotient
+$\C$. Its maximal ideal is the image of $F^1T$, whose $j$-th power
+is $F^jT$. In either case
 \[
-  \m_{A'}^j/\m_{A'}^{j+1}
-  \;\cong\; T_{\ge j}/(T_{\ge j+1}+I)
-  \;\cong\; T_j/I_j,
+ \m^j/\m^{j+1}\simeq F^jT/\bigl(F^{j+1}T+(J\cap F^jT)\bigr)
+ \simeq T_j/I_j .
 \]
-so $\dim\m_{A'}^j/\m_{A'}^{j+1}=\dim T_j/I_j$.
+These identifications respect multiplication. Thus $I$ is the kernel of
+the canonical map from $T$ to the associated graded algebra, which is
+independent of the lifts.
 \end{proof}
 
 \begin{proposition}[Lifting of isomorphisms]\label{prop:isomorphism}
-Let $A,A'$ be algebras with canonical presentations $(T,I)$, $(T',I')$.
+Let $(T,J),(T',J')$ present $A,A'$ with the same Hilbert function and
+leading ideals $I,I'$.
 \begin{enumerate}[label=(\roman*)]
-\item Let $\varphi\colon A\to A'$ be an isomorphism and
-  $g\colon V\to V'$ its linear part on tangent spaces. Then $g(I)=I'$.
-\item Conversely, if $g\colon V\to V'$ is a linear isomorphism with
-  $g(I)=I'$, then $g$ extends uniquely to a graded isomorphism
-  $\sigma\colon T\to T'$ with $\sigma(I)=I'$, and $\sigma$ induces an
-  isomorphism $T/I\cong T'/I'$ of graded algebras.
-\item Every isomorphism $\varphi\colon A\to A'$ lifts to a substitution
-  $\sigma\colon T\to T'$ with invertible linear part such that
-  $\sigma(I)\subset I'$; the linear part is $g$ as in (i).
+\item An isomorphism $\varphi:A\to A'$ induces a linear isomorphism
+$g:V\to V'$ whose graded extension carries $I$ onto $I'$.
+\item Conversely any such $g$ induces a graded isomorphism $T/I\to T'/I'$.
+\item Every $\varphi$ as in (i) lifts to a substitution $\sigma:T\to T'$
+with linear part $g$ and $\sigma(J)=J'$. Conversely every such substitution
+induces an isomorphism $A\to A'$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-(i) $\varphi$ preserves the maximal ideal, hence all powers, and induces an
-isomorphism $\operatorname{gr}_\m A\to\operatorname{gr}_{\m'}A'$; under the
-identifications $\operatorname{gr}_\m A\cong S/I$,
-$\operatorname{gr}_{\m'}A'\cong S'/I'$ this is induced by the linear map
-$g=\varphi_1\colon V\to V'$; the kernel of the composite
-$S\to S'\to S'/I'$ is $I$, so $g(I)\subset I'$; applying the same argument to
-$\varphi^{-1}$ gives $g^{-1}(I')\subset I$, hence equality.
-
-(ii) Define $\sigma$ on generators by $\sigma(x_i)=g(x_i)$ (degree $1$); it is
-an isomorphism of graded algebras and $\sigma(I)=g(I)=I'$, so it induces
-$T/I\cong T'/I'$.
-
-(iii) Choose lifts $y_i\in\m_{A'}$ of $\varphi(x_i\bmod\m^2)$ and set
-$\sigma(x_i)=y_i$; this is a substitution with invertible linear part $g$. For
-$r\in I$ we have $\pi'(\sigma(r))=\varphi(\pi(r))=0$, hence
-$\sigma(I)\subset I'$.
+The map $\varphi$ preserves all powers of the maximal ideal. Applying
+Proposition~\ref{prop:presentation} on associated graded algebras gives (i),
+and (ii) follows by passage to the quotient. For (iii), lift the actual
+images $\varphi(\pi(x_i))$ of chosen generators to $F^1T'$ and send $x_i$
+to these lifts. The resulting substitution is well defined by truncation
+and invertible since its diagonal blocks in degree order are the invertible
+maps $\Sym^j g$. Now $\pi'\sigma=\varphi\pi$ gives $\sigma(J)=J'$.
+The converse follows immediately.
 \end{proof}
 
-\begin{lemma}[From a graded quotient to an algebra]\label{lem:powers}
+\begin{example}
+In $A=\C[x,y]/(xy,x^2-y^3,y^4)$ the basis is $1,x,y,y^2,y^3$ and the
+socle is spanned by $y^3$. Its associated graded algebra has the additional
+socle vector $x$. Thus an isomorphism of the graded quotients alone
+cannot establish an isomorphism of the filtered algebras.
+
+Even for an automorphism, the full substitution and its linear part
+act on different ideals. In $T$ truncated above degree three, the
+substitution $x\mapsto x-y^2$, $y\mapsto x+y$ preserves the relation
+ideal $J=(xy,x^2-y^3)$ and has invertible linear part. But it sends
+$xy$ to $-y^3$ modulo the leading ideal $I=(xy,x^2)$. Only the linear
+part is required to preserve $I$.
+\end{example}
+
+\begin{lemma}[Word bases and powers]\label{lem:powers}
 Let $J\subset T$ be an ideal, $A=T/J$, and $\pi\colon T\to A$ the quotient map.
 Assume
 \begin{enumerate}[label=(\roman*)]
@@ -196,8 +199,8 @@ Assume
 \end{enumerate}
 Then the following hold.
 \begin{enumerate}[label=(\alph*)]
-\item $A$ is local with residue field $\C$ and maximal ideal $\m_A=\pi(T_1)$,
-  and $\m_A^j=\pi(T_j)$ for all $j\ge0$.
+\item $A$ is local with residue field $\C$, maximal ideal $\m_A=\pi(F^1T)$,
+  and $\m_A^j=\pi(F^jT)$ for all $j\ge0$.
 \item For every word $w$ of degree $d$ the class $\pi(w)$ lies in the span of
   the classes of $B$-words of degree $\ge d$.
 \item For every $j\ge0$,
@@ -213,34 +216,23 @@ Then the following hold.
 \end{lemma}
 
 \begin{proof}
-(a) Since $J\cap T_1=0$, we have $T/J\supset T_1$ and $T_0\cong\C$, so
-$A=T_0\oplus T_1\oplus\dots$ with $T_0=\C$ and maximal ideal
-$\m_A=\pi(T_+)$. $A$ is finite-dimensional and $\m_A$ is nilpotent, so every
-element with nonzero constant term is a unit and $A$ is local with residue
-field $\C$. Since $T$ is generated by $T_1$ as a $\C$-algebra and $T$ is
-truncated, $T_+^j=T_{\ge j}$; hence $\m_A^j=\pi(T_+)^j=\pi(T_{\ge j})$ is
-spanned by the classes of the words of degree $\ge j$.
+(a) The quotient is nonzero since its basis contains $1$. The positive
+part of $T$ is its nilpotent maximal ideal, giving (a) for every proper
+quotient.
 
-(b) Induction on $d=\deg w$. For $d=0$, $w=1$ and $\pi(1)$ is a basis word of
-degree $0$. For $d\ge1$ write $w=x_iw'$ with $\deg w'=d-1$; by induction
-$\pi(w')=\sum c_b\pi(b)$ with $b\in B$, $\deg b\ge d-1$, hence
-$\pi(w)=\sum c_b\pi(x_ib)$ and each $\pi(x_ib)$ is, by (iii), a combination of
-words of degree $\ge\deg b+1\ge d$.
+(b) Start from $1$ and multiply successively by the letters of the word.
+At every step the minimum degree in the basis expansion increases by at least
+one, unless the product vanishes.
 
-(c) The inclusion $\supseteq$ holds because a word $b$ of degree $d\ge j$ is a
-product of $d$ elements of $\m_A$, hence lies in $\m_A^d\subset\m_A^j$. For
-$\subseteq$, $\m_A^j=\pi(T_j)$ and $T_j$ is spanned by words of degree $j$;
-each of them lies, by (b), in the span of $B$-words of degree $\ge j$. The
-displayed dimension formula follows since $\pi(B)$ is a basis of $A$ and the
-classes of $B_{>j}$ span $\m_A^{j+1}$.
+(c) Now $\pi(F^jT)$ is spanned by images of words of degree at least $j$,
+so (b) gives spanning. Independence follows from the basis assumption.
+Passing to successive quotients gives the dimension formula.
 \end{proof}
 
 \begin{remark}\label{rem:powers}
-Lemma~\ref{lem:powers} is the standard device for verifying that an algebra
-defined by generators and relations has a prescribed Hilbert function: one
-exhibits a set of words closed under reduction, checks that reductions never
-lower the degree, and counts the words of each degree. In our applications the
-identifications (i)--(iii) are verified directly from the displayed relations.
+A list of reductions gives spanning. To use the lemma one must also check
+independence, for example by constructing an associative algebra on a vector
+space with the proposed basis and verifying the defining relations there.
 \end{remark}
 
 \subsection{Changing one set of relations}\label{subsec:relations}
@@ -253,8 +245,8 @@ output degrees at once: this is the form used in Section~\ref{sec:higher},
 where the changed relations acquire right sides in several selected degrees.
 
 \begin{lemma}[Graph ideals]\label{lem:relations}
-Let $G=T/I$ be a graded quotient with $I_1=0$, let $a\ge2$ be an integer, and
-let
+Let $G=T/I$ with $I$ homogeneous and $I\subset F^2T$. Fix
+$2\le a\le e$ and let
 \[
   \Theta\colon I_a\longrightarrow \bigoplus_{j>a}\bigl(\Soc(G)\cap G_j\bigr),
   \qquad \Theta(VI_{a-1})=0,
@@ -266,9 +258,9 @@ last condition guarantees that the changed relations are compatible with the
 relations of $I$ that are consequences of relations of lower degree (it is
 vacuous when $a$ is the first degree in which $I$ is nonzero); it is also used
 in the proof of (ii) below. For $k\in I_a$ write
-$\Theta(k)=\sum_{j>a}\theta_j(k)$ with $\theta_j(k)\in\Soc(G)\cap G_j$, choose
-a homogeneous lift $\tilde\theta_j(k)\in T_j$ of $\theta_j(k)$ for every
-$j>a$, and put $\tilde\Theta(k)=\sum_{j>a}\tilde\theta_j(k)\in T$. Let
+$\Theta(k)=\sum_{j>a}\theta_j(k)$. Choose a linear section of $T_j\to G_j$
+in each output degree, use it to lift $\theta_j$ to $\tilde\theta_j$,
+and set $\tilde\Theta=\sum_{j>a}\tilde\theta_j$. Let
 \[
   J_\Theta=\bigl\langle I_i,\ i\ne a\bigr\rangle
   \;+\;\bigl\langle k-\tilde\Theta(k),\ k\in I_a\bigr\rangle\subset T
@@ -293,207 +285,90 @@ Then the following hold.
 \end{lemma}
 
 \begin{proof}
-Write $J=J_\Theta$ and $I^{\ne a}=\bigoplus_{j\ne a}I_j$. We first record the
-following description of $J$ as a vector space.
-
-\emph{Every element of $J$ is of the form
-$x=i+\sum_t c_t\bigl(k_t-\tilde\Theta(k_t)\bigr)$ with $i\in I^{\ne a}$ and
-$c_t\in\C$, where $k_1,\dots,k_r$ is a basis of $I_a$.} Indeed, a product
-$t'\bigl(k-\tilde\Theta(k)\bigr)$ with $\deg t'>0$ equals
-$t'k-t'\tilde\Theta(k)$; here $t'k\in I$ has no component in degree $a$, while
-$t'\tilde\Theta(k)\in\bigoplus_{j>a}I_{j+\deg t'}$, because
-$\theta_j(k)\in\Soc(G)$ is killed by $V$ and hence, after choosing the lifts so
-that $v\tilde\theta_j(k)\in I_{j+1}$, by every form of positive degree. Thus
-this product lies in $I^{\ne a}$. A product of a generator $g_m\in I_m$
-($m\ne a$) with a word $t'$ lies in the ideal generated by $I_m$; if $m>a$ this
-is contained in $I^{\ne a}$; if $m<a$ and $\deg t'=a-m$, then
-$t'=vt''$ and $t'g_m=v\bigl(t''g_m\bigr)$ with $t''g_m\in I_{a-1}$, so
-$t'g_m\in VI_{a-1}$; as $\Theta(VI_{a-1})=0$, the element $t'g_m$ is itself of
-the form $k-\tilde\Theta(k)$ with $k=t'g_m$ and $\tilde\Theta(k)=0$; if
-$\deg t'>a-m$ it lies in $I$ in degree $>a$. In every case the product lies in
-the displayed span.
-
-Assertion (i) is immediate since the generators have degree $\ge2$.
-
-For (ii), the inclusion $I\cap F^{a+1}T\subset J$ is clear. Conversely let
-$x=i+\sum_t c_t\bigl(k_t-\tilde\Theta(k_t)\bigr)$ be an element of
-$J\cap F^{a+1}T$. Its degree-$a$ part is $\sum_t c_tk_t$ (the elements of
-$I^{\ne a}$ have no degree-$a$ part), and this part vanishes by hypothesis;
-hence $\sum_tc_tk_t=0$ and therefore
-$\sum_tc_t\theta_j(k_t)=\theta_j\bigl(\sum_tc_tk_t\bigr)=0$ for all $j>a$. It
-follows that $\sum_tc_t\tilde\theta_j(k_t)\in I_j$ for every $j>a$ (a lift of
-zero is an element of $I$), so $x\in I\cap F^{a+1}T$. This proves (ii).
-
-\emph{Independence.} Suppose that $x=\sum_{b\in B}c_b\,b$ is a nonzero element
-of $J$; let $d$ be the minimal degree of a word with $c_b\ne0$. Then
-$x_d=\sum_{\deg b=d}c_b\,b\ne0$. By the description above, write
-$x=i+\sum_tc_t\bigl(k_t-\tilde\Theta(k_t)\bigr)$ with $i\in I^{\ne a}$. If
-$d=a$, then $x_a=\sum_tc_tk_t\in I_a$, a nontrivial combination of the classes
-of $B_a$ in $T_a/I_a$, which is absurd. If $d>a$, then $x_a=0$, so
-$\sum_tc_tk_t=0$; consequently $\sum_tc_t\tilde\theta_j(k_t)\in I_j$ for every
-$j>a$, and $x_d$ equals the degree-$d$ part of $i$, which lies in $I_d$ when
-$d$ is not an output degree, and equals
-$i_d-\sum_tc_t\tilde\theta_d(k_t)\in I_d$ when $d$ is one. Thus $x_d\in I_d$ is
-in both cases a nontrivial combination of the classes of $B_d$ in $T_d/I_d$,
-again absurd.
-
-\emph{Spanning.} Let $t\in T_j$ be a word. Since the classes of $B$ form a
-basis of $T/I$ in each degree, $t=\sum_{b\in B_j}c_b\,b+i$ with $i\in I_j$, and
-it suffices to show that $i$ is congruent to zero modulo $J$. Write $i$ as a
-linear combination of products $t'r$, where $t'$ is a word and $r$ is a
-homogeneous generator of $I$. If $r\in I_m$ with $m\ne a$, then $t'r\in J$. If
-$r=k\in I_a$, then
+As a vector subspace the ideal is exactly
 \[
-  t'k\equiv t'\tilde\Theta(k)\pmod J,
-  \qquad t'\tilde\Theta(k)\in I\ \text{ for } \deg t'>0
+ J_\Theta=\left(\bigoplus_{i\ne a} I_i\right)
+       \oplus \{k-\tilde\Theta(k):k\in I_a\}.
 \]
-(by the socle property, as above), whereas for $t'=1$ we use
-$k\equiv\tilde\Theta(k)$ and split each homogeneous element
-$\tilde\theta_j(k)\in T_j$ as a combination of words of $B_j$ plus an element
-of $I_j$. In either case the replacement raises the degree, and the part that
-is not already a $B$-word lies in $I$ of strictly higher degree. Iterating
-raises the degree at every step and eventually gives an element of degree
-$>e$, which is zero in $T$; hence $t$ is congruent modulo $J$ to a combination
-of words of $B$ of degree $\ge j$.
+Indeed, the displayed span contains the generators and is stable under
+multiplication by $V$. At the input degree we use
+$\tilde\Theta(VI_{a-1})=0$, and for a graph row we have
+$v\tilde\theta_j(k)\in I_{j+1}$ by the socle condition. This proves the
+equality. It also proves (i) and (ii), since in a sum with zero degree-$a$
+component the graph term must vanish.
 
-Assertion (iv) is the statement of (iii) for the word $x_ib$ with $b\in B$,
-whose degree is $\deg b+1$. Assertion (v) follows from
-Lemma~\ref{lem:powers} applied to $J$: conditions (i)--(iv) above are exactly
-its hypotheses, and $B$ has exactly $h_j$ words of degree $j$ because it is a
-basis of $T/I$ in degree $j$. The relations $k=\tilde\Theta(k)$ hold in $A$ by
-construction.
+Every nonzero element of this span has lowest homogeneous component in
+$I$, and every homogeneous element of $I$ occurs as such a component.
+Thus the leading ideal is $I$. The basis words of each degree give a
+basis of the corresponding successive quotient by
+Proposition~\ref{prop:presentation}. Lifting through the finite filtration
+proves (iii) and (iv), and the asserted relations give (v).
 \end{proof}
 
 \begin{remark}\label{rem:relations-scope}
-In the applications in Section~\ref{sec:higher} the word basis $B$ and its
-degree-nonlowering property are read off from the displayed multiplication
-tables; the lemma then yields that the algebra obtained from the prescribed
-relations is local with the stated graded algebra and Hilbert function. We do
-not claim any uniqueness of the normal forms or any general classification of
-the presentations.
+Changing the linear sections only adds terms in $I_j$ with $j>a$ to a
+graph row, so it does not change the ideal.
 \end{remark}
 
-The next lemma is the necessary comparison that allows arbitrary nonlinear
-substitutions. It says that, for two relation changes in the same degrees over
-the same graded algebra, the difference of the two relation maps is a
-product-rule deformation of the degree-$a$ relations modulo $I_b$.
-
 \begin{lemma}[Transport of relation changes]\label{lem:transport}
-Let $G=T/I$, let $a<b$, let $\theta,\theta'\colon I_a\to\Soc(G)\cap G_b$
-satisfy the hypothesis of Lemma~\ref{lem:relations} with fixed lifts
-$\tilde\theta,\tilde\theta'$, and let $J_\theta,J_{\theta'}$ be the graph
-ideals of that lemma. Let $\sigma\colon T\to T$ be a substitution whose linear
-part is the identity of $V$ and which satisfies $\sigma(J_\theta)\subset
-J_{\theta'}$ (the rows of $J_\theta$ are carried to relations of $J_{\theta'}$).
-Then for every $k\in I_a$,
+Let $\theta,\theta':I_a\to\Soc(G)\cap G_b$, $2\le a<b\le e$, satisfy the hypotheses
+of Lemma~\ref{lem:relations} with $G=T/I$. Suppose that a substitution
+$\sigma$ tangent to the identity carries $J_\theta$ into $J_{\theta'}$.
+Write $D$ for the homogeneous degree-increase $b-a$ component of
+$\log\sigma$. Then $D$ is a derivation and, for $k\in I_a$,
 \begin{equation}\label{eq:transport}
-  \tilde\theta'(k)-\sigma\bigl(\tilde\theta(k)\bigr)
-  \;\equiv\; -D(k)\pmod{I_b},
+ \theta'(k)-\theta(k)=-[D(k)]\qquad\text{in }G_b.
 \end{equation}
-where $D\colon V\to S_{b-a+1}$ is the linear map determined by the
-degree-$(b-a)$ part of $\log\sigma$, extended to $S_a$ by the product rule,
-\[
-  D(x_{i_1}\cdots x_{i_a})
-  =\sum_{j=1}^{a}x_{i_1}\cdots\widehat{x_{i_j}}\cdots x_{i_a}D(x_{i_j}).
-\]
-More generally, if $g\colon V\to V'$ is invertible and $\sigma$ has linear
-part $g$, then $\sigma(J_\theta)\subset J'_{\theta'}$ implies
+More generally, let $G'=T'/I'$ have the same ambient truncation degree
+$e$ and let $\theta':I'_a\to\Soc(G')\cap G'_b$ satisfy the analogous
+hypotheses. Suppose that a substitution $\sigma:T\to T'$ with invertible
+linear part $g$ carries $J_\theta$ onto $J'_{\theta'}$.
+Then $g(I)=I'$ and for $\kappa\in I'_a$ we have
 \begin{equation}\label{eq:transport-general}
-  \theta'(\kappa)-g_b\theta\bigl(g_a^{-1}\kappa\bigr)\;\equiv\;-[D(\kappa)]
-  \qquad\text{in }G'_b,
+ \theta'(\kappa)-g_b\theta(g_a^{-1}\kappa)=-[D(\kappa)]
+ \qquad\text{in }G'_b.
 \end{equation}
-for all $\kappa\in I'_a$, where $I'=g(I)$, $g_j$ denotes the map induced by $g$
-in degree $j$, and $D$ is computed from the normalized substitution
-$g^{-1}\sigma$ on the target.
+Here $g_a$ acts on relation spaces, $g_b$ on graded quotients, and $D$
+is now computed from $\log(\sigma\circ g^{-1})$ on the target, using the
+graded extension of $g$.
 \end{lemma}
 
 \begin{proof}
-Let $H=I\cap F^{a+1}T$; by Lemma~\ref{lem:relations}(ii) this equals
-$J_\theta\cap F^{a+1}T=J_{\theta'}\cap F^{a+1}T$. Put $R=\sigma-1$.
-
-\emph{(a) $\sigma(H)\subset H$ and $R(H)\subset H$.} Since $\sigma$ has linear
-part the identity, it preserves the filtration $F^jT$; and
-$\sigma(J_\theta)\subset J_{\theta'}$. Hence for $h\in H$ we have
-$\sigma(h)\in\sigma(J_\theta)\cap F^{a+1}T\subset J_{\theta'}\cap
-F^{a+1}T=H$; then $R(h)=\sigma(h)-h\in H$.
-
-\emph{(b) $Rk+\tilde\theta'(k)-\sigma(\tilde\theta(k))\in H$ for $k\in I_a$.}
-The rows $r_k=k-\tilde\theta(k)\in J_\theta$ and
-$r'_k=k-\tilde\theta'(k)\in J_{\theta'}$ differ from $k$ in degree $b>a$. The
-element
+First suppose $g=1$. Put $R=\sigma-\id$ and $H=I\cap F^{a+1}T$.
+Lemma~\ref{lem:relations}(ii) identifies $H$ with the part of either
+graph ideal in $F^{a+1}T$. In particular $R(H)\subset H$. Subtracting
+the target row from the substituted source row gives
 \[
-  \sigma(r_k)-r'_k=\bigl(\sigma(k)-k\bigr)
-  +\bigl(\tilde\theta'(k)-\sigma(\tilde\theta(k))\bigr)
+ Rk+\tilde\theta'(k)-\sigma(\tilde\theta(k))\in H .
 \]
-lies in $J_{\theta'}$, since $\sigma(r_k)$ and $r'_k$ do. It has no
-degree-$a$ part: indeed $(\sigma(r_k))_a=k$ because $\sigma$ is tangent to the
-identity and $\tilde\theta(k)$ has degree $b>a$, while $(r'_k)_a=k$. Hence it
-lies in $J_{\theta'}\cap F^{a+1}T=H$.
-
-\emph{(c) $R^uk\in H+F^{b+1}T$ for $u\ge2$.} By (b), $Rk\in H+F^bT$. By (a),
-$R(H)\subset H$, and $R$ raises the filtration degree by at least one, so
-$R(F^bT)\subset F^{b+1}T$. Hence $R^2k\in H+F^{b+1}T$, and inductively
-$R^uk\in H+F^{b+1}T$ for all $u\ge2$.
-
-\emph{(d) The logarithm.} The substitution $\sigma$ is tangent to the
-identity, so $R$ is nilpotent (it raises the filtration degree) and
-$\Delta:=\log\sigma=\sum_{u\ge1}\frac{(-1)^{u+1}}{u}R^u$ is a well-defined
-substitution tangent to the identity. It is a derivation: the finite polynomial
-$\sum_{u\ge0}\binom tuR^u$ is multiplicative for nonnegative integral $t$
-(being an integral power of $\sigma$), hence multiplicative as a polynomial
-identity in $t$, and differentiating $f\mapsto\sigma^t(f)$ at $t=0$ gives
-Leibniz's rule. Write $\Delta=\sum_{d\ge1}\delta_d$ by degree increase $d$:
-each $\delta_d$ is a derivation raising degrees by $d$, so
-$\delta_d(f)=\sum_iq_i^{(d)}\partial_if$ with $q_i^{(d)}\in S_{d+1}$, and
-$\delta_{b-a}(k)\in S_b$ for $k\in I_a$. Put $D=\delta_{b-a}|_V$, extended by
-the product rule; then $(\Delta k)_b=D(k)$.
-
-\emph{(e) $\Delta k\equiv(\sigma(k))_b\pmod{I_b}$.} Since $k\in I_a$ and
-$b>a$, the $u=1$ term $Rk$ of $\Delta k$ has degree-$b$ part
-$(\sigma(k))_b$, while by (b) its parts in degrees $<b$ lie in $I$ (the
-$H$-part). For $u\ge2$, (c) gives $R^uk\in H+F^{b+1}T$, whose degree-$b$ part
-lies in $I_b$. Hence $\Delta k\equiv(\sigma(k))_b\pmod{I_b}$, and with (d),
-$(\sigma(k))_b\equiv D(k)\pmod{I_b}$.
-
-\emph{(f) The degree-$b$ row comparison.} For every $k\in I_a$,
+Since $R$ raises degree, projection to degree $b$ gives
 \begin{equation}\label{eq:degree-b-comparison}
-  \tilde\theta'(k)\equiv\tilde\theta(k)-(\sigma(k))_b\pmod{I_b}.
+ \tilde\theta'(k)-\tilde\theta(k)\equiv-(Rk)_b\pmod{I_b}.
 \end{equation}
-Indeed, by the description of graph ideals in the proof of
-Lemma~\ref{lem:relations}, applied to a basis $k_1,\dots,k_r$ of $I_a$, the
-element $\sigma(r_k)\in J_{\theta'}$ can be written as
-$\sigma(r_k)=i+\sum_tc_t\bigl(k_t-\tilde\theta'(k_t)\bigr)$ with
-$i\in I^{\ne a}$. In degree $a$ this gives $k=\sum_tc_tk_t$. In degree $b$ the
-left side has component $(\sigma(k))_b-\tilde\theta(k)$ (because
-$\sigma(\tilde\theta(k))$ has degree-$b$ component $\tilde\theta(k)$), while
-the right side has component $i_b-\sum_tc_t\tilde\theta'(k_t)$ with
-$i_b\in I_b$. Comparing modulo $I_b$ gives (f).
+Also $Rk\in H+F^bT$, whence $R^u k\in H+F^{b+1}T$ for $u\ge2$.
+Consequently the degree-$b$ component of
+$\Delta k=(\log\sigma)k=\sum_{u\ge1}(-1)^{u+1}R^uk/u$
+agrees with $(Rk)_b$ modulo $I_b$.
 
-\emph{(g) Conclusion.} Since $\sigma$ is tangent to the identity,
-$\sigma(\tilde\theta(k))=\tilde\theta(k)+(\text{terms of degree }>b)$. Hence,
-by (f) and (e),
+The finite polynomial $\sum_{u\ge0}\binom tu R^u$ in $t$ is multiplicative
+for every nonnegative integer $t$, being $\sigma^t$. It is therefore
+multiplicative identically. Differentiating at zero proves that $\Delta$
+is a derivation. Comparing homogeneous components proves the same for
+each piece of fixed degree increase. In particular
 \[
-  \tilde\theta'(k)-\sigma(\tilde\theta(k))
-  \equiv\tilde\theta'(k)-\tilde\theta(k)
-  \equiv-(\sigma(k))_b\equiv-D(k)\pmod{I_b},
+ (\Delta k)_b=D(k)=\sum_i D(x_i)\partial_i k,\qquad D(x_i)\in S_{b-a+1}.
 \]
-which is \eqref{eq:transport}. Replacing $I$ by $g(I)$ and $\sigma$ by
-$g^{-1}\sigma$ (whose linear part is the identity) gives
-\eqref{eq:transport-general}.
+This proves \eqref{eq:transport}. In general, leading ideals correspond by
+Proposition~\ref{prop:isomorphism}. Carrying the source graph across $g$
+gives the graph of $g_b\theta g_a^{-1}$. Applying the first part to
+$\sigma\circ g^{-1}$ yields \eqref{eq:transport-general}.
 \end{proof}
 
 \begin{remark}
-No converse is claimed: a linear map $D$ need not come from a substitution,
-and when it does, the second relation map has to be defined by the congruence
-itself. In the applications below only the following two consequences of
-\eqref{eq:transport} are used: first, the correction $D(k)$ is congruent to a
-sum of terms each of which contains a derivative factor of $k$; second, after
-passing to the quotient by which the classification is performed, the
-correction vanishes (this quotient is insensitive to the sign convention). The
-socle hypotheses enter only through Lemma~\ref{lem:relations}, that is, through
-the identity $J\cap F^{a+1}T=I\cap F^{a+1}T$.
+Every derivation of positive degree exponentiates in $T$ since the series
+terminates. The comparison is a necessary condition on a substitution
+carrying one prescribed ideal to another. We do not use a converse.
 \end{remark}
-
 \subsection{Evaluation lemmas}\label{subsec:evaluation}
 
 The next observation is used repeatedly to construct families with many
@@ -511,20 +386,18 @@ the space of homogeneous polynomial functions of degree $j$ on $V^*$.
     \mathrm{ev}_j\colon S_j\to\C^r,\qquad F\mapsto (F(p_1),\dots,F(p_r)),
   \]
   has rank $r$.
-\item The common zeros of the homogeneous ideal generated by all the kernels
-  $I_j=\ker(\mathrm{ev}_j)$, $j\ge1$, are exactly $P_1,\dots,P_r$. In a single
-  degree $j\ge r-1$ the kernel may have further common zeros (for instance, for
-  two points in a plane the quadrics through them have the joining line as
-  common zeros); the ideal generated in all degrees recovers the points.
-\item Let $D_j\supset D_{j+1}\supset\cdots$, $j\ge0$, be a nested decreasing
-  family of finite point sets in $\PP(V^*)$, with $D_0=\varnothing$, and let
-  $I_j=\ker(\mathrm{ev}_j)$ be the kernel of evaluation at $D_j$. Then
-  $S_1I_j\subset I_{j+1}$, so the $I_j$ are the graded pieces of the
-  homogeneous ideal $I=\bigoplus_j I_j$ of $S$, and the dual spaces
-  $M_j=I_j^{\perp}\subset (S_j)^*$ contain the pure powers
-  $\xi_p^{\otimes j}$ for $p\in D_j$.
-\item If some $D_j$ is empty, then $I_j=S_j$ and $S_j/I_j=0$; if all $D_j$ are
-  empty, the quotient $S/I$ is the zero ring.
+\item In every single degree $j\ge r$ the common zeros of
+  $I_j=\ker(\mathrm{ev}_j)$ are exactly $P_1,\dots,P_r$. At $j=r-1$
+  extra common zeros are possible. For example the linear forms through
+  two distinct points in the plane cut out the line joining them.
+\item Let $D_j$ for $j\ge1$ be nested finite point sets in $\PP(V^*)$
+  with $D_{j+1}\subseteq D_j$. Set $I_0=0$ and take $I_j$ to be the
+  kernel of degree-$j$ evaluation at $D_j$. Then $S_1I_j\subset I_{j+1}$.
+  Thus $I=\bigoplus_{j\ge0}I_j$ is an ideal.
+  The dual spaces $M_j=I_j^\perp$ contain the $j$-th powers of the
+  representatives of points of $D_j$.
+\item If $D_j$ is empty then $I_j=S_j$. If all $D_j$ are empty then
+  $S/I=\C$.
 \end{enumerate}
 \end{lemma}
 
@@ -532,8 +405,8 @@ the space of homogeneous polynomial functions of degree $j$ on $V^*$.
 (i) For each $i$ and each $i'\ne i$ choose a linear form vanishing at $p_{i'}$
 but not at $p_i$; the product $\ell_i$ of these $r-1$ forms has degree $r-1$,
 vanishes at all $P_{i'}$ with $i'\ne i$, and satisfies $\ell_i(p_i)\ne0$.
-Multiplying the $\ell_i$ by arbitrary forms of degree $j-r+1$ shows that
-evaluation is onto in every degree $j\ge r-1$.
+Multiplying each product by a power of a linear form nonzero at $p_i$
+proves surjectivity in every degree $j\ge r-1$.
 
 (ii) A form lying in some $I_j$ vanishes at every $P_i$ by definition, so the
 generated ideal vanishes at the points. Conversely let $Q\in\PP(V^*)$ with
@@ -554,54 +427,48 @@ nonzero multiple of $F(p)$, which vanishes for $F\in I_j$.
 
 \subsection{Dimension and transcendence arguments}\label{subsec:transcendence}
 
-\begin{lemma}[Transcendence argument]\label{lem:transcendence}
-Let $k\subset\C$ be a countable subfield, let $X$ be an irreducible variety of
-dimension $a$ over $\C$ that is birational over $k$ to affine space (for
-instance an open chart of a Grassmannian, a vector space of forms, or a locally
-closed subset of such a variety), and let an algebraic group $G$ of dimension
-$g$ act on $X$ by morphisms defined over $k$. If $a>g$, then $X$ has $|\C|$
-orbits.
+\begin{lemma}[Dimension bound for orbits]\label{lem:transcendence}
+Let $X$ be a complex variety of dimension $a$. If every equivalence class
+in $X$ has closure of dimension less than $a$, then the number of classes
+is $|\C|$. In particular this holds for the orbits of an algebraic group
+of dimension $g<a$ acting on $X$.
 \end{lemma}
 
 \begin{proof}
-Let $T$ be a transcendence basis of $\C$ over $k$; it has cardinality $|\C|$.
-Since $X$ is birational over $k$ to $\mathbb A^a$, there is a Zariski dense open
-subset of $X$ parametrized by $a$ algebraically independent coordinates, and
-for every $a$-tuple of algebraically independent elements of $\C$ over $k$ the
-corresponding point $x\in X$ is defined. If $x,x'\in X$ arise from two disjoint
-$a$-tuples of elements of $T$, then the coordinates of $x$ and $x'$ together
-generate a field of transcendence degree $2a$ over $k$.
-
-Suppose that $x'=g\cdot x$ with $g\in G(\C)$. Then $x'$ lies in the field
-generated by $x$ and the coordinates of $g$, so
-$k(x,x')\subset k(x,g)$; since $G$ is a variety of dimension $g$ over $k$, the
-coordinates of $g$ are algebraic over a purely transcendental extension of $k$
-of transcendence degree at most $g$, so
-$\operatorname{trdeg}_k k(x,x')\le a+g$. On the other hand
-$\operatorname{trdeg}_k k(x,x')=2a$ for disjoint $a$-tuples, so $2a\le a+g$, a
-contradiction. Therefore points obtained from distinct disjoint
-$a$-tuples lie in distinct orbits, and since a transcendence basis contains
-$|\C|$ elements, there are $|\C|$ many disjoint $a$-tuples; hence $X$ has $|\C|$
-orbits.
+Choose a nonempty affine open of a component of dimension $a$. By Noether
+normalization it admits a finite surjection to $\mathbb A^a$. Intersecting
+the closures with this open and taking their images gives proper closed
+subsets of $\mathbb A^a$. Fewer than $|\C|$ such subsets cannot cover it.
+Indeed choose for each a nonzero polynomial vanishing there. By induction
+choose the first $a-1$ coordinates so that one specified nonzero coefficient
+of each polynomial in the last variable stays nonzero. The remaining
+polynomials have only finitely many roots each, which proves both the
+induction step and the case $a=1$. The upper bound follows from
+$|X(\C)|\le|\C|$. For group actions the dimension bound follows by taking
+the image of the orbit map.
 \end{proof}
 
-\begin{proposition}[Upper bound]\label{prop:upper-bound}
-For every sequence $H$ one has $|X(H)|\le|\C|$. Consequently, for admissible
-$H$, the set $X(H)$ is finite or of cardinality $|\C|$, and it suffices in each
-case to prove finiteness or to exhibit $|\C|$ pairwise non-isomorphic algebras
-with Hilbert function $H$.
+\begin{proposition}[Cardinality dichotomy]\label{prop:upper-bound}
+For every sequence $H$ the set $X(H)$ is finite or has cardinality $|\C|$.
 \end{proposition}
 
 \begin{proof}
-An algebra $A$ with $H_A=H$ is determined by finitely many structure constants:
-choose a basis of $\m/\m^2$, lift it to generators $x_1,\dots,x_n\in\m$, and
-write the multiplication on the resulting spanning set of monomials as a finite
-family of complex numbers. The multiplication table is a point of a subset of
-$\C^N$ for some $N$, and passing from a table to the isomorphism class is
-surjective, so $|X(H)|\le|\C^N|=|\C|$. The rest follows from
-Definition~\ref{def:finite}.
-\end{proof}
+We may assume that $H$ is admissible and $e>0$. Fix a vector space $M$
+of dimension $\sum_{i=1}^e h_i$. Consider commutative associative products
+on $M$ with $M^{e+1}=0$ and $\dim M^j=\sum_{i=j}^e h_i$ for $1\le j\le e$.
+These form a locally closed variety, since the dimensions are prescribed
+ranks of the iterated multiplication maps. Adjoining a unit identifies
+$X(H)$ with its $\GL(M)$-orbits. In particular $|X(H)|\le|\C|$.
 
+Stratify this variety by orbit dimension $j$. These finitely many strata
+are locally closed, for example by the rank of the differential of the
+orbit map at the identity in characteristic zero. Every orbit is locally
+closed and irreducible. If a stratum has dimension greater than $j$,
+Lemma~\ref{lem:transcendence} gives $|\C|$ orbits there. Otherwise every
+orbit closure taken in its stratum is an irreducible component by dimension,
+and the orbit is open dense in it. Distinct orbits then require distinct
+components, so there are only finitely many in each stratum.
+\end{proof}
 \subsection{Two reduction principles}\label{subsec:reduction-principles}
 
 We shall use two elementary ways to retain a lower bound after increasing the
@@ -616,19 +483,20 @@ $j\ge1$.
   in the image of $\Sym^jU'\to\Sym^jU$ equals the span of all contractions of
   elements of $\mathcal F$ by $j-1$ covectors.
 \item If all elements of $\mathcal F$ vanish on a codimension-$1$ subspace
-  $W\subset U$, then every element of $\mathcal F$ is divisible by a fixed
+  $W\subset U^*$, then every element of $\mathcal F$ is divisible by a fixed
   linear form.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-(i) A direction $\varphi\in U^*$ annihilates the span of contractions if and
-only if every $F\in\mathcal F$ satisfies $F(\varphi,\cdot,\dots,\cdot)=0$,
-i.e.\ $\varphi$ is orthogonal to the support of every $F$; in characteristic
-zero this is equivalent to the vanishing of the derivatives $\partial_\varphi F$
-(multilinear form). Hence the common support is the span of the contractions.
-(ii) Immediate from (i): if $W=\ker\ell$, then every $F$ vanishes on $W$, so
-$\ell$ divides every $F$.
+(i) Let $L$ be the indicated span. Every subspace supporting $\mathcal F$
+contains $L$. Conversely, contracting by a covector annihilating $L$
+gives zero for each $F\in\mathcal F$, as can be tested by the other $j-1$
+contractions. In coordinates adapted to $L$, every derivative with respect
+to a variable outside $L$ is therefore zero. In characteristic zero this
+gives $F\in\Sym^j L$.
+
+(ii) The ideal of a hyperplane is generated by its linear equation.
 \end{proof}
 
 \begin{lemma}[Cancellation of annihilating generators]\label{lem:cancellation}
@@ -647,62 +515,22 @@ ideal. Its Hilbert function is $H_{A_k}=(1,h_1+k,h_2,\dots)$.
 \end{lemma}
 
 \begin{proof}
-The implication $\Rightarrow$ is clear by functoriality, and so is the
-description of $H_{A_k}$; note that
-$\m_{A_k}=\m_A\oplus\C y_1\oplus\cdots\oplus\C y_k$ and
-$\m_{A_k}^2=\m_A^2$.
+The maximal ideal of $A_k$ is $\m_A\oplus\bigoplus_i\C y_i$, and its
+powers of order at least two equal those of $\m_A$. This gives the asserted
+Hilbert function. Any isomorphism $A\to A'$ extends to the enlarged algebras.
 
-If $\m_A=0$ then $A=\C$ and the claim is trivial, so assume $\m_A\ne0$. Put
-\[
-  \rho(A)=\dim_\C\bigl((\Soc(A)+\m_A^2)/\m_A^2\bigr)
-\]
-and choose elements $s_1,\dots,s_\rho\in\Soc(A)$ whose images form a basis of
-$(\Soc(A)+\m_A^2)/\m_A^2$. Choose a complement $W_0$ of $\m_A^2$ in $\m_A$
-containing $s_1,\dots,s_\rho$ (possible since the images of the $s_i$ span a
-subspace of $\m_A/\m_A^2$), write $W_0=\langle s_1,\dots,s_\rho\rangle\oplus
-U$, and set $W=\m_A^2\oplus U$. Then $W$ is a subspace of $\m_A$ containing
-$\m_A^2$, and
-\[
-  \m_A=W\oplus\C s_1\oplus\cdots\oplus\C s_\rho .
-\]
-The space $A_{\mathrm{red}}=\C\cdot1+W$ is a subalgebra of $A$: it contains
-$1$, and the product of two elements of $W$ lies in $\m_A^2\subset W$. Since
-$s_is_j=0$ and $s_i(c+w)=cs_i$ for all $c\in\C$, $w\in W$ ($s_i$ is a socle
-element), we get
-\[
-  A=A_{\mathrm{red}}\oplus D_\rho,\qquad
-  D_\rho=\C s_1\oplus\cdots\oplus\C s_\rho ,
-\]
-and correspondingly $A_k=A_{\mathrm{red}}\oplus D_{\rho+k}$.
+For cancellation put $S_A=\m_A\cap\Soc(A)$ and let $\rho(A)$ be the
+dimension of its image in $\m_A/\m_A^2$. Choose $D\subset S_A$ mapping
+isomorphically onto that image and choose a complement $W$ to $D$ in
+$\m_A$ containing $\m_A^2$. Then $B=\C\cdot1+W$ is a subalgebra and
+$B\to A/D$ is an isomorphism. For any other choice $D'$ the same $W$
+is a complement, since the two images modulo $\m_A^2$ agree. Thus $B$
+is determined up to isomorphism by $A$. Conversely $A$ is recovered by
+adjoining $\rho(A)$ annihilating generators to $B$.
 
-Both $A_{\mathrm{red}}$ and $\rho(A)$ are intrinsic. Indeed, the ideal
-generated by $s_1,\dots,s_\rho$ is $D_\rho$ itself, so
-$A_{\mathrm{red}}\cong A/D_\rho$; and if $\varphi\colon A\to A'$ is an
-isomorphism, then $\varphi(\Soc(A)+\m_A^2)=\Soc(A')+\m_{A'}^2$, so
-$\varphi(s_1),\dots,\varphi(s_\rho)$ are lifts of a basis of
-$(\Soc(A')+\m_{A'}^2)/\m_{A'}^2$ and $\varphi$ maps $D_\rho$ onto the
-corresponding ideal $D'_\rho$; hence $A_{\mathrm{red}}\cong A'_{\mathrm{red}}$
-and $\rho(A)=\rho(A')$.
-
-Next, $\rho(A_k)=\rho(A)+k$ and $A_{\mathrm{red}}\cong(A_k)_{\mathrm{red}}$.
-Indeed, $\Soc(A_k)=\Soc(A)\oplus\C y_1\oplus\cdots\oplus\C y_k$ (an element
-$a+\sum t_iy_i$ is killed by $\m_{A_k}$ exactly when $a\in\Soc(A)$), so
-\[
-  (\Soc(A_k)+\m_{A_k}^2)/\m_{A_k}^2
-  =\bigl((\Soc(A)+\m_A^2)/\m_A^2\bigr)\oplus\C y_1\oplus\cdots\oplus\C y_k ,
-\]
-and the ideal generated by the lifts $s_1,\dots,s_\rho,y_1,\dots,y_k$ is
-$D_\rho\oplus\C y_1\oplus\cdots\oplus\C y_k$ (as $s_i\m_A=y_j\m_A=y_iy_j=0$);
-quotienting $A_k=A_{\mathrm{red}}\oplus D_\rho\oplus\C y_1\oplus\cdots\oplus
-\C y_k$ by it gives $A_{\mathrm{red}}$.
-
-Now suppose that $A_k\cong A'_k$. By the previous paragraph,
-$A_{\mathrm{red}}\cong A'_{\mathrm{red}}$ and
-$\rho(A)=\rho(A_k)-k=\rho(A'_k)-k=\rho(A')$. Since
-$A\cong A_{\mathrm{red}}\oplus D_{\rho(A)}$ and
-$A'\cong A'_{\mathrm{red}}\oplus D_{\rho(A')}$, we conclude $A\cong A'$.
-
-Finally, (ii) follows as before: by (i) the map $A\mapsto A_k$ induces an
-injection $X(H)\hookrightarrow X(H')$, and $|X(H')|\le|\C|$ by
-Proposition~\ref{prop:upper-bound}; hence $|X(H')|=|\C|$.
+For $A_k$ one can take $D\oplus\bigoplus_i\C y_i$ with the same $W$.
+Hence $\rho(A_k)=\rho(A)+k$ and the recovered subalgebra is unchanged.
+This argument also covers $A=\C$. An isomorphism $A_k\cong A'_k$ now
+gives $A\cong A'$. Part (ii) follows by injection and
+Proposition~\ref{prop:upper-bound}.
 \end{proof}

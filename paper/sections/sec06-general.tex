@@ -1,13 +1,14 @@
 \subsection{The reduction}\label{subsec:reduction}
 
 Throughout this subsection $H=(1,h_1,\dots,h_e)$ is an admissible Hilbert
-function with $h_e>0$; we do not yet assume $n=h_1\ge3$. We write
-$N_i=N_i(n)=\binom{n+i-1}{i}$ and $N=N_2(n)$. Let $(T,I)$ be the canonical
-presentation of an algebra $A$ with $H_A=H$ (Definition~\ref{def:presentation});
-thus $T=\bigoplus_{i=0}^eS_i$, $S_i=\Sym^iV$, $V=\m/\m^2$, $I_1=0$ and
+function with $n=h_1\ge3$. Put $N_i=N_i(n)=\binom{n+i-1}{i}$ and
+$N=N_2(n)$. Let $(T,I)$ be the canonical graded presentation of
+$\operatorname{gr}_{\m}A$ for an algebra $A$ with $H_A=H$
+(Definition~\ref{def:presentation}). Hence
+$T=\bigoplus_{i=0}^eS_i$, $S_i=\Sym^iV$, $V=\m/\m^2$, $I_1=0$ and
 $h_i=\dim_\C T_i/I_i$.
 
-If $h_i=N_i$ for all $i$, then $H$ is a full truncation and
+If $h_i=N_i$ for $1\le i\le e$, then $H$ is a full truncation and
 Theorem~\ref{thm:truncation} gives a unique realization, so there is nothing to
 prove. Otherwise put
 \[
@@ -16,18 +17,19 @@ prove. Otherwise put
   r=h_{L+1},
 \]
 with the convention $h_{e+1}=0$. We call $d$ the \emph{first defective degree}
-of $H$; note $d\ge2$ because $h_1=N_1=n$. The integer $L$ is the last degree in
-which the Hilbert function is at least the Hilbert function of the full
-truncation in that degree; it is determined by $H$. We have $0\le r\le L+1$,
-and $d\le e$.
+of $H$. The threshold $i+1$ is the dimension of the degree-$i$ part of
+the polynomial ring in two variables. We have $0\le r\le L+1$ and $d\le e$.
 
-We shall also use the following intrinsic subspaces of the tangent space. If
+We also use intrinsic subsets of the tangent space. If
 $G=T/I$ is a graded quotient with $I_1=0$ and $i\ge1$, we put
 \[
   W_i(G)=\{v\in V:\ v^i\in I_i\}=\{v\in V:\ v^i=0\ \text{in}\ G_i\},
 \]
 where $v^i\in S_i$ is the $i$-th power of the vector $v$. We write
 $W_i=W_i(G^0)$ for the particular graded quotient constructed below.
+These sets will be linear subspaces in this construction. On projective
+points of $\PP(V^*)$ a change $g$ of generators acts by $(g^{-1})^*$,
+so $(gF)(p)=F(g^*p)$ for representatives $p\in V^*$.
 
 \medskip
 \noindent\emph{The lex ideal.} The following standard description of the lex
@@ -59,15 +61,12 @@ $x_{n-1}$, and so on, the following hold.
 \end{lemma}
 
 \begin{proof}
-The existence of a lex ideal with Hilbert function $H$ is
-\cite{MerminPeeva2007} (see also \cite[Theorem 2.3]{Brenti1998}
-for Macaulay's theorem and the standard monomial interpretation); the
-monomials not in a lex ideal form a lex segment in each degree, and the
-standard monomials are the first $h_i$ in the lexicographic order with the
-indicated variable precedence. This gives (i).
+Macaulay's lex ideal theorem gives a homogeneous ideal with the
+specified Hilbert function and initial segments of standard monomials in
+the stated order \cite[Theorem~2.18]{MerminPeeva2007}. This gives (i).
 
-For (ii), compare two degree-$i$ monomials by reading their exponent vectors
-$(a_n,a_{n-1},\dots,a_1)$ lexicographically. A monomial in $x_1,x_2$ has
+For (ii), compare the exponent vectors $(a_n,\ldots,a_1)$ in lexicographic
+order at fixed degree. A monomial in $x_1,x_2$ has
 $a_n=\dots=a_3=0$, hence precedes every monomial involving some $x_k$ with
 $k\ge3$; among monomials in $x_1,x_2$ the one with the smaller exponent of
 $x_2$ comes first. This gives the displayed list.
@@ -80,30 +79,15 @@ degree $i$ are standard. Hence $h_i\ge i+1$, a contradiction. Therefore the
 standard monomials of degree $i$ are exactly
 $x_1^{i-j}x_2^j$ with $0\le j<h_i$.
 
-For the count in degree $i+1$, let $m$ be a standard monomial of degree
-$i+1$. All degree-$i$ divisors of $m$ are standard, hence binary; therefore
-$m$ is binary. Write $m=x_1^{a}x_2^{b}$ with $a+b=i+1$. The case $a=0$ is
-impossible, because then the degree-$i$ divisor $x_2^{i}$ would be standard
-with $i\ge h_i$, contradicting $h_i\le i$. Hence $a\ge1$, and the degree-$i$
-divisor $x_1^{a-1}x_2^{b}$ is standard, so $b<h_i$. Thus every standard
-monomial of degree $i+1$ has $b<h_i$, and there are only $h_i$ binary
-monomials of degree $i+1$ (the lexicographically smallest ones, with
-$0\le b<h_i$). Hence $h_{i+1}\le h_i$. The assertion about non-binary monomials in
-(iii) follows from (ii): if $h_i\ge i+1$, all $i+1$ binary monomials are
-standard, and a lex-initial segment containing them contains no smaller
-monomial; any monomial of $I^0_i$ is therefore non-binary, hence divisible by
-some $x_k$, $k\ge3$. Assertion (iv) is immediate from (iii) and from the fact
-that $h_i\ge i+1$ exactly when $i\le L$.
+All degree-$i$ divisors of a standard degree-$(i+1)$ monomial must
+be standard, so the monomial is binary. It cannot be $x_2^{i+1}$
+because $x_2^i$ is excluded. Dividing by $x_1$ therefore injects the
+degree-$(i+1)$ standard monomials into those of degree $i$.
+This proves $h_{i+1}\le h_i$. For (iii), if $h_i\ge i+1$, all $i+1$
+binary monomials are standard by the order just described. Part (ii)
+implies that once $h_i\le i$, all later entries are at most $i$.
+Hence $h_i\ge i+1$ for every $i\le L$, giving (iv).
 \end{proof}
-
-\begin{remark}
-The argument of (ii) in the proof above is the only place where the lexicographic
-description of the initial segment is used; it is the standard source of the
-monotonicity of $H$ once $h_i\le i$. The inequality $h_{i+1}\le h_i$ for
-$h_i\le i$ also follows directly from Macaulay's inequality
-$h_{i+1}\le h_i^{\langle i\rangle}$ together with $h_i^{\langle i\rangle}\le h_i$
-when $h_i\le i$; we shall use the latter form in the sequel.
-\end{remark}
 
 \begin{corollary}[Monotonicity after $L$]\label{gen:monotone}
 One has $h_{L+1}\ge h_{L+2}\ge\cdots\ge h_e$. In particular, for $i>L$ we have
@@ -122,63 +106,47 @@ Let $H$ be admissible, not a full truncation, and let $x_1,\dots,x_n$ and
 $I^0$ be as in Lemma~\ref{gen:lex}. Let $L$, $r$ be as above and let
 $L_0=\PP\langle x_1^*,x_2^*\rangle\subset\PP(V^*)$. Choose $r$ distinct
 projective points $S_{L+1}\subset L_0$, and for every $i>L+1$ a nested subset
-$S_i\subset S_{i-1}$ with $|S_i|=h_i$ (possible by
+$\mathcal P_i\subset\mathcal P_{i-1}$ with $|\mathcal P_i|=h_i$,
+where $\mathcal P_{L+1}=S_{L+1}$ (possible by
 Corollary~\ref{gen:monotone}). Define
 \[
   J_i=\begin{cases}
     I^0_i, & i\le L,\\
-    \ker\bigl(S_i\xrightarrow{\ \mathrm{ev}_{S_i}\ }\C^{h_i}\bigr), & L<i\le e,
+    \ker\bigl(S_i\xrightarrow{\ \mathrm{ev}_{\mathcal P_i}\ }\C^{h_i}\bigr), & L<i\le e,
   \end{cases}
 \]
 and $J=\bigoplus_{i=0}^eJ_i\subset T$. Then:
 \begin{enumerate}[label=(\roman*)]
 \item $J$ is a homogeneous ideal with $J_1=0$, $\dim_\C T_i/J_i=h_i$ for all
-  $i$, and the algebra $G^0=T/J$ has Hilbert function $H$ and maximal ideal
-  image of $T_1$; in particular its powers satisfy $\m_{G^0}^i=\pi(T_i)$.
-\item The subspaces $W_i=W_i(G^0)\subset V$ introduced above satisfy
-  $W_i=\langle x_{p_i+1},\dots,x_n\rangle$, where
-  $p_i=\max\{p:N_i(p)\le h_i\}$.
+  $i$, and the algebra $G^0=T/J$ has Hilbert function $H$. With $\pi$
+  the quotient map one has $\m_{G^0}^i=\pi(F^iT)$.
+\item For $1\le i\le L$ the subspaces $W_i=W_i(G^0)$ satisfy
+  $W_i=\langle x_{p_i+1},\dots,x_n\rangle$ with
+  $p_i=\max\{p:N_i(p)\le h_i\}$. For $L<i\le e$ one has
+  $W_i=\bigcap_{p\in\mathcal P_i}\ker p$.
 \item If $i\le L$ then $I^0_i\subset(x_3,\dots,x_n)_i$; consequently every
   element of $I^0_i$ vanishes on $L_0$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-(i) Homogeneity and $J_1=0$ are clear. For $i\le L$ the dimensions are those of
-$I^0$. For $i>L$ we have $h_i\le r\le L+1\le i$, so evaluation in degree $i$
-on $h_i$ points has rank $h_i$ by Lemma~\ref{lem:evaluation}(i) (which requires
-$i\ge h_i-1$, satisfied since $h_i\le i$); hence $\dim J_i=N_i-h_i$ and
-$\dim T_i/J_i=h_i$. The ideal property: for $i<L$ it holds because $I^0$ is a
-monomial ideal; for $i=L$ and $j\le L$ it follows from (iii) below; for
-$i\ge L+1$ the sets $S_i$ are nested decreasing and the product of a form
-vanishing on $S_i$ with a linear form vanishes on $S_i\subset S_{i+1}=S_{i}$
-(for $i+1$: $S_{i+1}\subset S_i$, and vanishing on the larger set $S_i$
-implies vanishing on $S_{i+1}$). The statement about powers follows from
-Lemma~\ref{lem:powers}(a) applied with the word basis of standard monomials, or
-directly from Proposition~\ref{prop:presentation}(ii).
-(ii) Let $i$ be arbitrary, $1\le i\le e$, and $p=p_i$. The monomials supported
-on $x_1,\dots,x_p$ are exactly the $N_i(p)$ lexicographically smallest
-monomials of degree $i$, hence are all standard because $N_i(p)\le h_i$; in
-particular none of them lies in $I^0_i$. Summing over all monomials supported on
-$x_1,\dots,x_p$ shows that a form $v^i$ with $v$ having a nonzero coefficient
-in one of $x_1,\dots,x_p$ is not in $I^0_i$: indeed the monomial $x_j^i$ for
-such $j$ is standard and appears with nonzero coefficient in $v^i$. Note that
-this argument uses the monomial ideal property: $v^i\in I^0_i$ iff all
-monomials of $v^i$ lie in $I^0_i$. Hence $W_i\subset\langle
-x_{p+1},\dots,x_n\rangle$.
+(i) and (iii). Up to degree $L$ the statement about vanishing follows from
+Lemma~\ref{gen:lex}(iv). Thus $VJ_L\subseteq J_{L+1}$ when $L<e$.
+At higher degrees the sets $\mathcal P_i$ decrease, so the corresponding
+evaluation kernels again satisfy $VJ_i\subseteq J_{i+1}$. This gives a
+homogeneous ideal. Evaluation has rank $h_i$ since
+$i\ge L+1\ge r\ge h_i$ in the tail, and the lex quotient has the required
+ranks in the earlier degrees. The power formula follows because $G^0$ is
+generated in degree one.
 
-Conversely, if $j>p$ then $N_i(p+1)>h_i$: the number of monomials of degree $i$
-supported on $x_1,\dots,x_{p+1}$ is $N_i(p+1)$, so the number of monomials
-lexicographically smaller than $x_{p+1}^i$ is $N_i(p+1)-1$; since
-$N_i(p+1)-1\ge h_i$, the monomial $x_{p+1}^i$ is nonstandard, and as $I^0$ is
-a monomial ideal every monomial supported on $x_{p+1},\dots,x_n$ is
-nonstandard (it is divisible by $x_{p+1}$ after applying a monomial
-substitution, and $x_{p+1}^i\in I^0_i$). Hence for $v\in\langle
-x_{p+1},\dots,x_n\rangle$ we have $v^i\in I^0_i$, i.e.\ $v\in W_i$. Finally
-$W_i$ is a linear subspace because it is the span just described.
-(iii) This is Lemma~\ref{gen:lex}(iv): for $i\le L$ we have $h_i\ge i+1$, so
-every monomial in $I^0_i$ involves one of $x_3,\dots,x_n$ and hence vanishes on
-$L_0$.
+(ii) In the lex range all monomials on the first $p_i$ variables are
+standard. A vector $v$ with nonzero $x_j$ coefficient for some $j\le p_i$
+therefore has $v^i\ne0$ in the quotient, by its $x_j^i$ coefficient.
+If $p_i<n$, the monomial $x_{p_i+1}^i$ has position $N_i(p_i+1)>h_i$
+in increasing order. Every monomial on the last $n-p_i$ variables is at
+least this large. Thus the $i$-th power of each vector in their span
+vanishes in $G^0_i$. In the tail, $v^i$ vanishes at $p$ exactly when
+$p(v)=0$, proving the intersection formula.
 \end{proof}
 
 \begin{lemma}[A numerical comparison]\label{gen:numeric}
@@ -188,24 +156,13 @@ $p_L\le p_d$ and $W_d\subset W_L$.
 \end{lemma}
 
 \begin{proof}
-The growth function $v\mapsto v^{\langle i\rangle}$ is strictly increasing on
-$\{0,1,\dots,N_i(p)-1\}$ and satisfies $N_i(p)^{\langle i\rangle}=N_{i+1}(p)$.
-Indeed, the lex segment of length $v$ in degree $i$ consisting of monomials
-supported on $p+1$ variables is a proper initial segment of the full set of
-$N_i(p+1)$ monomials, and its expansion, computed by the binomial
-representation, has the standard monomial count $v^{\langle i\rangle}<
-N_{i+1}(p)$ (this is the usual compatibility of the Macaulay growth function
-with the lex order, see \cite[Theorem 2.3]{Brenti1998}).
-
-Now let $d<L$. Since $p_d$ is maximal with $N_d(p_d)\le h_d$, we have
-$h_d<N_d(p_d+1)$. Applying the first assertion with $i=d$, $p=p_d+1$ and then
-iterating $L-d$ times, we obtain
-\[
-  h_L\le h_d^{\langle L-d\rangle}<N_L(p_d+1).
-\]
-By the maximality of $p_L$ (that is, $N_L(p_L)\le h_L<N_L(p_L+1)$) we get
-$p_L\le p_d$. Since $W_i$ is spanned by the variables $x_{p_i+1},\dots,x_n$
-(Lemma~\ref{gen:tail}(ii)), this gives $W_d\subset W_L$.
+For $v<N_i(p)$ the lex set of $v$ standard monomials in $p$ variables
+omits $x_p^i$. The lex extension in degree $i+1$ with all degree-$i$
+divisors standard therefore omits $x_p^{i+1}$. Its cardinality is
+$v^{\langle i\rangle}$ by Macaulay's theorem, giving the strict inequality.
+Starting from $h_d<N_d(p_d+1)$ and applying it successively together with
+Macaulay's bound yields $h_j<N_j(p_d+1)$ for $d\le j\le L$. Thus
+$p_L\le p_d$ and Lemma~\ref{gen:tail}(ii) gives $W_d\subseteq W_L$.
 \end{proof}
 
 \begin{lemma}[The projection to $\Sym^L(V/W_L)$]\label{gen:projection}
@@ -219,8 +176,8 @@ $d<L$ and, in the case $L=3$, that $h_3\ge10$. Then:
   $\pi|_{\Sym^LU_0}$ is injective.
 \item Let $D\colon V\to S_{L-d+1}$ be any $\C$-linear map and extend it to
   $S_d$ by the product rule. Then for every $k\in\Sym^dW_d$ one has
-  $\pi(D(k))=0$; in particular $\pi$ kills every derivative term appearing in
-  the transport comparison \eqref{eq:transport-general}.
+  $\pi([D(k)])=0$, so the derivative term in
+  \eqref{eq:transport-general} disappears on this subspace.
 \end{enumerate}
 \end{lemma}
 
@@ -243,22 +200,20 @@ Finally, $U_0\cap W_L=0$ gives that the composite
 $\Sym^LU_0\hookrightarrow S_L\to\Sym^L(V/W_L)$ is injective. This composite
 factors as $\Sym^LU_0\to G^0_L\xrightarrow{\pi}\Sym^L(V/W_L)$: the class of
 $F\in\Sym^LU_0$ in $G^0_L$ maps to its class modulo $W_LS_{L-1}$, and
-$I^0_L\subset W_LS_{L-1}=\ker\pi$. Hence the restriction of $\pi$ to the
+$\ker\pi=(W_LS_{L-1})/I^0_L$. Hence the restriction of $\pi$ to the
 image of $\Sym^LU_0$ in $G^0_L$ is injective.
-(iii) Write $k=u_1\cdots u_d$ with $u_j\in W_d$. Since $D$ is a derivation,
+(iii) By linearity it suffices to take $k=u_1\cdots u_d$ with $u_j\in W_d$. Then
 \[
   D(k)=\sum_{j=1}^d u_1\cdots\widehat{u_j}\cdots u_d\,D(u_j),
 \]
-Each summand is a product of $d-1$ of the $u_i$'s with $D(u_j)$; since
+where each summand retains $d-1$ original factors. Since
 $d\ge2$, it contains at least one factor $u_i\in W_d\subset W_L$. Hence
-$D(k)\in W_L\cdot S_{L-1}=\ker\pi$, as required.
+$D(k)\in W_L S_{L-1}$, so $\pi([D(k)])=0$.
 \end{proof}
-
 \begin{remark}
-The strict positivity of the exponent in Lemma~\ref{gen:projection}(iii) is the
-technical reason for the hypothesis $L\ge4$ (or $L=3$, $h_3\ge10$) in the
-non-isomorphism argument below: it guarantees $U_0\cap W_L=0$ and hence that
-the projection retains the essential variables of the forms we vary.
+The derivative vanishes after projection because $d\ge2$. The size
+hypotheses on $L$ and $h_L$ ensure that the projection retains the
+variables needed for a varying binary form or ternary cubic.
 \end{remark}
 
 \begin{proposition}[Reduction]\label{gen:reduction}
@@ -278,10 +233,10 @@ $S_{L+1}\subset L_0$ and nested subsets $S_i$ ($i>L+1$) we obtain a graded
 quotient $G^0=T/J$ with Hilbert function $H$, hence an algebra with Hilbert
 function $H$. We vary the point configuration $S_{L+1}$ as follows: keep a
 line $L_0=\PP\langle x_1^*,x_2^*\rangle$ fixed, choose three distinct points
-$p_1,\dots,p_3\in L_0$ and a further point $p_4(t)$, $t\in\C\setminus
-\{0,1\}$, and let $S_{L+1}(t)$ be the union of
-$\{p_1,p_2,p_3,p_4(t)\}$ with a fixed $(r-4)$-element subset of $L_0$
-avoiding the four points (this is possible since $r\ge4$). Let $S_i(t)$ be any
+$p_1,p_2,p_3$ with coordinates $\infty,0,1$, and choose $r-4$ further
+fixed distinct points off this triple. Let $p_4(t)$ have coordinate $t$
+outside this finite set of $r-1$ points and include it with them in
+$S_{L+1}(t)$. Let $S_i(t)$ be any
 nested subsets of $S_{L+1}(t)$ with $|S_i|=h_i$; they exist because $h_i\le r$
 for $i>L+1$. Let $A_t=G^0(t)$ be the resulting algebra, obtained from the
 evaluation tail on $S_{L+1}(t),S_{L+2}(t),\dots$ as in
@@ -312,11 +267,11 @@ $t\mapsto\kappa(t)$ is a nonconstant M\"obius transformation of the parameter
 line in $t$, it is injective outside a single exceptional value; hence each
 cross-ratio value corresponds to at most one value of $t$. Therefore every
 isomorphism class of the family $A_t$ contains only finitely many parameters
-$t$: the map $t\mapsto[A_t]$ has finite fibres. Choosing $t$ from an infinite
-set, the family therefore meets $|\C|$ pairwise non-isomorphic classes. By
-Proposition~\ref{prop:upper-bound} the total number of classes is at most
-$|\C|$, so $|X(H)|=|\C|$.
-(ii) \emph{The family.} Let $G^0$ be the graded quotient of
+$t$. Since the allowed parameters have cardinality $|\C|$, the family
+meets $|\C|$ classes. Proposition~\ref{prop:upper-bound} gives equality.
+
+(ii) \emph{The family.} By (i) we may assume $r\le3$.
+Let $G^0$ be the graded quotient of
 Lemma~\ref{gen:tail}, constructed from the lex ideal $I^0$ through degree $L$
 and from evaluation tails $S_i\subset L_0$ for $i>L$. We now fix once and for
 all a configuration $S_{L+1},\dots,S_e$ (possible since $r\le L+1$), and use
@@ -331,34 +286,33 @@ S_L(U_0)$ such that
   F\ \text{is essential on }U_0,\qquad
   F(s)=0\ \text{for all }s\in S_{L+1}.
 \]
-Note that $F\notin I^0_L$: for $L\ge4$, every element of $I^0_L$ is
-non-binary by Lemma~\ref{gen:lex}(iii), whereas $0\ne F$ is supported on
-$U_0=\langle x_1,x_2\rangle$; for $L=3$, every monomial in $S_3(U_0)$ is
-standard because $p_3\ge3$, again by Lemma~\ref{gen:lex}(ii). Moreover
+Lemma~\ref{gen:projection}(ii) shows that $F$ is nonzero in $G^0_L$.
+Moreover
 $F\in\Soc(G^0)\cap G^0_L$: the product of $F$ with any linear form has degree
-$L+1$, and it vanishes at all points of $S_{L+1}$, hence belongs to $I^0_{L+1}$.
+$L+1$. If $L<e$ it vanishes on $S_{L+1}$ and so belongs to $J_{L+1}$.
+If $L=e$ the product is zero by truncation.
 
 For $F\in\mathcal F$ and for a fixed linear functional $\lambda\colon
 S_d\to\C$ whose restriction to $\Sym^dW_d$ is nonzero (exists because
-$W_d\ne0$; see Lemma~\ref{gen:tail}(ii)), consider the relation change of
+$p_d<n$ and $W_d\ne0$ by Lemma~\ref{gen:tail}(ii)), consider the relation change of
 Lemma~\ref{lem:relations} with
 \[
   a=d,\qquad b=L,\qquad
   \theta_F\colon I_d=I^0_d\longrightarrow\Soc(G^0)\cap G^0_L,\qquad
   k\longmapsto\lambda(k)F .
 \]
-The condition $\theta_F(VI_{d-1})=0$ holds because $I_{d-1}=I^0_{d-1}=0$ (as
+By polarization $\Sym^d W_d\subseteq J_d=I^0_d$, so the restriction
+used here is defined on relations. The condition $\theta_F(VI_{d-1})=0$ holds because $I_{d-1}=I^0_{d-1}=0$ (as
 $d$ is the first defective degree). By Lemma~\ref{lem:relations} there is an
 algebra $A_F$ with $H_{A_F}=H$. This gives the family $(A_F)_{F\in\mathcal F}$.
 
 \emph{Necessary condition for an isomorphism.} Suppose that $A_F\cong A_{F'}$
 and let $g\colon V\to V$ be the linear part of an isomorphism (after choosing
 lifts and using Proposition~\ref{prop:isomorphism}). Both algebras have the
-same initial ideal $I^0$ (their associated graded rings are $G^0$), so
-$g(I^0)=I^0$, and in particular $g(W_L)=W_L$ because $W_L$ is defined
-intrinsically from $I^0$. Apply the transport comparison
-\eqref{eq:transport-general} to the pair $(\sigma A_F,A_{F'})$, where $\sigma$
-is the substitution with linear part $g$ carrying the relations of $A_F$ to
+same initial ideal $J$ (their associated graded rings are $G^0$), so
+$g(J)=J$. In particular $g$ preserves both $W_L$ and $W_d$.
+Apply the transport comparison \eqref{eq:transport-general} to the lift $\sigma$ which
+has linear part $g$ and carries the relations of $A_F$ to those of
 $A_{F'}$. For the relation changes $\theta_F,\theta_{F'}$ of
 Lemma~\ref{lem:relations} used above (with $\theta_F(VI^0_{d-1})=0$, which
 holds because $I^0_{d-1}=0$), the comparison gives, after transporting the
@@ -402,51 +356,29 @@ gives
 \begin{equation}\label{gen:F'-equiv}
   F'=c\,hF\qquad\text{for some }c\ne0\ \text{and }h\in\GL(U_0).
 \end{equation}
-
-\emph{Counting the classes.} By \eqref{gen:F'-equiv}, two members of the
-family with forms in different orbits of $\GL(U_0)$ on the projective space
-$\PP S_L(U_0)$ (up to the subgroup of homotheties and modulo the condition of
-vanishing on $S_{L+1}$) are not isomorphic. We show that the set of
-$\GL(U_0)$-orbits meeting $\mathcal F$ has cardinality $|\C|$.
+\emph{Counting the classes.} By \eqref{gen:F'-equiv} it suffices to find
+$|\C|$ projective orbits meeting $\mathcal F$.
 \begin{itemize}
-\item If $L\ge4$, then $U_0=\langle x_1,x_2\rangle$ and we consider binary
-  forms of degree $L$. The projective space of squarefree binary $L$-forms has
-  dimension $L-3\ge1$ modulo $\GL_2$ (a generic binary form has finite
-  stabilizer, and the discriminant is not identically zero), so the set of
-  orbits is in bijection with a subset of $\C$ of cardinality $|\C|$. Every
-  orbit of a squarefree binary $L$-form contains a form vanishing at
-  prescribed $r\le3$ points: a projectivity of $\PP^1$ can be chosen to carry
-  $r$ of the $L$ distinct roots of any such form to the $r$ prescribed points
-  (and the remaining roots to points distinct from them). Thus $|\C|$ orbits
-  meet $\mathcal F$, and all forms in $\mathcal F$ are squarefree.
-\item If $L=3$, then $U_0=\langle x_1,x_2,x_3\rangle$ and we consider ternary
-  cubics. The projective space $\PP(S_3(U_0))\cong\PP^9$ has dimension $9$,
-  larger than $\dim\PGL_3=8$; a generic ternary cubic is smooth, has finite
-  stabilizer and is essential on all three variables, so the orbit space has
-  dimension at least $1$ and the set of orbits has cardinality $|\C|$. The
-  intersection of such a cubic with the fixed line $L_0$ consists of three
-  distinct points; a projectivity of the plane carrying the line to itself
-  (and acting as an arbitrary projectivity on it) can move up to three of
-  these points to prescribed points including $S_{L+1}$ (note $r\le3$).
-  Therefore $|\C|$ orbits meet $\mathcal F$. (The hypothesis $h_3\ge10$ enters
-  exactly in guaranteeing $p_3\ge3$, i.e.\ that monomials supported on
-  $U_0=\langle x_1,x_2,x_3\rangle$ are standard and $U_0$ contains the
-  essential variables; see Lemma~\ref{gen:projection}.)
+\item For $L\ge4$, squarefree binary forms form an open subset of
+  $\PP^L$. Its dimension exceeds $\dim\PGL_2=3$, giving $|\C|$ orbits by
+  Lemma~\ref{lem:transcendence}. Every orbit meets $\mathcal F$ because a
+  projectivity carries any $r\le3$ chosen roots to the prescribed points.
+\item For $L=3$, use the nonempty open subset of $\PP^9$ consisting of
+  smooth ternary cubics meeting $L_0$ in three distinct points, for
+  instance the Fermat cubic. Smoothness implies essential support of
+  dimension three. Since $\dim\PGL_3=8$, the same dimension argument gives
+  $|\C|$ orbits meeting this open set. Any projectivity on the line
+  extends to the plane, so each such orbit has a representative vanishing
+  at the prescribed $r\le3$ points.
 \end{itemize}
 We obtain $|\C|$ pairwise non-isomorphic algebras $A_F$, so
 $|X(H)|=|\C|$ by Proposition~\ref{prop:upper-bound}.
 \end{proof}
 
 \begin{remark}\label{gen:reduction-scope}
-The two alternatives of Proposition~\ref{gen:reduction} are the only use of
-Lemma~\ref{gen:tail} and of the lex ideal in this section: the first gives
-continuum many classes by varying an intrinsic point configuration on a line,
-the second by varying the leading term of a single relation while keeping the
-initial ideal fixed. In both cases the resulting algebra is constructed by
-Lemma~\ref{lem:relations} (in case (i) with no relation change at all, i.e.\
-$\theta=0$ if one wants to phrase it that way); the verification of the
-Hilbert function is the one supplied by that lemma and by
-Proposition~\ref{prop:presentation}.
+In (i) the graded quotients vary with the point configuration. In (ii)
+all associated graded algebras are the same, and the parameter enters
+only through a higher-degree correction to the relations.
 \end{remark}
 
 \subsection{First relation in degree at least three}\label{subsec:first-relation}
@@ -456,9 +388,7 @@ degree $d\ge3$; thus $h_i=N_i$ for $i<d$ and
 \[
   m=h_d<N_d=D.
 \]
-We write $q=h_{d+1}$ (with $q=0$ if $d=e$). The reduction of
-Proposition~\ref{gen:reduction} will be applied in the form of the following
-elementary observation.
+We write $q=h_{d+1}$ (with $q=0$ if $d=e$). We begin with the numerical bound used in the parameter counts.
 
 \begin{lemma}[$D>n^2$]\label{gen:D-large}
 For $n\ge3$ and $d\ge3$ one has $N_d(n)>n^2$.
@@ -506,14 +436,11 @@ $I_d\subset A_d^{(0)}$; this is possible because $m>q$ gives $D-m<D-q$. For
 $i>d+1$ choose nested subsets $S_i\subset\{P_1,\dots,P_q\}$ with $|S_i|=h_i$
 and set $I_i=\ker(\mathrm{ev}_{S_i})$; this is possible because $h_i\le q$ for
 $i>d$, and $h_i\le h_{d+1}=q$ with $h_i$ nonincreasing. Then
-$I=VI_{d-1}+\bigoplus I_i$ (with $I_{d-1}=0$ and $I_i$ as above, and
-$I_i=S_i$ for $i>e$) is a homogeneous ideal of $T$: indeed
+$I=\bigoplus_{i=d}^e I_i$ is a homogeneous ideal of $T$ because
 $S_1I_d\subset I_{d+1}$ and $S_1I_i\subset I_{i+1}$ for the evaluation
 kernels by the nestedness of the point sets (as in the proof of
 Lemma~\ref{gen:tail}). The quotient $G^0=T/I$ has Hilbert function $H$ by
-Lemma~\ref{lem:powers} (or Proposition~\ref{prop:presentation}), and by
-Lemma~\ref{gen:tail} the intrinsic subspaces of the resulting algebra can be
-described as in the previous subsection.
+Proposition~\ref{prop:presentation}.
 
 Varying $I_d$ in the Grassmannian $\Gr(D-m,A_d^{(0)})$ gives a family of
 algebras with Hilbert function $H$.
@@ -530,29 +457,18 @@ $D-q-1\ge D-4>n^2-4$, and in fact
   D-q-1-\bigl(n^2-1-q(n-1)\bigr)
   =D-n^2+q(n-2)>0 ,
 \]
-since $D>n^2$, $q\ge1$ and $n\ge3$. The number $n^2-1-q(n-1)$ is the
-dimension of the stabilizer in $\PGL_n$ of an ordered $q$-tuple of linearly
-independent points of $\PP^{n-1}$: the conditions imposed by the points are
-independent, and a stabilizer of dependent points has strictly larger
-dimension, so this is the correct bound for our choice of points.
+since $D>n^2$, $q\ge0$ and $n\ge3$. The stabilizer of the chosen
+$q$ points in $\PGL_n$ has dimension $n^2-1-q(n-1)$, since ordered
+independent tuples form one open orbit and permutations are finite.
 
-\emph{Non-isomorphism.} Suppose that $A\cong A'$ are two members of the family,
-with linear part $g$. Then $g(I_{d+1})=I'_{d+1}$, hence the point sets
-$\{P_i\}$ and $\{P_i'\}$ coincide up to $g$ (the common zeros of the kernel of
-evaluation recover the points, as $d+1\ge q$, cf.\
-Lemma~\ref{lem:evaluation}(ii)); in the present construction the point set is
-the same for all members, so $g$ stabilizes it and induces an element of the
-projective stabilizer. Also $g(I_d)=I'_d$. Conversely every element of the
-stabilizer of the point set carrying $I_d$ to $I'_d$ provides an isomorphism.
-More precisely, because the nested subsets $S_i$ are fixed, it suffices to
-consider the finite-index subgroup of the stabilizer that fixes the points
-$P_1,\dots,P_q$ individually. Thus the isomorphism classes are in bijection
-with the orbits of this group on $\Gr(D-m,A_d^{(0)})$. Since the parameter
-space has dimension at
-least $D-q-1$, strictly larger than the dimension $n^2-1-q(n-1)$ of the
-acting group (after including the finite group of permutations, which does not
-change the count), Lemma~\ref{lem:transcendence} gives $|\C|$ orbits and hence
-$|\C|$ classes.
+\emph{Non-isomorphism.} If $q>0$, the common zeros of $I_{d+1}$
+recover the set of $q$ points by Lemma~\ref{lem:evaluation}(ii). Thus the
+linear part of any isomorphism preserves this set and carries $I_d$ to
+$I'_d$. It also preserves the fixed nested subsets recovered in later
+degrees. For $q=0$ there is no point condition. In either case the
+stabilizer of the initial set gives an upper bound on identifications,
+and the strict inequality above gives $|\C|$ classes by
+Lemma~\ref{lem:transcendence}.
 \end{proof}
 
 \begin{proposition}[A first relation of small codimension is not rigid, III:
@@ -561,8 +477,8 @@ Assume that $q\in\{2,3\}$ and $m=q$. Then $|X(H)|=|\C|$.
 \end{proposition}
 
 \begin{proof}
-Let $P_1,\dots,P_m\in\PP(V^*)$ be distinct points with representatives
-$p_1,\dots,p_m$, put
+Fix $P_1,\dots,P_m\in\PP(V^*)$ with linearly independent
+representatives $p_1,\dots,p_m$. Put
 \[
   I_d=\ker\bigl(\mathrm{ev}\colon S_d\to\C^m\bigr),\qquad
   I_{d+1}=\ker\bigl(\mathrm{ev}\colon S_{d+1}\to\C^m\bigr),
@@ -573,17 +489,17 @@ $I_i=\ker(\mathrm{ev}_{S_i})$. Let $P=P_1$ and let
   J=\{k\in I_d:\nabla k(P)=0\}
 \]
 be the space of relations vanishing to order at least two at $P$. We have
-$\dim J=D-m-(n-1)$: the derivative map $I_d\to V^*$, $k\mapsto\nabla k(P)$,
-satisfies $\nabla k(P)\cdot P=d\,k(P)=0$ by Euler's relation, hence has image
-contained in the hyperplane $P^\perp\subset V^*$ of codimension one, and this
-hyperplane is attained in the image (for every linear form $\ell$ vanishing at
-$P$ choose $k=\ell F$ with $F$ vanishing at $P_2,\dots,P_m$ and $F(P)\ne0$).
+$\dim J=D-m-(n-1)$. Indeed, the differential $I_d\to V$ at $p_1$
+has image in $\ker p_1$ by Euler's identity. Every $\ell\in\ker p_1$
+is attained by taking $k=\ell F$, where $F$ has degree $d-1$ with
+$F(p_1)=1$ and $F(p_i)=0$ for $i>1$. Such $F$ exists by interpolation.
 Thus $J$ has dimension $D-m-(n-1)$.
 
 Let $G^0=T/I$ be the graded quotient obtained from the evaluation data as in
-the previous proposition, with Hilbert function $H$. Choose $e$ nested so that
-$P\in S_e$ (possible because $h_e\ge1$), choose $w\in G^0_e$ to be the
-functional that is $1$ at $P$ and $0$ at the other points of $S_e$, and for a
+the previous proposition, with Hilbert function $H$. Choose the nested
+sets so that $P\in S_e$, taking $S_{d+1}$ to be the original set.
+Take $w\in G^0_e$ with values $1$ at $P$ and $0$ at the other points of
+$S_e$. For a
 linear functional $\lambda\colon I_d\to\C$ define the relation change of
 Lemma~\ref{lem:relations}
 \[
@@ -593,9 +509,8 @@ Lemma~\ref{lem:relations}
 \]
 The condition $\theta_\lambda(VI_{d-1})=0$ holds because $I_{d-1}=0$; and
 $w\in G^0_e=\Soc(G^0)\cap G^0_e$ because $e$ is the last degree. This produces
-an algebra $A_\lambda$ with Hilbert function $H$. We consider the family
-parameterized by the points $P_1,\dots,P_m$ and by the restriction
-$\lambda|_J\in J^*$ (the values of $\lambda$ on a complement of $J$ are fixed
+an algebra $A_\lambda$ with Hilbert function $H$. With the points fixed,
+vary $\lambda|_J\in J^*$ (the values of $\lambda$ on a complement of $J$ are fixed
 arbitrarily, say zero).
 
 \emph{Necessary condition for an isomorphism.} Suppose that
@@ -609,18 +524,17 @@ $D\colon V\to S_{e-d+1}$ such that for all $k\in I_d$,
   \lambda'(k)\,w'-\lambda(g^{-1}k)\,gw\equiv-D(k)
   \pmod{I'_e}.
 \]
-Here $gw$ denotes the pullback of the selector $w$ along $g$. Suppose that
-$gP=\rho p$ for the representative $p$ of $P$; then $(gw)(P)=w(gP)=\rho^e$, and
-$w'(P)=1$. For $k\in J$ we have $\nabla k(P)=0$, hence
-$D(k)(P)=\sum_j\partial_jk(P)\,D(x_j)(P)=0$, and evaluating the congruence at
-$P$ gives
+First restrict to isomorphisms whose linear parts fix each marked point.
+Writing $g^*p_1=\rho p_1$ gives $(gw)(p_1)=\rho^e$ and $w'(p_1)=1$.
+For $k\in J$ all first derivatives vanish at $p_1$, so $D(k)(p_1)=0$.
+Consequently
 \[
   \lambda'(k)=\rho^e\,\lambda(g^{-1}k)\qquad(k\in J).
 \]
-Thus, on the subgroup of the linear parts fixing the $m$ points individually,
-the functional $\lambda|_J$ is transported by the contragredient action up to
-the scalar $\rho^e$; the stabilizer has dimension $n^2-m(n-1)$ (including the
-scalars, which act on $\lambda$ through $\rho^e$).
+Thus the restricted functionals are related by an action of the
+pointwise stabilizer in $\GL(V)$ of dimension $n^2-m(n-1)$.
+This action twists the contragredient action on $J^*$ by the character
+$g\mapsto\rho^e$.
 
 \emph{Dimension count.} The parameter variety has dimension
 \[
@@ -632,9 +546,10 @@ and the group acting has dimension at most $n^2-m(n-1)$. Their difference is
   =D-n^2+(m-1)(n-1)-m .
 \]
 Since $D>n^2$ and $(m-1)(n-1)\ge m$ for $n\ge3$, $m\ge2$, this is strictly
-positive (indeed at least $1$). Permutations of the $m$ points give only
-finitely many further identifications, because the subgroup fixing the points
-individually has finite index in the stabilizer of the point set. Hence
+positive. An unmarked isomorphism class in the family splits into at
+most $m!$ classes under pointwise comparisons, since two isomorphisms
+from a common source inducing the same permutation compose, after
+inverting one, to a pointwise comparison. Thus
 Lemma~\ref{lem:transcendence} gives $|\C|$ classes.
 \end{proof}
 
@@ -654,8 +569,8 @@ $H=(1,3,6,1^{[s]})$ with $s=e-2\ge2$.
 
 Assume now $(n,d)\ne(3,3)$. Choose a point $P\in\PP(V^*)$, let
 $E=\ker(P)\subset V$ be the hyperplane it defines (so $\dim E=n-1$), and let
-$I_i$, $i>d$, be evaluation kernels on nested subsets of the single point $P$;
-in particular $I_d=\ker(\mathrm{ev}_P)$. Note that
+$I_i=\ker(\mathrm{ev}_P)$ for all $d\le i\le e$, with $I_i=0$
+below $d$. Note that
 \[
   \Sym^dE\subset I_d
 \]
@@ -663,8 +578,8 @@ in particular $I_d=\ker(\mathrm{ev}_P)$. Note that
 monomials involving only elements of $E$ as forms: we use
 Lemma~\ref{lem:evaluation}). Let $\lambda\colon\Sym^dE\to\C$ be a linear
 functional, extended by zero on a complement of $\Sym^dE$ in $I_d$; choose
-$w\in G^0_e$ to be the value functional at $P$ (which is a nondegenerate
-selector since $h_e=1$) and consider the relation change
+$w\in G^0_e$ to have value one at a fixed representative $p$ of $P$.
+Consider the relation change
 \[
   a=d,\qquad b=e,\qquad
   \theta_\lambda(k)=\lambda(k)w .
@@ -675,7 +590,7 @@ $H$. Since $\nabla k(P)=0$ for $k\in\Sym^dE$ (each factor vanishes at $P$;
 here $d\ge3\ge2$), the argument of Proposition~\ref{gen:m-eq-q} shows that an
 isomorphism $A_\lambda\cong A_{\lambda'}$ implies
 $\lambda'=\rho^e\,\lambda\circ g^{-1}$ on $\Sym^dE$ for the linear part $g$ of
-the isomorphism and a scalar $\rho\ne0$ with $gP=\rho p$; the scalar $\rho^e$
+the isomorphism and a scalar $\rho\ne0$ with $g^*p=\rho p$. The scalar $\rho^e$
 does not affect the projective parameter $[\lambda]$. Indeed $g$ fixes the
 point $P$ as a point of $\PP(V^*)$, so
 $g^{T}p$ is a scalar multiple of $p$ for a representative $p$ of $P$, and
@@ -721,11 +636,11 @@ We begin with the structure of the associated graded algebra.
 
 \begin{lemma}[The graded algebra is a pure cube]\label{gen:chain-graded}
 Let $G=T/I$ be the associated graded algebra of an algebra with Hilbert
-function $H=(1,3,6,1^{[s]})$. Then there exist a nonzero linear form
+function $H=(1,3,6,1^{[s]})$, $s\ge2$. Then there exist a nonzero linear form
 $\lambda\in V^*$, generators $z_i\in G_i$ of the one-dimensional spaces
 $G_i$ ($3\le i\le e$) such that
 \begin{enumerate}[label=(\roman*)]
-\item $G_1=V$, $G_2=\Sym^2V$ and $\dim G_i=1$ for $i\ge3$;
+\item $G_1=V$, $G_2=\Sym^2V$ and $\dim G_i=1$ for $3\le i\le e$,
 \item for $i\ge3$ and $v\in V$ one has $z_i v=\lambda(v)z_{i+1}$ (with
   $z_{e+1}=0$), after a rescaling of the $z_i$;
 \item for $a,b,c\in V$ one has $(ab)c=\lambda(a)\lambda(b)\lambda(c)z_3$.
@@ -733,40 +648,17 @@ $G_i$ ($3\le i\le e$) such that
 \end{lemma}
 
 \begin{proof}
-We have $h_1=3$, $h_2=6=N_2(3)$, so $G_2=\Sym^2V$; and $h_i=1$ for $i\ge3$.
-
-\emph{The linear multiplications.} For $i\ge3$ the multiplication
-$G_i\otimes G_1\to G_{i+1}$ is nonzero (as $G$ is generated in degree one and
-$\dim G_{i+1}=1$), so there is a nonzero linear form $\lambda_i\in V^*$ with
-$a v=\lambda_i(v)a$ for $a\in G_i$. Associativity, applied to $a\in G_i$ and
-$v,w\in V$, gives
-\[
-  \lambda_i(v)\lambda_{i+1}(w)a=(av)w=a(vw)=(aw)v
-  =\lambda_i(w)\lambda_{i+1}(v)a ,
-\]
-hence $\lambda_i$ and $\lambda_{i+1}$ are proportional. Rescaling the $z_i$
-(the only freedom in the one-dimensional spaces $G_i$) makes all $\lambda_i$
-equal to a common nonzero $\lambda$, proving (ii).
-
-\emph{The cubic.} Let $T_3\colon V^{\otimes3}\to G_3$ be the multiplication
-map, $T_3(a,b,c)=(ab)c$. It is symmetric: $T_3(a,b,c)=T_3(a,c,b)$ because
-$(ab)c=(ac)b$ in the commutative algebra, and $T_3(a,b,c)=T_3(b,a,c)$ because
-$ab=ba$; hence it is a symmetric trilinear form. By (ii), for $a,b,c,d\in V$,
-\[
-  (abc)d=T_3(a,b,c)\lambda(d)z_4
-  \qquad\text{and}\qquad
-  (abc)d=(abd)c=T_3(a,b,d)\lambda(c)z_4 .
-\]
-Thus $T_3(a,b,c)\lambda(d)=T_3(a,b,d)\lambda(c)$ for all $a,b,c,d$. Choosing
-$d$ with $\lambda(d)\ne0$ and fixing $a,b$, it follows that $T_3(a,b,\cdot)$ is
-proportional to $\lambda$; write $T_3(a,b,c)=\gamma(a,b)\lambda(c)$ with
-$\gamma$ symmetric bilinear. Symmetry in $b,c$ gives
-$\gamma(a,b)\lambda(c)=\gamma(a,c)\lambda(b)$; choosing $b\in\ker\lambda$ and
-$c$ with $\lambda(c)\ne0$ gives $\gamma(a,b)=0$ for all $a$ and all
-$b\in\ker\lambda$. Hence $\gamma(a,b)=\kappa\lambda(a)\lambda(b)$ for some
-$\kappa\in\C$, i.e.\ $T_3(a,b,c)=\kappa\lambda(a)\lambda(b)\lambda(c)$. The
-form $T_3$ is nonzero (since $G_3\ne0$), so $\kappa\ne0$; rescaling $z_3$
-absorbs $\kappa$, proving (iii).
+Since $h_2=6=N_2(3)$ and $h_i=1$ for $3\le i\le e$, (i) holds.
+Choose generators of $G_3,G_4$, available since $s\ge2$. In these
+coordinates the cubic product is a nonzero symmetric form $T_3$, and
+multiplication $G_3\otimes V\to G_4$ is a nonzero linear form $\lambda$
+on $V$. The tensor $T_3(a,b,c)\lambda(d)$ is symmetric in all four
+variables. Setting one argument in $\ker\lambda$ and taking $\lambda(d)=1$
+shows that $T_3$ vanishes whenever any of its arguments is in $\ker\lambda$.
+Choose $x$ with $\lambda(x)=1$. For all $3\le i\le e$ every product with
+one argument in $\ker\lambda$ vanishes in $G_i$, by grouping three
+factors. Hence $x^i$ spans $G_i$ and is nonzero. Setting $z_i=x^i$
+proves the two multiplication formulas.
 \end{proof}
 
 \begin{lemma}[A normal form]\label{gen:chain-model}
@@ -796,7 +688,7 @@ Lemma~\ref{gen:chain-transformations} below.
 
 \begin{proof}
 Choose $x\in V$ with $\lambda(x)\ne0$ and lift it to an element of $\m$, again
-denoted $x$; choose a complement $E$ to $\C x$ in $V$ and lifts. Since
+denoted $x$. Take $E=\ker\lambda$ and choose linear lifts of $E$. Since
 $x^e$ has nonzero image in $G_e$, we have $x^e\ne0$; then $x^j\notin\m^{j+1}$
 for $1\le j\le e$ (otherwise $x^e\in\m^{e+1}=0$), so $x^3,\dots,x^e$ is a
 basis of $\m^3$ filtered by the spaces $\m^j$, proving (i).
@@ -826,14 +718,14 @@ etc.; products of length at least four involving an element of $E$ vanish
 because they contain a factor in $\m^{e+1}$ after the reductions, or because
 they are of the form $C(\cdot)x^ew=0$ or $B(\cdot)x^ew=0$.
 
-Conversely, for arbitrary $B\in\Sym^2E^*$ and $C\in\Sym^3E^*$, the algebra
-presented by the generators $x,u,v$ and the relations displayed above has
-Hilbert function $H$: the words $1,x,u,v,x^2,xu,xv,u^2,uv,v^2,x^3,\dots,x^e$
-form a basis closed under reduction, reductions never lower degree (they
-replace a word in degree $\ge3$ by a multiple of $x^e$, and $e\ge4$), and the
-numbers of words of degree $j$ are $1,3,6,1,1,\dots$; hence
-Lemma~\ref{lem:powers} applies. The algebra is generated by $x,u,v$, so it is
-local with residue field $\C$ and its maximal ideal has the prescribed powers.
+Conversely, start from the graded quotient with no relations below
+degree three and with evaluation at $\lambda$ in all degrees $3$ through
+$e$. Its cubic kernel is $x^2 E\oplus x\Sym^2 E\oplus\Sym^3 E$.
+Use Lemma~\ref{lem:relations} to change these relations by multiples of
+$x^e$ with coefficients $0,B,C$, respectively. There is no degree-two
+kernel and $x^e$ lies in the socle, so every pair is allowed. The lemma
+gives the asserted powers and a basis consisting of all words through
+degree two and $x^3,\ldots,x^e$.
 The last assertion is proved below (Lemma~\ref{gen:chain-transformations});
 we add here the invariance statement needed for the finiteness proof.
 
@@ -856,22 +748,16 @@ condition $x'^2u'=0$ reads
   y(u)^2\,q_u(x)+\bigl(2aB(\tau,Pu)+C(\tau,\tau,Pu)\bigr)x^e=0,
   \qquad y(u)=ax+p(x),
 \end{equation}
-modulo terms that contain at least three transverse factors; here we used
-$x^2E=0$, $xE^2\subset\C x^e$, $E^3\subset\C x^e$, $E^4=0$ and
-$x^eE=x^{e-3}x^2(-)E=0$. Since $y(u)^2$ is a series in $x$ with leading term
-$a^2x^2$, equation \eqref{gen:chain-qorder} forces
+since every omitted product has length at least four and contains a
+factor from $E$. As $y(u)^2$ has leading term $a^2x^2$, this forces
 \begin{equation}\label{gen:chain-qform}
   q_u(x)=-\frac{2aB(\tau,Pu)+C(\tau,\tau,Pu)}{a^2}\,x^{e-2}
-  \quad\text{modulo }\C x^{e-1}.
+  \quad\text{modulo }\langle x^{e-1},x^e\rangle.
 \end{equation}
-In particular the non-transverse part of every coordinate change has order at
-least $e-2$. Consequently the correction terms $p,q_u,R_0,S_u$ contribute to
-$x'u'v'$ and $u'v'w'$ only products that contain at least four transverse
-factors ($E^4=0$), a transverse factor carrying a factor $x^e$
-(giving $x^eE=0$), or a purely $x$-divisible factor of degree at least
-$2e-3>e$ (using the order bound above, and $e\ge4$). Therefore they do not
-affect the coefficients $B',C'$ computed below, and $(B,C)$ depends only on
-the linear data $(a,\tau,P)$.
+Thus each $q_u$ has order at least $e-2$. In the expansions of $x'u'v'$
+and $u'v'w'$, all terms involving corrections and an $E$ factor vanish
+by length. A purely $x$ term has order at least $1+2(e-2)>e$. Thus the
+changes in $B,C$ depend only on $(a,\tau,P)$.
 Conversely, for every $(a,\tau,P)$ and every pair $(B,C)$ of normal-form data,
 taking $p=R_0=S_u=0$ and $q_u$ given by \eqref{gen:chain-qform} produces a
 normal-form coordinate system with linear part $(a,\tau,P)$: the relations
@@ -903,33 +789,19 @@ lifts have the shape
 with $p,q_u\in\C[x]$ of order at least $2$ (indeed $q_u$ has order at least
 $e-2$ by \eqref{gen:chain-qorder}) and $R_0,S_u\in xE+E^2$.
 
-\emph{The powers.} Expanding $(x')^e=(ax+\tau+p+R_0)^e$ in $A$, every term
-containing a transverse factor is a product of a factor $x^e$ with an element
-of $xE+E^2$, or of at least four transverse factors; by $x^2E=0$,
-$xE^2\subset\C x^e$, $E^3\subset\C x^e$, $E^4=0$ and the order bound
-$2e-3>e$ all such terms vanish. Hence $x'^e=a^ex^e$.
-
-Next, for $u,v,w\in E$,
+Since $e\ge4$, all length-$e$ terms involving $E$ vanish and all
+higher-order terms are zero by truncation. Thus $x'^e=a^ex^e$.
+By the order estimates of Lemma~\ref{gen:chain-model}, the products
+of three generators satisfy
 \[
-  x'u'v'=x'(Pu)(Pv)
-  +\text{correction terms involving }p,q_u,R_0,S_u .
+\begin{aligned}
+ B'(u,v)a^e x^e &= x'u'v'
+   =\big(aB(Pu,Pv)+C(\tau,Pu,Pv)\big)x^e,\\
+ C'(u,v,w)a^e x^e &= u'v'w'=C(Pu,Pv,Pw)x^e.
+\end{aligned}
 \]
-Each correction term vanishes by the same list of relations (it contains at
-least four transverse factors, a factor $x^eE$, or a pure factor of degree at
-least $2e-3>e$). Thus
-\[
-  x'u'v'=(ax+\tau)(Pu)(Pv)
-  =aB(Pu,Pv)x^e+C(\tau,Pu,Pv)x^e .
-\]
-In the coordinates $(x',u',v')$ the same product equals $B'(Pu,Pv)x'^e
-=a^eB'(Pu,Pv)x^e$, because the class of $u'$ in $V$ is $Pu$ and $B'$ is
-evaluated on classes; comparing coefficients of $x^e$ gives
-\[
-  a^eB'(Pu,Pv)=aB(Pu,Pv)+C(\tau,Pu,Pv),
-\]
-which is \eqref{gen:chain-transform} for $B'$. Similarly $u'v'w'=(Pu)(Pv)(Pw)
-=C(Pu,Pv,Pw)x^e$, while in the new coordinates the same product equals
-$C'(Pu,Pv,Pw)x'^e=a^eC'(Pu,Pv,Pw)x^e$; hence $C'=a^{-e}P^*C$. This proves the
+Here $u'$ is the primed generator indexed by $u$, with linear part $Pu$.
+This proves the
 formulas for the two systems of one algebra. Conversely, given a normal-form
 system $(x,u,v)$ and $(a,\tau,P)$, the lifts
 \[
@@ -978,12 +850,11 @@ classes.
 \emph{Case $C=Y^3$ (a cube).} For a cube the polar space is one-dimensional,
 spanned by $Y^2$. By a translation we may remove the $Y^2$-component of $B$;
 write $B=\beta YZ+\gamma Z^2$ in coordinates $Y,Z$ on $E$ (where $C=Y^3$).
-The transformations preserving the shape of the normal form are
-$Y\mapsto aY$, $Z\mapsto cY+dZ$ (with $a,d\ne0$), composed with a further
-translation killing the $Y^2$-component. Modulo these, if $\gamma\ne0$ we can
-choose $c=-\beta a/(2\gamma)$ to remove the mixed term, and then rescale to get
-$B=Z^2$; if $\gamma=0$ and $\beta\ne0$, rescale to get $B=YZ$; if $B=0$, it
-stays zero. Thus there are at most three classes in this case.
+Take $a=1$ and use substitutions $Y\mapsto Y$, $Z\mapsto cY+dZ$,
+$d\ne0$, which preserve $C$. After each substitution remove the
+$Y^2$-term by translation. If $\gamma\ne0$, take $c=-\beta/(2\gamma)$
+and scale $d$ to get $B=Z^2$. If $\gamma=0$ the choices are $B=0$
+and, after scaling, $B=YZ$. This leaves at most three classes.
 \end{proof}
 
 \begin{proposition}[Finiteness of the exceptional chain]\label{gen:chain-finite}
@@ -1016,9 +887,8 @@ $H=(1,3,6,1^{[s]})$ with $s\ge2$; in every other case $|X(H)|=|\C|$.
 \end{theorem}
 
 \begin{proof}
-If $H$ is a full truncation the assertion follows from
-Theorem~\ref{thm:truncation} (one class), and the theorem is stated for the
-non-truncation case. Let $H$ be not a full truncation, so $d\ge3$ exists. If
+When $q\le3$ we have $q\le m$. Indeed $m<q$ would give $m\le2\le d$,
+contradicting $q\le m^{\langle d\rangle}=m$. If
 $q\ge4$, Proposition~\ref{gen:q-large} gives $|\C|$ classes. If $q\le3$ and
 $m>q$, Proposition~\ref{gen:m-gt-q} gives $|\C|$ classes. If $m=q\in\{2,3\}$,
 Proposition~\ref{gen:m-eq-q} gives $|\C|$ classes. If $m=q=1$, then either
@@ -1084,7 +954,7 @@ Let $L=\max\{i:h_i\ge i+1\}$ as in \S\ref{subsec:reduction}.
 
 If $c\ge4$: if $L\ge4$, then $d=2<L$ and
 Proposition~\ref{gen:reduction}(ii) applies (with $L\ge4$). If $L\le3$, then
-$b\ge c\ge4$ forces $L\ge3$, hence $L=3$; then $r=h_4=c\ge4$ and
+$b\ge4$ by Macaulay's inequality, so $L=3$ and $r=h_4=c\ge4$. Thus
 Proposition~\ref{gen:reduction}(i) applies. Either way $|X(H)|=|\C|$.
 
 Assume now $c\le3$ and $b\ge10$. Since $h_3=b\ge10\ge4$ we have $L\ge3$. If
@@ -1092,24 +962,19 @@ $L\ge4$, then $h_4=c\ge5$, contradicting $c\le3$. Hence $L=3$; since $d=2<3$
 and $h_3=b\ge10$, Proposition~\ref{gen:reduction}(ii) applies and gives
 $|X(H)|=|\C|$.
 
-In the remaining cases $1\le b\le9$ and $0\le c\le3$. We show $c\le b$: if
-$c>b$, then $c\le3$ forces $b\le2$ and $c\in\{2,3\}$; but Macaulay's
-inequality gives $h_4\le h_3^{\langle3\rangle}\le2$ when $h_3\le2$: for
-$h_3=1$ the binomial expansion is $1=\binom11$, so
-$1^{\langle3\rangle}=\binom21=1$; for $h_3=2$ the expansion is
-$2=\binom22+\binom11$, so $2^{\langle3\rangle}=\binom33+\binom22=2$. This
-contradicts $c>b\ge2$. The monotonicity
-of $h_i$ for $i\ge4$ follows from $h_i\le c\le3<i$ together with Macaulay's
-inequality.
+For $c\le3$ we have $c\le b$ automatically if $b\ge3$. Otherwise
+the degree-three expansions $1=\binom33$ and $2=\binom33+\binom22$
+have successors $1$ and $2$, respectively, so again $c\le b$. Since
+$h_4\le3$, Macaulay's bound gives monotonicity from degree four onwards.
 \end{proof}
 
 \medskip
-\noindent\emph{Six or more quadratic outputs.} The case $m\ge6$ is where the
-quadratic layer is large; we handle it by an explicit parameter count. Recall
-that for a canonical presentation $(T,I)$ we write $M_j=I_j^\perp\subset
-\Sym^jV^*$; the spaces $M_j$ satisfy the contraction condition
-$c_v(M_{j+1})\subset M_j$ for all $v\in V$ (Lemma~\ref{lem:evaluation}(iv)),
-where $c_v$ is contraction of the last variable. We have $\dim M_j=h_j$.
+\noindent\emph{Six or more quadratic outputs.} Use the dual spaces
+$M_j=I_j^\perp\subset\Sym^j V^*$ of the graded relation spaces $I_j$.
+For $v\in V$ let $c_v$ be contraction in one variable. Then
+$\langle c_vF,k\rangle=\langle F,vk\rangle$ under the symmetric tensor
+pairing. Hence $VI_j\subseteq I_{j+1}$ is equivalent to
+$c_v(M_{j+1})\subseteq M_j$ for all $v$. We have $\dim M_j=h_j$.
 
 \begin{proposition}[Six or more quadratic outputs]\label{gen:six-quadratic}
 Assume $m\ge6$ and $n\ge4$. Then $|X(H)|=|\C|$.
@@ -1121,8 +986,8 @@ $0\le c\le3$ and $c\le b$; in particular $b>c$ or $b=c\in\{1,2,3\}$. We
 distinguish three constructions.
 
 \emph{(a) The case $b>c$.} Choose a three-dimensional subspace
-$U\subset V^*=\Sym^1V^*$, and c distinct points $q_1,\dots,q_c\in\PP(U)$ (if
-$c=0$ no points are chosen). We build the dual relation spaces:
+$U\subset V^*$ and $c$ points $q_1,\dots,q_c\in\PP(U)$ with independent
+representatives, allowing the empty set. Define the dual spaces as follows.
 \begin{itemize}
 \item $M_2\subset\Sym^2V^*$ is any $m$-dimensional subspace containing
   $\Sym^2U$ (which has dimension $6$; this is possible since $m\ge6$); we fix
@@ -1134,12 +999,9 @@ $c=0$ no points are chosen). We build the dual relation spaces:
   $|S_j|=h_j$; exactly as in the proof of Lemma~\ref{gen:tail} this is
   possible because $h_j\le c$ and $h_j$ is nonincreasing for $j\ge4$.
 \end{itemize}
-Then the $M_j$ satisfy the contraction conditions: for $v\in U$ the
-contractions of $\Sym^3U$ land in $\Sym^2U\subset M_2$, and
-$c_v(q_i^4)=4q_i(v)q_i^3\in M_3$, $c_v(q_i^{j+1})\in M_j$ by nestedness;
-for arbitrary $v\in V$ the contraction of a form supported on $U$ depends
-only on the component of $v$ in $U^*$, so the same computation covers all
-$v$. Hence
+For $v\in V$ contraction maps $\Sym^3 U$ into $\Sym^2 U\subset M_2$
+and $q_i^{j+1}$ to a multiple of $q_i^j$. Nestedness thus gives the
+required contraction conditions. Hence
 $I=\bigoplus M_j^\perp$ is a homogeneous ideal of $T$ with
 $\dim T_j/I_j=\dim M_j=h_j$; by Lemma~\ref{lem:powers} the quotient has
 Hilbert function $H$.
@@ -1154,25 +1016,16 @@ $b-c=x$, $10-b=y$, so that $x+y=10-c$ and $x,y\ge1$; then
 \[
   (b-c)(10-b)=xy\ge x+y-1=9-c .
 \]
-The acting group is the stabilizer in $\mathrm{PGL}(U)$ of the (unordered)
-point set $\{q_1,\dots,q_c\}$; its dimension is $8-2c$ (the $\PGL_3$ orbit of
-$c$ distinct points has dimension $2c$). Since $m\ge6$, the quadratic space
-$M_2$ is fixed (including its part outside $\Sym^2U$); an isomorphism must
-preserve $M_2$ and hence $U$: the smallest support of $M_2$ (in the sense of
-Lemma~\ref{lem:essential}) is $U$, because $M_2$ contains $\Sym^2U$. Thus the
-only identifications of the $M_3$-parameter come from the stabilizer of the
-point set. (More invariantly, the smallest support of $M_3$ lies in $U$ and
-contains the $c$ points recovered from $M_4$; a linear isomorphism carrying
-one member of the family to another induces a linear isomorphism between these
-smallest supports which maps the recovered point set to itself, and this gives
-the same bound $8-2c$ for the identifications even if the smallest support of
-$M_2$ were larger than $U$.) Since
-\[
-  (b-c)(10-b)\ge9-c>8-2c ,
-\]
-Lemma~\ref{lem:transcendence} gives $|\C|$ classes. (The fourth and higher
-layers are determined by the points; the points are contained in $M_3$ by
-construction, and are recovered from $M_4$ whenever $c\ge1$.)
+Restrict to the locus where the smallest support of $M_3$ is $U$.
+This is open by the contraction rank criterion of
+Lemma~\ref{lem:essential}. It is nonempty because $b>c$ permits adding
+a smooth ternary cubic independent of the prescribed cubes and completing
+to dimension $b$. Every equivalence must then preserve $U$. When $c>0$
+the common zeros of $M_4^\perp$ recover the $c$ points. On $M_3$ the
+possible identifications are therefore bounded by the stabilizer in
+$\PGL(U)$ of that unordered set. Its dimension is $8-2c$, since ordered
+independent points form an open orbit and permutations are finite. As
+$(b-c)(10-b)\ge9-c>8-2c$, Lemma~\ref{lem:transcendence} gives $|\C|$ classes.
 
 \emph{(b) The case $b=c\in\{1,2,3\}$ and $m\le N-2$.} Choose $b$ distinct
 points $q_1,\dots,q_b$ on the coordinate line $\PP\langle x_1^*,x_2^*\rangle
@@ -1186,10 +1039,13 @@ contractions of $q_i^3$ are multiples of $q_i^2$, so all we need is
 $q_i^2\in M_2$. This is possible; the parameter space is the Grassmannian
 $\Gr(m-b,N-b)$ of dimension $(m-b)(N-m)$.
 
-The group acting is the stabilizer in $\PGL_n$ of the $b$ points
-$q_1,\dots,q_b$: its dimension is $n^2-n$ for $b=1$, $(n-1)^2$ for $b=2$ and
-$n^2-2n$ for $b=3$ (orbit dimensions $n-1$, $2(n-1)$, $2n-1$ of the ordered
-tuple). We claim
+As $M_3^\perp$ recovers the $b$ points by
+Lemma~\ref{lem:evaluation}(ii), identifications are bounded by their
+stabilizer in $\PGL_n$. For $b=1,2$ the orbit dimensions are $n-1$
+and $2(n-1)$. For $b=3$ the points are collinear, so the orbit has
+dimension $2(n-2)+3=2n-1$, by choosing the line and an ordered triple
+on it. Thus the stabilizer dimensions are respectively $n^2-n$,
+$(n-1)^2$ and $n^2-2n$. We claim
 \[
   (m-b)(N-m)\ge 2(N-b-2)>\dim(\text{stabilizer}).
 \]
@@ -1242,45 +1098,33 @@ Lemma~\ref{lem:relations} with
   a=3,\qquad b=e,\qquad \theta(k)=\varphi(k)\,w ,
 \]
 where $w\in G^0_e$ is a nonzero element. This gives algebras $A_\varphi$ with
-Hilbert function $H$. We fix the points $q_1,\dots,q_b$ and vary $F$; we
-shall show that if $A_\varphi\cong A_{\varphi'}$ for two functionals with the
-same fixed points, then $[F']=[F\circ(g|_E)^{-1}]$ for some linear map $g$,
-so that the classes of $F$ modulo the linear action described below give
-distinct isomorphism classes.
+Hilbert function $H$. Keep the points and $w$ fixed. For each projective
+class $[F]$ choose one representative and extension $\varphi$.
 
-Suppose $A_\varphi\cong A_{\varphi'}$ and let $g$ be the linear part of an
-isomorphism. Since the two algebras have the same initial ideal, $g$ carries
-the ideal of one presentation to that of the other and hence preserves the
-intrinsic spaces $I_2,I_3$; thus $g(I_2)=I_2$, so $g(q)=\lambda q$ for some
-$\lambda\ne0$, and $g$ permutes the common zeros of $I_3$, which are the point
-set $\{q_1,\dots,q_b\}$. Consequently $g(E)=E$, $g$ permutes the nested sets
-$S_j$ and, in particular, $g$ preserves the single point $p$ of $S_e$. Since
-$G^0_e$ is one-dimensional, spanned by the evaluation at $p$, we have
-$w(p)\ne0$.
+Suppose $A_\varphi\cong A_{\varphi'}$ with linear part $g$. The
+associated graded ideals agree, so $g$ preserves $I_2,I_3$, hence
+the line $\C q$ and the common zeros of $I_3$. The latter are the
+$b$ points $q_i$ by Lemma~\ref{lem:evaluation}. Thus $g$ preserves $E$
+and the marked factor line $\C z\subset E$.
 
-By \eqref{eq:transport-general}, for $\kappa\in I_3$,
+For $k\in\Sym^3 E$, all first derivatives vanish at each $q_i$ since
+every factor in $E$ vanishes there. The derivative term in
+\eqref{eq:transport-general} therefore evaluates to zero at every
+surviving point in degree $e$. Its class in $G^0_e$ is zero. Restricting
+the transport equation to $\Sym^3 E$ gives
 \[
-  \theta'(\kappa)-g_e\theta(g^{-1}\kappa)\equiv-D(\kappa)
-  \pmod{I'_e},
+  F'\otimes w
+  =\bigl(F\circ\Sym^3((g|_E)^{-1})\bigr)\otimes g_e w
+  \quad\text{in }(\Sym^3 E)^*\otimes G^0_e .
 \]
-where $D(\kappa)=\sum_j\partial_j\kappa\,D(x_j)$. For $\kappa=k\in\Sym^3E$
-and for every $i$ we have $\partial_jk(q_i)=0$: indeed $k$ is a linear
-combination of products of three elements of $E$, each of which vanishes at
-$q_i\in E^\perp$ (as $E=\bigcap_i\ker q_i$), so every first derivative of $k$
-at $q_i$ vanishes; in particular $D(k)(q_i)=0$ for all $i$, hence
-$D(k)(p)=0$. Evaluating the congruence at $p$, and using $g(p)=\rho p$ for
-some $\rho\ne0$ together with $w(p)\ne0$, we obtain
-\[
-  \varphi'(k)=\rho^{-e}\varphi(g^{-1}k),
-\]
-that is, $[F']=[F\circ(g|_E)^{-1}]$ as elements of $\PP(\Sym^3E^*)$: the
-scalar $\rho^{-e}$ is irrelevant for this projective statement.
+Since $w$ and $g_e w$ are nonzero, the desired projective relation
+follows for nonzero $F$ without any restriction on $h_e$.
 
 The parameter space for the functional $F$ is $\PP(\Sym^3E^*)$, of dimension
 \[
   \dim\PP(\Sym^3E^*)=N_3(r)-1,
 \]
-where $r=\dim E\ge2$. The group acting is the stabilizer of the marked line
+where $r=\dim E\ge2$. We bound identifications by the stabilizer of the marked line
 $\C z$ in $\PGL(E)$: the line $\C z$ is intrinsically marked because $z$ is
 the factor of the quadric $q=x_1z$ which belongs to $E$ (while $x_1\notin E$).
 The stabilizer of a line in $\PGL(E)$ has dimension $r^2-r$, so the parameter
@@ -1293,14 +1137,10 @@ Lemma~\ref{lem:transcendence} gives $|\C|$ classes.
 \end{proof}
 
 \medskip
-\noindent\emph{The residual cases: statement of the delegation.} After
-Proposition~\ref{gen:first-reduction} and
-Proposition~\ref{gen:six-quadratic} we are left with $m\in\{3,4,5\}$. The
-following proposition records the complete delegation to the remaining
-subsections, in the form in which it is used in the proof of
-Theorem~\ref{thm:general}.
+\noindent\emph{The remaining quadratic cases.} For $m\in\{3,4,5\}$
+we reduce to three variables, except at a single numerical endpoint.
 
-\begin{proposition}[Delegation of the quadratic case]\label{gen:delegation}
+\begin{proposition}[Reduction to the ternary constructions]\label{gen:delegation}
 Let $H$ be admissible with $n\ge3$, $h_2=m\in\{3,4,5\}$, $h_2<N_2(n)$ and
 $e\ge3$, and assume that $H$ is not a full truncation. Let $b=h_3$ and
 $c=h_4$. After the cases already settled in
@@ -1334,11 +1174,12 @@ Table~\ref{tab:classification} (restricted to this range).
 \end{proposition}
 
 \begin{proof}
-The reductions of Propositions~\ref{gen:first-reduction} and
+By Macaulay growth the largest possible $h_3$ for $m=3,4,5$ is
+respectively $4,5,7$. Thus Propositions~\ref{gen:first-reduction} and
 \ref{gen:six-quadratic} leave exactly the cases (i)--(iv). Each of the cited
 results is proved for ternary algebras (embedding dimension three); the
 passage to embedding dimension $n\ge4$ is by adjoining $n-3$ generators
-annihilated by the maximal ideal, an operation which adds $1$ to $h_1$ and
+annihilated by the maximal ideal, an operation which adds $n-3$ to $h_1$ and
 leaves $h_i$ unchanged for $i\ge2$, and which reflects isomorphism by
 Lemma~\ref{lem:cancellation}. The ternary Hilbert functions
 $(1,3,m,b,c,\dots)$ occurring are admissible because the Macaulay inequalities
@@ -1432,9 +1273,8 @@ for $\kappa\in\Sym^2W$,
 \[
   \pi(\theta')(\kappa)=\Sym^3(\bar g)\,\pi(\theta)(g^{-1}\kappa),
 \]
-where $\bar g$ is the linear map induced by $g$ on $V/W$: indeed
-$g_3\theta(g^{-1}\kappa)$ projects to $\Sym^3(\bar g)\pi(\theta)
-(g^{-1}\kappa)$, while $\pi(D(\kappa))=0$. Thus the projected maps
+where $\bar g$ is the map induced by $g$ on $V/W$. Here we used the
+equivariance of the projection and $\pi(D(\kappa))=0$. The maps
 \[
   \bar\theta=\pi\circ\theta\colon\Sym^2W\longrightarrow\Sym^3(V/W)
 \]

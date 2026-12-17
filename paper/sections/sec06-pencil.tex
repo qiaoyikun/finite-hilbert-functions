@@ -1,12 +1,9 @@
 \subsection{A pencil through four points}\label{subsec:four-points}
 
-In this subsection we treat the family $n=3$, $m=h_2=4$, $1\le b=h_3\le3$. The
-graded algebra of the canonical presentation is the coordinate ring of a
-complete intersection of two quadrics in $\PP^2$, and the further relations
-are deformations supported at a pencil of four points. The main result is the
-following proposition; together with the reductions of
-\S\ref{subsec:quadratic-relation} it covers the case $m=4$, $1\le h_3\le3$ of
-the general theorem.
+For $n=3$, $m=h_2=4$ and $1\le b=h_3\le3$, we start from the
+coordinate ring of a complete intersection of two quadrics in $\PP^2$.
+The four base points of this pencil form a projective frame. We vary
+either the cubic relation space or its higher-degree corrections.
 
 \begin{proposition}\label{prop:four-points}
 Let $H$ be an admissible Hilbert function with $n=h_1=3$, $h_2=4$ and
@@ -65,9 +62,8 @@ so that $\dim_\C R_j=4$ for every $j\ge2$.
 \end{lemma}
 
 \begin{proof}
-(i) Both $Q_1$ and $Q_2$ vanish at $P_1,P_2,P_3,P_4$ by direct substitution:
-$Q_1(P_1)=0\cdot(0-0)=0$, $Q_2(P_1)=0\cdot(0-1)=0$, etc.; at $P_4=(1:1:1)$
-both factors vanish because $y-z=0$ and $z-x=0$. Conversely, if
+(i) Both quadrics vanish at the coordinate points and at $P_4$.
+Conversely, if
 $(x:y:z)\ne(0:0:0)$ satisfies $x(y-z)=y(z-x)=0$, then either two of
 $x,y,z$ vanish, giving one of $P_1,P_2,P_3$, or all three are nonzero, in
 which case $y=z$ and $z=x$, giving $P_4$. The four points are distinct and no
@@ -130,25 +126,22 @@ isomorphism, in every degree $j\ge2$.
 
 \begin{remark}\label{pen:frame}
 Let $g\in\GL(V)$, and let $(gF)(p)=F(p\circ g)$ be the induced action on
-forms; the corresponding projectivity of $\PP(V^*)$ sends $[p]$ to $[p\circ
-g]$. If $g$ preserves the pencil $\langle Q_1,Q_2\rangle$, then this
+forms. The pullback on covectors sends $p$ to $p\circ g$. If $g$
+preserves the pencil $\langle Q_1,Q_2\rangle$, the induced
 projectivity maps the common zero set onto itself and hence permutes the four
 frame points $P_1,\dots,P_4$. Since the four points are a projective frame of
 $\PP^2$, a projectivity is determined by the induced permutation, and only
 finitely many permutations occur; thus the group of projective linear parts
-preserving the pencil is finite (a subgroup of $\mathfrak S_4$). The linear
-group itself is the product of this finite group with the scalars
-$\lambda I$, $\lambda\in\C^*$; the scalars act trivially on $\PP(V^*)$ and
-multiply every form of degree $d$ by $\lambda^d$.
+preserving the pencil is finite (a subgroup of $\mathfrak S_4$). Its
+inverse image in $\GL(V)$ is a finite union of scalar cosets. Scalars
+act trivially on $\PP(V^*)$ and multiply every degree-$d$ form by their
+$d$-th power.
 \end{remark}
 
 \medskip
-\noindent\emph{The graded quotient and its word basis.} The following
-construction produces the graded quotient $G^0=T/I^0$ which serves as the
-starting point for both deformations, exactly as in the reduction of
-\S\ref{subsec:first-relation}. The only difference from
-Proposition~\ref{gen:reduction} is that the roles of the two quadrics are
-played by the pencil above.
+\noindent\emph{The graded quotient and its word basis.}
+We record the graded quotient with evaluation in every degree from
+degree three onwards. In the case $c<b$ we will vary the cubic kernel.
 
 \begin{lemma}\label{pen:base}
 Let $e\ge3$ and let $c=h_4$ (with $c=0$ if $e=3$). Let
@@ -219,11 +212,9 @@ Assume $c<b$. Then $|X(H)|=|\C|$.
 \end{lemma}
 
 \begin{proof}
-Choose nested subsets
-$\varnothing\subseteq D_e\subseteq\cdots\subseteq D_4\subseteq
-\{P_1,\dots,P_4\}$ with $|D_j|=h_j$ for $4\le j\le e$; they exist since
-$h_4=c$ and $h_j$ is nonincreasing for $j\ge4$, so $h_j\le c$ for $j\ge4$.
-Define
+Take $D_4=\varnothing$ if $e=3$. Otherwise choose nested subsets of
+the frame $D_e\subseteq\cdots\subseteq D_4$ with $|D_j|=h_j$. Such a
+choice exists by monotonicity. Define
 \[
   I^0_1=0,\quad I^0_2=\langle Q_1,Q_2\rangle,\quad
   I^0_j=\{f\in S_j:\ f(q)=0\ \forall q\in D_j\}\quad(4\le j\le e).
@@ -239,8 +230,9 @@ where $\widetilde K$ is the inverse image of $K$ in $S_3$. Then
 $I(K)\subset T$ is a homogeneous ideal: it suffices to check
 $T_1I(K)_2\subset I(K)_3$ and $T_1I(K)_3\subset I(K)_4$, the remaining
 inclusions being those of $I^0$ (Lemma~\ref{pen:base}). The first is clear;
-for the second, an element of $\widetilde K$ vanishes on $D_4$, so its
-product with any linear form vanishes on $D_4$ too and lies in $I^0_4$.
+for the second, an element of $\widetilde K$ vanishes on $D_4$ and so
+does its product with a linear form. If $e=3$ this product is already
+zero by truncation.
 Moreover $I(K)\cap T_1=0$.
 
 We claim that $A(K)=T/I(K)$ has Hilbert function $H$. Since $I(K)$ is
@@ -249,8 +241,8 @@ dimension $4$, $A(K)_3\cong R_3/K$ has dimension $4-(4-b)=b$, and
 $A(K)_j=S_j/I^0_j$ has dimension $h_j$ for $j\ge4$ by
 Lemma~\ref{pen:base}(ii). As $T$ is generated in degree one and
 $I(K)\subset T_+^2$ is homogeneous, the maximal ideal of $A(K)$ is the image
-of $T_+$ and its powers are the images of $F^jT$; hence the actual power
-dimensions are the numbers $h_j$, and the residue field is $\C$.
+of $T_+$ and its powers are the images of $F^jT$. The successive quotients
+of these powers have dimensions $h_j$, and the residue field is $\C$.
 
 The parameter variety is the Grassmannian $\mathrm{Gr}(4-b,4-c)$: the space of
 cubic classes vanishing on the $c$ retained points $D_4$ has dimension
@@ -267,11 +259,11 @@ $I(K)$ and $I(K')$ themselves; in particular $g$ preserves
 $I_2=\langle Q_1,Q_2\rangle=I^0_2$, hence induces a projectivity of
 $\PP(V^*)$ preserving the pencil. By Lemma~\ref{pen:pencil} and
 Remark~\ref{pen:frame}, $g$ permutes the four frame points, and the possible
-projective parts form a finite group $\Gamma$. Moreover $g$ preserves each
-$I^0_j$ ($j\ge4$) and therefore permutes the nested sets $D_4,D_5,\dots$: the
-zero set of $I^0_j$ is $D_j$, because the common zeros of all forms of $S_j$
-vanishing on $D_j$ are exactly $D_j$ (Lemma~\ref{pen:quotient} separates
-points). Finally, $g$ carries $I(K)_3/(Q_1,Q_2)_3\cong K$ to
+projective parts form a finite group. Moreover $g$ preserves each
+$I^0_j$ for $4\le j\le e$ and hence each $D_j$ as a set, by
+Lemma~\ref{lem:evaluation}(ii) since $j\ge |D_j|$. Let $\Gamma$ be the
+subgroup preserving the whole flag. Finally, $g$ carries
+$I(K)_3/(Q_1,Q_2)_3\cong K$ to
 $I(K')_3/(Q_1,Q_2)_3\cong K'$, so $g(K)=K'$: the linear part acts on the
 Grassmannian through its projectivity. A scalar $\lambda I$ multiplies every
 cubic by $\lambda^3$, hence acts trivially on the Grassmannian. Thus, after
@@ -309,8 +301,8 @@ Assume $c=b$. Then $|X(H)|=|\C|$.
 Choose nested subsets
 $\varnothing\subseteq D_e\subseteq\cdots\subseteq D_4=D_3
 \subseteq\{P_1,\dots,P_4\}$ with $|D_j|=h_j$ for $3\le j\le e$; this is
-possible since $h_3=h_4=b$ and $h_j$ is nonincreasing for $j\ge3$. For
-$i=1,\dots,b$ define the length
+possible since $h_3=h_4=b$ and $h_j$ is nonincreasing for $j\ge3$.
+Choose $D_3=\{P_1,\ldots,P_b\}$. For $i=1,\dots,b$ define the length
 \[
   \ell_i=\max\{j:\ P_i\in D_j\}\qquad(\ell_i\ge4),
 \]
@@ -344,7 +336,7 @@ functions on $D_{\ell_i+1}$ (Lemma~\ref{pen:base}(ii)), this product is zero.
 Now let $\mu=(\mu_1,\dots,\mu_b)\in(W^*)^b$ and define
 \[
   \theta_\mu\colon W'=I^0_3\longrightarrow
-  \bigoplus_{i=1}^b\bigl(\Soc(G^0)\cap G^0_{\ell_i}\bigr),
+  \bigoplus_{j=4}^e\bigl(\Soc(G^0)\cap G^0_j\bigr),
   \qquad
   \theta_\mu(f)=\sum_{i=1}^b\mu_i(\bar f)\,w_i,
 \]
@@ -389,10 +381,11 @@ $g_s(uP_i)=u^dg_s(P_i)$: for $d=2$ the quadrics vanish at all four frame
 points; for $3\le d\le\ell_i$ we have $P_i\in D_d$, so $g_s(P_i)=0$; and for
 $d>\ell_i$ the order is $d>\ell_i$. If $g_s$ is the row of $f\in W'$, then
 \[
-  g_s(uP_i)=u^3f(P_i)-\sum_k\nu_k(\bar f)\,u^{\ell_k}w_k(P_i)
-  =-\nu_i(\bar f)\,u^{\ell_i},
+  g_s(uP_i)=u^3f(P_i)-\sum_k\nu_k(\bar f)\,u^{\ell_k}\tilde w_k(P_i)
+  \equiv-\nu_i(\bar f)\,u^{\ell_i}\pmod{u^{\ell_i+1}},
 \]
-because $f(P_i)=0$ and $w_k(P_i)=\delta_{ik}$. Multiplying by $a_s$ and
+because $f(P_i)=0$ and $\tilde w_k(P_i)=\delta_{ik}$ whenever
+$\ell_k\le\ell_i$. Multiplying by $a_s$ and
 summing, the terms of order exactly $\ell_i$ can only arise from the rows,
 since the homogeneous generators contribute orders different from $\ell_i$
 and a coefficient of positive degree from a row raises its order. The sum of
@@ -420,10 +413,9 @@ so that $U(0)=P_i$ is the covector of coordinates of $P_i$.
 \emph{The estimate at $uP_i$.} Since $Q_j\in J_\mu$ and $\sigma$ maps $J_\mu$
 into $J_\nu$, the element $\sigma(Q_j)$ lies in $J_\nu$; moreover
 $\sigma(Q_j)(uP_i)=Q_j(uU(u))=u^2Q_j(U(u))$. Lemma~\ref{pen:coefficient}
-applied to $\sigma(Q_j)$ gives $Q_j(U(u))=O(u^{\ell_i-2})$ for $j=1,2$: the
-degree-$(\ell_i-2)$ coefficient is a scalar $-(\nu_i(h_{3,j})\cdot\ldots)$
-times $u^{\ell_i-2}$ after dividing by $u^2$, and the congruence is modulo
-$u^{\ell_i+1}$ before dividing. The gradients $\nabla Q_1(P_i)$,
+applied to $\sigma(Q_j)$ gives $\sigma(Q_j)(uP_i)=O(u^{\ell_i})$.
+Dividing by $u^2$ yields $Q_j(U(u))=O(u^{\ell_i-2})$ for $j=1,2$.
+The gradients $\nabla Q_1(P_i)$,
 $\nabla Q_2(P_i)$ are independent and annihilate $P_i$ by Euler's relation,
 so their common kernel is $\C P_i$. Suppose $U(u)=v(u)P_i+E(u)$ with $v(0)=1$
 and $E$ in a fixed complement of $\C P_i$, and let $E_r\ne0$ be the first
@@ -444,17 +436,14 @@ $\nabla f(P_i)\cdot P_i=3f(P_i)=0$. Hence
 \[
   \sigma(f)(uP_i)=O(u^{\ell_i+1}),\qquad f\in W'.
 \]
-For the selectors, $\sigma(\tilde w_k)(uP_i)=u^{\ell_k}w_k(U(u))$. For $k=i$
-we have $w_i(U(u))=v^{\ell_i}+O(u^{\ell_i-2})=1+O(u^{\ell_i-2})$, so
-$\sigma(\tilde w_i)(uP_i)=u^{\ell_i}+O(u^{2\ell_i-2})$. For $k\ne i$ we have
-$w_k(vP_i)=0$ and, by Euler's relation on the homogeneous form $w_k$,
-\[
-  w_k(U(u))=\nabla w_k(P_i)\cdot\bigl((v-1)P_i+O(u^{\ell_i-2})\bigr)
-  +O(u^{\ell_i-2})=O(u^{\ell_i-2}),
-\]
-hence $\sigma(\tilde w_k)(uP_i)=O(u^{\ell_k+\ell_i-2})$; this is
-$O(u^{\ell_i+1})$ when $\ell_k\le\ell_i$ (as $\ell_k\ge4$), and the degree
-suffices when $\ell_k>\ell_i$.
+For each selector,
+$\sigma(\tilde w_k)(uP_i)=u^{\ell_k}\tilde w_k(U(u))$ modulo
+$u^{\ell_i+1}$. For $k=i$, the constant term of $\tilde w_i(U(u))$
+is one, so the contribution is $u^{\ell_i}+O(u^{\ell_i+1})$.
+If $k\ne i$ and $\ell_k\le\ell_i$, then $\tilde w_k(vP_i)=0$.
+By \eqref{eq:pen-U} this gives $\tilde w_k(U(u))=O(u^{\ell_i-2})$,
+and $\ell_k+\ell_i-2\ge\ell_i+1$. If $\ell_k>\ell_i$, the initial
+factor $u^{\ell_k}$ alone suffices.
 
 Now apply Lemma~\ref{pen:coefficient} to
 \[
@@ -477,8 +466,8 @@ as $i$ was arbitrary, $\mu=\nu$.
 \begin{remark}\label{pen:radial}
 The stronger assertion that the individual components of a logarithmic
 comparison vector vanish is false, and the proof above avoids it. Let $D_i$ be
-the degree-$(\ell_i-2)$ part of $\log\sigma$ acting on $V$; its values on
-variables have degree $\ell_i-2$. The substitution $\sigma$ preserves the
+the component of $\log\sigma$ raising degree by $\ell_i-3$.
+Its values on variables have degree $\ell_i-2$. The substitution $\sigma$ preserves the
 kernel of the evaluation $T\to\C[u]/(u^{\ell_i-1})$ at $uP_i$, because the
 substituted tuple agrees with $uv(u)P_i$ modulo $u^{\ell_i-1}$; consequently
 also $\log\sigma$ preserves that kernel. Applying this to every linear form
@@ -486,17 +475,13 @@ vanishing at $P_i$ and reading the coefficient of $u^{\ell_i-2}$ shows that
 the vector $(D_i(x_j)(P_i))_j$ is radial, so that $D_i(f)(P_i)=0$ for every
 homogeneous $f$ vanishing at $P_i$ by Euler's identity. The vector itself can
 be nonzero: for a linear form $L$ with $L(P_i)=1$, the substitution
-$x_j\mapsto x_j(1+L^{\ell_i-3})$ (for every variable $x_j$) preserves every
-$J_\mu$: it is a radial substitution with the common unit $B=1+L^{\ell_i-3}$
-of constant term one, it multiplies a cubic graph row by $B^3$ and the
-correction terms are positive-degree multiples of the socle selectors, hence
-lie in $I^0\subset J_\mu$. For this substitution the first positive increase
-of the logarithm agrees with that of $\sigma-1$, so $D_i(P_i)=P_i\ne0$. This
-already occurs for $b=2$, lengths $(4,4)$, $L=x$, and $P_i=(1:0:0)$; for
-lengths $(4,6)$ the length-four selector contributes at order at least
-$4+6-2=8$ on the longer ray. Thus the tuple invariance is proved by the exact
-coefficient formula \eqref{eq:pen-coefficient} and not by componentwise
-vanishing.
+$x_j\mapsto Bx_j$ with $B=1+L^{\ell_i-3}$ preserves every $J_\mu$.
+It multiplies the cubic part of a graph row by $B^3$. The remaining
+differences from $B^3$ times the row are positive-degree multiples of the
+socle selectors, so belong to $I^0_{\ge4}\subseteq J_\mu$. This argument
+works for every common factor $B$ of constant term one. For the displayed
+choice the lowest positive component of $\log\sigma$ equals that of
+$\sigma-1$, giving $(D_i(x_j)(P_i))_j=P_i\ne0$.
 \end{remark}
 
 \begin{remark}\label{pen:normalization}
@@ -526,18 +511,12 @@ $\bar g_3$ is the induced map on $W$; this is an immediate verification from
 Definition~\eqref{eq:pen-selector} and the values of the transported
 selectors. After this transport the two graphs have the same input, so the
 substitution between them is tangent to the identity and
-Lemma~\ref{pen:tangent} forces equality. Conversely, every linear transport of
-this form realizes an isomorphism $A_\mu\to A_\nu$. A scalar $\alpha I$ acts
-from source to target by $\mu_i\mapsto\alpha^{\ell_i-3}\mu_i$. Hence the
-isomorphism classes of the family are the orbits of the finite group of frame
-projectivities, extended by the one-dimensional scalar group, acting on the
-parameter space $(W^*)^b$ of dimension $b(4-b)\ge3$. The acting group has
-dimension at most one, so its orbits cannot fill a positive-dimensional
-parameter space; hence there are $|\C|$ of them. Each orbit gives one
-isomorphism class, and parameters in different orbits give nonisomorphic
-algebras, so $|X(H)|=|\C|$. For $b=1$ a nonzero tuple has infinitely many
-scalar translates, so the finite-group description is replaced by the
-projectivized one; the conclusion is the same.
+Lemma~\ref{pen:tangent} forces equality. Conversely, a linear change
+preserving the frame and its flags realizes the indicated transport.
+A scalar $\alpha I$ acts by $\mu_i\mapsto\alpha^{\ell_i-3}\mu_i$.
+The group preserving the frame and its flags is a finite union of scalar
+cosets and has dimension one. Since $\dim (W^*)^b=b(4-b)\ge3$,
+Lemma~\ref{lem:transcendence} gives $|\C|$ orbits and thus $|\C|$ classes.
 \end{proof}
 
 \begin{remark}\label{pen:deep-note}
@@ -546,9 +525,8 @@ statement that tangent-identity substitutions preserve the whole tuple of
 selectors: it includes all shorter selectors and all tied lengths in one
 equation, and it needs no induction through successively longer graph outputs
 and no multi-output analogue of the transport lemma. The estimates are
-uniform in $i$: the order $\ell_i$ is the last degree in which the $i$-th
-point is retained, and the other selectors are killed to the higher order
-$\ell_j+\ell_i-2$.
+uniform in $i$. For each other selector the order exceeds $\ell_i$,
+by its degree if $\ell_j>\ell_i$ and by the transverse estimate otherwise.
 \end{remark}
 
 \medskip

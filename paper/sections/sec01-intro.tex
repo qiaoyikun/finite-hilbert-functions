@@ -21,30 +21,24 @@ For a fixed admissible sequence $H$, consider the set of isomorphism classes
 \[
   X(H)=\{A:\ H_A=H\}/\cong .
 \]
-Its cardinality is the first gross invariant of the "moduli" of local algebras
-with a fixed Hilbert function. The following question is the subject of this
-paper: \emph{for which admissible $H$ is $X(H)$ finite?} We call such $H$ of
-\emph{finite type} (Definition~\ref{def:finite}).
+\emph{For which admissible $H$ is $X(H)$ finite?} We say that such an
+$H$ is of \emph{finite type} (Definition~\ref{def:finite}).
+Changing the length of a terminal string of ones can change the answer
+even when the embedding dimension and the quadratic layer are fixed.
 
-Because $\C$ is uncountable, the answer is a dichotomy: for every admissible
-$H$, the set $X(H)$ is either finite or of cardinality $|\C|$
-(Proposition~\ref{prop:upper-bound}, which is elementary: an algebra is
-determined by finitely many structure constants). Thus the question is really
-whether the variety of multiplication tables of Hilbert function $H$ is
-zero-dimensional modulo the action of a change of basis, and it is the
-possibility of deformation, rather than of algebraic moduli, that is at stake.
+Over $\C$ the set $X(H)$ is either finite or of cardinality $|\C|$.
+Proposition~\ref{prop:upper-bound} proves this dichotomy by stratifying
+the space of multiplication tables by orbit dimension.
 
 \subsection*{Main results}
 
-The main theorem of the paper is the complete answer.
 
 \begin{theorem}[Classification of finite type]\label{thm:classification}
-An admissible sequence $H$ is of finite type if and only if either $H=(1)$ or
-$H$ occurs in Table~\ref{tab:classification}. In all cases of
-Table~\ref{tab:classification} the set $X(H)$ is finite; in rows~2 and~3 it has
-exactly $n$ elements (with $n$ as in those rows), classified by the rank of a
-quadratic form (Section~\ref{sec:basic}). Every admissible $H$ that does not
-occur in the table satisfies $|X(H)|=|\C|$.
+An admissible sequence $H$ is of finite type if and only if $H=(1)$
+or $H$ occurs in Table~\ref{tab:classification}. The field gives the unique
+class for $(1)$. In rows~2 and~3 there are exactly $n$ classes, distinguished
+by the rank of a quadratic form. Every admissible $H$ outside the table
+with $H\ne(1)$ satisfies $|X(H)|=|\C|$.
 \end{theorem}
 
 \begin{table}[htbp]
@@ -69,83 +63,58 @@ No. & Hilbert function $H$ & Parameter range & Proved in \\
 12 & $(1,3,6,1^{[s]})$ & $s\ge2$ & \S\ref{sec:higher} \\
 \bottomrule
 \end{tabular}
-\caption{Hilbert functions of finite type. Here $N_i(n)=\binom{n+i-1}{i}$ and
-$a^{[j]}$ denotes $j$ copies of $a$; in row~4 the parameter $t$ counts only the
-twos occurring after the embedding dimension $h_1=2$. The rows are indexed so that rows~1--3 occur
-for arbitrary embedding dimension $n=h_1$, while rows~4--12 have $h_1\in\{2,3\}$;
-for $e=2$ Theorem~\ref{thm:degree-two} shows that the only finite type
-functions with $h_1\ge4$ are the specializations of rows~1--3, and for $e\ge3$
-the same conclusion follows from Theorem~\ref{thm:general}. Together with $H=(1)$, the table is the complete
-list of finite type functions.}
+\caption{Hilbert functions of finite type other than $(1)$.
+Here $N_i(n)=\binom{n+i-1}{i}$, and $a^{[j]}$ denotes $j$ copies
+of $a$. In row~4, $t$ counts the twos after the embedding dimension
+$h_1=2$.}
 \label{tab:classification}
 \end{table}
 
 \begin{remark}\label{rem:table}
-Several warnings concerning Table~\ref{tab:classification}.
+We record some consequences and conventions for Table~\ref{tab:classification}.
 \begin{enumerate}[label=(\alph*)]
-\item The table lists Hilbert functions, not algebras: a finite entry means
-  finitely many isomorphism classes, and we do not claim that the
-  corresponding Hilbert function has a unique realization. For instance row~2
-  has exactly $n$ classes, and row~3 has exactly $n$ classes; for rows~4--12
-  we assert finiteness only, with exact counts within the normal-form families
-  stated in the text (three classes for row~5, five for row~6, and eight for
-  row~9 with $s=0$).
-\item The answer is not stable under truncating or extending the sequence: the
-  function $(1,2,2,2,1,1)$ is \emph{not} of finite type (it is row~4 with
-  $t=2$, $s=2$), while $(1,2,2,2,1,1,1,1)$ is (row~4 with $t=2$, $s=4$).
-\item For $n\ge4$ only rows~1--3 occur. The classification is therefore
-  essentially a phenomenon of embedding dimension at most three.
-\item Some finite entries hide a classification of binary forms: row~11
-  $(1,3,5,7)$ is finite for reasons involving the classification of ternary
-  cubics, while $(1,3,4)$ is finite by the classification of pencils of ternary
-  quadratic forms (Theorem~\ref{thm:pencils}).
+\item Each entry counts as one Hilbert function regardless of the number
+of algebras realizing it. For example, in row~9 there are eight classes
+for $s=0$ and exactly eighteen for each $s\ge1$
+(Section~\ref{sec:twos}, Corollary~\ref{rem:twos-binary-count}).
+\item The function $(1,2,2,2,1,1)$ has continuum many classes. Extending
+its tail by two ones gives $(1,2,2,2,1,1,1,1)$, which belongs to row~4
+with $t=2$ and $s=4$.
+\item For $n\ge4$ only rows~1--3 occur.
+\item The two functions in row~11 have different explanations.
+The first reduces to pencils of ternary quadratics
+(Theorem~\ref{thm:pencils}). For $(1,3,5,7)$ the quadratic relation
+already generates the cubic kernel (Section~\ref{subsec:quadrics}).
 \end{enumerate}
 \end{remark}
 
 \subsection*{Strategy of proof}
 
-The proof is a case analysis organized around the exceptional cases of
-Macaulay's inequalities; the gap between the growth function $h\mapsto h^{<i>}$
-and $h_{i+1}$ controls how many \emph{homogeneous relations} the algebra can
-have, and each case is then treated by a direct classification of the
-corresponding relation spaces.
+Choose lifts of a basis of $\m/\m^2$ and present $A=T/J$ in the
+polynomial ring truncated above degree $e$. The lowest homogeneous
+components of relations form an ideal $I$ with
+$\operatorname{gr}_{\m}A\simeq T/I$. A change of generators acts on
+$J$ by substitution, and its linear part acts on $I$
+(Propositions~\ref{prop:presentation} and \ref{prop:isomorphism}).
+Thus the graded relations constrain the linear part of an isomorphism.
+The terms of higher degree can still contribute parameters.
 
-Section~\ref{sec:prelim} develops the general tools. The basic device is the
-canonical presentation: after choosing lifts of a basis of $\m/\m^2$, an
-algebra $A$ is a quotient $T/I$ of the truncated polynomial ring $T$ by a
-homogeneous ideal $I$, and its Hilbert function records the dimensions of the
-homogeneous pieces $I_i$ (Definition~\ref{def:presentation},
-Proposition~\ref{prop:presentation}). An isomorphism of algebras need not
-preserve this presentation, but it lifts to a substitution of $T$ with
-invertible linear part (Proposition~\ref{prop:isomorphism}); this makes it
-legitimate to compare canonical presentations by arbitrary substitutions. Two
-further devices are used throughout:
-\begin{itemize}
-\item a construction replacing a homogeneous piece of the relation ideal by a
-  deformation with values in the socle, which changes the algebra while keeping
-  its Hilbert function (Lemma~\ref{lem:relations}); the deformation is
-  controlled through the \emph{transport lemma} (Lemma~\ref{lem:transport}),
-  which describes the effect of an arbitrary substitution tangent to the
-  identity on the deformed relations;
-\item transcendence arguments: a family with $a$ free parameters acted on by an
-  algebraic group of dimension $g$ has $|\C|$ orbits when $a>g$
-  (Lemmas~\ref{lem:transcendence} and \ref{lem:essential}).
-\end{itemize}
-Section~\ref{sec:basic} treats the functions with small first defect: full
-truncations, the field, one quadratic output, one quadratic relation, pencils
-of ternary quadratic forms, and Hilbert functions of top degree two. The
-classification of pencils of ternary quadratics
-(Theorem~\ref{thm:pencils}) is used again in later sections. Section~\ref{sec:binary}
-treats the binary case $h_1=2$: the two-generator algebras with $h_2=2$ and the full quadratic layer $h_2=3$.
-Section~\ref{sec:twos} treats $h_1\ge3$, $h_2=2$, where the last degree of
-value two determines a pencil of chains. Section~\ref{sec:higher} treats
-$h_1,h_2\ge3$: a first reduction (the last degree $L$ with $h_L\ge L+1$), the
-case where the first relation has degree at least three, and the case of
-quadratic relations, where a reduction to the ternary case, the family
-$(1,3,3,2^{[t]},1^{[s]})$ (\S\ref{subsec:two-cubic}), the quadrics
-(\S\ref{subsec:quadrics}), and a pencil through four points
-(\S\ref{subsec:four-points}) complete the argument.
-Section~\ref{sec:counting} proves the counting consequence.
+In the finite cases we reduce the relations to a finite list of models.
+For infinitude it suffices to exhibit a family meeting continuum many
+orbits. Lemma~\ref{lem:relations} changes a space of relations by socle
+terms while keeping the associated graded algebra fixed.
+Lemma~\ref{lem:transport} bounds the changes of these terms under
+nonlinear substitutions. We can then use explicit invariants or the
+orbit dimension bound of Lemma~\ref{lem:transcendence}.
+
+Section~\ref{sec:basic} covers the field, full truncations, one quadratic
+output and top degree two. Section~\ref{sec:binary} treats the remaining
+binary functions. For embedding dimension at least three,
+Section~\ref{sec:twos} studies two quadratic outputs, and
+Section~\ref{sec:higher} treats three or more. The latter uses the last
+degree $L$ with $h_L\ge L+1$ to reduce the problem to the first defective
+degree and a short list of ternary constructions.
+Section~\ref{sec:counting} derives the asymptotic count.
 
 \subsection*{Relation with the literature and scope}
 
@@ -157,11 +126,10 @@ homogeneous algebras generated by two elements were classified by Loginov
 the broader question for local algebras and attributes it to Arzhantsev; the
 local (ungraded) two-generator case is genuinely different from the graded one,
 and the example $(1,2,2,2,1,1)$ illustrates the difference (see
-Section~\ref{sec:binary}). For algebras of rank at most six, Poonen
-\cite{Poonen2008} determines the structure of the moduli space; for the
-function $(1,3,2)$ his corrected version (28 April 2025) gives a list of eight
-classes in \cite[\S1]{Poonen2008}, and our Theorem~\ref{thm:pencils} supplies an
-independent finiteness proof. Almost stretched Gorenstein algebras were
+Section~\ref{sec:binary}). For $(1,3,2)$ the corrected author version
+of Poonen's classification (28 April 2025) gives eight classes
+\cite[\S1.5 and Table~1]{Poonen2008}. Theorem~\ref{thm:pencils} supplies
+an independent finiteness proof. Almost stretched Gorenstein algebras were
 classified by Elias and Valla \cite{EliasValla2011} (Theorems 4.2--4.3 of the
 arXiv version), under a Gorenstein hypothesis which does not cover the whole
 continuous range of Section~\ref{sec:binary}; the precise relation between
@@ -174,13 +142,12 @@ used here (see Appendix~\ref{app:status}).
 We count isomorphism classes over $\C$ up to unmarked algebra isomorphism,
 with no assertion about coarse moduli spaces, stabilizers, relative normal
 forms, or finite generation of any moduli structure, and no claim of priority.
-Appendix~\ref{app:status} records, with its precise scope, the single finer
-point that is left open, together with the bibliographic caveats.
+Appendix~\ref{app:status} describes the scope of the computations,
+the imported results and the finer normal-form questions.
 
 \subsection*{The number of finite type functions}
 
-A finite list of functions means that finite type is a rare property among
-admissible sequences. We prove the following count.
+The classification also gives an asymptotic count.
 
 \begin{theorem}[Counting]\label{thm:counting-intro}
 Let $\mathrm{FT}(\ell)$ be the number of admissible Hilbert functions of length

@@ -1,200 +1,89 @@
-\section{Verification notes and open issues}\label{app:status}
+\section{Scope of the classification and computational checks}\label{app:status}
 
-This appendix collects, for the reader's convenience, the
-status of the various ingredients of the paper: what is proved in full in the
-text, what is imported from the literature, what was checked computationally,
-and what remains open. It is meant as a transparency device that records the
-exceptional inputs and the current status of the proof.
+\subsection{Proofs and external inputs}
 
-\subsection{What is proved here and what is imported}
+Theorem~\ref{thm:macaulay} passes between the local and standard graded
+settings using Macaulay's numerical criterion in the form of
+\cite[Theorem~2.3]{Brenti1998}. The lex ideal construction in
+Section~\ref{sec:higher} uses \cite{MerminPeeva2007}. We use standard
+facts about dimensions of algebraic varieties and orbits in
+Section~\ref{subsec:transcendence}.
 
-Except for the imports listed in (i)--(iii) below and the single finer point
-flagged in \S\ref{app:flagged}, the statements of
-Sections~\ref{sec:prelim}--\ref{sec:counting} are proved in this paper; in
-particular, every finiteness assertion of
-Table~\ref{tab:classification} and every assertion of cardinality $|\C|$ is
-proved unconditionally.
+The following list locates the case proofs of Table~\ref{tab:classification}.
+\begin{itemize}
+\item Section~\ref{sec:basic} covers the field, rows~1--3 and the
+degree-two cases of the other rows. In particular
+Theorem~\ref{thm:pencils} proves finiteness for $(1,3,2)$ and $(1,3,4)$.
+The exact count of eight for $(1,3,2)$ uses the corrected author version
+of \cite[Lemma~1.3, \S1.5 and Table~1]{Poonen2008} dated 28 April 2025.
+\item Section~\ref{sec:binary} treats the binary case, including rows~4--8.
+Its parameter counting convention for row~4 is explained in
+Remark~\ref{rem:binary-translation}.
+\item Section~\ref{sec:twos} treats two quadratic outputs for $h_1\ge3$.
+This gives rows~9 and~10. For row~9 with a positive tail the count in
+Corollary~\ref{rem:twos-binary-count} uses the multiplication of three
+tangent vectors and the residual changes of generators.
+\item Section~\ref{sec:higher} treats $h_1,h_2\ge3$, including the two
+possibilities in row~11 and the family in row~12.
+\end{itemize}
 
-\begin{enumerate}[label=(\roman*)]
-\item Brenti's Theorem~2.3 supplies the existence half of Macaulay's
-  criterion (the construction of a standard graded algebra with prescribed
-  admissible Hilbert function) and is quoted in the proof of
-  Theorem~\ref{thm:macaulay}; the criterion itself is proved in both
-  directions. Mermin--Peeva's lex-ideal theorem is used in
-  Section~\ref{sec:higher} to describe a graded quotient whose degrees below
-  the first defect are complete truncations. Both are used only as black
-  boxes.
-\item The classification of length-six Hilbert functions
-  $(1,3,2)$, i.e.\ of two-dimensional spaces of symmetric bilinear forms
-  in three variables, is due to \cite[Lemma~1.3, \S1.5, Table~1]{Poonen2008};
-  the corrected author version of 28 April 2025 lists exactly eight unstarred
-  classes over $\C$. The finiteness in this case is proved independently in
-  Section~\ref{sec:basic}, and the eight classes are used only for the exact
-  count in Section~\ref{sec:twos}. The relation space of $(1,3,2)$ has
-  dimension $r=N_2(3)-m=6-2=4$.
-\item The constructions and normal forms of Sections~\ref{sec:binary},
-  \ref{sec:twos} and \ref{sec:higher} are new here; \cite{Loginov2017} and
-  \cite{EliasValla2011} are quoted only for context and comparison of ranges
-  (graded two-generator quotients and almost stretched Gorenstein algebras,
-  respectively), not for any theorem used in a proof.
-\end{enumerate}
+The graded classification of \cite{Loginov2017} and the Gorenstein
+classification of \cite{EliasValla2011} give related results under
+additional hypotheses. We use \cite{EliasHoms2016,Chertolyas2024} only
+for the scope described in their abstracts. We make no claim of priority.
 
-\subsection{Computational checks}
+\subsection{What the computations test}
 
-The extended case analysis was cross-checked numerically. The checks below are
-consistency tests of the tables and of the individual model computations; they
-do not replace any proof.
+The accompanying directory \texttt{checks/} contains the programs, the
+recorded outputs and instructions for reproducing them.
 
-\begin{enumerate}[label=(\arabic*)]
-\item \emph{Admissibility and counts.} The Macaulay criterion of
-  Theorem~\ref{thm:macaulay} was tested on all admissible functions and all
-  candidate values through degree $20$ (and, independently, through degree
-  $22$; length is $\dim_\C A$, as in Section~\ref{sec:counting}): there are
-  $3933$ admissible functions of length at most $20$, of which
-  $315$ are finite, and $7231$ of length at most $22$, of which $379$ are
-  finite. The contributions predicted by Theorem~\ref{thm:counting} were
-  verified row by row.
-\item \emph{Boundary cases.} Boundary cases were tested against the decision procedure encoded in the
-  table: the smallest values of the parameters in the bounded rows, the
-  endpoint values of the discrete alternatives in rows~4, 7 and 10, and the
-  row-4 values $s=2$ and $s=2t-1$ for $t=1,2,3$ were checked; all agree. For example,
-  $(1,2,2,2,1,1)$ has $|\C|$ classes while $(1,2,2,2,1,1,1,1)$ has finitely
-  many; $(1,2,2,2,2,1)$ and $(1,2,2,2,2,2,1)$ behave analogously.
-\item \emph{The growth of $f$.} The values $f(\ell)$ for $\ell\le22$ match
-  $f(\ell)=\frac54\ell+O(\log\ell)$; a least-squares fit on the range
-  $10\le\ell\le1000$ gives $f(\ell)\approx1.2501\,\ell-0.1254\log\ell+5.067$.
-\item \emph{Model computations.} For each of the written normal forms the
-  dimension of each actual power was computed symbolically and compared with the
-  prescribed Hilbert function; for the infinite families two algebraically
-  independent parameters were exhibited, together with a one-parameter family
-  of derivations showing that no isomorphism can identify two different values
-  (an infinitesimal rank increase at two independent parameters rules out an
-  isomorphism). The computer-algebra transcripts were reproduced with
-  Macaulay2 and with a scalar linear-algebra program; both reproduce the
-  recorded outputs line by line.
-\end{enumerate}
+\paragraph{Numerical classification.}
+The program \texttt{check\_table.py} compares $1280$ Macaulay successors
+with counts from lex segments. It enumerates all admissible functions
+through length $20$ and compares the test in \texttt{finite\_type.py}
+with a separate generator for the finite rows. The counts are
+\[
+\begin{array}{c|rr}
+\text{maximum length}&\text{admissible}&\text{selected by the table}\\
+\hline
+15&762&178\\
+20&3933&315
+\end{array}
+\]
+The program also checks that the generated finite rows through length
+$80$ have the prescribed length, pass the test and have no duplicates.
+The exhaustive comparison with all admissible functions stops at $20$.
+The counts concern Hilbert functions. For example, $(1,3,2,1)$ contributes
+one to both columns even though it has eighteen isomorphism classes.
 
-The scripts used are included in the repository accompanying this manuscript.
+\paragraph{Selected families.}
+For $28$ presentations over $\mathbb Q(u)$,
+\texttt{witnesses.m2} and \texttt{word\_check.js} compute the Hilbert
+function of the actual powers. In the truncated word space, one spans the
+relation ideal by the monomial multiples of its generators. Projecting to
+degrees below $j$ computes the relations for $A/\m^j$. Successive differences
+of the resulting lengths give the Hilbert function.
 
-\subsection{Bibliographic status}
+The programs also compare the rank of the infinitesimal change of generators
+with the rank obtained by adjoining the parameter derivative. In
+\texttt{witnesses.txt} the rank increases in $22$ examples and stays equal
+in six controls. A rank increase detects a tangent direction outside the
+infinitesimal orbit. It does not by itself distinguish every pair of
+parameter values. Likewise, equality of ranks alone gives no classification
+of the corresponding Hilbert function. The proofs in the body of the paper
+do not depend on these computations.
 
-The seven references were checked against the public record
-(Crossref, zbMATH, the arXiv, and the authors' pages). Two bibliographic corrections
-are recorded here:
-\begin{enumerate}[label=(\alph*)]
-\item The URL \texttt{maths.tcd.ie/EMIS/\dots} for \cite{Brenti1998} no
-  longer resolves; the entry points to the DOI
-  \texttt{10.1023/A:1008656320759} (the paper is also available from the EMIS
-  mirror).
-\item The numbering of the lex-ideal theorem in \cite{MerminPeeva2007} is
-  not verified in the published version; the statement is therefore cited in
-  the main text without a theorem number.
-\end{enumerate}
-Two further entries are cited only at the level of their public abstracts and
-no specific result is attributed to them: \cite{EliasHoms2016} (quoted only for
-its scope, the analytic classification of almost stretched Gorenstein
-algebras) and \cite{Chertolyas2024} (a bachelor thesis whose abstract announces
-the general problem; its full text is not public, so no theorem or priority
-claim is attributed to it). The eight-class list is taken from the corrected author
-version of \cite{Poonen2008} dated 28 April 2025, which is the version
-consulted here.
+\subsection{Cardinality and finer normal forms}\label{app:flagged}
 
-\subsection{Open and delicate points}
+For finiteness, a finite list meeting every isomorphism class suffices.
+An exact count requires the further step of separating its representatives.
+For infinitude, a family meeting continuum many classes suffices even if
+some classes have no representative in that family.
 
-We flag the following issues; they concern the scope and the presentation of
-the classification, and bibliographic questions, rather than the correctness of
-the arguments. The single finer point where a step of a proof is not carried
-out in full detail is collected in \S\ref{app:flagged}.
-
-\begin{enumerate}[label=(\roman*)]
-\item \emph{No uniform structural obstruction.} The dichotomy finite/continuum
-  is proved family by family; the paper does not offer a single structural
-  criterion (e.g.\ a deformation-theoretic or moduli-theoretic one) deciding
-  finiteness for an arbitrary admissible $H$. Such a criterion, even for
-  $n=3$, would be desirable; cf.\ \cite{Loginov2017,Chertolyas2024}.
-\item \emph{Completeness of the normal forms.} In each family we prove that a
-  finite list of normal forms represents all isomorphism classes (or that a
-  parameter is genuinely continuous), but we do not claim that the list is
-  irredundant, nor do we determine the number of classes in the finite cases
-  beyond what is stated. The finite lists are not claimed to be minimal or
-  canonical, the distinction between graded and filtered types (the phenomenon
-  of $(1,2,2,2,1,1)$ versus its filtered family) is not pursued beyond what is
-  needed, and in one stratum of the binary drop configuration a finer
-  exhaustion statement is left open (see \S\ref{app:flagged}(A)); no
-  cardinality assertion of the paper depends on it.
-\item \emph{The relation-change toolkit.} The change-of-relations lemma
-  (Lemma~\ref{lem:relations}) and its transport version
-  (Lemma~\ref{lem:transport}) are stated and proved in a general form; in the
-  applications the hypotheses on the word basis and the reduction rules are
-  verified separately, case by case, and the verifications are embedded in the
-  proofs of the corresponding subsections rather than collected in the
-  lemmas; their verification is therefore not available in a single place.
-\item \emph{Pencils of ternary quadratics.} The finiteness result
-  (Corollary~\ref{cor:small-pencils}) has a proof in
-  Section~\ref{sec:basic} which is given in full because the
-  argument is easy to get wrong in the degenerate case (no nonsingular
-  member). The cyclic case is proved in full; the non-cyclic case is reduced
-  to the explicit normal form of type $2+1$ derived in the course of the
-  argument; and the degenerate case is treated separately. It is the part of
-  Section~\ref{sec:basic} most worth checking independently.
-\item \emph{Effectivity.} The counting theorem is asymptotic; no effective
-  enumeration of the finite cases beyond the table is given.
-\item \emph{Priority.} The problem of classifying Hilbert functions of finite
-  type for non-graded Artinian algebras was raised by Loginov
-  \cite{Loginov2017} and, in the form of a thesis problem, in
-  \cite{Chertolyas2024}. We make no priority claim; the classification here
-  is for the cases listed in Table~\ref{tab:classification} and for arbitrary
-  embedding dimension only through the reduction of Section~\ref{sec:higher}.
-\end{enumerate}
-
-\subsection{Points flagged in the individual sections}\label{app:flagged}
-
-One remark in the individual sections marks a step whose verification is
-not carried out in full detail in this paper. We collect it here so that the
-reader can see at a glance what is proved unconditionally.
-
-\begin{enumerate}[label=(\Alph*)]
-\item \emph{Section~\ref{sec:binary}, the cubic drop configuration: completeness
-  in the squarefree stratum.} The family of corrected relations
-  \eqref{eq:bin-drop} is not exhaustive even within the stratum of a
-  squarefree leading cubic (Remark~\ref{rem:bin-drop-gap}): the family
-  $A_\beta$ of that remark realizes the same Hilbert function and is not of
-  the form \eqref{eq:bin-drop}. What \eqref{eq:bin-drop} and the comparison
-  \eqref{eq:bin-drop-16} establish is a lower bound $|X(H)|=|\C|$ together
-  with the rigidity of the functionals under identity-tangent substitutions;
-  a complete list of the further rows is a finer question, and the description
-  proposed for it in Remark~\ref{rem:bin-drop-17} leaves three steps
-  unverified: the degree-four straightening by changes of order $j-2$ must
-  account for the quadratic terms of a second-order change, the invariance of
-  the nested kernel subspaces under $\operatorname{diag}(\rho_1,\rho_2,\rho_3)$
-  at consecutive equal ranks needs a separate argument, and the transport
-  formulas for the structure constants are quoted without proof. No
-  cardinality conclusion of the paper depends on this proposed list, and no
-  exhaustion claim is made for repeated-root cubics either.
-\end{enumerate}
-
-To summarize the dependence of Table~\ref{tab:classification} on this appendix:
-every finiteness assertion and every $|\C|$ assertion in the table is proved
-unconditionally; the only unverified statement in the paper is the finer
-completeness question of \S\ref{app:flagged}(A), which does not affect any
-cardinality conclusion.
-
-\subsection{Status of the individual rows}
-
-For orientation we record where each row of
-Table~\ref{tab:classification} is proved. Rows~1--3 are proved in
-Section~\ref{sec:basic} (Theorem~\ref{thm:truncation},
-Proposition~\ref{prop:one-quadratic}, Proposition~\ref{prop:one-relation});
-rows~4--8 in Section~\ref{sec:binary}; rows~9--10 in Section~\ref{sec:twos};
-the case $(1,3,4)$ of row~11 in Section~\ref{sec:basic} and the case
-$(1,3,5,7)$ of row~11 in Section~\ref{sec:higher}; row~12 in
-Section~\ref{sec:higher}. The case $(1,3,2)$ of row~9 is the one place where the eight classes of
-\cite{Poonen2008} are used, in Section~\ref{sec:twos}; the case $(1,3,4)$ of
-row~11 is proved finite in Section~\ref{sec:basic} (finiteness only; no count
-of the classes is asserted); the reduction of
-Section~\ref{sec:higher} uses the exceptional chain of
-Section~\ref{subsec:first-relation} and the quadratic-relation analysis of
-Section~\ref{subsec:quadratic-relation}. The finite cases with $n\ge4$ are
-exactly rows~1--3; this is the content of
-Theorem~\ref{thm:degree-two} (for $n\ge4$ the finite cases are $r=0$, $r=1$
-and $r=N_2(n)-1$, i.e.\ rows~1, 3 and 2).
+For example, in the binary cubic drop case the families used for the lower
+bound need not exhaust the filtered algebras with fixed leading relations.
+Remark~\ref{rem:bin-drop-17} exhibits a nonlinear substitution fixing the
+linear data and changing a higher coefficient. A full classification of
+these filtered algebras would have to account for such substitutions.
+We leave that finer question open. It does not enter the counting argument
+of Section~\ref{sec:counting}.

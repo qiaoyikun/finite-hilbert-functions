@@ -1,22 +1,17 @@
 \section{Embedding dimension at least three and \texorpdfstring{$h_2\ge3$}{h2>=3}}\label{sec:higher}
 
-This section proves the remaining part of Table~\ref{tab:classification} for
-embedding dimension at least three and $h_2\ge3$: the finite cases are rows~11
-(both entries) and~12 (together with rows~1 and~3, which were proved in
-Section~\ref{sec:basic}) and every other admissible Hilbert function in this
-range has exactly $|\C|$ isomorphism classes (so it is not of finite
-type). The argument is a case analysis on the
-degree of the first relation, with a general reduction
-(\S\ref{subsec:reduction}), the case of a first relation in degree at least
-three (\S\ref{subsec:first-relation}), and the case of quadratic relations
-(\S\ref{subsec:quadratic-relation}), where the remaining ternary cases are
-settled in \S\S\ref{subsec:three-cubic}--\ref{subsec:four-points}.
+We classify the remaining functions by the degree of the first relation.
+After a general reduction in \S\ref{subsec:reduction}, we treat a first
+relation in degree at least three in \S\ref{subsec:first-relation}.
+For quadratic relations, \S\ref{subsec:quadratic-relation} reduces the
+remaining possibilities to the ternary constructions in
+\S\S\ref{subsec:three-cubic}--\ref{subsec:four-points}.
 
 \begin{theorem}\label{thm:general}
 Let $H$ be an admissible Hilbert function with $n=h_1\ge3$ and $h_2\ge3$. Then
 $X(H)$ is finite if and only if $H$ is one of the following:
 \begin{enumerate}[label=(\roman*)]
-\item a full truncation, i.e.\ $H=(1,N_1(n),\dots,N_e(n))$ for some $e\ge1$
+\item a full truncation, i.e.\ $H=(1,N_1(n),\dots,N_e(n))$ for some $e\ge2$
   (row~1 of Table~\ref{tab:classification});
 \item $H=(1,n,N_2(n)-1)$ (row~3);
 \item $H=(1,3,4)$, or $H=(1,3,5,7)$;
@@ -27,54 +22,13 @@ $|X(H)|=|\C|$.
 \end{theorem}
 
 \begin{proof}
-We first prove that the listed functions are of finite type, then that nothing
-else is.
-
-\emph{The listed cases.} Full truncations are finite by
-Theorem~\ref{thm:truncation}, and $H=(1,n,N_2(n)-1)$ is finite by
-Proposition~\ref{prop:one-relation}. The function $(1,3,4)$ is finite by
-Theorem~\ref{thm:pencils} (Corollary~\ref{cor:small-pencils}), and
-$(1,3,5,7)$ is finite by \S\ref{subsec:quadrics}. The family
-$(1,3,6,1^{[s]})$, $s\ge2$, is finite by \S\ref{subsec:first-relation}.
-
-\emph{The other cases.} Let $H$ be admissible with $n\ge3$, $h_2\ge3$, not in
-the list. If $H$ is a full truncation we are done, so $H$ has a first defective
-degree: let $d\ge2$ be the smallest degree with $h_d<N_d(n)$. (If $d=1$ then
-$h_1<N_1(n)=n$, impossible; if no such $d$ exists, $H$ is a full truncation.)
-
-Suppose first that $d=2$, and write $m=h_2\ge3$. If $e=2$, then
-$H=(1,n,m)$ with $m\le N_2(n)$; since $H$ is not row~1 or row~3, we have
-$m\le N_2(n)-2$, and Theorem~\ref{thm:degree-two} shows that the only finite
-type functions of this form with $m\ge3$ are $m=N_2(n)-1$ (row~3) and, for
-$n=3$, $m=4$; both are in the list. Hence for $e=2$ and $H$ outside the list,
-$|X(H)|=|\C|$. So assume $e\ge3$.
-
-If $m\ge6$, the case of six or more quadratic outputs in
-\S\ref{subsec:quadratic-relation} gives $|X(H)|=|\C|$. For $m\in\{3,4,5\}$ the
-decomposition of \S\ref{subsec:quadratic-relation} reduces the
-problem to the following alternatives, in each of which the cited subsection
-proves that $X(H)$ has cardinality $|\C|$ (or identifies the one finite
-exception, which is in the
-list):
-\begin{itemize}
-\item $m=3$ and $b:=h_3\le2$: see \S\ref{subsec:two-cubic};
-\item $m=3$ and $b\in\{3,4\}$: see \S\ref{subsec:three-cubic};
-\item $m=4$ and $b\le3$: see \S\ref{subsec:four-points}, which proves
-  cardinality $|\C|$;
-\item $m=4$ and $b\ge4$, or $m=5$: see \S\ref{subsec:quadrics}, which proves
-  cardinality $|\C|$ except for $(1,3,5,7)$ (and, when $h_1\ge4$, the
-  adjunction argument of \S\ref{subsec:quadratic-relation} applies); for
-  $(1,n,5,7)$
-  with $n\ge4$, \S\ref{subsec:quadratic-relation}
-  (Proposition~\ref{gen:m5b7e3}) gives $|X(H)|=|\C|$.
-\end{itemize}
-Thus, if $d=2$ and $H$ is not in the list, $X(H)$ has cardinality
-$|\C|$.
-
-Suppose finally that $d\ge3$. Then the first relation has degree at least
-three, and \S\ref{subsec:first-relation} proves that the only finite type
-functions are the full truncations and the family $(1,3,6,1^{[s]})$, $s\ge2$.
-This completes the proof.
+In the absence of any defective degree $i\le e$ the function is a
+full truncation, which has a unique class by Theorem~\ref{thm:truncation}.
+Otherwise let $d$ be the least degree with $h_d<N_d(n)$. We have $d\ge2$.
+For $d\ge3$, Theorem~\ref{gen:degree-three} below gives precisely (iv)
+as the finite case. For $d=2$, Theorem~\ref{gen:quadratic} below gives
+precisely (ii) and (iii). Both theorems give continuum many classes
+in the complementary cases.
 \end{proof}
 
 \input{sections/sec06-general}
