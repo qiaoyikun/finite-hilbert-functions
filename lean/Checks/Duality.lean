@@ -1,0 +1,8472 @@
+import Lean.Util.CollectAxioms
+import FiniteHilbert.DualModality
+import FiniteHilbert.DualFields
+import FiniteHilbert.TerminalApplications
+import FiniteHilbert.BinarySmall
+import FiniteHilbert.BinaryIntegralCriterion
+import FiniteHilbert.LongScalarModality
+import FiniteHilbert.LongScalarIncoming
+import FiniteHilbert.LongScalarAnswer
+import FiniteHilbert.MarkedEquation
+import FiniteHilbert.MarkedSources
+import FiniteHilbert.MomentReport
+import FiniteHilbert.ModelTables
+import FiniteHilbert.AutomaticModel
+import FiniteHilbert.MarkIndex
+import FiniteHilbert.RationalProfile
+import FiniteHilbert.MarkTupleFields
+import FiniteHilbert.OddApplications
+import FiniteHilbert.UnmarkedTable
+import FiniteHilbert.UnmarkedSharp
+import FiniteHilbert.UnmarkedSimple
+import FiniteHilbert.BinaryIndex
+import FiniteHilbert.PairedAction
+import FiniteHilbert.DegreeDescent
+import FiniteHilbert.SexticHasse
+import FiniteHilbert.SplitValencies
+import FiniteHilbert.FieldIsomorphism
+import FiniteHilbert.FieldEquality
+import FiniteHilbert.ScalarClassification
+import FiniteHilbert.ScalarPatterns
+import FiniteHilbert.CompareTails
+import FiniteHilbert.SourceQueryProof
+import FiniteHilbert.OrderQuotient
+import FiniteHilbert.OrderDensity
+import FiniteHilbert.OrderCancellation
+import FiniteHilbert.AutomorphismDimension
+import FiniteHilbert.IsomLift
+import FiniteHilbert.RecognitionGeometry
+import FiniteHilbert.RecognitionChains
+import FiniteHilbert.IsoCounts
+import FiniteHilbert.SymmetryReport
+import FiniteHilbert.SymmetryCalculator
+import FiniteHilbert.AtomRigidity
+import FiniteHilbert.BinaryExactQuery
+import FiniteHilbert.ScalarExactQuery
+import FiniteHilbert.BinaryOrderShift
+import FiniteHilbert.TerminalMinima
+import FiniteHilbert.TerminalDeficit
+import FiniteHilbert.TerminalFiniteOrders
+import FiniteHilbert.TerminalMaximal
+import FiniteHilbert.ScalarCardinality
+import FiniteHilbert.ScalarOrderShift
+import FiniteHilbert.TerminalGeneric
+import FiniteHilbert.NonmaximalCounts
+import FiniteHilbert.TerminalBinaryModality
+import FiniteHilbert.TerminalOpenCounts
+import FiniteHilbert.ExtraParameters
+import FiniteHilbert.CubicRestriction
+import FiniteHilbert.TerminalHighDegree
+import FiniteHilbert.AllCubicPlanes
+import FiniteHilbert.AllHigherDegrees
+import FiniteHilbert.ManyQuadrics
+import FiniteHilbert.TerminalCubics
+import FiniteHilbert.HigherFormula
+import FiniteHilbert.TerminalSpectrum
+import FiniteHilbert.TerminalStratum
+import FiniteHilbert.TerminalOneIsos
+import FiniteHilbert.QuarticPanel
+import FiniteHilbert.TerminalReportProof
+import FiniteHilbert.TwoQuadrics
+import FiniteHilbert.UniformTerminal
+import FiniteHilbert.SignedIntegral
+import FiniteHilbert.SignedValencies
+import FiniteHilbert.SignedTopology
+import FiniteHilbert.SignedLifting
+import FiniteHilbert.SignedElementary
+import FiniteHilbert.PlaneCut
+import FiniteHilbert.PlanePanel
+import FiniteHilbert.PlaneComparison
+import FiniteHilbert.PlaneTables
+import FiniteHilbert.OptimalDepth
+import FiniteHilbert.LevelTests
+import FiniteHilbert.PlaneOptimal
+import FiniteHilbert.PencilOptimal
+import FiniteHilbert.PlaneTestRows
+import FiniteHilbert.PencilTestRows
+import FiniteHilbert.TensorEquivalence
+import FiniteHilbert.RegularClasses
+import FiniteHilbert.PencilRegularClasses
+import FiniteHilbert.LinearExtension
+import FiniteHilbert.SimilarityRanks
+import FiniteHilbert.PencilClassRanks
+import FiniteHilbert.SingularTest
+import FiniteHilbert.SingularTable
+import FiniteHilbert.SingularClasses
+import FiniteHilbert.FourSingularClass
+import FiniteHilbert.RestrictionOrder
+import FiniteHilbert.AdjoinImage
+import FiniteHilbert.SingularLocus
+import FiniteHilbert.SingularSection
+import FiniteHilbert.SingularBoundary
+import FiniteHilbert.SingularDiagram
+import FiniteHilbert.SegreUnique
+import FiniteHilbert.SegreClasses
+import FiniteHilbert.SegrePairing
+import FiniteHilbert.SegreRealize
+import FiniteHilbert.SegreAlgebras
+import FiniteHilbert.SegreClassification
+import FiniteHilbert.SegreScoreChange
+import FiniteHilbert.SegreTwelve
+import FiniteHilbert.SegrePatterns
+import FiniteHilbert.SegreSimple
+import FiniteHilbert.SegreParameter
+import FiniteHilbert.SegreLabels
+import FiniteHilbert.PencilEvaluation
+import FiniteHilbert.ProjectionRatios
+import FiniteHilbert.SegreRoots
+import FiniteHilbert.PencilDetLimit
+import FiniteHilbert.PencilOrderTest
+import FiniteHilbert.SegreFive
+import FiniteHilbert.PencilFrames
+import FiniteHilbert.ChainLabels
+import FiniteHilbert.QuadraticArcs
+import FiniteHilbert.PencilPiece
+import FiniteHilbert.TwinBlocks
+import FiniteHilbert.TwinSplit
+import FiniteHilbert.TwinMerge
+import FiniteHilbert.GramArcs
+import FiniteHilbert.TripleFrames
+import FiniteHilbert.TripleMerge
+import FiniteHilbert.SimpleCollision
+import FiniteHilbert.FourMerge
+import FiniteHilbert.SplitTriple
+import FiniteHilbert.SplitFour
+import FiniteHilbert.SplitThreeOne
+import FiniteHilbert.EssentialLimit
+import FiniteHilbert.TernarySectionTest
+import FiniteHilbert.OpenSections
+import FiniteHilbert.TwoSections
+import FiniteHilbert.PencilCore
+import FiniteHilbert.PencilCoreArrows
+import FiniteHilbert.SimpleOrder
+import FiniteHilbert.PencilOrderReduction
+import FiniteHilbert.SquareObstruction
+import FiniteHilbert.TernaryAdjugate
+import FiniteHilbert.CubicObstruction
+import FiniteHilbert.AdjugateSamples
+import FiniteHilbert.AdjugateRank
+import FiniteHilbert.RepeatedSpan
+import FiniteHilbert.EssentialSample
+import FiniteHilbert.CyclicSample
+import FiniteHilbert.PencilFixedOrder
+import FiniteHilbert.QuaternaryOrder
+import FiniteHilbert.PencilDeterminantMap
+import FiniteHilbert.PencilCyclic
+import FiniteHilbert.PencilAdjunction
+import FiniteHilbert.AdjoinStabilizer
+import FiniteHilbert.AdjoinSplitting
+import FiniteHilbert.AdjoinDimensions
+import FiniteHilbert.PencilActive
+import FiniteHilbert.TripleEigenvalue
+import FiniteHilbert.PencilFixedDimensions
+import FiniteHilbert.QuaternaryDimensions
+import FiniteHilbert.QuaternaryDrops
+import FiniteHilbert.IdealScores
+import FiniteHilbert.PencilRigidity
+import FiniteHilbert.QuaternaryCommon
+import FiniteHilbert.QuaternarySymmetry
+import FiniteHilbert.QuaternaryIdentifications
+import FiniteHilbert.IncomparableTests
+import FiniteHilbert.ProfileForcing
+import FiniteHilbert.QuaternaryPanel
+import FiniteHilbert.QuaternaryProbes
+import FiniteHilbert.QuaternaryForced
+import FiniteHilbert.QuaternaryDepth
+import FiniteHilbert.QuaternaryLevels
+import FiniteHilbert.QuaternaryLower
+import FiniteHilbert.PencilQuestions
+import FiniteHilbert.QuaternaryRecognition
+import FiniteHilbert.QuaternaryLabels
+import FiniteHilbert.QuaternarySamples
+import FiniteHilbert.QuaternaryOptimal
+import FiniteHilbert.QuaternarySuborders
+import FiniteHilbert.QuaternaryTestRows
+import FiniteHilbert.DeterminantQuartic
+import FiniteHilbert.PencilDeterminants
+import FiniteHilbert.PencilQuarticChart
+import FiniteHilbert.PencilQuarticValue
+import FiniteHilbert.GramEvaluation
+import FiniteHilbert.PencilLinearization
+import FiniteHilbert.PencilMovingModel
+import FiniteHilbert.ProjectionDescent
+import FiniteHilbert.PencilParameterAction
+import FiniteHilbert.FixedProjection
+import FiniteHilbert.SelectProducts
+import FiniteHilbert.QuadraticDescent
+import FiniteHilbert.PolarDescent
+import FiniteHilbert.QuaternaryFields
+import FiniteHilbert.QuaternaryRational
+import FiniteHilbert.PolarCoefficients
+import FiniteHilbert.PencilColumns
+import FiniteHilbert.PencilPivots
+import FiniteHilbert.PencilPivotSearch
+import FiniteHilbert.EncodeEntry
+import FiniteHilbert.PolarElimination
+import FiniteHilbert.PencilPolarTable
+import FiniteHilbert.PencilPivotCriterion
+import FiniteHilbert.QuaternaryMovingDescent
+import FiniteHilbert.IntegerPencils
+import FiniteHilbert.IntegerLinearization
+import FiniteHilbert.MovingMatrices
+import FiniteHilbert.IntegerBlocks
+import FiniteHilbert.RegularMatrices
+import FiniteHilbert.SingularPadding
+import FiniteHilbert.TernaryMatrices
+import FiniteHilbert.QuaternaryMatrices
+import FiniteHilbert.QuaternaryTables
+import FiniteHilbert.PolarInteger
+import FiniteHilbert.QuaternaryDescent
+import FiniteHilbert.QuaternaryIntegralLabels
+import FiniteHilbert.QuaternaryElementary
+import FiniteHilbert.MinorForms
+import FiniteHilbert.MinorCovariance
+import FiniteHilbert.MinorCoordinates
+import FiniteHilbert.MinorPolynomial
+import FiniteHilbert.MinorSamples
+import FiniteHilbert.RankPivot
+import FiniteHilbert.RankColumns
+import FiniteHilbert.FractionFreeRank
+import FiniteHilbert.MinorReadout
+import FiniteHilbert.QuaternarySubsets
+import FiniteHilbert.GramSubmatrix
+import FiniteHilbert.GramWidths
+import FiniteHilbert.FixedMinorRanks
+import FiniteHilbert.MinorLines
+import FiniteHilbert.MinorChoice
+import FiniteHilbert.BinaryMinorTests
+import FiniteHilbert.MinorQuadratics
+import FiniteHilbert.MinorCubics
+import FiniteHilbert.MinorWitness
+import FiniteHilbert.SingularMinorTypes
+import FiniteHilbert.MinorRootReadout
+import FiniteHilbert.SingularReadout
+import FiniteHilbert.QuarticSampling
+import FiniteHilbert.DeterminantProbe
+import FiniteHilbert.DeterminantInput
+import FiniteHilbert.DeterminantLabel
+import FiniteHilbert.RegularReadout
+import FiniteHilbert.GramIndependence
+import FiniteHilbert.QuaternaryDecoder
+import FiniteHilbert.QuaternaryRoundTrip
+import FiniteHilbert.ClearColumns
+import FiniteHilbert.GramRationalColumns
+import FiniteHilbert.QuaternaryAnswer
+import FiniteHilbert.MinorProfile
+import FiniteHilbert.TopMinorSystem
+import FiniteHilbert.TopQuarticClass
+import FiniteHilbert.RegularMinorCriterion
+import FiniteHilbert.SharedMinorTest
+import FiniteHilbert.SingularMinorCriterion
+import FiniteHilbert.QuaternaryMinorCriterion
+import FiniteHilbert.QuaternaryComparison
+import FiniteHilbert.MinorMonomials
+import FiniteHilbert.MinorFullSpace
+import FiniteHilbert.MinorZeroRows
+import FiniteHilbert.MinorDetLine
+import FiniteHilbert.MinorAlignment
+import FiniteHilbert.MinorRegular
+import FiniteHilbert.MinorSupport
+import FiniteHilbert.MinorCover
+import FiniteHilbert.MinorMatrices
+import FiniteHilbert.MinorLaplace
+import FiniteHilbert.FiveMinorPairs
+import FiniteHilbert.FiveMinorSmall
+import FiniteHilbert.FiveMinorFour
+import FiniteHilbert.FiveMinorTop
+import FiniteHilbert.FiveMinorSeparate
+import FiniteHilbert.FiveMinorConflict
+import FiniteHilbert.FiveMinorClasses
+import FiniteHilbert.SixMinorPairs
+import FiniteHilbert.SixMinorSmall
+import FiniteHilbert.SixMinorRank
+import FiniteHilbert.SixMinorEqual
+import FiniteHilbert.SixMinorKernel
+import FiniteHilbert.SixMinorClasses
+import FiniteHilbert.OperatorEvaluation
+import FiniteHilbert.OperatorRelations
+import FiniteHilbert.OperatorReduction
+import FiniteHilbert.OperatorQuotient
+import FiniteHilbert.SmithCutoff
+import FiniteHilbert.SmithIndex
+import FiniteHilbert.SmithSelection
+import FiniteHilbert.SmithAlternating
+import FiniteHilbert.SmithAttainment
+import FiniteHilbert.MultilinearGenerators
+import FiniteHilbert.MixedMinors
+import FiniteHilbert.OperatorIndex
+import FiniteHilbert.PolynomialCovectors
+import FiniteHilbert.OperatorMinors
+import FiniteHilbert.LocalMinorTest
+import FiniteHilbert.MinorRatio
+import FiniteHilbert.MinorNullity
+import FiniteHilbert.OperatorFrame
+import FiniteHilbert.MinorKernelVector
+import FiniteHilbert.OperatorPadding
+import FiniteHilbert.OperatorDescent
+import FiniteHilbert.OperatorHalf
+import FiniteHilbert.UpperMinorIndex
+import FiniteHilbert.MinorSimilarity
+import FiniteHilbert.MinorMember
+import FiniteHilbert.MinorFixedOutput
+import FiniteHilbert.RegularMinorSystems
+import FiniteHilbert.RegularMinorClasses
+import FiniteHilbert.UpperMinorClasses
+import FiniteHilbert.MinorWeight
+import FiniteHilbert.CommonMinorOrder
+import FiniteHilbert.MinorMinimum
+import FiniteHilbert.ProfileSupport
+import FiniteHilbert.ProfileRootTest
+import FiniteHilbert.NumericalMinors
+import FiniteHilbert.MinorRootSet
+import FiniteHilbert.RootOrderCriterion
+import FiniteHilbert.RootOrderClasses
+import FiniteHilbert.OperatorDegree
+import FiniteHilbert.OperatorRowSpace
+import FiniteHilbert.InvariantRows
+import FiniteHilbert.OperatorPivot
+import FiniteHilbert.OperatorCofactors
+import FiniteHilbert.RowReduction
+import FiniteHilbert.MinorRemainder
+import FiniteHilbert.RowSpaceCriterion
+import FiniteHilbert.RowFactors
+import FiniteHilbert.MinorRowLinear
+import FiniteHilbert.JointAvoidance
+import FiniteHilbert.OperatorRowTests
+import FiniteHilbert.LeadingFrame
+import FiniteHilbert.FrameSpectrum
+import FiniteHilbert.JointFrame
+import FiniteHilbert.OperatorFullSpan
+import FiniteHilbert.MinorRestriction
+import FiniteHilbert.LocalRestriction
+import FiniteHilbert.RatioRestriction
+import FiniteHilbert.MinorCompleteSeries
+import FiniteHilbert.MinorOrderInclusion
+import FiniteHilbert.CommonOrderSupport
+import FiniteHilbert.MinorInclusionTest
+import FiniteHilbert.BorderedOperator
+import FiniteHilbert.ReplacedRow
+import FiniteHilbert.NestedMinors
+import FiniteHilbert.NestedChoice
+import FiniteHilbert.ProductOrderBound
+import FiniteHilbert.MinorOrderConvex
+import FiniteHilbert.DiscreteSlopes
+import FiniteHilbert.WeightedSlopes
+import FiniteHilbert.InverseMinimum
+import FiniteHilbert.ExactMinorOrder
+import FiniteHilbert.OperatorMaximum
+import FiniteHilbert.FiniteMinorOrder
+import FiniteHilbert.MinorMaximum
+import FiniteHilbert.OrderedMinorSystems
+import FiniteHilbert.OrderAtSize
+import FiniteHilbert.SplitOrder
+import FiniteHilbert.SplitBlockLists
+import FiniteHilbert.SplitProfiles
+import FiniteHilbert.SplitSignature
+import FiniteHilbert.CyclicSignature
+import FiniteHilbert.MissingSizeRecords
+import FiniteHilbert.MissingSizeWitness
+import FiniteHilbert.LinearMinorSpace
+import FiniteHilbert.SelectedMinorSizes
+import FiniteHilbert.EssentialMinorSizes
+import FiniteHilbert.EssentialPolarSizes
+import FiniteHilbert.MinimumMinorSizes
+import FiniteHilbert.MinimumEndpoints
+import FiniteHilbert.LongPowerRule
+import FiniteHilbert.SmallMinorRule
+import FiniteHilbert.RootMultiplicityTable
+import FiniteHilbert.ShortOrderTable
+import FiniteHilbert.ShortPowerTable
+import FiniteHilbert.ShortSignatures
+import FiniteHilbert.MixedMinorTest
+import FiniteHilbert.MixedMinorClasses
+import FiniteHilbert.LocalQueryCount
+import FiniteHilbert.FiniteMixedTable
+import FiniteHilbert.SimpleMinorTest
+import FiniteHilbert.LocalBlockQueries
+import FiniteHilbert.FirstLocalQuery
+import FiniteHilbert.SinglePowerQuery
+import FiniteHilbert.SingleOrderQuery
+import FiniteHilbert.LocalQueryWitness
+import FiniteHilbert.RemoveBlockRoot
+import FiniteHilbert.ReplaceBlockRoot
+import FiniteHilbert.LocalBlockSeparation
+import FiniteHilbert.LocalBlockReadout
+import FiniteHilbert.FixedDeterminantFiber
+import FiniteHilbert.OmittedLocalQuery
+import FiniteHilbert.DeterminantFiberTable
+import FiniteHilbert.EssentialLocalQueries
+import FiniteHilbert.PolarLocalQueries
+import FiniteHilbert.RegularOnArc
+import FiniteHilbert.RegularRecordArc
+import FiniteHilbert.PresentedRatio
+import FiniteHilbert.PencilFromForms
+import FiniteHilbert.PencilFamily
+import FiniteHilbert.SumPresentations
+import FiniteHilbert.RatioDeformation
+import FiniteHilbert.TranslateDeformation
+import FiniteHilbert.ChainAtoms
+import FiniteHilbert.ChainHankel
+import FiniteHilbert.ChainConvolution
+import FiniteHilbert.FirstCancellation
+import FiniteHilbert.SecondCancellation
+import FiniteHilbert.MovingChains
+import FiniteHilbert.ChainMatrices
+import FiniteHilbert.PolynomialGram
+import FiniteHilbert.TransferFamily
+import FiniteHilbert.TransferAtZero
+import FiniteHilbert.TransferDeformation
+import FiniteHilbert.OptionalBlock
+import FiniteHilbert.TransferClasses
+import FiniteHilbert.ProfileDominance
+import FiniteHilbert.ProfileInterval
+import FiniteHilbert.EndpointBlocks
+import FiniteHilbert.ExtractEndpoints
+import FiniteHilbert.TransferProfile
+import FiniteHilbert.TransferMeasure
+import FiniteHilbert.TransferPaths
+import FiniteHilbert.TransferFactorization
+import FiniteHilbert.DominanceSpecialization
+import FiniteHilbert.StrictSpecialization
+import FiniteHilbert.FixedInputOrbit
+import FiniteHilbert.VectorPolynomialTest
+import FiniteHilbert.PolynomialValueDet
+import FiniteHilbert.LawMinorMap
+import FiniteHilbert.FixedMinorLimit
+import FiniteHilbert.FixedRecord
+import FiniteHilbert.FixedDeformation
+import FiniteHilbert.FixedTransfer
+import FiniteHilbert.FixedClosureCriterion
+import FiniteHilbert.FixedOutputChange
+import FiniteHilbert.FixedRegularTarget
+import FiniteHilbert.FixedMixedComparison
+import FiniteHilbert.FixedLimitClasses
+import FiniteHilbert.FixedStrictClasses
+import FiniteHilbert.FixedEssentialSizes
+import FiniteHilbert.FixedFiberOrder
+import FiniteHilbert.FixedRange
+import FiniteHilbert.FixedIntervals
+import FiniteHilbert.FixedLocalJump
+import FiniteHilbert.FixedLocalCovers
+import FiniteHilbert.ProfileMove
+import FiniteHilbert.NestedTransfers
+import FiniteHilbert.AdjacentTransfer
+import FiniteHilbert.ExtractBlockPair
+import FiniteHilbert.ProperSubmove
+import FiniteHilbert.IntermediateTransfer
+import FiniteHilbert.ProfileCovers
+import FiniteHilbert.BlockCoverRule
+import FiniteHilbert.FixedHasseRule
+import FiniteHilbert.FixedSixCovers
+import FiniteHilbert.RelativeSymmetric
+import FiniteHilbert.RelativeSeparation
+import FiniteHilbert.RelativeRootLift
+import FiniteHilbert.JointLawRoots
+import FiniteHilbert.JointClear
+import FiniteHilbert.JointRatioLimit
+import FiniteHilbert.RootPositions
+import FiniteHilbert.TrackedRoots
+import FiniteHilbert.LiftedPencilLimit
+import FiniteHilbert.JointMonicDivision
+import FiniteHilbert.JointOrderSum
+import FiniteHilbert.JointLawMinor
+import FiniteHilbert.JointMinorOrder
+import FiniteHilbert.TrackedOrders
+import FiniteHilbert.CollisionInequalities
+import FiniteHilbert.PackBlocks
+import FiniteHilbert.LongestBlocks
+import FiniteHilbert.RankedBlocks
+import FiniteHilbert.RankedCut
+import FiniteHilbert.CutMinorOrder
+import FiniteHilbert.MergeRows
+import FiniteHilbert.MergedLength
+import FiniteHilbert.RankedMerge
+import FiniteHilbert.MergedOrders
+import FiniteHilbert.CollisionDominance
+import FiniteHilbert.RootQuotient
+import FiniteHilbert.RootQuotientRank
+import FiniteHilbert.FactorPowerRank
+import FiniteHilbert.CyclicShiftRank
+import FiniteHilbert.RowPolynomial
+import FiniteHilbert.CyclicRecord
+import FiniteHilbert.RootFunctional
+import FiniteHilbert.RootPairing
+import FiniteHilbert.PowerCoordinates
+import FiniteHilbert.HankelPencil
+import FiniteHilbert.VariableHankel
+import FiniteHilbert.CarriedBlocks
+import FiniteHilbert.HankelRecord
+import FiniteHilbert.PolynomialRootPair
+import FiniteHilbert.MergedFamily
+import FiniteHilbert.MergedProjections
+import FiniteHilbert.TupleLawLimit
+import FiniteHilbert.TrackedMatch
+import FiniteHilbert.MergedImage
+import FiniteHilbert.CollisionSpecialization
+import FiniteHilbert.CollisionFactorization
+import FiniteHilbert.RegularCollisionOrder
+import FiniteHilbert.MergedOrder
+import FiniteHilbert.RootContraction
+import FiniteHilbert.ExceptionalRoot
+import FiniteHilbert.OrderedRootClosure
+import FiniteHilbert.AllowedCollision
+import FiniteHilbert.AllowedLimit
+import FiniteHilbert.MergeSupport
+import FiniteHilbert.RegularRecordOrder
+import FiniteHilbert.PolarCollisionOrder
+import FiniteHilbert.UpperCollision
+import FiniteHilbert.CollisionSupport
+import FiniteHilbert.FiniteCollisionTest
+import FiniteHilbert.TailLengths
+import FiniteHilbert.TailDominance
+import FiniteHilbert.TailEquality
+import FiniteHilbert.MonotoneCuts
+import FiniteHilbert.InjectiveCollision
+import FiniteHilbert.StableSupport
+import FiniteHilbert.SupportDrop
+import FiniteHilbert.AdjacentRootCount
+import FiniteHilbert.PureCollisionCovers
+import FiniteHilbert.CoverTails
+import FiniteHilbert.IsolateLabel
+import FiniteHilbert.SingleRootTarget
+import FiniteHilbert.IntermediateCollision
+import FiniteHilbert.CollisionCoverCriterion
+import FiniteHilbert.ReplacePartition
+import FiniteHilbert.LocalCoverInterval
+import FiniteHilbert.AlignedProfiles
+import FiniteHilbert.ProfileSums
+import FiniteHilbert.TransferSum
+import FiniteHilbert.SeparatingCounts
+import FiniteHilbert.LocalCoverSeparation
+import FiniteHilbert.OrderedCoverDescent
+import FiniteHilbert.StableCoverCriterion
+import FiniteHilbert.RegularHasseRule
+import FiniteHilbert.SupportSection
+import FiniteHilbert.NormalizedSupport
+import FiniteHilbert.RecordWords
+import FiniteHilbert.AlphabetRecords
+import FiniteHilbert.FiniteRegularLower
+import FiniteHilbert.DistinctRootTest
+import FiniteHilbert.RecordInequalities
+import FiniteHilbert.FiniteRecordTest
+import FiniteHilbert.RegularCandidates
+import FiniteHilbert.RegularQuotient
+import FiniteHilbert.RegularNodeEdges
+import FiniteHilbert.PolarRegularNodes
+import FiniteHilbert.RegularPaths
+import FiniteHilbert.ChangeOrderedCover
+import FiniteHilbert.OrderedCoverClasses
+import FiniteHilbert.QueryAlgebraCover
+import FiniteHilbert.FourSlopes
+import FiniteHilbert.FourNormalization
+import FiniteHilbert.NormalizedClass
+import FiniteHilbert.ChartQuartic
+import FiniteHilbert.ChartReadback
+import FiniteHilbert.CenteredParameter
+import FiniteHilbert.ChartFactors
+import FiniteHilbert.ChartSeparation
+import FiniteHilbert.ChartPairs
+import FiniteHilbert.ChartFiberCount
+import FiniteHilbert.DiagonalKernels
+import FiniteHilbert.DiagonalRecord
+import FiniteHilbert.DiagonalPencil
+import FiniteHilbert.DiagonalClasses
+import FiniteHilbert.DiagonalProducts
+import FiniteHilbert.DistinctDiagonal
+import FiniteHilbert.DiagonalChartCount
+import FiniteHilbert.RepeatedSlopes
+import FiniteHilbert.AffinePencilFibers
+import FiniteHilbert.CompanionAxes
+import FiniteHilbert.CompanionDirections
+import FiniteHilbert.CompanionOrbit
+import FiniteHilbert.CompanionChart
+import FiniteHilbert.CompanionInverse
+import FiniteHilbert.CompanionFibers
+import FiniteHilbert.CompanionFiberCount
+import FiniteHilbert.SharpPencilFibers
+import FiniteHilbert.AffinePencilLine
+import FiniteHilbert.SlopeSubfield
+import FiniteHilbert.SplitSpectrum
+import FiniteHilbert.RealSlopeEquation
+import FiniteHilbert.SlopeEquation
+import FiniteHilbert.SplitPolynomial
+import FiniteHilbert.RealSplitSpectrum
+import FiniteHilbert.PolynomialLawLine
+import FiniteHilbert.TwoPencilLines
+import FiniteHilbert.ScalarConjugates
+import FiniteHilbert.StableScalars
+import FiniteHilbert.PrimeOrbitPoint
+import FiniteHilbert.SlopeField
+import FiniteHilbert.SlopeDegree
+import FiniteHilbert.SlopeSquares
+import FiniteHilbert.SquaredCubic
+import FiniteHilbert.SlopeRadical
+import FiniteHilbert.SplitTwoTests
+import FiniteHilbert.QuadraticScalarDegree
+import FiniteHilbert.SlopeParity
+import FiniteHilbert.SlopeCubicDegree
+import FiniteHilbert.ExactSlopeDegree
+import FiniteHilbert.SquareReconstruction
+import FiniteHilbert.SlopePolynomials
+import FiniteHilbert.SlopeSplittingFields
+import FiniteHilbert.SlopeGalois
+import FiniteHilbert.ScalarPermutation
+import FiniteHilbert.SlopeSymmetricGroup
+import FiniteHilbert.IntegralSlopeCubic
+import FiniteHilbert.IntegralSlopeLine
+import FiniteHilbert.IntegralSlopeSquare
+import FiniteHilbert.IntegralSlopeDegree
+import FiniteHilbert.OrderedSlopeMatch
+import FiniteHilbert.SlopeFieldMatch
+import FiniteHilbert.FourthFixed
+import FiniteHilbert.FourthPoint
+import FiniteHilbert.FourthRecovery
+import FiniteHilbert.InfiniteSlopeFields
+import FiniteHilbert.ThreeSquarePoints
+import FiniteHilbert.SlopeFieldCriterion
+import FiniteHilbert.RationalSlopeDegrees
+import FiniteHilbert.StableRootSet
+import FiniteHilbert.CubicFieldCriterion
+import FiniteHilbert.FourthParameterLine
+import FiniteHilbert.SlopeFieldCardinality
+import FiniteHilbert.PolarSlopeCounts
+import FiniteHilbert.CyclicDominance
+import FiniteHilbert.CyclicRegularOrder
+import FiniteHilbert.SingletonTotals
+import FiniteHilbert.ExceptionTotals
+import FiniteHilbert.SimpleRegularOrder
+import FiniteHilbert.CyclicPair
+import FiniteHilbert.SimpleRegularCover
+import FiniteHilbert.RootPartitions
+import FiniteHilbert.PartitionBlocks
+import FiniteHilbert.ColumnPartition
+import FiniteHilbert.PartitionNodes
+import FiniteHilbert.PartitionCoordinates
+import FiniteHilbert.TwoRootEquality
+import FiniteHilbert.PartitionPairs
+import FiniteHilbert.RecoverPartitions
+import FiniteHilbert.CyclicPairRange
+import FiniteHilbert.PartitionLayerCounts
+import FiniteHilbert.CyclicPairCount
+import FiniteHilbert.SimpleRegularCount
+import FiniteHilbert.CountPartitionLists
+import FiniteHilbert.SimpleSmallCounts
+import FiniteHilbert.DescendingPartitions
+import FiniteHilbert.LocalProfileCuts
+import FiniteHilbert.PartitionProfiles
+import FiniteHilbert.PairResiduals
+import FiniteHilbert.OneRootLayer
+import FiniteHilbert.PairCollisionCover
+import FiniteHilbert.PartitionRowSum
+import FiniteHilbert.AddPartitions
+import FiniteHilbert.PartitionCollision
+import FiniteHilbert.PartitionOrder
+import FiniteHilbert.FixedMultiplicityCovers
+import FiniteHilbert.OneRootArrows
+import FiniteHilbert.PartitionProduct
+import FiniteHilbert.AlignPairPartitions
+import FiniteHilbert.TwoRootLayer
+import FiniteHilbert.TwoRootArrows
+import FiniteHilbert.DirectedCovers
+import FiniteHilbert.LayerEdgeCount
+import FiniteHilbert.ProductEdgeCount
+import FiniteHilbert.UnorderedEdgeCount
+import FiniteHilbert.TwoRootEdgeCount
+import FiniteHilbert.ColumnNeighbor
+import FiniteHilbert.BottomEdgeCount
+import FiniteHilbert.OneRootEdgeCount
+import FiniteHilbert.CyclicPairEdges
+import FiniteHilbert.SimpleRegularEdges
+import FiniteHilbert.PolarPartitionCounts
+import FiniteHilbert.PartitionTransfer
+import FiniteHilbert.TransferPartitionTarget
+import FiniteHilbert.TransferByUpperPart
+import FiniteHilbert.MarkedPartitionEdges
+import FiniteHilbert.PrescribedParts
+import FiniteHilbert.ConsecutiveParts
+import FiniteHilbert.ConsecutiveTriples
+import FiniteHilbert.MarkedSizeCount
+import FiniteHilbert.PartitionEdgeSums
+import FiniteHilbert.PartitionEdgeFormula
+import FiniteHilbert.RestrictedPartitions
+import FiniteHilbert.RestrictedRecurrence
+import FiniteHilbert.PartitionTableRow
+import FiniteHilbert.PartitionCountTable
+import FiniteHilbert.PartitionCountEdges
+import FiniteHilbert.CyclicPairCalculator
+import FiniteHilbert.SimplePencilCalculator
+import FiniteHilbert.RegularCountExamples
+import FiniteHilbert.PartitionNames
+import FiniteHilbert.MovePartitionParts
+import FiniteHilbert.PartitionChildren
+import FiniteHilbert.RegularKeys
+import FiniteHilbert.OneKeyList
+import FiniteHilbert.PairKeyList
+import FiniteHilbert.CyclicKeyList
+import FiniteHilbert.RegularNeighbors
+import FiniteHilbert.TwoRootNeighbors
+import FiniteHilbert.CyclicKeyArrows
+import FiniteHilbert.RegularKeyModel
+import FiniteHilbert.CyclicKeyModel
+import FiniteHilbert.SimpleKeyExtension
+import FiniteHilbert.SimpleKeyModel
+import FiniteHilbert.RegularKeyRows
+import FiniteHilbert.RegularKeyLengths
+import FiniteHilbert.RegularKeyPaths
+import FiniteHilbert.RegularDiagramCalculator
+import FiniteHilbert.PolarKeyModel
+import FiniteHilbert.RegularDiagramExamples
+import FiniteHilbert.RegularCommand
+import FiniteHilbert.RegularCommandSources
+import FiniteHilbert.RegularCommandResult
+import FiniteHilbert.RegularCommandRows
+import FiniteHilbert.RegularCommandLengths
+import FiniteHilbert.RegularCommandPaths
+import FiniteHilbert.RegularCommandTop
+import FiniteHilbert.WrittenRegularDiagram
+import FiniteHilbert.WrittenPolarDiagram
+import FiniteHilbert.QuaternaryRegularRows
+import FiniteHilbert.ProductResidue
+import FiniteHilbert.BezoutResidues
+import FiniteHilbert.WeightedProduct
+import FiniteHilbert.ShortRepresentative
+import FiniteHilbert.PolynomialCompression
+import FiniteHilbert.FixedRestriction
+import FiniteHilbert.SquareRestriction
+import FiniteHilbert.WeightedPencil
+import FiniteHilbert.CyclicCoordinates
+import FiniteHilbert.CyclicCompression
+import FiniteHilbert.SeparateSpectra
+import FiniteHilbert.RegularAway
+import FiniteHilbert.SeparatedCompression
+import FiniteHilbert.RegularDirection
+import FiniteHilbert.RegularDensity
+import FiniteHilbert.UniversalCompression
+import FiniteHilbert.InactiveBoundary
+import FiniteHilbert.PaddedFamily
+import FiniteHilbert.SmallPencilIdeals
+import FiniteHilbert.CyclicIdealSize
+import FiniteHilbert.AffineRestriction
+import FiniteHilbert.ResidualSpecialization
+import FiniteHilbert.QuadraticSystemArc
+import FiniteHilbert.LaurentRestriction
+import FiniteHilbert.ShortOrthogonality
+import FiniteHilbert.EvaluationVectors
+import FiniteHilbert.SparePoint
+import FiniteHilbert.CrossVectors
+import FiniteHilbert.CrossCombinations
+import FiniteHilbert.SingularBlockModel
+import FiniteHilbert.CrossBlockCompression
+import FiniteHilbert.CrossBlockLimit
+import FiniteHilbert.IndependentRelation
+import FiniteHilbert.IndependentCoordinates
+import FiniteHilbert.KernelRows
+import FiniteHilbert.KernelRowSelection
+import FiniteHilbert.KernelRowIsotropy
+import FiniteHilbert.KernelRowMap
+import FiniteHilbert.KernelRowIndependence
+import FiniteHilbert.NestedDimension
+import FiniteHilbert.RowComplement
+import FiniteHilbert.KernelExtension
+import FiniteHilbert.CrossBilinear
+import FiniteHilbert.RayResolution
+import FiniteHilbert.CrossMatrix
+import FiniteHilbert.CrossRecognition
+import FiniteHilbert.MixedProducts
+import FiniteHilbert.KernelResidual
+import FiniteHilbert.RegularComplement
+import FiniteHilbert.VaryComplement
+import FiniteHilbert.CyclicSingularLimit
+import FiniteHilbert.DeterminantChart
+import FiniteHilbert.CyclicDeterminantLimit
+import FiniteHilbert.CyclicAllCharts
+import FiniteHilbert.CyclicFullOrder
+import FiniteHilbert.SimpleFullCover
+import FiniteHilbert.SimpleFullBoundary
+import FiniteHilbert.CyclicMaximal
+import FiniteHilbert.CyclicEnvelope
+import FiniteHilbert.SmallSupportWeights
+import FiniteHilbert.ThreeRootSource
+import FiniteHilbert.MaximalPencilClasses
+import FiniteHilbert.CompressionMinors
+import FiniteHilbert.CompressionObstruction
+import FiniteHilbert.ThinProfile
+import FiniteHilbert.CyclicHyperplane
+import FiniteHilbert.UnpadRestriction
+import FiniteHilbert.CyclicEquivalences
+import FiniteHilbert.IntrinsicCyclicity
+import FiniteHilbert.CyclicFiberTop
+import FiniteHilbert.ExpandedDeterminant
+import FiniteHilbert.DeterminantComparison
+import FiniteHilbert.CyclicDeterminantSection
+import FiniteHilbert.DeterminantInsertion
+import FiniteHilbert.CollisionProfiles
+import FiniteHilbert.CyclicUpperSet
+import FiniteHilbert.CyclicIncoming
+import FiniteHilbert.CyclicLeast
+import FiniteHilbert.FullDeterminantInsertion
+import FiniteHilbert.CyclicIncomingCounts
+import FiniteHilbert.CyclicLiftLabels
+import FiniteHilbert.CyclicCommonArrows
+import FiniteHilbert.CyclicCommonCounts
+import FiniteHilbert.TwistedPencilEvaluation
+import FiniteHilbert.TwistedPencilRoots
+import FiniteHilbert.TwistedCyclicLift
+import FiniteHilbert.CyclicModuliFields
+import FiniteHilbert.RegularPencilFields
+import FiniteHilbert.RelabelDeterminant
+import FiniteHilbert.SegreTypeSpectrum
+import FiniteHilbert.RegularParameterDrop
+import FiniteHilbert.UniformCodeDimension
+import FiniteHilbert.CyclicCommonDimension
+import FiniteHilbert.PolynomialOrbitFamilies
+import FiniteHilbert.SegreLabelDomain
+import FiniteHilbert.SegreTypeConstructible
+import FiniteHilbert.SegreTypeSize
+import FiniteHilbert.SegreRelabelTypes
+import FiniteHilbert.SegreTypePartition
+import FiniteHilbert.SegreTypeWords
+import FiniteHilbert.FiniteSegreTypes
+import FiniteHilbert.SegreTypeUnions
+import FiniteHilbert.SegreFamilyDimension
+import FiniteHilbert.RealizePencilSupport
+import FiniteHilbert.RegularSupportStrata
+import FiniteHilbert.RegularTopDimension
+import FiniteHilbert.RegularFullSupport
+import FiniteHilbert.NoncyclicRegular
+import FiniteHilbert.RegularNonmaximal
+import FiniteHilbert.NonmaximalPencilCount
+import FiniteHilbert.FreeKernelRows
+import FiniteHilbert.FirstRowRelation
+import FiniteHilbert.ChangeKernelSlope
+import FiniteHilbert.FullRowSupport
+import FiniteHilbert.MinimalKernelFrame
+import FiniteHilbert.FrameRowRange
+import FiniteHilbert.LiftResidualKernel
+import FiniteHilbert.SpareSlopeIndependence
+import FiniteHilbert.ResidualIndependence
+import FiniteHilbert.SimultaneousExtension
+import FiniteHilbert.RowOfSymmetricForm
+import FiniteHilbert.MixedRowCorrection
+import FiniteHilbert.CorrectResidualProducts
+import FiniteHilbert.CorrectedCrossTerm
+import FiniteHilbert.ExactCrossProducts
+import FiniteHilbert.CrossCoordinateKernel
+import FiniteHilbert.CrossCoordinateEquivalence
+import FiniteHilbert.SplitMinimalFrame
+import FiniteHilbert.SingularBlockSplitting
+import FiniteHilbert.SingularDecomposition
+import FiniteHilbert.KroneckerForm
+import FiniteHilbert.KroneckerSum
+import FiniteHilbert.KroneckerMember
+import FiniteHilbert.KroneckerKernel
+import FiniteHilbert.KroneckerCorank
+import FiniteHilbert.MemberTransport
+import FiniteHilbert.OrthogonalNullity
+import FiniteHilbert.SingularBlockTest
+import FiniteHilbert.ConstantPencilRank
+import FiniteHilbert.SingleKroneckerBlock
+import FiniteHilbert.IntrinsicKroneckerBlock
+import FiniteHilbert.KroneckerOutput
+import FiniteHilbert.ChangeDecompositionOutputs
+import FiniteHilbert.AdjoinKroneckerBlock
+import FiniteHilbert.PermuteSingularBlocks
+import FiniteHilbert.MatchDecompositions
+import FiniteHilbert.IndependentMembers
+import FiniteHilbert.AdmissibleDecomposition
+import FiniteHilbert.KroneckerClasses
+import FiniteHilbert.KroneckerClassMatch
+import FiniteHilbert.FirstDependencyTest
+import FiniteHilbert.KroneckerRelations
+import FiniteHilbert.TransportKroneckerRelations
+import FiniteHilbert.OrthogonalRelations
+import FiniteHilbert.KroneckerBalance
+import FiniteHilbert.KroneckerRelationKernel
+import FiniteHilbert.KroneckerNodeVectors
+import FiniteHilbert.KroneckerBlockDefect
+import FiniteHilbert.SingularIndexFormula
+import FiniteHilbert.FiniteKroneckerTests
+import FiniteHilbert.KroneckerBasicRelation
+import FiniteHilbert.KroneckerOrthogonal
+import FiniteHilbert.OrthogonalSumRelations
+import FiniteHilbert.KroneckerBlockOrthogonal
+import FiniteHilbert.RecoverFromRelations
+import FiniteHilbert.RecoverRegularResidual
+import FiniteHilbert.ResidualCancellation
+import FiniteHilbert.UniqueRegularResidual
+import FiniteHilbert.KroneckerClassification
+import FiniteHilbert.KroneckerClassCriterion
+import FiniteHilbert.ConjugateResidual
+import FiniteHilbert.ConjugateKroneckerBlock
+import FiniteHilbert.TwistedDecomposition
+import FiniteHilbert.KroneckerModuliField
+import FiniteHilbert.EquivalentPairs
+import FiniteHilbert.ResidualChart
+import FiniteHilbert.UniqueScalarResidual
+import FiniteHilbert.DependentResidualField
+import FiniteHilbert.ResidualAlgebra
+import FiniteHilbert.KroneckerExtension
+import FiniteHilbert.ExtendedFamily
+import FiniteHilbert.ResidualCountBound
+import FiniteHilbert.FullResidualSpectrum
+import FiniteHilbert.SingularPencilDimension
+import FiniteHilbert.FullNonmaximalDimension
+import FiniteHilbert.SingularBlockCost
+import FiniteHilbert.SingularEquality
+import FiniteHilbert.AllPencilSpectrum
+import FiniteHilbert.NonsimpleDimension
+import FiniteHilbert.NonsimpleExtremal
+import FiniteHilbert.AffineOrthogonalSum
+import FiniteHilbert.KroneckerLawFamily
+import FiniteHilbert.PairFamilyGraph
+import FiniteHilbert.QuadraticTableDomain
+import FiniteHilbert.ExtensionGraph
+import FiniteHilbert.ExtensionDimension
+import FiniteHilbert.ExtendedSegreType
+import FiniteHilbert.ScalarPencilFamily
+import FiniteHilbert.KroneckerIndexSet
+import FiniteHilbert.IndexLocusDimension
+import FiniteHilbert.IndexLocusCount
+import FiniteHilbert.SmallSingularLists
+import FiniteHilbert.SmallRegularCounts
+import FiniteHilbert.LinearLawRank
+import FiniteHilbert.BoundedMemberRanks
+import FiniteHilbert.QuadraticNormalRank
+import FiniteHilbert.PencilNormalRank
+import FiniteHilbert.KroneckerActiveDimension
+import FiniteHilbert.PencilActiveBound
+import FiniteHilbert.StableRankIdeal
+import FiniteHilbert.StableNineDiagram
+import FiniteHilbert.BilinearRankWitness
+import FiniteHilbert.NormalRankByMinors
+import FiniteHilbert.NineRankLabels
+import FiniteHilbert.ThreeRankLabels
+import FiniteHilbert.StableThreeDiagram
+import FiniteHilbert.QuadraticClassClosure
+import FiniteHilbert.ClosedQuadraticRanks
+import FiniteHilbert.RectangularFamilyLimit
+import FiniteHilbert.ClosedAdjoin
+import FiniteHilbert.LocallyClosedRanks
+import FiniteHilbert.MinimalIndexList
+import FiniteHilbert.ExactRankSpectrum
+import FiniteHilbert.RankFiniteness
+import FiniteHilbert.SharpRankStability
+import FiniteHilbert.NearMinimalIndices
+import FiniteHilbert.FiniteRankLists
+import FiniteHilbert.FiniteRankCounts
+import FiniteHilbert.RankStratumMaximizers
+import FiniteHilbert.NormalRankSpectrum
+import FiniteHilbert.RankIdealDimension
+import FiniteHilbert.ExactRankCounts
+import FiniteHilbert.QuadraticNullity
+import FiniteHilbert.KroneckerRowMatrix
+import FiniteHilbert.IndexSpecialization
+import FiniteHilbert.LocallyClosedArrows
+import FiniteHilbert.LocallyClosedIndices
+import FiniteHilbert.ResidualGrowth
+import FiniteHilbert.ResidualSizeStrata
+import FiniteHilbert.IndexPartitions
+import FiniteHilbert.ResidualPartitionData
+import FiniteHilbert.ResidualPartitionLoci
+import FiniteHilbert.UniformIndexCount
+import FiniteHilbert.ResidualPartitionCounts
+import FiniteHilbert.RefinedPartitionCounts
+import FiniteHilbert.IndexColumn
+import FiniteHilbert.IndexPartitionRecurrence
+import FiniteHilbert.IndexPartitionTable
+import FiniteHilbert.SelectedPartitionCount
+import FiniteHilbert.PencilRankReport
+import FiniteHilbert.ExactRankQuery
+import FiniteHilbert.FeasibleIndexLength
+import FiniteHilbert.ResidualRankQuery
+import FiniteHilbert.PencilRankRequest
+import FiniteHilbert.ExtensionLimits
+import FiniteHilbert.KernelDimensionLift
+import FiniteHilbert.SimultaneousKernelLift
+import FiniteHilbert.RecoveredSubspaceDimension
+import FiniteHilbert.MovingRowRelations
+import FiniteHilbert.MovingQuadraticInputs
+import FiniteHilbert.MovingRelationComplement
+import FiniteHilbert.MovingResidualSection
+import FiniteHilbert.PolynomialResidualRecovery
+import FiniteHilbert.RepresentativeDecomposition
+import FiniteHilbert.TopologicalCancellation
+import FiniteHilbert.ExtensionHomeomorphism
+import FiniteHilbert.ExtensionOrder
+import FiniteHilbert.ScalarOutputLimit
+import FiniteHilbert.DependentResidualBottom
+import FiniteHilbert.LocallyClosedExtensions
+import FiniteHilbert.ExtensionHasse
+import FiniteHilbert.MergedGeometricMultiplicity
+import FiniteHilbert.GreatestOneRoot
+import FiniteHilbert.LeastRegularClass
+import FiniteHilbert.DependentResidualArrow
+import FiniteHilbert.IndexOrderType
+import FiniteHilbert.SmallRegularDiagrams
+import FiniteHilbert.RegularCoverNumbers
+import FiniteHilbert.AdjoinedBottomEdges
+import FiniteHilbert.IndexCoverCounts
+import FiniteHilbert.BalancedIndexTests
+import FiniteHilbert.BalancedIndexRigidity
+import FiniteHilbert.RestrictedRowEquations
+import FiniteHilbert.OrthogonalDefectBound
+import FiniteHilbert.SharpOrthogonalDefect
+import FiniteHilbert.RecoveredRadical
+import FiniteHilbert.RigidRecoveredSpace
+import FiniteHilbert.BalancedCongruence
+import FiniteHilbert.GenericLawNullity
+import FiniteHilbert.GenericRowDefects
+import FiniteHilbert.BalancedAffineLimits
+import FiniteHilbert.BalancedRestrictionLimit
+import FiniteHilbert.LimitOfCompletions
+import FiniteHilbert.BalancedResidualCut
+import FiniteHilbert.OrthogonalSumLimit
+import FiniteHilbert.CommonListLimit
+import FiniteHilbert.InverseImageCodimension
+import FiniteHilbert.LiftResidualPlane
+import FiniteHilbert.ResidualTransfer
+import FiniteHilbert.BalancedSublist
+import FiniteHilbert.ComplexIsotropicLine
+import FiniteHilbert.IsotropicEigenvector
+import FiniteHilbert.MultipleRootDirection
+import FiniteHilbert.RegularHyperplaneSlice
+import FiniteHilbert.RadicalFactor
+import FiniteHilbert.EigenlineReduction
+import FiniteHilbert.ResidualChoice
+import FiniteHilbert.RepeatedRootTransfer
+import FiniteHilbert.NonsimpleIndexRelation
+import FiniteHilbert.OrthogonalDimensionBound
+import FiniteHilbert.KernelInsideRestriction
+import FiniteHilbert.EigenvectorsInFlag
+import FiniteHilbert.RankSizeFlag
+import FiniteHilbert.RankSizeSupport
+import FiniteHilbert.TupleCoincidences
+import FiniteHilbert.LawRatioLimits
+import FiniteHilbert.ClosedDeterminantSupport
+import FiniteHilbert.CompressionSupportIdeal
+import FiniteHilbert.LimitCompressionBound
+import FiniteHilbert.RegularBlockHyperplane
+import FiniteHilbert.TranslateBlockRoots
+import FiniteHilbert.DisjointBlockRoots
+import FiniteHilbert.ExtendBlockCompression
+import FiniteHilbert.WitnessCompression
+import FiniteHilbert.SimpleResidualObstruction
+import FiniteHilbert.OneIndexCriterion
+import FiniteHilbert.FactoredRestrictionRank
+import FiniteHilbert.FullResidualFactor
+import FiniteHilbert.AdditionalEigenvectors
+import FiniteHilbert.ResidualRootInclusion
+import FiniteHilbert.PullbackResidualFactor
+import FiniteHilbert.ResidualRootCount
+import FiniteHilbert.SharpRestrictionBound
+import FiniteHilbert.AttainedRestrictionBound
+import FiniteHilbert.PresentedResidualChart
+import FiniteHilbert.MaximumRestrictionRoots
+import FiniteHilbert.ClosedRootBounds
+import FiniteHilbert.RootLossObstruction
+import FiniteHilbert.GreatestRegularSpectrum
+import FiniteHilbert.OneIndexAllResiduals
+import FiniteHilbert.RaiseDependentResidual
+import FiniteHilbert.JointRankLabels
+import FiniteHilbert.JointRankComparison
+import FiniteHilbert.JointRankRealization
+import FiniteHilbert.JointRankIsomorphism
+import FiniteHilbert.JointRankPrefix
+import FiniteHilbert.FourRankDiagram
+import FiniteHilbert.SevenRankDiagram
+import FiniteHilbert.EqualRankOrder
+import FiniteHilbert.UniqueRankStratum
+import FiniteHilbert.JointRankCoverCounts
+import FiniteHilbert.ExactRankLists
+import FiniteHilbert.ExactRankLabelTest
+import FiniteHilbert.ExactTwoDiagram
+import FiniteHilbert.ExactThreeDiagram
+import FiniteHilbert.ExactRankCoverCounts
+import FiniteHilbert.TransportListing
+import FiniteHilbert.PencilRankTables
+import FiniteHilbert.BasicRankListings
+import FiniteHilbert.JointRankListing
+import FiniteHilbert.ExactRankListing
+import FiniteHilbert.RankTableCorrectness
+import FiniteHilbert.RankTableAvailability
+import FiniteHilbert.RankDiagramQuery
+import FiniteHilbert.NamedRankTable
+import FiniteHilbert.RankKeyMeaning
+import FiniteHilbert.RankNamedBases
+import FiniteHilbert.MarkedRankListings
+import FiniteHilbert.NamedRankQuery
+import FiniteHilbert.WrittenRankDiagram
+import FiniteHilbert.RankOrderByCard
+
+/-!
+The two proofs of modality one for (1,4,8) both start with
+the companion's output pencil bounds. One uses polynomial charts
+and the other uses equivariance and fields of definition. Inspect
+the proof terms, including the transitive dependencies of opaque
+definitions, independently of the import graph.
+-/
+open Lean
+
+run_cmd do
+  let env ← getEnv
+  let charts := `FiniteHilbert.SymSq.two_relations_four
+  let fields := `FiniteHilbert.SymSq.two_relations_by_fields
+  for goal in #[charts, fields] do
+    let (_, s) := ((CollectAxioms.collect goal).run env).run {}
+    for ax in s.axioms do
+      unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+        throwError "Unexpected axiom {ax}"
+    let common := #[`HilbertModality.pencil_lower, `HilbertModality.Pencil4.upper]
+    let required := if goal == charts then
+        #[`FiniteHilbert.SymSq.dual_modality, `FiniteHilbert.SymSq.dual_polynomial,
+          `FiniteHilbert.Moduli.LocallyPolynomial.modality]
+      else
+        #[`FiniteHilbert.SymSq.dual_modality_by_fields, `FiniteHilbert.SymSq.dual_twist,
+          `FiniteHilbert.Parameters.equivariant_modality, `FiniteHilbert.Parameters.modality_iff]
+    for req in common ++ required do
+      unless s.visited.contains req do
+        throwError "In {goal}, expected dependency {req} is missing"
+    let blocked := #[`HilbertModality.PencilDual, `FiniteHilbert.Classification] ++
+      (if goal == charts then #[`FiniteHilbert.DualFields, `FiniteHilbert.ParameterSpectrum]
+       else #[`FiniteHilbert.DualModality, `FiniteHilbert.DualChart, `FiniteHilbert.DualTopology,
+         `FiniteHilbert.DualDimensions, `FiniteHilbert.QuadraticStabilizer])
+    for n in s.visited do
+      if let some idx := env.getModuleIdxFor? n then
+        let m := env.header.moduleNames[idx.toNat]!
+        if blocked.contains m then
+          throwError "In {goal}, unexpected dependency on {m} through {n}"
+    logInfo m!"Verified the output-pencil reduction in {goal}."
+
+  -- The arbitrary-degree argument needs neither specialized duality
+  -- proof. Each of the three complementary upper bounds is excluded.
+  let tests := #[
+    (`FiniteHilbert.Terminal.pencils, `HilbertModality.Pencil4.upper),
+    (`FiniteHilbert.Terminal.cubics, `HilbertModality.PlaneCubic.one),
+    (`FiniteHilbert.Terminal.quartics, `FiniteHilbert.Terminal.Shape.binary_modality)]
+  for (goal, source) in tests do
+    let (_, s) := ((CollectAxioms.collect goal).run env).run {}
+    for ax in s.axioms do
+      unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+        throwError "Unexpected axiom {ax}"
+    for req in #[source, `FiniteHilbert.Terminal.Paired.modality_iff,
+      `FiniteHilbert.Terminal.Shape.projective_bound, `FiniteHilbert.Terminal.Paired.one_of_upper,
+      `FiniteHilbert.Terminal.Paired.dim_eq, `FiniteHilbert.Terminal.Paired.Charts.backward,
+      `FiniteHilbert.Presentation.modality_levels, `HilbertModality.presentationThresholds] do
+      unless s.visited.contains req do
+        throwError "In {goal}, expected dependency {req} is missing"
+    for n in #[`HilbertModality.Binary.Lifting.short, `HilbertModality.Binary.Lifting.ShortPair.shortUpper,
+      `HilbertModality.lastLayer_lower, `HilbertModality.pencil_lower,
+      `HilbertModality.Pencil4.dualUpper, `HilbertModality.PlaneCubic.nine,
+      `HilbertModality.Binary.Four.plateau, `HilbertModality.Rows.upperRowD,
+      `HilbertModality.modality_one_iff_shape, `HilbertModality.modality_at_most_one_iff_shape,
+      `FiniteHilbert.SymSq.dual_modality, `FiniteHilbert.SymSq.dual_modality_by_fields] do
+      if s.visited.contains n then
+        throwError "In {goal}, unexpected dependency on {n}"
+    logInfo m!"Verified the one-sided reduction in {goal}."
+
+  -- The proof for arbitrary binary degree uses the root diagram,
+  -- the scalar table rank bounds and the graph-chart dimension.
+  let binary := `FiniteHilbert.BinaryForms.both_modalities
+  let (_, sb) := ((CollectAxioms.collect binary).run env).run {}
+  for ax in sb.axioms do
+    unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+      throwError "Unexpected axiom {ax}"
+  for req in #[`FiniteHilbert.BinaryForms.order_lift,
+    `FiniteHilbert.BinaryForms.ordered_limit, `FiniteHilbert.BinaryForms.contract_split,
+    `FiniteHilbert.BinaryForms.covers, `FiniteHilbert.Terminal.Shape.ideal_dimension,
+    `FiniteHilbert.Terminal.Paired.fiber_eq, `FiniteHilbert.ScalarTail.rank_projective,
+    `FiniteHilbert.Presentation.modality_finite_lower,
+    `HilbertModality.Binary.Lifting.select] do
+    unless sb.visited.contains req do
+      throwError "In {binary}, expected dependency {req} is missing"
+  for n in #[`HilbertModality.Binary.Lifting.short, `HilbertModality.Binary.Four.plateau,
+    `HilbertModality.Rows.upperRowD, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.Terminal.quartics, `FiniteHilbert.TerminalQuartic.dimensions] do
+    if sb.visited.contains n then
+      throwError "In {binary}, unexpected dependency on {n}"
+  logInfo m!"Verified the all-degree binary proof in {binary}."
+
+  -- Degree two and three follow from the same diagram with no row enumeration.
+  let small := `FiniteHilbert.BinaryForms.small_counts
+  let (_, ss) := ((CollectAxioms.collect small).run env).run {}
+  for req in #[`FiniteHilbert.BinaryForms.Diagram.short_surj,
+    `FiniteHilbert.BinaryForms.Diagram.one_source, `FiniteHilbert.BinaryForms.match_outliers,
+    `FiniteHilbert.BinaryForms.relationDiagram, `FiniteHilbert.BinaryForms.outputDiagram] do
+    unless ss.visited.contains req do
+      throwError "In {small}, expected dependency {req} is missing"
+  for n in #[`FiniteHilbert.Row.iso, `FiniteHilbert.classification_theorem,
+    `HilbertModality.modality_one_iff_shape, `HilbertModality.modality_at_most_one_iff_shape] do
+    if ss.visited.contains n then
+      throwError "In {small}, unexpected dependency on {n}"
+  logInfo m!"Verified the direct short chains in {small}."
+
+  -- The arithmetic proof uses conjugation of the presentation itself.
+  -- The converse on forms uses a simultaneous invariant ideal. Neither
+  -- statement needs a classification or a hypothesis of algebraic closure.
+  let arithmetic := `FiniteHilbert.Terminal.Paired.arithmetic_modality
+  let descent := `FiniteHilbert.Terminal.Paired.dual_form_iff
+  let reports := `FiniteHilbert.BinaryForms.integral_reports
+  for goal in #[arithmetic, descent, reports] do
+    unless env.contains goal do throwError "Unknown declaration {goal}"
+    let (_, s) := ((CollectAxioms.collect goal).run env).run {}
+    let reqs := if goal == arithmetic then
+        #[`FiniteHilbert.Terminal.Paired.dual_twist, `FiniteHilbert.Parameters.equivariant_modality,
+          `FiniteHilbert.Presentation.conjugate_presents]
+      else if goal == descent then
+        #[`FiniteHilbert.Presentation.stable_of_form, `FiniteHilbert.Presentation.form_of_stable,
+          `FiniteHilbert.Presentation.projection_from_basis,
+          `FiniteHilbert.Terminal.Paired.twist_opposite, `FiniteHilbert.Terminal.Paired.polar_twist]
+      else
+        #[`FiniteHilbert.BinaryForms.tableReport_correct, `FiniteHilbert.BinaryForms.pivot_vertices,
+          `FiniteHilbert.Terminal.Shape.fixed_generator, `FiniteHilbert.Descent.radicalTable_correct]
+    for req in reqs do
+      unless s.visited.contains req do
+        throwError "In {goal}, expected dependency {req} is missing"
+    for n in #[`FiniteHilbert.classification_theorem, `FiniteHilbert.Terminal.Paired.modality_iff,
+      `FiniteHilbert.Parameters.form_iff_fixed, `FiniteHilbert.SymSq.dual_modality,
+      `HilbertModality.modality_one_iff_shape, `HilbertModality.modality_at_most_one_iff_shape] do
+      if s.visited.contains n then
+        throwError "In {goal}, unexpected dependency on {n}"
+    logInfo m!"Verified the field argument in {goal}."
+
+run_cmd do
+  let env ← getEnv
+  -- This calculation starts with the two transverse factors, for every d.
+  let long := `FiniteHilbert.LongScalar.modality
+  let (_, s) := ((CollectAxioms.collect long).run env).run {}
+  for req in #[`FiniteHilbert.LongScalar.affine_of_point_eq,
+    `FiniteHilbert.LongScalar.point_eq_of_affine, `FiniteHilbert.LongScalar.two_transverse,
+    `FiniteHilbert.LongScalar.parameters, `FiniteHilbert.Parameters.recover_coordinates,
+    `FiniteHilbert.Parameters.exactly_iff] do
+    unless s.visited.contains req do
+      throwError "In {long}, expected dependency {req} is missing"
+  for n in #[`FiniteHilbert.classification_theorem, `FiniteHilbert.BinaryForms.both_modalities,
+    `HilbertModality.Binary.Lifting.long, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape] do
+    if s.visited.contains n then
+      throwError "In {long}, unexpected dependency on {n}"
+  logInfo m!"Verified the affine calculation in {long}."
+
+  -- Test the necessity and the sufficiency of the degeneration rule together.
+  let covers := `FiniteHilbert.LongScalar.covers
+  let (_, s) := ((CollectAxioms.collect covers).run env).run {}
+  for req in #[`FiniteHilbert.LongScalar.law_test, `FiniteHilbert.LongScalar.isolate_le,
+    `FiniteHilbert.LongScalar.ordered_cases, `FiniteHilbert.BinaryForms.order_lift,
+    `FiniteHilbert.ScalarTail.lift] do
+    unless s.visited.contains req do
+      throwError "In {covers}, expected dependency {req} is missing"
+  for n in #[`FiniteHilbert.classification_theorem, `FiniteHilbert.LongScalar.modality,
+    `FiniteHilbert.BinaryForms.both_modalities, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape] do
+    if s.visited.contains n then
+      throwError "In {covers}, unexpected dependency on {n}"
+  logInfo m!"Verified the two directions of {covers}."
+
+  let answers := `FiniteHilbert.LongScalar.answer_correct
+  let (_, s) := ((CollectAxioms.collect answers).run env).run {}
+  for req in #[`FiniteHilbert.LongScalar.standard_iff, `FiniteHilbert.LongScalar.covers,
+    `FiniteHilbert.Weights.coordinate_scale, `FiniteHilbert.Weights.coordinate_lift,
+    `FiniteHilbert.Dense.gcdVector_correct, `FiniteHilbert.Dense.Common.derivative] do
+    unless s.visited.contains req do
+      throwError "In {answers}, expected dependency {req} is missing"
+  for n in #[`FiniteHilbert.classification_theorem, `FiniteHilbert.LongScalar.modality,
+    `HilbertModality.modality_one_iff_shape] do
+    if s.visited.contains n then
+      throwError "In {answers}, unexpected dependency on {n}"
+  logInfo m!"Verified the affine comparisons in {answers}."
+
+  let lists := `FiniteHilbert.LongScalar.unique_list
+  let (_, s) := ((CollectAxioms.collect lists).run env).run {}
+  for req in #[`FiniteHilbert.Weights.normalize, `FiniteHilbert.LongScalar.universal_polynomial,
+    `FiniteHilbert.Descent.integral_iff_rational, `FiniteHilbert.LongScalar.table_correct] do
+    unless s.visited.contains req do
+      throwError "In {lists}, expected dependency {req} is missing"
+  logInfo m!"Verified descent and integral table construction in {lists}."
+
+  let matchMark := `FiniteHilbert.BinaryForms.Marked.compare
+  let (_, s) := ((CollectAxioms.collect matchMark).run env).run {}
+  for req in #[`FiniteHilbert.BinaryForms.Marked.projective,
+    `FiniteHilbert.BinaryForms.Marked.recover, `FiniteHilbert.LongScalar.standard_iff,
+    `FiniteHilbert.LongScalar.atPolynomial_eq] do
+    unless s.visited.contains req do
+      throwError "In {matchMark}, expected dependency {req} is missing"
+  logInfo m!"Verified marked projective comparisons in {matchMark}."
+
+  let markedRoot := `FiniteHilbert.BinaryForms.Marked.root_extension
+  let (_, s) := ((CollectAxioms.collect markedRoot).run env).run {}
+  for req in #[`FiniteHilbert.BinaryForms.Marked.exhibits,
+    `FiniteHilbert.BinaryForms.forms_of_full, `FiniteHilbert.Codes.adjoin_root_eq,
+    `FiniteHilbert.LongScalar.canonical_class, `FiniteHilbert.Parameters.conjugates_degree] do
+    unless s.visited.contains req do
+      throwError "In {markedRoot}, expected dependency {req} is missing"
+  logInfo m!"Verified the common extension of both binary algebras in {markedRoot}."
+
+  let sources := `FiniteHilbert.BinaryForms.Marked.source_dimension
+  let (_, s) := ((CollectAxioms.collect sources).run env).run {}
+  for req in #[`FiniteHilbert.BinaryForms.Marked.lift_cover,
+    `FiniteHilbert.BinaryForms.Marked.field_eq, `FiniteHilbert.LongScalar.source_spectrum,
+    `FiniteHilbert.BinaryForms.Marked.same_vector, `FiniteHilbert.LongScalar.covers] do
+    unless s.visited.contains req do
+      throwError "In {sources}, expected dependency {req} is missing"
+  for n in #[`FiniteHilbert.classification_theorem, `FiniteHilbert.BinaryForms.both_modalities,
+    `HilbertModality.modality_one_iff_shape] do
+    if s.visited.contains n then
+      throwError "In {sources}, unexpected dependency on {n}"
+  logInfo m!"Verified transfer of the affine source spectrum in {sources}."
+
+  let comp := `FiniteHilbert.Moments.answer_correct
+  let (_, s) := ((CollectAxioms.collect comp).run env).run {}
+  for req in #[`FiniteHilbert.Moments.Represents.occurs, `FiniteHilbert.Moments.agree_on_grid,
+    `FiniteHilbert.Moments.Represents.inv, `FiniteHilbert.Moments.newton,
+    `FiniteHilbert.Moments.Represents.vectors, `FiniteHilbert.BinaryForms.Marked.compare,
+    `FiniteHilbert.OrderAnswer.Correct.transport] do
+    unless s.visited.contains req do
+      throwError "In {comp}, expected dependency {req} is missing"
+  logInfo m!"Verified coefficient comparisons in {comp}."
+
+  let report := `FiniteHilbert.Moments.form_report
+  let (_, s) := ((CollectAxioms.collect report).run env).run {}
+  for req in #[`FiniteHilbert.Moments.signature_arithmetic, `FiniteHilbert.Moments.read_shape,
+    `FiniteHilbert.Moments.conjugate_iff, `FiniteHilbert.BinaryForms.Marked.source_dimension,
+    `FiniteHilbert.Parameters.StabilizerCoordinates.moduli] do
+    unless s.visited.contains req do
+      throwError "In {report}, expected dependency {req} is missing"
+  logInfo m!"Verified fields and dimensions in {report}."
+
+  let recover := `FiniteHilbert.Moments.form_model
+  let (_, s) := ((CollectAxioms.collect recover).run env).run {}
+  for req in #[`FiniteHilbert.Moments.separating, `FiniteHilbert.Moments.seek_spec,
+    `FiniteHilbert.Dense.Reads.distinctEquation, `FiniteHilbert.Moments.Represents.mixedRows,
+    `FiniteHilbert.Moments.packet_complete, `FiniteHilbert.Moments.Represents.model_arithmetic] do
+    unless s.visited.contains req do
+      throwError "In {recover}, expected dependency {req} is missing"
+  logInfo m!"Verified the coefficient construction in {recover}."
+
+  let tablesMarked := `FiniteHilbert.Moments.ModelTable.tables_exist
+  let (_, s) := ((CollectAxioms.collect tablesMarked).run env).run {}
+  for req in #[`FiniteHilbert.Moments.contract_recover, `FiniteHilbert.Moments.packet_read,
+    `FiniteHilbert.BinaryForms.Marked.realizes, `FiniteHilbert.BinaryForms.formTables_correct] do
+    unless s.visited.contains req do
+      throwError "In {tablesMarked}, expected dependency {req} is missing"
+  logInfo m!"Verified recovery and the two integral tables in {tablesMarked}."
+
+  let automatic := `FiniteHilbert.Moments.automatic_tables
+  let (_, s) := ((CollectAxioms.collect automatic).run env).run {}
+  for req in #[`FiniteHilbert.BinaryForms.Marked.exchange_pairs,
+    `FiniteHilbert.BinaryForms.Marked.transitive_three, `FiniteHilbert.Dense.Reads.cut,
+    `FiniteHilbert.Moments.split_pieces, `FiniteHilbert.Moments.ModelTable.tables_exist,
+    `FiniteHilbert.Moments.four_available] do
+    unless s.visited.contains req do
+      throwError "In {automatic}, expected dependency {req} is missing"
+  logInfo m!"Verified the construction for at most four support points in {automatic}."
+
+run_cmd do
+  let env ← getEnv
+  let orbits := `FiniteHilbert.Moments.marked_factor_orbits
+  let (_, s) := ((CollectAxioms.collect orbits).run env).run {}
+  for req in #[
+    `FiniteHilbert.common_fibres,
+    `FiniteHilbert.Moments.marked_adjoin,
+    `FiniteHilbert.Moments.sample_action,
+    `FiniteHilbert.Parameters.minpoly_eq_iff_conjugate,
+    `FiniteHilbert.Parameters.conjugates_degree] do
+    unless s.visited.contains req do
+      throwError "In {orbits}, expected dependency {req} is missing"
+  logInfo m!"Verified the correspondence between irreducible factors and marked orbits in {orbits}."
+
+  let bound := `FiniteHilbert.BinaryForms.worst_weight
+  let (_, s) := ((CollectAxioms.collect bound).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.independent_blocks,
+    `FiniteHilbert.BinaryForms.cross_specialize,
+    `FiniteHilbert.BinaryForms.IndependentSupport.fixed_four,
+    `FiniteHilbert.BinaryForms.IndependentSupport.lift,
+    `FiniteHilbert.BinaryForms.Marked.transitive_four,
+    `FiniteHilbert.Moments.least_mark_degree,
+    `FiniteHilbert.BinaryForms.IndependentSupport.orbit] do
+    unless s.visited.contains req do
+      throwError "In {bound}, expected dependency {req} is missing"
+  logInfo m!"Verified the sharp bound for a prescribed multiplicity in {bound}."
+
+  let rat := `FiniteHilbert.BinaryForms.rational_profile
+  let (_, s) := ((CollectAxioms.collect rat).run env).run {}
+  for req in #[
+    `FiniteHilbert.Parameters.rational_degree,
+    `FiniteHilbert.Parameters.two_irreducible,
+    `FiniteHilbert.Projection.values_onto,
+    `FiniteHilbert.Projection.positive_grid,
+    `FiniteHilbert.BinaryForms.cross_open,
+    `FiniteHilbert.BinaryForms.maximal_marks,
+    `FiniteHilbert.BinaryForms.tableReport_correct] do
+    unless s.visited.contains req do
+      throwError "In {rat}, expected dependency {req} is missing"
+  logInfo m!"Verified the rational construction and both integral tables in {rat}."
+
+  let tuples := `FiniteHilbert.Moments.tuple_degree
+  let (_, s) := ((CollectAxioms.collect tuples).run env).run {}
+  for req in #[
+    `FiniteHilbert.selections_card,
+    `FiniteHilbert.Moments.markedRoots_partial,
+    `FiniteHilbert.Moments.level_swap,
+    `FiniteHilbert.Parameters.conjugates_degree] do
+    unless s.visited.contains req do
+      throwError "In {tuples}, expected dependency {req} is missing"
+  logInfo m!"Verified the joint selection count and exchange argument in {tuples}."
+  let galois := `FiniteHilbert.Moments.simple_splitting_degree
+  let (_, s) := ((CollectAxioms.collect galois).run env).run {}
+  for req in #[
+    `FiniteHilbert.Moments.markField_degree,
+    `FiniteHilbert.Moments.marked_splitting,
+    `FiniteHilbert.Moments.markAction_injective,
+    `FiniteHilbert.Moments.markAction_bijective,
+    `FiniteHilbert.Moments.simpleRootEquiv,
+    `FiniteHilbert.Moments.markedRoots_orbit] do
+    unless s.visited.contains req do
+      throwError "In {galois}, expected dependency {req} is missing"
+  logInfo m!"Verified the full symmetric action on a simple independent divisor in {galois}."
+
+  let oddDescent := `FiniteHilbert.Brackets.simple_odd
+  let (_, s) := ((CollectAxioms.collect oddDescent).run env).run {}
+  for req in #[
+    `FiniteHilbert.Brackets.odd_points,
+    `FiniteHilbert.Brackets.odd_coordinates,
+    `FiniteHilbert.Brackets.ratio_permute,
+    `FiniteHilbert.Brackets.bracket_map,
+    `FiniteHilbert.Brackets.combine_at,
+    `FiniteHilbert.Brackets.StableMarks.labels,
+    `FiniteHilbert.BinaryForms.coefficientField_forms,
+    `FiniteHilbert.Moments.simple_splitting_degree] do
+    unless s.visited.contains req do
+      throwError "In {oddDescent}, expected dependency {req} is missing"
+  logInfo m!"Verified unmarked descent over the moduli field and both marked costs in {oddDescent}."
+  let oddFactor := `FiniteHilbert.Brackets.odd_factor
+  let (_, s) := ((CollectAxioms.collect oddFactor).run env).run {}
+  for req in #[
+    `FiniteHilbert.Brackets.Identifies.conjugate,
+    `FiniteHilbert.Brackets.odd_orbit,
+    `FiniteHilbert.Moments.marked_degree,
+    `FiniteHilbert.Brackets.StableMarks.descent] do
+    unless s.visited.contains req do
+      throwError "In {oddFactor}, expected dependency {req} is missing"
+  logInfo m!"Verified the single-orbit descent criterion in {oddFactor}."
+
+run_cmd do
+  let env ← getEnv
+  let quadratic := `FiniteHilbert.Moments.ModelTable.quadratic
+  let (_, s) := ((CollectAxioms.collect quadratic).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.quadratic,
+    `FiniteHilbert.BinaryForms.Ordered.Family.auxiliary,
+    `FiniteHilbert.BinaryForms.Ordered.invariant_eq,
+    `FiniteHilbert.BinaryForms.Ordered.common_denominator,
+    `FiniteHilbert.BinaryForms.Ordered.product_map,
+    `FiniteHilbert.BinaryForms.Ordered.value_avoid,
+    `FiniteHilbert.BinaryForms.Ordered.value_map,
+    `FiniteHilbert.BinaryForms.Ordered.auxiliary_exists,
+    `FiniteHilbert.BinaryForms.Ordered.distinct_moves,
+    `FiniteHilbert.BinaryForms.Ordered.Auxiliary.fibre,
+    `FiniteHilbert.BinaryForms.Ordered.Auxiliary.card,
+    `FiniteHilbert.BinaryForms.Ordered.Change.external_eq,
+    `FiniteHilbert.BinaryForms.Marked.models_at,
+    `FiniteHilbert.Parameters.conjugates_degree] do
+    unless s.visited.contains req do
+      throwError "In {quadratic}, expected dependency {req} is missing"
+  logInfo m!"Verified the common bound of two for unmarked models in {quadratic}."
+  let oddUnmarked := `FiniteHilbert.Moments.ModelTable.odd_degree
+  let (_, s) := ((CollectAxioms.collect oddUnmarked).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.odd_degree,
+    `FiniteHilbert.BinaryForms.Ordered.odd_marks,
+    `FiniteHilbert.BinaryForms.Ordered.Change.points,
+    `FiniteHilbert.BinaryForms.Ordered.pointCount_sum,
+    `FiniteHilbert.BinaryForms.Ordered.Family.odd,
+    `FiniteHilbert.Moments.ModelTable.criterion] do
+    unless s.visited.contains req do
+      throwError "In {oddUnmarked}, expected dependency {req} is missing"
+  logInfo m!"Verified unconditional odd-degree descent in {oddUnmarked}."
+  let oddRow := `FiniteHilbert.Moments.ModelTable.odd_row
+  let (_, s) := ((CollectAxioms.collect oddRow).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.odd_vectors,
+    `FiniteHilbert.BinaryForms.Ordered.Family.odd,
+    `FiniteHilbert.Moments.row_entries,
+    `FiniteHilbert.Moments.level_degree] do
+    unless s.visited.contains req do
+      throwError "In {oddRow}, expected dependency {req} is missing"
+  logInfo m!"Verified the odd multiplicity row test in {oddRow}."
+  let oddRoot := `FiniteHilbert.Moments.ModelTable.odd_root
+  let (_, s) := ((CollectAxioms.collect oddRoot).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.odd_factor,
+    `FiniteHilbert.BinaryForms.Ordered.odd_orbit,
+    `FiniteHilbert.BinaryForms.Ordered.orbit_family,
+    `FiniteHilbert.BinaryForms.Ordered.Family.odd,
+    `FiniteHilbert.Moments.marked_degree] do
+    unless s.visited.contains req do
+      throwError "In {oddRoot}, expected dependency {req} is missing"
+  logInfo m!"Verified the odd orbit test without a stabilizer hypothesis in {oddRoot}."
+
+run_cmd do
+  let env ← getEnv
+  let poles := `FiniteHilbert.BinaryForms.Ordered.fixed_iff
+  let (_, s) := ((CollectAxioms.collect poles).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.fixed_of_model,
+    `FiniteHilbert.BinaryForms.Ordered.chart_iff,
+    `FiniteHilbert.BinaryForms.Ordered.pointed_chart,
+    `FiniteHilbert.BinaryForms.Ordered.FixedPole.change,
+    `FiniteHilbert.BinaryForms.Ordered.FixedPole.coordinates,
+    `FiniteHilbert.BinaryForms.Ordered.Change.external_eq,
+    `FiniteHilbert.BinaryForms.Marked.models_at,
+    `FiniteHilbert.BinaryForms.relation_form_iff] do
+    unless s.visited.contains req do
+      throwError "In {poles}, expected dependency {req} is missing"
+  logInfo m!"Verified both directions of the fixed point test in {poles}."
+  let patterns := `FiniteHilbert.BinaryForms.Ordered.all_descend_iff
+  let (_, s) := ((CollectAxioms.collect patterns).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.real_sharp,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.no_real,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.real_moduli,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.exclude,
+    `FiniteHilbert.BinaryForms.Ordered.TrivialSymmetry.unique,
+    `FiniteHilbert.BinaryForms.Ordered.EvenWeights.pairs,
+    `FiniteHilbert.BinaryForms.Ordered.paired_independent,
+    `FiniteHilbert.BinaryForms.Ordered.odd_marks,
+    `FiniteHilbert.BinaryForms.Marked.four_forms,
+    `FiniteHilbert.Descent.fieldRange_iff,
+    `FiniteHilbert.Parameters.real_family] do
+    unless s.visited.contains req do
+      throwError "In {patterns}, expected dependency {req} is missing"
+  logInfo m!"Verified the sharp profile criterion using real counterexamples in {patterns}."
+  let minimum := `FiniteHilbert.BinaryForms.Ordered.simple_degrees
+  let (_, s) := ((CollectAxioms.collect minimum).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.minimum,
+    `FiniteHilbert.BinaryForms.Ordered.quadratic,
+    `FiniteHilbert.BinaryForms.Ordered.independent_obstruction,
+    `FiniteHilbert.BinaryForms.Ordered.EvenWeights.obstruction,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.transport,
+    `FiniteHilbert.Descent.least_two,
+    `FiniteHilbert.Moments.simple_splitting_degree,
+    `FiniteHilbert.BinaryForms.simple_cost] do
+    unless s.visited.contains req do
+      throwError "In {minimum}, expected dependency {req} is missing"
+  logInfo m!"Verified the costs of zero, one and all markings in {minimum}."
+
+run_cmd do
+  let env ← getEnv
+  let oddExtension := `FiniteHilbert.BinaryForms.Ordered.odd_extension_iff
+  let (_, s) := ((CollectAxioms.collect oddExtension).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.odd_extension,
+    `FiniteHilbert.BinaryForms.Ordered.odd_mark_extension,
+    `FiniteHilbert.BinaryForms.Ordered.chart_finite,
+    `FiniteHilbert.BinaryForms.Ordered.choose_points,
+    `FiniteHilbert.BinaryForms.Ordered.shift_point,
+    `FiniteHilbert.BinaryForms.Ordered.Change.agree,
+    `FiniteHilbert.BinaryForms.Ordered.enlarged_mark,
+    `FiniteHilbert.BinaryForms.Ordered.enlarged_moduli,
+    `FiniteHilbert.BinaryForms.Ordered.chart_fixes,
+    `FiniteHilbert.BinaryForms.Ordered.restrict_model,
+    `FiniteHilbert.BinaryForms.Ordered.restrict_perm,
+    `FiniteHilbert.BinaryForms.Ordered.original_mult,
+    `FiniteHilbert.BinaryForms.Ordered.extra_mult,
+    `FiniteHilbert.BinaryForms.Ordered.odd_orbit,
+    `FiniteHilbert.Descent.HasForm.mono] do
+    unless s.visited.contains req do
+      throwError "In {oddExtension}, expected dependency {req} is missing"
+  logInfo m!"Verified descent from odd extensions via the auxiliary points in {oddExtension}."
+  let binaryIndex := `FiniteHilbert.BinaryForms.Ordered.index
+  let (_, s) := ((CollectAxioms.collect binaryIndex).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.quadratic,
+    `FiniteHilbert.BinaryForms.Ordered.odd_extension,
+    `FiniteHilbert.BinaryForms.Ordered.index_over,
+    `FiniteHilbert.BinaryForms.Ordered.dual_degrees,
+    `FiniteHilbert.Descent.AttainedIndex.scale,
+    `FiniteHilbert.Descent.scale_degrees,
+    `FiniteHilbert.Descent.degrees_up,
+    `FiniteHilbert.Descent.degrees_down,
+    `FiniteHilbert.Descent.tower_degree,
+    `FiniteHilbert.Parameters.classOrbit_degree] do
+    unless s.visited.contains req do
+      throwError "In {binaryIndex}, expected dependency {req} is missing"
+  logInfo m!"Verified the degree formula over any base in {binaryIndex}."
+
+run_cmd do
+  let env ← getEnv
+  let pairedAction := `FiniteHilbert.BinaryForms.Ordered.same_action_opposite_descent
+  let (_, s) := ((CollectAxioms.collect pairedAction).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.paired_divisors,
+    `FiniteHilbert.BinaryForms.Ordered.rational_pairs,
+    `FiniteHilbert.BinaryForms.Ordered.cross_near,
+    `FiniteHilbert.BinaryForms.Ordered.approx_rat,
+    `FiniteHilbert.BinaryForms.Ordered.paired_independent,
+    `FiniteHilbert.BinaryForms.Ordered.linear_independent,
+    `FiniteHilbert.BinaryForms.Ordered.reflect_symmetry,
+    `FiniteHilbert.BinaryForms.Ordered.independent_slots,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.action,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.integral,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.equivariant,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.fields,
+    `FiniteHilbert.BinaryForms.Ordered.paired_factors,
+    `FiniteHilbert.BinaryForms.Ordered.paired_generator,
+    `FiniteHilbert.BinaryForms.Ordered.paired_splitting,
+    `FiniteHilbert.BinaryForms.Ordered.withI_degree,
+    `FiniteHilbert.BinaryForms.Ordered.index_over,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.no_real,
+    `FiniteHilbert.BinaryForms.rational_tables_of_coefficients] do
+    unless s.visited.contains req do
+      throwError "In {pairedAction}, expected dependency {req} is missing"
+  logInfo m!"Verified the same action on all weighted marks with opposite descent in {pairedAction}."
+  let entryTest := `FiniteHilbert.BinaryForms.Ordered.integral_entry_iff
+  let (_, s) := ((CollectAxioms.collect entryTest).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.universal_example,
+    `FiniteHilbert.BinaryForms.Ordered.paired_divisors,
+    `FiniteHilbert.BinaryForms.Ordered.all_descend_iff,
+    `FiniteHilbert.Moments.ModelTable.criterion,
+    `FiniteHilbert.Moments.FieldTest.integral] do
+    unless s.visited.contains req do
+      throwError "In {entryTest}, expected dependency {req} is missing"
+  logInfo m!"Verified the converse for rational entries in {entryTest}."
+  let noRoot := `FiniteHilbert.BinaryForms.Ordered.QuadraticMarks.table
+  let (_, s) := ((CollectAxioms.collect noRoot).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.rational_grid,
+    `FiniteHilbert.Moments.value_packet,
+    `FiniteHilbert.Moments.ModelTable.tables_none,
+    `FiniteHilbert.Moments.first_table] do
+    unless s.visited.contains req do
+      throwError "In {noRoot}, expected dependency {req} is missing"
+  logInfo m!"Verified the rational table with quadratic roots in {noRoot}."
+
+run_cmd do
+  let env ← getEnv
+  let sixExplicit := `FiniteHilbert.BinaryForms.Ordered.Six.sextics
+  let (_, s) := ((CollectAxioms.collect sixExplicit).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.Six.paired,
+    `FiniteHilbert.BinaryForms.Ordered.Six.first_frame,
+    `FiniteHilbert.BinaryForms.Ordered.Six.second_frame,
+    `FiniteHilbert.BinaryForms.Ordered.Six.first_reduction,
+    `FiniteHilbert.BinaryForms.Ordered.Six.second_reduction,
+    `FiniteHilbert.BinaryForms.Ordered.Six.certificate,
+    `FiniteHilbert.BinaryForms.Ordered.UniqueFrame.rigid,
+    `FiniteHilbert.BinaryForms.Ordered.reduce_cross,
+    `FiniteHilbert.BinaryForms.Ordered.Six.ordinary_pair,
+    `FiniteHilbert.BinaryForms.Ordered.Six.opposite_pair,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.fields,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.integral,
+    `FiniteHilbert.BinaryForms.Ordered.PairedDivisors.equivariant,
+    `FiniteHilbert.BinaryForms.Ordered.Antipodal.no_real] do
+    unless s.visited.contains req do
+      throwError "In {sixExplicit}, expected dependency {req} is missing"
+  logInfo m!"Verified both explicit sextics via reduction at 29 in {sixExplicit}."
+  let sixHasse := `FiniteHilbert.BinaryForms.Ordered.Six.hasse
+  let (_, s) := ((CollectAxioms.collect sixHasse).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.Six.twins,
+    `FiniteHilbert.BinaryForms.Ordered.simple_children,
+    `FiniteHilbert.BinaryForms.Diagram.twins,
+    `FiniteHilbert.BinaryForms.Diagram.strict,
+    `FiniteHilbert.BinaryForms.Diagram.children_many,
+    `FiniteHilbert.BinaryForms.Twins.swap_dimension,
+    `FiniteHilbert.BinaryForms.Twins.swap_arrow] do
+    unless s.visited.contains req do
+      throwError "In {sixHasse}, expected dependency {req} is missing"
+  logInfo m!"Verified interchange of the two sextics with all labels in {sixHasse}."
+  let degreeDescent := `FiniteHilbert.BinaryForms.Ordered.outputs_descend_iff
+  let (_, s) := ((CollectAxioms.collect degreeDescent).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Ordered.relations_descend_iff,
+    `FiniteHilbert.BinaryForms.Ordered.even_counterexample,
+    `FiniteHilbert.BinaryForms.Ordered.small_or_odd,
+    `FiniteHilbert.BinaryForms.Ordered.odd_degree,
+    `FiniteHilbert.BinaryForms.Ordered.simple_bound,
+    `FiniteHilbert.BinaryForms.Ordered.universal_example] do
+    unless s.visited.contains req do
+      throwError "In {degreeDescent}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact degrees of universal descent over real subfields in {degreeDescent}."
+
+run_cmd do
+  let env ← getEnv
+  let fieldTransfer := `FiniteHilbert.BinaryForms.Diagram.transfer
+  let (_, s) := ((CollectAxioms.collect fieldTransfer).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Diagram.elementary,
+    `FiniteHilbert.BinaryForms.Diagram.fresh,
+    `FiniteHilbert.BinaryForms.Twins.replace,
+    `FiniteHilbert.BinaryForms.Twins.automorphism,
+    `FiniteHilbert.BinaryForms.Diagram.split_many,
+    `FiniteHilbert.BinaryForms.split_motion,
+    `FiniteHilbert.BinaryForms.Diagram.split_few,
+    `FiniteHilbert.BinaryForms.Diagram.twins,
+    `FiniteHilbert.BinaryForms.Diagram.few,
+    `FiniteHilbert.BinaryForms.SameProfile.reindex] do
+    unless s.visited.contains req do
+      throwError "In {fieldTransfer}, expected dependency {req} is missing"
+  logInfo m!"Verified first-order transfer over arbitrary subfields in {fieldTransfer}."
+  let fieldSizes := `FiniteHilbert.BinaryForms.Diagram.sources_over
+  let (_, s) := ((CollectAxioms.collect fieldSizes).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.ExchangeSystem.retain_infinite,
+    `FiniteHilbert.BinaryForms.Diagram.small_finite,
+    `FiniteHilbert.BinaryForms.Diagram.avoid,
+    `FiniteHilbert.BinaryForms.Diagram.motion,
+    `FiniteHilbert.BinaryForms.card_of_parameters,
+    `FiniteHilbert.BinaryForms.Diagram.induced_arrow,
+    `FiniteHilbert.BinaryForms.Diagram.lower_split,
+    `FiniteHilbert.Parameters.zero_over] do
+    unless s.visited.contains req do
+      throwError "In {fieldSizes}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact number of retained incoming arrows in {fieldSizes}."
+  let fieldIsomorphism := `FiniteHilbert.BinaryForms.FieldVertices.classification
+  let (_, s) := ((CollectAxioms.collect fieldIsomorphism).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.FieldVertices.isomorphic,
+    `FiniteHilbert.BinaryForms.FieldVertices.biject,
+    `FiniteHilbert.BinaryForms.FieldVertices.compare,
+    `FiniteHilbert.BinaryForms.FieldVertices.singleton,
+    `FiniteHilbert.BinaryForms.key_strict,
+    `FiniteHilbert.BinaryForms.Diagram.profile_card,
+    `FiniteHilbert.BinaryForms.Diagram.diagram_card] do
+    unless s.visited.contains req do
+      throwError "In {fieldIsomorphism}, expected dependency {req} is missing"
+  logInfo m!"Verified the order classification by base cardinality in {fieldIsomorphism}."
+  let fieldEquality := `FiniteHilbert.BinaryForms.output_sets_equal
+  let (_, s) := ((CollectAxioms.collect fieldEquality).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.relation_sets_equal,
+    `FiniteHilbert.BinaryForms.Ordered.even_counterexample,
+    `FiniteHilbert.BinaryForms.Ordered.relations_descend_iff] do
+    unless s.visited.contains req do
+      throwError "In {fieldEquality}, expected dependency {req} is missing"
+  logInfo m!"Verified the sharper criterion for equality of the two vertex sets in {fieldEquality}."
+
+run_cmd do
+  let env ← getEnv
+  let sharpMark := `FiniteHilbert.BinaryForms.Marked.heavy_arrow
+  let (_, s) := ((CollectAxioms.collect sharpMark).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Marked.injective_iff,
+    `FiniteHilbert.BinaryForms.Marked.heavy_vector,
+    `FiniteHilbert.BinaryForms.Marked.two_halves,
+    `FiniteHilbert.BinaryForms.Marked.transitive_three,
+    `FiniteHilbert.BinaryForms.Marked.lift_cover,
+    `FiniteHilbert.BinaryForms.Marked.map_cover] do
+    unless s.visited.contains req do
+      throwError "In {sharpMark}, expected dependency {req} is missing"
+  logInfo m!"Verified the equality case for the sharp homogenization threshold in {sharpMark}."
+  let integralMark := `FiniteHilbert.BinaryForms.Marked.heavy_integral
+  let (_, s) := ((CollectAxioms.collect integralMark).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Marked.heavy_forms,
+    `FiniteHilbert.BinaryForms.Marked.lift_form,
+    `FiniteHilbert.BinaryForms.Marked.push_form,
+    `FiniteHilbert.BinaryForms.Marked.heavy_forget_moduli,
+    `FiniteHilbert.BinaryForms.Marked.heavy_moduli,
+    `FiniteHilbert.BinaryForms.Marked.chart_models,
+    `FiniteHilbert.BinaryForms.Marked.chart_form,
+    `FiniteHilbert.BinaryForms.Marked.chart_moduli,
+    `FiniteHilbert.LongScalar.descends] do
+    unless s.visited.contains req do
+      throwError "In {integralMark}, expected dependency {req} is missing"
+  logInfo m!"Verified equality of the two model conditions over the integers in {integralMark}."
+  let affineTransfer := `FiniteHilbert.LongScalar.Projection.transfer
+  let (_, s) := ((CollectAxioms.collect affineTransfer).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Projection.elementary,
+    `FiniteHilbert.LongScalar.Projection.exchange,
+    `FiniteHilbert.LongScalar.Projection.replacements,
+    `FiniteHilbert.LongScalar.Projection.core_mem,
+    `FiniteHilbert.BinaryForms.ExchangeSystem.elementary,
+    `FiniteHilbert.BinaryForms.Twins.replace,
+    `FiniteHilbert.BinaryForms.Marked.heavy_twins,
+    `FiniteHilbert.BinaryForms.Diagram.avoid] do
+    unless s.visited.contains req do
+      throwError "In {affineTransfer}, expected dependency {req} is missing"
+  logInfo m!"Verified transfer on long scalar tails with the least class included in {affineTransfer}."
+  let patterns := `FiniteHilbert.LongScalar.Projection.pattern_large
+  let (_, s) := ((CollectAxioms.collect patterns).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Projection.pattern_iff,
+    `FiniteHilbert.LongScalar.Projection.key_algebra_iff,
+    `FiniteHilbert.LongScalar.Projection.fibre_large,
+    `FiniteHilbert.BinaryForms.Marked.padded_iff,
+    `FiniteHilbert.BinaryForms.Marked.weight_attach,
+    `FiniteHilbert.BinaryForms.Diagram.profile_card] do
+    unless s.visited.contains req do
+      throwError "In {patterns}, expected dependency {req} is missing"
+  logInfo m!"Verified the cardinal of each affine multiplicity pattern with three or more distinct finite roots in {patterns}."
+  let orderInvariant := `FiniteHilbert.LongScalar.Projection.classification
+  let (_, s) := ((CollectAxioms.collect orderInvariant).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Projection.isomorphic,
+    `FiniteHilbert.LongScalar.Projection.bound_eq,
+    `FiniteHilbert.LongScalar.Projection.degree,
+    `FiniteHilbert.LongScalar.Projection.first_map,
+    `FiniteHilbert.LongScalar.Projection.biject,
+    `FiniteHilbert.LongScalar.Projection.compare,
+    `FiniteHilbert.LongScalar.Projection.shift,
+    `FiniteHilbert.LongScalar.Projection.strict,
+    `FiniteHilbert.LongScalar.Projection.diagram_card,
+    `FiniteHilbert.LongScalar.Projection.valencies_over,
+    `FiniteHilbert.LongScalar.valencies_constant,
+    `FiniteHilbert.BinaryForms.ExchangeSystem.retained_size] do
+    unless s.visited.contains req do
+      throwError "In {orderInvariant}, expected dependency {req} is missing"
+  logInfo m!"Verified recovery of the degree bound and base cardinal from the scalar order in {orderInvariant}."
+
+run_cmd do
+  let env ← getEnv
+  let terminalOrder := `FiniteHilbert.BinaryForms.Common.model_orders
+  let (_, s) := ((CollectAxioms.collect terminalOrder).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.classification,
+    `FiniteHilbert.BinaryForms.Common.degree_eq,
+    `FiniteHilbert.BinaryForms.Common.parity,
+    `FiniteHilbert.BinaryForms.Common.joint_size,
+    `FiniteHilbert.BinaryForms.Common.size,
+    `FiniteHilbert.BinaryForms.Common.singleton,
+    `FiniteHilbert.BinaryForms.Common.full_profile,
+    `FiniteHilbert.BinaryForms.Common.full_weights,
+    `FiniteHilbert.BinaryForms.Common.Selection.full_weights,
+    `FiniteHilbert.BinaryForms.Common.Selection.bounds,
+    `FiniteHilbert.BinaryForms.Common.realize_weights,
+    `FiniteHilbert.BinaryForms.FieldVertices.classification] do
+    unless s.visited.contains req do
+      throwError "In {terminalOrder}, expected dependency {req} is missing"
+  logInfo m!"Verified recovery of the terminal degree from the unlabelled order in {terminalOrder}."
+  let shortChains := `FiniteHilbert.BinaryForms.Common.cross_full
+  let (_, s) := ((CollectAxioms.collect shortChains).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.cross_classification,
+    `FiniteHilbert.BinaryForms.Common.cross_bound,
+    `FiniteHilbert.BinaryForms.Common.same_size,
+    `FiniteHilbert.LongScalar.Projection.degree,
+    `FiniteHilbert.LongScalar.short_strict,
+    `FiniteHilbert.BinaryForms.Diagram.short_strict] do
+    unless s.visited.contains req do
+      throwError "In {shortChains}, expected dependency {req} is missing"
+  logInfo m!"Verified the two and only two coincidences between terminal and scalar diagrams in {shortChains}."
+  let binaryQuery := `FiniteHilbert.SourceQuery.both_diagrams
+  let (_, s) := ((CollectAxioms.collect binaryQuery).run env).run {}
+  for req in #[
+    `FiniteHilbert.SourceQuery.binary_correct,
+    `FiniteHilbert.SourceQuery.binary_ok,
+    `FiniteHilbert.BinaryForms.Common.dimension,
+    `FiniteHilbert.BinaryForms.Common.spectrum,
+    `FiniteHilbert.BinaryForms.profile_rank,
+    `FiniteHilbert.BinaryForms.count_support_le,
+    `FiniteHilbert.BinaryForms.anchored_set,
+    `FiniteHilbert.BinaryForms.move_support,
+    `FiniteHilbert.BinaryForms.chart_profile,
+    `FiniteHilbert.BinaryForms.Marked.count_mark,
+    `FiniteHilbert.BinaryForms.Common.large_full] do
+    unless s.visited.contains req do
+      throwError "In {binaryQuery}, expected dependency {req} is missing"
+  logInfo m!"Verified the binary common-source answer and its dimension in {binaryQuery}."
+  let scalarQuery := `FiniteHilbert.SourceQuery.scalar_input
+  let (_, s) := ((CollectAxioms.collect scalarQuery).run env).run {}
+  for req in #[
+    `FiniteHilbert.SourceQuery.scalar_correct,
+    `FiniteHilbert.SourceQuery.scalar_ok,
+    `FiniteHilbert.LongScalar.Common.dimension,
+    `FiniteHilbert.LongScalar.Common.spectrum,
+    `FiniteHilbert.LongScalar.Common.slice_spectrum,
+    `FiniteHilbert.LongScalar.Common.finite_family,
+    `FiniteHilbert.LongScalar.Common.large_family,
+    `FiniteHilbert.LongScalar.Common.dominate,
+    `FiniteHilbert.LongScalar.Common.pattern_subset,
+    `FiniteHilbert.LongScalar.Projection.pattern_large,
+    `FiniteHilbert.BinaryForms.affine_rank,
+    `FiniteHilbert.BinaryForms.Common.Weights.same] do
+    unless s.visited.contains req do
+      throwError "In {scalarQuery}, expected dependency {req} is missing"
+  logInfo m!"Verified the common-source calculator for long scalar tails in {scalarQuery}."
+
+run_cmd do
+  let env ← getEnv
+  let isoCounts := `FiniteHilbert.OrderShape.criterion
+  let (_, s) := ((CollectAxioms.collect isoCounts).run env).run {}
+  for req in #[
+    `FiniteHilbert.OrderShape.shape_iff,
+    `FiniteHilbert.OrderShape.recover,
+    `FiniteHilbert.OrderShape.realize,
+    `FiniteHilbert.OrderShape.identify_row,
+    `FiniteHilbert.OrderShape.three,
+    `FiniteHilbert.OrderShape.five,
+    `FiniteHilbert.Row.iso,
+    `FiniteHilbert.Row.chain_total,
+    `FiniteHilbert.classification_theorem] do
+    unless s.visited.contains req do
+      throwError "In {isoCounts}, expected dependency {req} is missing"
+  logInfo m!"Verified recognition by the three intrinsic counts in {isoCounts}."
+  let orderCount := `FiniteHilbert.OrderShape.count_types
+  let (_, s) := ((CollectAxioms.collect orderCount).run env).run {}
+  for req in #[
+    `FiniteHilbert.OrderShape.image_orders,
+    `FiniteHilbert.OrderShape.listEquiv,
+    `FiniteHilbert.OrderShape.occurs_iff,
+    `FiniteHilbert.OrderShape.orders_nodup,
+    `FiniteHilbert.OrderShape.length_orders,
+    `FiniteHilbert.OrderShape.intrinsic_iff] do
+    unless s.visited.contains req do
+      throwError "In {orderCount}, expected dependency {req} is missing"
+  logInfo m!"Verified the number of unlabelled specialization orders at every length in {orderCount}."
+  let pairCount := `FiniteHilbert.OrderShape.count_pairs
+  let (_, s) := ((CollectAxioms.collect pairCount).run env).run {}
+  for req in #[
+    `FiniteHilbert.OrderShape.fixed_length,
+    `FiniteHilbert.OrderShape.exception_counts,
+    `FiniteHilbert.OrderShape.pairEquiv,
+    `FiniteHilbert.OrderShape.count_types] do
+    unless s.visited.contains req do
+      throwError "In {pairCount}, expected dependency {req} is missing"
+  logInfo m!"Verified recognition by two counts at fixed length in {pairCount}."
+
+run_cmd do
+  let env ← getEnv
+  let inverseOrder := `FiniteHilbert.Inverse.solve_order
+  let (_, s) := ((CollectAxioms.collect inverseOrder).run env).run {}
+  for req in #[
+    `FiniteHilbert.Inverse.solve_mem,
+    `FiniteHilbert.Inverse.solutions_mem,
+    `FiniteHilbert.Inverse.ordinary_complete,
+    `FiniteHilbert.Inverse.ordinary_fits,
+    `FiniteHilbert.Inverse.singletons_mem,
+    `FiniteHilbert.Inverse.decode_row,
+    `FiniteHilbert.OrderShape.fixed_length] do
+    unless s.visited.contains req do
+      throwError "In {inverseOrder}, expected dependency {req} is missing"
+  logInfo m!"Verified all functions producing a given order at fixed length in {inverseOrder}."
+  let inverseCount := `FiniteHilbert.Inverse.fibre_card
+  let (_, s) := ((CollectAxioms.collect inverseCount).run env).run {}
+  for req in #[
+    `FiniteHilbert.Inverse.solve_nodup,
+    `FiniteHilbert.Inverse.solutions_nodup,
+    `FiniteHilbert.Inverse.ordinary_nodup,
+    `FiniteHilbert.Inverse.fullPairs_distinct,
+    `FiniteHilbert.Inverse.mem_fibre] do
+    unless s.visited.contains req do
+      throwError "In {inverseCount}, expected dependency {req} is missing"
+  logInfo m!"Verified distinctness after expanding the inverse output in {inverseCount}."
+  let recovery := `FiniteHilbert.Inverse.recovery_density
+  let (_, s) := ((CollectAxioms.collect recovery).run env).run {}
+  for req in #[
+    `FiniteHilbert.Inverse.recovery_bounds,
+    `FiniteHilbert.Inverse.recovery_partition,
+    `FiniteHilbert.Inverse.ambiguous_formula,
+    `FiniteHilbert.Inverse.count_decomposition,
+    `FiniteHilbert.Inverse.sharp,
+    `FiniteHilbert.Inverse.mult_decomposition,
+    `FiniteHilbert.Inverse.sum_mult,
+    `FiniteHilbert.Length.num_limit] do
+    unless s.visited.contains req do
+      throwError "In {recovery}, expected dependency {req} is missing"
+  logInfo m!"Verified density one for orders determining the Hilbert function in {recovery}."
+  let key := `FiniteHilbert.CountReduction.combined
+  let (_, s) := ((CollectAxioms.collect key).run env).run {}
+  for req in #[`FiniteHilbert.CountReduction.grouped, `FiniteHilbert.CountReduction.direct,
+      `HilbertModality.Counts.g_eq, `HilbertModality.Counts.f_eq] do
+    unless s.visited.contains req do
+      throwError "In {key}, expected dependency {req} is missing"
+  for old in #[`HilbertModality.Counts.base_main, `HilbertModality.Counts.g_recurrence,
+      `HilbertModality.Counts.g_linear, `HilbertModality.Counts.combine,
+      `HilbertModality.Counts.a_formula] do
+    if s.visited.contains old then
+      throwError "Unexpected use of {old} in {key}"
+  logInfo m!"Verified {key} directly from the two row sums."
+  let orderCancel := `FiniteHilbert.CountReduction.cancellation
+  let (_, s) := ((CollectAxioms.collect orderCancel).run env).run {}
+  for req in #[
+    `FiniteHilbert.CountReduction.direct,
+    `FiniteHilbert.CountReduction.grouped,
+    `FiniteHilbert.OrderShape.number_of_orders,
+    `FiniteHilbert.OrderShape.count_types] do
+    unless s.visited.contains req do
+      throwError "In {orderCancel}, expected dependency {req} is missing"
+  logInfo m!"Verified cancellation between finite orders and modality-one functions in {orderCancel}."
+
+run_cmd do
+  let env ← getEnv
+  let fullAut := `FiniteHilbert.automorphism_dimension
+  let (_, s) := ((CollectAxioms.collect fullAut).run env).run {}
+  for req in #[
+    `FiniteHilbert.isomorphism_dimension,
+    `FiniteHilbert.RadicalFrame.full_dim,
+    `FiniteHilbert.RadicalFrame.isoCoords_range,
+    `FiniteHilbert.RadicalFrame.isoCoords_lift,
+    `FiniteHilbert.LawIsom.stabilizer_dimension,
+    `FiniteHilbert.LawIsom.orbit_stabilizer,
+    `FiniteHilbert.LawIsom.incidence_graph,
+    `FiniteHilbert.LawIsom.reverse_singleton,
+    `FiniteHilbert.LawIsom.gl_dim,
+    `FiniteHilbert.orbit_rank,
+    `FiniteHilbert.local_derivations] do
+    unless s.visited.contains req do
+      throwError "In {fullAut}, expected dependency {req} is missing"
+  logInfo m!"Verified the automorphism group dimension in arbitrary bases in {fullAut}."
+  let autLift := `FiniteHilbert.LawIsom.firstOrderEquiv
+  let (_, s) := ((CollectAxioms.collect autLift).run env).run {}
+  for req in #[
+    `FiniteHilbert.LawIsom.liftsEquiv,
+    `FiniteHilbert.LawIsom.Lifts.unique,
+    `FiniteHilbert.LawIsom.lift_bijective,
+    `FiniteHilbert.LawIsom.lift_iff,
+    `FiniteHilbert.LawIsom.translate,
+    `FiniteHilbert.LawIsom.compose_mem] do
+    unless s.visited.contains req do
+      throwError "In {autLift}, expected dependency {req} is missing"
+  logInfo m!"Verified the full classification of first-order isomorphism lifts in {autLift}."
+
+run_cmd do
+  let env ← getEnv
+  let recognition := `FiniteHilbert.Recognition.recover_iff
+  let (_, s) := ((CollectAxioms.collect recognition).run env).run {}
+  for req in #[
+    `FiniteHilbert.Recognition.build_sound,
+    `FiniteHilbert.Recognition.single_sound,
+    `FiniteHilbert.Recognition.recover_row,
+    `FiniteHilbert.Recognition.candidate_row,
+    `FiniteHilbert.Recognition.degree_eq,
+    `FiniteHilbert.Recognition.choose_row,
+    `FiniteHilbert.Recognition.long_test,
+    `FiniteHilbert.Recognition.normalize_read,
+    `FiniteHilbert.Recognition.closed_derivations,
+    `FiniteHilbert.Recognition.least_eq,
+    `FiniteHilbert.Recognition.expand_eq,
+    `FiniteHilbert.Recognition.read_eq,
+    `FiniteHilbert.Row.closed_iff,
+    `FiniteHilbert.Row.counts] do
+    unless s.visited.contains req do
+      throwError "In {recognition}, expected dependency {req} is missing"
+  logInfo m!"Verified soundness and completeness of all six recognition queries in {recognition}."
+  let measurements := `FiniteHilbert.Recognition.determines_iff
+  let (_, s) := ((CollectAxioms.collect measurements).run env).run {}
+  for req in #[
+    `FiniteHilbert.Recognition.unique,
+    `FiniteHilbert.Recognition.recover_iff,
+    `FiniteHilbert.Recognition.Determines.count,
+    `FiniteHilbert.Recognition.Determines.length_or_law,
+    `FiniteHilbert.Recognition.Determines.length_or_aut,
+    `FiniteHilbert.Recognition.Determines.law_or_aut] do
+    unless s.visited.contains req do
+      throwError "In {measurements}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact list of determining subsets of the six numbers in {measurements}."
+  let geometric := `FiniteHilbert.Recognition.by_dimensions
+  let (_, s) := ((CollectAxioms.collect geometric).run env).run {}
+  for req in #[
+    `FiniteHilbert.Recognition.from_dimensions,
+    `FiniteHilbert.Recognition.point_dimension,
+    `FiniteHilbert.automorphism_dimension,
+    `FiniteHilbert.LawIsom.stabilizer_dimension,
+    `FiniteHilbert.Recognition.recover_iff] do
+    unless s.visited.contains req do
+      throwError "In {geometric}, expected dependency {req} is missing"
+  logInfo m!"Verified recognition by the geometric dimensions in arbitrary bases in {geometric}."
+
+run_cmd do
+  let env ← getEnv
+  let automorphisms := `FiniteHilbert.Symmetry.by_counts
+  let (_, s) := ((CollectAxioms.collect automorphisms).run env).run {}
+  for req in #[
+    `FiniteHilbert.Symmetry.bits_row,
+    `FiniteHilbert.Symmetry.size,
+    `FiniteHilbert.Symmetry.canonical,
+    `FiniteHilbert.Symmetry.rigid_triangle,
+    `FiniteHilbert.Symmetry.rigid_ladder,
+    `FiniteHilbert.Symmetry.grid_twins,
+    `FiniteHilbert.Symmetry.rigid_layers_of_terminal,
+    `FiniteHilbert.Symmetry.rigid_terminal,
+    `FiniteHilbert.Symmetry.score_rigid,
+    `FiniteHilbert.Symmetry.fixed_lower,
+    `FiniteHilbert.Symmetry.glue_rigid,
+    `FiniteHilbert.Symmetry.twelve,
+    `FiniteHilbert.Symmetry.Swaps.act_bits] do
+    unless s.visited.contains req do
+      throwError "In {automorphisms}, expected dependency {req} is missing"
+  logInfo m!"Verified the number of order automorphisms in every finite row in {automorphisms}."
+  let generators := `FiniteHilbert.Symmetry.report_correct
+  let (_, s) := ((CollectAxioms.collect generators).run env).run {}
+  for req in #[
+    `FiniteHilbert.Symmetry.printed,
+    `FiniteHilbert.Symmetry.triangle_names,
+    `FiniteHilbert.Symmetry.ladder_names,
+    `FiniteHilbert.Symmetry.unique_bits,
+    `FiniteHilbert.Symmetry.Swaps.model,
+    `FiniteHilbert.Symmetry.Describes.unique,
+    `FiniteHilbert.Calculator.display_injective] do
+    unless s.visited.contains req do
+      throwError "In {generators}, expected dependency {req} is missing"
+  logInfo m!"Verified the action and uniqueness of the printed generators in {generators}."
+  let labelledCount := `FiniteHilbert.Symmetry.both_correct
+  let (_, s) := ((CollectAxioms.collect labelledCount).run env).run {}
+  for req in #[
+    `FiniteHilbert.Symmetry.labels,
+    `FiniteHilbert.Symmetry.unit_path,
+    `FiniteHilbert.Symmetry.twelve_labels,
+    `FiniteHilbert.Symmetry.labelled_size,
+    `FiniteHilbert.Symmetry.preserves_iff,
+    `FiniteHilbert.Recognition.from_order,
+    `FiniteHilbert.Symmetry.number,
+    `FiniteHilbert.OrderShape.shape_iff] do
+    unless s.visited.contains req do
+      throwError "In {labelledCount}, expected dependency {req} is missing"
+  logInfo m!"Verified the joint count of plain and dimension-preserving order isomorphisms in {labelledCount}."
+
+run_cmd do
+  let env ← getEnv
+  let orderTotals := `FiniteHilbert.Symmetry.byLength_correct
+  let (_, s) := ((CollectAxioms.collect orderTotals).run env).run {}
+  for req in #[
+    `FiniteHilbert.Symmetry.sum_iso,
+    `FiniteHilbert.Symmetry.same_key,
+    `FiniteHilbert.Symmetry.weighted,
+    `FiniteHilbert.Symmetry.five_mult,
+    `FiniteHilbert.Symmetry.partition,
+    `FiniteHilbert.Symmetry.matching_card,
+    `FiniteHilbert.Symmetry.pairs_eq,
+    `FiniteHilbert.Inverse.ordinary_bound,
+    `FiniteHilbert.Symmetry.number,
+    `FiniteHilbert.OrderShape.fixed_length,
+    `FiniteHilbert.Pascal.entries_card] do
+    unless s.visited.contains req do
+      throwError "In {orderTotals}, expected dependency {req} is missing"
+  logInfo m!"Verified the counts of isomorphic pairs and all order isomorphisms at each length in {orderTotals}."
+
+run_cmd do
+  let env ← getEnv
+  let exactBinary := `FiniteHilbert.SourceQuery.exact_diagrams
+  let (_, s) := ((CollectAxioms.collect exactBinary).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Exact.collision,
+    `FiniteHilbert.BinaryForms.Exact.best_iff,
+    `FiniteHilbert.BinaryForms.Exact.dimension,
+    `FiniteHilbert.BinaryForms.Exact.spectrum,
+    `FiniteHilbert.BinaryForms.Exact.small,
+    `FiniteHilbert.BinaryForms.Exact.large,
+    `FiniteHilbert.BinaryForms.Exact.realize,
+    `FiniteHilbert.BinaryForms.Exact.exists_list] do
+    unless s.visited.contains req do
+      throwError "In {exactBinary}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact binary neighbourhoods and dimensions in {exactBinary}."
+  let exactScalar := `FiniteHilbert.SourceQuery.scalar_exact_input
+  let (_, s) := ((CollectAxioms.collect exactScalar).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Exact.same_pair,
+    `FiniteHilbert.LongScalar.Exact.best_iff,
+    `FiniteHilbert.LongScalar.Exact.dimension,
+    `FiniteHilbert.LongScalar.Exact.spectrum,
+    `FiniteHilbert.LongScalar.Exact.small,
+    `FiniteHilbert.LongScalar.Exact.large,
+    `FiniteHilbert.BinaryForms.Exact.realize] do
+    unless s.visited.contains req do
+      throwError "In {exactScalar}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact scalar neighbourhoods and dimensions in {exactScalar}."
+  let atomHigh := `FiniteHilbert.BinaryForms.Common.high_atom
+  let (_, s) := ((CollectAxioms.collect atomHigh).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.next_index,
+    `FiniteHilbert.BinaryForms.Common.triple_size,
+    `FiniteHilbert.BinaryForms.Common.index_symm,
+    `FiniteHilbert.BinaryForms.Common.size] do
+    unless s.visited.contains req do
+      throwError "In {atomHigh}, expected dependency {req} is missing"
+  logInfo m!"Verified rigidity of the atoms from degree fourteen in {atomHigh}."
+
+run_cmd do
+  let env ← getEnv
+  let labelledPerm := `FiniteHilbert.BinaryForms.Common.labels_iff
+  let (_, s) := ((CollectAxioms.collect labelledPerm).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.only_permitted,
+    `FiniteHilbert.BinaryForms.Common.low_separated,
+    `FiniteHilbert.BinaryForms.Common.score_map,
+    `FiniteHilbert.BinaryForms.Common.high_index,
+    `FiniteHilbert.BinaryForms.Common.permitted_matching,
+    `FiniteHilbert.BinaryForms.Common.seven,
+    `FiniteHilbert.BinaryForms.Common.eight,
+    `FiniteHilbert.BinaryForms.Common.exists_iso,
+    `FiniteHilbert.BinaryForms.Common.action_lift,
+    `FiniteHilbert.BinaryForms.Exact.size] do
+    unless s.visited.contains req do
+      throwError "In {labelledPerm}, expected dependency {req} is missing"
+  logInfo m!"Verified both exceptional actions and necessity of their degree conditions in {labelledPerm}."
+  let completeIso := `FiniteHilbert.BinaryForms.Common.allIsos
+  let (_, s) := ((CollectAxioms.collect completeIso).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.from_extract,
+    `FiniteHilbert.BinaryForms.Common.data_injective,
+    `FiniteHilbert.BinaryForms.Common.assemble_lt,
+    `FiniteHilbert.BinaryForms.Common.assemble_onto,
+    `FiniteHilbert.BinaryForms.Common.assemble_inj,
+    `FiniteHilbert.BinaryForms.Common.below_iff,
+    `FiniteHilbert.BinaryForms.Common.onExact] do
+    unless s.visited.contains req do
+      throwError "In {completeIso}, expected dependency {req} is missing"
+  logInfo m!"Verified the decomposition of all binary order isomorphisms in {completeIso}."
+  let squareIso := `FiniteHilbert.BinaryForms.Common.involution
+  let (_, s) := ((CollectAxioms.collect squareIso).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.section_involutive,
+    `FiniteHilbert.BinaryForms.Common.section_comp,
+    `FiniteHilbert.BinaryForms.Common.consistent_number,
+    `FiniteHilbert.BinaryForms.Common.section_action] do
+    unless s.visited.contains req do
+      throwError "In {squareIso}, expected dependency {req} is missing"
+  logInfo m!"Verified the involutive lifts on actual classes in {squareIso}."
+  let groupSize := `FiniteHilbert.BinaryForms.Common.full_cardinality
+  let (_, s) := ((CollectAxioms.collect groupSize).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.simple_sources,
+    `FiniteHilbert.BinaryForms.Common.extend_injective,
+    `FiniteHilbert.BinaryForms.Common.cardinal_self,
+    `FiniteHilbert.BinaryForms.Common.exact_large] do
+    unless s.visited.contains req do
+      throwError "In {groupSize}, expected dependency {req} is missing"
+  logInfo m!"Verified the maximal cardinality of the group in {groupSize}."
+  let binaryShifts := `FiniteHilbert.BinaryForms.Common.shifts
+  let (_, s) := ((CollectAxioms.collect binaryShifts).run env).run {}
+  for req in #[
+    `FiniteHilbert.BinaryForms.Common.presentation,
+    `FiniteHilbert.BinaryForms.Common.preserve_fibre,
+    `FiniteHilbert.Terminal.Paired.comparisons,
+    `FiniteHilbert.BinaryForms.Common.linear_gap,
+    `FiniteHilbert.BinaryForms.Common.radical_gap] do
+    unless s.visited.contains req do
+      throwError "In {binaryShifts}, expected dependency {req} is missing"
+  logInfo m!"Verified both numerical shifts for every terminal isomorphism in {binaryShifts}."
+
+run_cmd do
+  let env ← getEnv
+  let familyGap := `FiniteHilbert.Terminal.Paired.family_shifts
+  let (_, s) := ((CollectAxioms.collect familyGap).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Paired.family_eq,
+    `FiniteHilbert.Presentation.family_gap,
+    `FiniteHilbert.Presentation.offset_gap,
+    `FiniteHilbert.Terminal.Paired.radical_sub] do
+    unless s.visited.contains req do
+      throwError "In {familyGap}, expected dependency {req} is missing"
+  logInfo m!"Verified the dimension shift for arbitrary unions in {familyGap}."
+  let recognises := `FiniteHilbert.Terminal.Paired.recognition
+  let (_, s) := ((CollectAxioms.collect recognises).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Paired.leastAut_eq,
+    `FiniteHilbert.Terminal.Paired.leastOrbit_eq,
+    `FiniteHilbert.Terminal.Paired.dual_shifts,
+    `FiniteHilbert.Terminal.Paired.fiber_eq,
+    `FiniteHilbert.Presentation.shifts] do
+    unless s.visited.contains req do
+      throwError "In {recognises}, expected dependency {req} is missing"
+  logInfo m!"Verified recognition by the two minima in {recognises}."
+
+run_cmd do
+  let env ← getEnv
+  let projectiveOrbit := `FiniteHilbert.Terminal.Shape.projective_bound
+  let (_, s) := ((CollectAxioms.collect projectiveOrbit).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.projective_move,
+    `FiniteHilbert.Terminal.action_scaled,
+    `FiniteHilbert.Terminal.polynomial_action,
+    `FiniteHilbert.Presentation.chart_parameters,
+    `FiniteHilbert.Presentation.normalized_parameters,
+    `FiniteHilbert.Terminal.Shape.pullback_kernel] do
+    unless s.visited.contains req do
+      throwError "In {projectiveOrbit}, expected dependency {req} is missing"
+  logInfo m!"Verified the scalar saving on every presentation orbit in {projectiveOrbit}."
+  let terminalExcess := `FiniteHilbert.Terminal.Shape.deficit
+  let (_, s) := ((CollectAxioms.collect terminalExcess).run env).run {}
+  for req in #[
+    `FiniteHilbert.Presentation.full_level,
+    `FiniteHilbert.Terminal.Shape.projective_bound,
+    `FiniteHilbert.Terminal.Shape.total_dimension] do
+    unless s.visited.contains req do
+      throwError "In {terminalExcess}, expected dependency {req} is missing"
+  for ban in #[`HilbertModality.lastLayer_lower, `HilbertModality.quadratic_lower] do
+    if s.visited.contains ban then throwError "Unexpected lower bound {ban} in {terminalExcess}"
+  logInfo m!"Verified the lower bound from a full level in {terminalExcess}."
+
+run_cmd do
+  let env ← getEnv
+  let terminalProduct := `FiniteHilbert.Terminal.Shape.thresholds
+  let (_, s) := ((CollectAxioms.collect terminalProduct).run env).run {}
+  for req in #[`FiniteHilbert.Terminal.Shape.deficit, `FiniteHilbert.Terminal.sorted_upper,
+    `FiniteHilbert.Terminal.Paired.modality_iff, `HilbertModality.Ternary.Net.Extension.short,
+    `HilbertModality.PlaneCubic.one, `HilbertModality.Pencil4.upper,
+    `FiniteHilbert.Terminal.Shape.binary_exact, `FiniteHilbert.Terminal.CubicPair.orbit,
+    `FiniteHilbert.Terminal.fermat_plane, `FiniteHilbert.Presentation.sparse_exact] do
+    unless s.visited.contains req do
+      throwError "In {terminalProduct}, expected dependency {req} is missing"
+  for ban in #[`HilbertModality.Pencil4.dualUpper, `HilbertModality.PlaneCubic.nine,
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.lastLayer_lower,
+    `HilbertModality.modality_one_iff_shape, `HilbertModality.modality_at_most_one_iff_shape,
+    `FiniteHilbert.classification_theorem, `FiniteHilbert.finite_list] do
+    if s.visited.contains ban then throwError "Unexpected dependency on {ban} in {terminalProduct}"
+  logInfo m!"Verified the three one-sided estimates and the uniform binary argument in {terminalProduct}."
+  let terminalOrders := `FiniteHilbert.Terminal.Shape.counts
+  let (_, s) := ((CollectAxioms.collect terminalOrders).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.finite_order,
+    `FiniteHilbert.Terminal.sorted_order,
+    `FiniteHilbert.Terminal.Paired.orderIso,
+    `FiniteHilbert.ScalarTail.Three.diagram,
+    `FiniteHilbert.Stretch.diagram,
+    `FiniteHilbert.Pencils.outputDiagram] do
+    unless s.visited.contains req do
+      throwError "In {terminalOrders}, expected dependency {req} is missing"
+  for ban in #[`FiniteHilbert.Row.iso, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.Pencils.relationDiagram, `FiniteHilbert.OneQuadric.diagram] do
+    if s.visited.contains ban then throwError "Unexpected dependency on {ban} in {terminalOrders}"
+  logInfo m!"Verified the four finite terminal orders in {terminalOrders}."
+
+run_cmd do
+  let env ← getEnv
+  let maxTerminal := `FiniteHilbert.Terminal.Shape.continuum_maximal
+  let (_, s) := ((CollectAxioms.collect maxTerminal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Presentation.compatible_marks,
+    `FiniteHilbert.Terminal.Shape.chart_line,
+    `FiniteHilbert.Terminal.Shape.prime,
+    `FiniteHilbert.Moduli.open_fiber_ge,
+    `FiniteHilbert.algebraic_orbit_rank,
+    `FiniteHilbert.Presentation.topLevel_full,
+    `FiniteHilbert.Terminal.Shape.projective_bound,
+    `FiniteHilbert.Parameters.stratum_continuum_over] do
+    unless s.visited.contains req do
+      throwError "In {maxTerminal}, expected dependency {req} is missing"
+  logInfo m!"Verified irreducibility and the continuum of maximal classes in {maxTerminal}."
+  let greatestTerminal := `FiniteHilbert.Terminal.Shape.greatest_iff_finite
+  let (_, s) := ((CollectAxioms.collect greatestTerminal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Presentation.dense_in_iff,
+    `FiniteHilbert.Terminal.Shape.finite_iff,
+    `FiniteHilbert.Terminal.Shape.maximum_eq,
+    `FiniteHilbert.Terminal.Shape.projective_bound] do
+    unless s.visited.contains req do
+      throwError "In {greatestTerminal}, expected dependency {req} is missing"
+  logInfo m!"Verified the greatest class criterion in {greatestTerminal}."
+
+run_cmd do
+  let env ← getEnv
+  let scalarLabels := `FiniteHilbert.LongScalar.Exact.permutations
+  let (_, s) := ((CollectAxioms.collect scalarLabels).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Exact.pair_nonzero,
+    `FiniteHilbert.LongScalar.Exact.pair_one,
+    `FiniteHilbert.LongScalar.Exact.triple_one,
+    `FiniteHilbert.LongScalar.Exact.Preserves.one,
+    `FiniteHilbert.LongScalar.Exact.Preserves.fixed,
+    `FiniteHilbert.LongScalar.Exact.Preserves.allowed,
+    `FiniteHilbert.LongScalar.Exact.fixed_cell,
+    `FiniteHilbert.LongScalar.Exact.action_lift,
+    `FiniteHilbert.LongScalar.Exact.remap_arrow] do
+    unless s.visited.contains req do
+      throwError "In {scalarLabels}, expected dependency {req} is missing"
+  logInfo m!"Verified all allowed power permutations for long tails in {scalarLabels}."
+  let scalarCardinal := `FiniteHilbert.LongScalar.Exact.full_cardinality
+  let (_, s) := ((CollectAxioms.collect scalarCardinal).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Exact.cubic_cell,
+    `FiniteHilbert.LongScalar.Exact.independent,
+    `FiniteHilbert.LongScalar.Exact.oneIso,
+    `FiniteHilbert.LongScalar.Exact.twoIsos,
+    `FiniteHilbert.LongScalar.Exact.cardinal_self] do
+    unless s.visited.contains req do
+      throwError "In {scalarCardinal}, expected dependency {req} is missing"
+  logInfo m!"Verified the scalar isomorphism counts in all degrees in {scalarCardinal}."
+  let scalarShifts := `FiniteHilbert.LongScalar.Exact.full_dimensions
+  let (_, s) := ((CollectAxioms.collect scalarShifts).run env).run {}
+  for req in #[
+    `FiniteHilbert.LongScalar.Exact.shifts,
+    `FiniteHilbert.LongScalar.Exact.image_forward] do
+    unless s.visited.contains req do
+      throwError "In {scalarShifts}, expected dependency {req} is missing"
+  logInfo m!"Verified the scalar dimension shifts for every order isomorphism in {scalarShifts}."
+
+run_cmd do
+  let env ← getEnv
+  let sharpTerminal := `FiniteHilbert.Terminal.Shape.large_orbit
+  let (_, s) := ((CollectAxioms.collect sharpTerminal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.witness,
+    `FiniteHilbert.Terminal.DiagonalTest.exists_orbit,
+    `FiniteHilbert.Terminal.fermat_test,
+    `FiniteHilbert.Terminal.diagonal_test,
+    `FiniteHilbert.Terminal.omission_test,
+    `FiniteHilbert.Terminal.QuotientMap.linear_parts,
+    `FiniteHilbert.Terminal.scalar_rank,
+    `FiniteHilbert.Terminal.Paired.fiber_eq,
+    `FiniteHilbert.Terminal.Shape.projective_bound] do
+    unless s.visited.contains req do
+      throwError "In {sharpTerminal}, expected dependency {req} is missing"
+  logInfo m!"Verified all three scalar stabilizer constructions and the opposite orientation in {sharpTerminal}."
+  let genericTerminal := `FiniteHilbert.Terminal.Shape.generic_counts
+  let (_, s) := ((CollectAxioms.collect genericTerminal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Parameters.top_parameters,
+    `FiniteHilbert.Terminal.Shape.irreducible_classes,
+    `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.large_orbit,
+    `FiniteHilbert.Terminal.Shape.maximum_eq] do
+    unless s.visited.contains req do
+      throwError "In {genericTerminal}, expected dependency {req} is missing"
+  logInfo m!"Verified the exact generic parameter interval in {genericTerminal}."
+
+run_cmd do
+  let env ← getEnv
+  let exactBinary := `FiniteHilbert.Terminal.Shape.binary_modality
+  let (_, s) := ((CollectAxioms.collect exactBinary).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.binary_exact,
+    `FiniteHilbert.Terminal.Shape.binary_witness,
+    `FiniteHilbert.Terminal.Shape.zero_iff,
+    `FiniteHilbert.Terminal.Shape.order_iff,
+    `FiniteHilbert.Terminal.CubicPair.orbit,
+    `FiniteHilbert.Terminal.CubicPair.coefficients,
+    `FiniteHilbert.Terminal.fermat_plane,
+    `FiniteHilbert.Presentation.lower_bound,
+    `FiniteHilbert.Presentation.small_finite,
+    `FiniteHilbert.Presentation.sparse_exact,
+    `FiniteHilbert.Presentation.smaller_level] do
+    unless s.visited.contains req do
+      throwError "In {exactBinary}, expected dependency {req} is missing"
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak] do
+    if s.visited.contains ban then throwError "Unexpected dependency on {ban} in {exactBinary}"
+  logInfo m!"Verified direct binary modality for every last layer in {exactBinary}."
+  let offTop := `FiniteHilbert.Parameters.count_bound
+  let (_, s) := ((CollectAxioms.collect offTop).run env).run {}
+  for req in #[
+    `FiniteHilbert.Parameters.strict_off_top,
+    `FiniteHilbert.Parameters.positive_fiber,
+    `FiniteHilbert.Parameters.classOrbit_presentation,
+    `FiniteHilbert.Moduli.laws_dimension,
+    `FiniteHilbert.Parameters.conjugates_dimension] do
+    unless s.visited.contains req do
+      throwError "In {offTop}, expected dependency {req} is missing"
+  logInfo m!"Verified the independent estimate by conjugate families in {offTop}."
+  let oneGeneric := `FiniteHilbert.Terminal.Shape.open_generic
+  let (_, s) := ((CollectAxioms.collect oneGeneric).run env).run {}
+  for req in #[
+    `FiniteHilbert.Parameters.FixedFamily.open_last,
+    `FiniteHilbert.Parameters.generic_unique,
+    `FiniteHilbert.Parameters.dense_unique,
+    `FiniteHilbert.Parameters.conjugate_iff_sameRelations,
+    `FiniteHilbert.Parameters.SameRelations.next,
+    `FiniteHilbert.Parameters.FixedFamily.dense_iff,
+    `FiniteHilbert.Moduli.Constructible.contains_open] do
+    unless s.visited.contains req do
+      throwError "In {oneGeneric}, expected dependency {req} is missing"
+  logInfo m!"Verified uniqueness of the dense conjugacy orbit in {oneGeneric}."
+  let integralOpen := `FiniteHilbert.Terminal.Shape.open_models
+  let (_, s) := ((CollectAxioms.collect integralOpen).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.forms_card,
+    `FiniteHilbert.Terminal.Shape.stable_intersection,
+    `FiniteHilbert.Presentation.form_of_stable,
+    `FiniteHilbert.Coordinates.Graph.simultaneous,
+    `FiniteHilbert.Coordinates.grid,
+    `FiniteHilbert.Coordinates.projections,
+    `FiniteHilbert.many_open,
+    `FiniteHilbert.Descent.integral_iff_rational] do
+    unless s.visited.contains req do
+      throwError "In {integralOpen}, expected dependency {req} is missing"
+  logInfo m!"Verified the count of ground-field and integral models on every open in {integralOpen}."
+
+run_cmd do
+  let env ← getEnv
+  let idealRanks := `FiniteHilbert.Presentation.many_at_rank
+  let (_, s) := ((CollectAxioms.collect idealRanks).run env).run {}
+  for req in #[
+    `FiniteHilbert.Presentation.local_ranks,
+    `FiniteHilbert.Presentation.local_coordinates,
+    `FiniteHilbert.Presentation.constructible_chart,
+    `FiniteHilbert.Presentation.chart_full,
+    `FiniteHilbert.Presentation.add_coordinates,
+    `FiniteHilbert.Presentation.minimal_iff,
+    `FiniteHilbert.Parameters.Stable.open_rank,
+    `FiniteHilbert.Parameters.Stable.local_many,
+    `FiniteHilbert.Parameters.finite_nonvanishing] do
+    unless s.visited.contains req do
+      throwError "In {idealRanks}, expected dependency {req} is missing"
+  logInfo m!"Verified the local presentation spectrum and higher multiplicities in {idealRanks}."
+  let fixedIdeals := `FiniteHilbert.Presentation.stable_count
+  let (_, s) := ((CollectAxioms.collect fixedIdeals).run env).run {}
+  for req in #[
+    `FiniteHilbert.Presentation.stable_grid,
+    `FiniteHilbert.Presentation.Maps.stable,
+    `FiniteHilbert.Presentation.Maps.change,
+    `FiniteHilbert.Presentation.stable_card_le,
+    `FiniteHilbert.Presentation.avoid_one,
+    `FiniteHilbert.Parameters.form_iff_radical_table,
+    `FiniteHilbert.Coordinates.grid] do
+    unless s.visited.contains req do
+      throwError "In {fixedIdeals}, expected dependency {req} is missing"
+  logInfo m!"Verified ground-field counts on intersections of open conditions in {fixedIdeals}."
+
+run_cmd do
+  let env ← getEnv
+  let restricted := `FiniteHilbert.Terminal.Shape.high_degree
+  let (_, s) := ((CollectAxioms.collect restricted).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.restriction_exact,
+    `FiniteHilbert.Terminal.Shape.restriction_bound,
+    `FiniteHilbert.Terminal.Paired.count_eq,
+    `FiniteHilbert.Terminal.Flow.hyperplane_bound,
+    `FiniteHilbert.Terminal.Flow.class_bound,
+    `FiniteHilbert.Terminal.Flow.solution_dimension,
+    `FiniteHilbert.Terminal.Flow.hyperplane_zero,
+    `FiniteHilbert.Terminal.Flow.raise_order,
+    `FiniteHilbert.Terminal.Flow.independent_cost,
+    `FiniteHilbert.Terminal.Flow.frame_cost,
+    `FiniteHilbert.Terminal.Flow.fresh_matrix,
+    `FiniteHilbert.Terminal.Flow.independent_basis,
+    `FiniteHilbert.Terminal.Flow.stabilizer_rank,
+    `FiniteHilbert.Terminal.Flow.lift_form,
+    `FiniteHilbert.Terminal.Flow.frame_defined,
+    `FiniteHilbert.Terminal.Flow.solution_parameters,
+    `FiniteHilbert.Parameters.count_antitone,
+    `FiniteHilbert.Presentation.maximal_rank] do
+    unless s.visited.contains req do
+      throwError "In {restricted}, expected dependency {req} is missing"
+  logInfo m!"Verified hyperplane restriction, basis and stabilizer costs and duality in {restricted}."
+  let critCubic := `FiniteHilbert.Terminal.Shape.cubic_restriction
+  let (_, s) := ((CollectAxioms.collect critCubic).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Flow.cubic_cut,
+    `FiniteHilbert.Terminal.Shape.deficit,
+    `FiniteHilbert.Terminal.Shape.restriction_exact] do
+    unless s.visited.contains req do
+      throwError "In {critCubic}, expected dependency {req} is missing"
+  logInfo m!"Verified the cubic interval and generic lower bound in {critCubic}."
+  let critDense := `FiniteHilbert.Terminal.Shape.restriction_dense
+  let (_, s) := ((CollectAxioms.collect critDense).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.restriction_strict,
+    `FiniteHilbert.Parameters.dense_top] do
+    unless s.visited.contains req do
+      throwError "In {critDense}, expected dependency {req} is missing"
+  logInfo m!"Verified density at the generic parameter count in {critDense}."
+
+run_cmd do
+  let env ← getEnv
+  let higherEverywhere := `FiniteHilbert.Terminal.Shape.degree_four_up
+  let (_, s) := ((CollectAxioms.collect higherEverywhere).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.higher_modality,
+    `FiniteHilbert.Terminal.Shape.loss_exact,
+    `FiniteHilbert.Terminal.Shape.off_top_loss,
+    `FiniteHilbert.Terminal.Flow.class_loss,
+    `FiniteHilbert.Terminal.Flow.relation_loss,
+    `FiniteHilbert.Terminal.Flow.eigenspace_bound,
+    `FiniteHilbert.Terminal.Flow.stable_relations,
+    `FiniteHilbert.Coordinates.Transport.plane_parameters,
+    `FiniteHilbert.Coordinates.Transport.eigen_field,
+    `FiniteHilbert.Coordinates.balanced_operator,
+    `FiniteHilbert.Coordinates.drop_rank,
+    `FiniteHilbert.Coordinates.Transport.invariant_loss,
+    `FiniteHilbert.Coordinates.Transport.invariant_cost,
+    `FiniteHilbert.Coordinates.Transport.flag_cost,
+    `FiniteHilbert.Coordinates.quotient_generators,
+    `FiniteHilbert.Terminal.Flow.split_loss] do
+    unless s.visited.contains req do
+      throwError "In {higherEverywhere}, expected dependency {req} is missing"
+  logInfo m!"Verified both estimates and the invariant image argument in {higherEverywhere}."
+  let manyCubic := `FiniteHilbert.Terminal.Shape.cubic_planes
+  let (_, s) := ((CollectAxioms.collect manyCubic).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.cubic_restriction,
+    `FiniteHilbert.Terminal.Shape.loss_exact,
+    `FiniteHilbert.Terminal.Flow.image_loss] do
+    unless s.visited.contains req do
+      throwError "In {manyCubic}, expected dependency {req} is missing"
+  logInfo m!"Verified the missing middle range for cubics in {manyCubic}."
+  let manyQuad := `FiniteHilbert.Terminal.Shape.many_quadrics
+  let (_, s) := ((CollectAxioms.collect manyQuad).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.quadratic_floor,
+    `FiniteHilbert.Terminal.Shape.loss_exact] do
+    unless s.visited.contains req do
+      throwError "In {manyQuad}, expected dependency {req} is missing"
+  logInfo m!"Verified the explicit range for quadrics in {manyQuad}."
+  let denseHigher := `FiniteHilbert.Terminal.Shape.degree_four_dense
+  let (_, s) := ((CollectAxioms.collect denseHigher).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.degree_four_strict,
+    `FiniteHilbert.Terminal.Shape.loss_strict,
+    `FiniteHilbert.Terminal.Shape.higher_strict,
+    `FiniteHilbert.Parameters.dense_top] do
+    unless s.visited.contains req do
+      throwError "In {denseHigher}, expected dependency {req} is missing"
+  logInfo m!"Verified the density criterion for higher degrees in {denseHigher}."
+
+run_cmd do
+  let env ← getEnv
+  let pairs := `FiniteHilbert.Terminal.Cubic.plane_iff
+  let (_, s) := ((CollectAxioms.collect pairs).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Cubic.Moves.shift_rank,
+    `FiniteHilbert.Terminal.Cubic.Moves.one_coordinate,
+    `FiniteHilbert.Terminal.Cubic.proportional] do
+    unless s.visited.contains req do
+      throwError "In {pairs}, expected dependency {req} is missing"
+  logInfo m!"Verified the optimal moving-pair criterion in {pairs}."
+  let matrixCost := `FiniteHilbert.Terminal.Cubic.cost
+  let (_, s) := ((CollectAxioms.collect matrixCost).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Flow.eigenspace_cost,
+    `FiniteHilbert.Terminal.Flow.eigenspace_bound,
+    `FiniteHilbert.Terminal.Cubic.plane_iff,
+    `FiniteHilbert.Terminal.Cubic.Solution.adjacent,
+    `FiniteHilbert.Terminal.Cubic.Solution.odd_row,
+    `FiniteHilbert.Terminal.Cubic.Moves.controls,
+    `FiniteHilbert.Terminal.Cubic.Solution.twice,
+    `FiniteHilbert.Terminal.Cubic.eigenspace_size] do
+    unless s.visited.contains req do
+      throwError "In {matrixCost}, expected dependency {req} is missing"
+  logInfo m!"Verified the cost of a nonscalar operator on cubics in {matrixCost}."
+  let dThree := `FiniteHilbert.Terminal.Shape.degree_three_up
+  let (_, s) := ((CollectAxioms.collect dThree).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.degree_four_up,
+    `FiniteHilbert.Terminal.Shape.cubic_modality,
+    `FiniteHilbert.Terminal.Shape.cubic_planes,
+    `FiniteHilbert.Terminal.Cubic.cost,
+    `FiniteHilbert.Terminal.Flow.line_class_cost,
+    `FiniteHilbert.Terminal.Shape.binary_modality,
+    `FiniteHilbert.Terminal.Shape.single_cubic_strict] do
+    unless s.visited.contains req do
+      throwError "In {dThree}, expected dependency {req} is missing"
+  logInfo m!"Verified the formula in all terminal degrees at least three in {dThree}."
+  let denseCubic := `FiniteHilbert.Terminal.Shape.cubic_large_dense
+  let (_, s) := ((CollectAxioms.collect denseCubic).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.cubic_large_strict,
+    `FiniteHilbert.Terminal.Shape.single_cubic_strict,
+    `FiniteHilbert.Terminal.Shape.cubic_planes_strict,
+    `FiniteHilbert.Parameters.dense_top] do
+    unless s.visited.contains req do
+      throwError "In {denseCubic}, expected dependency {req} is missing"
+  logInfo m!"Verified the density criterion for all cubics in at least four variables in {denseCubic}."
+
+run_cmd do
+  let env ← getEnv
+  let universalHigher := `FiniteHilbert.Terminal.Shape.higher_formula
+  let (_, s) := ((CollectAxioms.collect universalHigher).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.higher_test,
+    `FiniteHilbert.Terminal.Shape.test_exact,
+    `FiniteHilbert.Terminal.Flow.simultaneous,
+    `FiniteHilbert.Coordinates.Layers.saving,
+    `FiniteHilbert.Coordinates.Transport.layer_lift,
+    `FiniteHilbert.Terminal.plane_cubic_test,
+    `FiniteHilbert.Terminal.Flow.generic_operator,
+    `FiniteHilbert.Terminal.Cubic.simple,
+    `FiniteHilbert.Terminal.Cubic.ternary_cyclic,
+    `FiniteHilbert.Terminal.Cubic.cost,
+    `FiniteHilbert.Terminal.two_cubics_test] do
+    unless s.visited.contains req do
+      throwError "In {universalHigher}, expected dependency {req} is missing"
+  logInfo m!"Verified the direct formula for all terminal degrees at least three in {universalHigher}."
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up] do
+    if s.visited.contains ban then throwError "Unexpected dependency on {ban} in {universalHigher}"
+  logInfo m!"Verified independence from the old terminal upper bounds in {universalHigher}."
+  let strictHigher := `FiniteHilbert.Terminal.Shape.higher_dense
+  let (_, s) := ((CollectAxioms.collect strictHigher).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.test_dense,
+    `FiniteHilbert.Terminal.Shape.higher_test,
+    `FiniteHilbert.Parameters.dense_count,
+    `FiniteHilbert.Terminal.Flow.class_layers] do
+    unless s.visited.contains req do
+      throwError "In {strictHigher}, expected dependency {req} is missing"
+  logInfo m!"Verified the density test on every infinite higher-degree terminal locus in {strictHigher}."
+
+run_cmd do
+  let env ← getEnv
+  let termUniversal := `FiniteHilbert.Terminal.Shape.formula
+  let (_, s) := ((CollectAxioms.collect termUniversal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.quadratic_formula,
+    `FiniteHilbert.Terminal.Shape.higher_formula,
+    `FiniteHilbert.Terminal.Shape.small_exact,
+    `FiniteHilbert.Terminal.Shape.quadratic_above] do
+    unless s.visited.contains req do
+      throwError "In {termUniversal}, expected dependency {req} is missing"
+  logInfo m!"Verified all degrees and both complementary dimensions in {termUniversal}."
+  let termLarge := `FiniteHilbert.Terminal.Shape.quadratic_above
+  let (_, s) := ((CollectAxioms.collect termLarge).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.pencil_bound,
+    `FiniteHilbert.Terminal.Shape.triple_test,
+    `FiniteHilbert.Coordinates.Leading.pencil,
+    `FiniteHilbert.Coordinates.Layers.collision,
+    `FiniteHilbert.Coordinates.Transport.first_profile,
+    `FiniteHilbert.Terminal.Quadrics.cost,
+    `FiniteHilbert.Terminal.Quadrics.eigenspace_size,
+    `FiniteHilbert.Terminal.Quadrics.charge_symm,
+    `FiniteHilbert.Terminal.Quadrics.charged_pair,
+    `FiniteHilbert.Terminal.Quadrics.Step.self_bound,
+    `FiniteHilbert.Terminal.Quadrics.Step.pair_bound,
+    `FiniteHilbert.Terminal.Quadrics.repeated,
+    `FiniteHilbert.Terminal.Quadrics.rank_sum] do
+    unless s.visited.contains req do
+      throwError "In {termLarge}, expected dependency {req} is missing"
+  logInfo m!"Verified the two-weight estimate and the two signed restrictions in {termLarge}."
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up] do
+    if s.visited.contains ban then throwError "Unexpected dependency on {ban} in {termLarge}"
+  logInfo m!"Verified the independent quadratic argument above the square in {termLarge}."
+  let termOpens := `FiniteHilbert.Terminal.Shape.all_open_counts
+  let (_, s) := ((CollectAxioms.collect termOpens).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.open_counts,
+    `FiniteHilbert.Terminal.Shape.all_count_le,
+    `FiniteHilbert.Terminal.Shape.formula,
+    `FiniteHilbert.Parameters.count_available] do
+    unless s.visited.contains req do
+      throwError "In {termOpens}, expected dependency {req} is missing"
+  logInfo m!"Verified the full parameter spectrum on nonempty opens in {termOpens}."
+
+run_cmd do
+  let env ← getEnv
+  let termDirect := `FiniteHilbert.Terminal.Shape.direct_formula
+  let (_, s) := ((CollectAxioms.collect termDirect).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.direct_saving,
+    `FiniteHilbert.Terminal.Shape.quadratic_saving,
+    `FiniteHilbert.Terminal.Shape.reflected_pencil,
+    `FiniteHilbert.Terminal.Shape.net_test,
+    `FiniteHilbert.Terminal.Quadrics.cyclic_pair,
+    `FiniteHilbert.Terminal.Quadrics.table_zero,
+    `FiniteHilbert.Terminal.Quadrics.mirror_unique,
+    `FiniteHilbert.Terminal.Quadrics.ambient_pair,
+    `FiniteHilbert.Terminal.Shape.triple_test,
+    `FiniteHilbert.Terminal.Shape.higher_test,
+    `FiniteHilbert.Terminal.plane_cubic_test] do
+    unless s.visited.contains req do
+      throwError "In {termDirect}, expected dependency {req} is missing"
+  logInfo m!"Verified the independent quadratic cases and higher-degree operator argument in {termDirect}."
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up,
+    `FiniteHilbert.Terminal.Shape.formula, `FiniteHilbert.Terminal.Shape.quadratic_formula,
+    `FiniteHilbert.Terminal.Shape.thresholds] do
+    if s.visited.contains ban then throwError "Unexpected earlier upper bound {ban} in {termDirect}"
+  logInfo m!"Verified independence of {termDirect} from the companion modality-one bounds."
+
+run_cmd do
+  let env ← getEnv
+  let terminalStrict := `FiniteHilbert.Terminal.Shape.strict_saving
+  let (_, s) := ((CollectAxioms.collect terminalStrict).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.four_test,
+    `FiniteHilbert.Terminal.Quadrics.thin_pair,
+    `FiniteHilbert.Terminal.Quadrics.large_pair,
+    `FiniteHilbert.Terminal.Quadrics.no_repeat,
+    `FiniteHilbert.Terminal.Quadrics.two_core_cost,
+    `FiniteHilbert.Terminal.Quadrics.five_mirrors,
+    `FiniteHilbert.Terminal.Quadrics.square_zero_record,
+    `FiniteHilbert.Terminal.Shape.net_test,
+    `FiniteHilbert.Terminal.Shape.higher_test] do
+    unless s.visited.contains req do
+      throwError "In {terminalStrict}, expected dependency {req} is missing"
+  logInfo m!"Verified the strict boundary in every positive terminal modality in {terminalStrict}."
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up,
+    `FiniteHilbert.Terminal.Shape.formula, `FiniteHilbert.Terminal.Shape.quadratic_formula,
+    `FiniteHilbert.Terminal.Shape.thresholds] do
+    if s.visited.contains ban then throwError "Unexpected older bound {ban} in {terminalStrict}"
+  let terminalUnique := `FiniteHilbert.Terminal.Shape.smaller_finite
+  let (_, s) := ((CollectAxioms.collect terminalUnique).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.unique_stratum,
+    `FiniteHilbert.Terminal.Shape.maximal_fiber,
+    `FiniteHilbert.Terminal.Shape.strict_saving,
+    `FiniteHilbert.Moduli.positive_excess] do
+    unless s.visited.contains req do
+      throwError "In {terminalUnique}, expected dependency {req} is missing"
+  logInfo m!"Verified finiteness below the unique maximizing stratum in modality one in {terminalUnique}."
+
+run_cmd do
+  let env ← getEnv
+  let oneDiagram := `FiniteHilbert.Terminal.Shape.one_isos
+  let (_, s) := ((CollectAxioms.collect oneDiagram).run env).run {}
+  for req in #[
+    `FiniteHilbert.CofiniteDiagram.allIsos,
+    `FiniteHilbert.Terminal.Shape.typical_card,
+    `FiniteHilbert.Terminal.Shape.finite_exceptional,
+    `FiniteHilbert.Terminal.Shape.one_constructible,
+    `FiniteHilbert.Terminal.Shape.one_dense,
+    `FiniteHilbert.Terminal.Shape.unique_stratum] do
+    unless s.visited.contains req do
+      throwError "In {oneDiagram}, expected dependency {req} is missing"
+  logInfo m!"Verified the finite marked classification of terminal modality-one isomorphisms in {oneDiagram}."
+  let oneTargets := `FiniteHilbert.Terminal.Shape.irregular_field
+  let (_, s) := ((CollectAxioms.collect oneTargets).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.regular_twist,
+    `FiniteHilbert.Terminal.Shape.finite_irregular,
+    `FiniteHilbert.Terminal.Shape.smaller_finite,
+    `FiniteHilbert.Parameters.classOrbit_finite_iff,
+    `FiniteHilbert.Parameters.form_of_table] do
+    unless s.visited.contains req do
+      throwError "In {oneTargets}, expected dependency {req} is missing"
+  logInfo m!"Verified simultaneous finite descent of the exceptional diagram in {oneTargets}."
+
+run_cmd do
+  let env ← getEnv
+  let oneElementary := `FiniteHilbert.Terminal.Shape.elementary_iff
+  let (_, s) := ((CollectAxioms.collect oneElementary).run env).run {}
+  for req in #[
+    `FiniteHilbert.Diagrams.finite_solutions,
+    `FiniteHilbert.Diagrams.infinite_elementary,
+    `FiniteHilbert.Diagrams.profile_realize,
+    `FiniteHilbert.Terminal.Shape.one_elementary,
+    `FiniteHilbert.Terminal.Shape.regular_twins] do
+    unless s.visited.contains req do
+      throwError "In {oneElementary}, expected dependency {req} is missing"
+  logInfo m!"Verified both directions of the elementary subdiagram criterion in {oneElementary}."
+  let oneSample := `FiniteHilbert.Terminal.Shape.sample_iff
+  let (_, s) := ((CollectAxioms.collect oneSample).run env).run {}
+  for req in #[
+    `FiniteHilbert.Diagrams.depth_fresh,
+    `FiniteHilbert.Diagrams.realize_fresh,
+    `FiniteHilbert.Terminal.Shape.sample_formula,
+    `FiniteHilbert.Diagrams.bounded_transfer,
+    `FiniteHilbert.Diagrams.exchange] do
+    unless s.visited.contains req do
+      throwError "In {oneSample}, expected dependency {req} is missing"
+  logInfo m!"Verified the sharp depth bound with named exceptions in {oneSample}."
+
+run_cmd do
+  let env ← getEnv
+  let quarticPanel := `FiniteHilbert.TerminalQuartic.both_panels
+  let (_, s) := ((CollectAxioms.collect quarticPanel).run env).run {}
+  for req in #[
+    `FiniteHilbert.TerminalQuartic.panel_optimal,
+    `FiniteHilbert.TerminalQuartic.test_spec,
+    `FiniteHilbert.TerminalQuartic.sample_tests,
+    `FiniteHilbert.Terminal.Shape.short_sample,
+    `FiniteHilbert.Diagrams.top_exchange,
+    `FiniteHilbert.Diagrams.Tests.three_levels,
+    `FiniteHilbert.TerminalQuartic.named_iff,
+    `FiniteHilbert.Terminal.Shape.sample_iff] do
+    unless s.visited.contains req do
+      throwError "In {quarticPanel}, expected dependency {req} is missing"
+  logInfo m!"Verified the minimum samples with and without named quartic exceptions in {quarticPanel}."
+  let panelPrint := `FiniteHilbert.TerminalQuartic.panel_row
+  let (_, s) := ((CollectAxioms.collect panelPrint).run env).run {}
+  for req in #[
+    `FiniteHilbert.TerminalQuartic.panel_targets,
+    `FiniteHilbert.TerminalQuartic.Label.targets_correct,
+    `FiniteHilbert.TerminalQuartic.Relation.targets,
+    `FiniteHilbert.TerminalQuartic.Label.correct,
+    `FiniteHilbert.TerminalQuartic.Relation.table_correct] do
+    unless s.visited.contains req do
+      throwError "In {panelPrint}, expected dependency {req} is missing"
+  logInfo m!"Verified the arrows and integral tables on both quartic samples in {panelPrint}."
+
+run_cmd do
+  let env ← getEnv
+  let terminalAsk := `FiniteHilbert.Terminal.Query.ask_correct
+  let (_, s) := ((CollectAxioms.collect terminalAsk).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Query.valid_profile,
+    `FiniteHilbert.Terminal.Query.correct,
+    `FiniteHilbert.Terminal.Shape.direct_extrema,
+    `FiniteHilbert.Terminal.Shape.direct_peak,
+    `FiniteHilbert.Terminal.Shape.direct_formula,
+    `FiniteHilbert.Terminal.Shape.unique_stratum,
+    `FiniteHilbert.Terminal.Shape.counts,
+    `FiniteHilbert.Moduli.edge_continuum,
+    `FiniteHilbert.Recognition.binomial_eq] do
+    unless s.visited.contains req do
+      throwError "In {terminalAsk}, expected dependency {req} is missing"
+  logInfo m!"Verified the compressed terminal report, including extrema and arrow counts in {terminalAsk}."
+  for ban in #[
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up,
+    `FiniteHilbert.Terminal.Shape.formula, `FiniteHilbert.Terminal.Shape.quadratic_formula,
+    `FiniteHilbert.Terminal.Shape.thresholds] do
+    if s.visited.contains ban then throwError "Unexpected earlier upper bound {ban} in {terminalAsk}"
+  logInfo m!"Verified independence of {terminalAsk} from the companion modality-one bounds."
+  let terminalAuto := `FiniteHilbert.Terminal.Query.Correct.automorphism
+  let (_, s) := ((CollectAxioms.collect terminalAuto).run env).run {}
+  for req in #[
+    `FiniteHilbert.automorphism_dimension,
+    `FiniteHilbert.intrinsic_dimensions,
+    `FiniteHilbert.Terminal.Query.Correct.derivation] do
+    unless s.visited.contains req do
+      throwError "In {terminalAuto}, expected dependency {req} is missing"
+  logInfo m!"Verified the dimension in every basis of the unital algebra in {terminalAuto}."
+
+run_cmd do
+  let env ← getEnv
+  let twoWeights := `FiniteHilbert.Terminal.Quadrics.distinct_cost
+  let (_, s) := ((CollectAxioms.collect twoWeights).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Quadrics.distinct_matrix,
+    `FiniteHilbert.Terminal.Quadrics.pinned_cost,
+    `FiniteHilbert.Terminal.Quadrics.pinned_budget,
+    `FiniteHilbert.Terminal.Quadrics.loss_record,
+    `FiniteHilbert.Terminal.Quadrics.gap_record,
+    `FiniteHilbert.Terminal.Quadrics.paired_even,
+    `FiniteHilbert.Terminal.Quadrics.nullity_retained,
+    `FiniteHilbert.Terminal.Quadrics.lift_pinned,
+    `FiniteHilbert.Terminal.Quadrics.pair_loss,
+    `FiniteHilbert.Terminal.Quadrics.eigenspace_size] do
+    unless s.visited.contains req do
+      throwError "In {twoWeights}, expected dependency {req} is missing"
+  logInfo m!"Verified the simultaneous quadratic estimate at distinct weights in {twoWeights}."
+  for ban in #[`FiniteHilbert.Terminal.Quadrics.thin_pair,
+      `FiniteHilbert.Terminal.Quadrics.large_pair,
+      `FiniteHilbert.Terminal.Shape.four_test,
+      `FiniteHilbert.Terminal.Quadrics.cost] do
+    if s.visited.contains ban then throwError "Unexpected small case or prior estimate {ban} in {twoWeights}"
+
+run_cmd do
+  let env ← getEnv
+  let uniformTerminal := `FiniteHilbert.Terminal.Shape.uniform_formula
+  let (_, s) := ((CollectAxioms.collect uniformTerminal).run env).run {}
+  for req in #[
+    `FiniteHilbert.Terminal.Shape.uniform_positive,
+    `FiniteHilbert.Terminal.Shape.uniform_saving,
+    `FiniteHilbert.Terminal.Shape.plane_saving,
+    `FiniteHilbert.Terminal.Shape.ternary_saving,
+    `FiniteHilbert.Terminal.Shape.higher_test,
+    `FiniteHilbert.Coordinates.Leading.plane,
+    `FiniteHilbert.Terminal.Quadrics.quadratic_drops,
+    `FiniteHilbert.Terminal.Quadrics.two_drops,
+    `FiniteHilbert.Terminal.Quadrics.distinct_cost,
+    `FiniteHilbert.Terminal.Quadrics.repeated_cost,
+    `FiniteHilbert.Terminal.Quadrics.Strings.dimension,
+    `FiniteHilbert.Terminal.Quadrics.Strings.record,
+    `FiniteHilbert.Terminal.Quadrics.Strings.System.boundary,
+    `FiniteHilbert.Terminal.Quadrics.Strings.extend,
+    `FiniteHilbert.Terminal.Quadrics.Strings.cost_pair,
+    `FiniteHilbert.Terminal.Quadrics.Strings.quadratic_bound] do
+    unless s.visited.contains req do
+      throwError "In {uniformTerminal}, expected dependency {req} is missing"
+  logInfo m!"Verified the common proof for quadratic relation planes, including the two-weight bounds in {uniformTerminal}."
+  for ban in #[
+    `FiniteHilbert.Terminal.Shape.direct_formula, `FiniteHilbert.Terminal.Shape.strict_saving,
+    `FiniteHilbert.Terminal.Shape.four_test, `FiniteHilbert.Terminal.Shape.net_test,
+    `FiniteHilbert.Terminal.Shape.triple_test, `FiniteHilbert.Terminal.Shape.pencil_test,
+    `FiniteHilbert.Terminal.Quadrics.thin_pair, `FiniteHilbert.Terminal.Quadrics.large_pair,
+    `FiniteHilbert.Terminal.Quadrics.two_core_cost, `FiniteHilbert.Terminal.Quadrics.adjacent_cost,
+    `HilbertModality.Binary.Lifting.ShortPair.shortUpper, `HilbertModality.Binary.Lifting.short,
+    `HilbertModality.Binary.Four.plateau, `HilbertModality.modality_one_iff_shape,
+    `HilbertModality.modality_at_most_one_iff_shape, `FiniteHilbert.classification_theorem,
+    `FiniteHilbert.finite_list,
+    `HilbertModality.Ternary.Net.Extension.short, `HilbertModality.PlaneCubic.one,
+    `HilbertModality.Pencil4.upper, `FiniteHilbert.Terminal.Shape.peak,
+    `FiniteHilbert.Terminal.Shape.small_exact, `FiniteHilbert.Terminal.Shape.degree_three_up,
+    `FiniteHilbert.Terminal.Shape.formula, `FiniteHilbert.Terminal.Shape.quadratic_formula,
+    `FiniteHilbert.Terminal.Shape.thresholds] do
+    if s.visited.contains ban then throwError "Unexpected earlier upper bound {ban} in {uniformTerminal}"
+  logInfo m!"Verified independence of {uniformTerminal} from the companion modality-one bounds."
+
+/- The remaining tests assert positive paths only. For the first pass,
+stop at the boundary of the two projects. A name already in the initial
+set is never accepted as evidence. If any requested name is outside the
+projects or was missed, repeat the ordinary unrestricted traversal for
+that goal. All exclusions above and the separate axiom audit use the
+unrestricted traversal throughout. -/
+private abbrev PathCheck := Name × Array Name × String
+
+private def checkPaths (env : Environment) (checks : Array PathCheck) : Elab.Command.CommandElabM Unit := do
+  let mut external : NameSet := {}
+  for mod in env.header.moduleNames, data in env.header.moduleData do
+    if (`FiniteHilbert).isPrefixOf mod || (`HilbertModality).isPrefixOf mod then continue
+    for c in data.constants do
+      external := external.insert c.name
+  for (goal, needed, description) in checks do
+    let walk := (CollectAxioms.collect goal).run env
+    let (_, localPaths) := walk.run { visited := external }
+    if needed.any (fun n ↦ external.contains n || !localPaths.visited.contains n) then
+      let (_, allPaths) := walk.run {}
+      for req in needed do
+        unless allPaths.visited.contains req do
+          throwError "In {goal}, expected dependency {req} is missing"
+    logInfo m!"Verified {description} in {goal}."
+
+set_option maxHeartbeats 4000000 in
+set_option maxRecDepth 6000 in
+private def requiredPaths : Array PathCheck := #[
+  (`FiniteHilbert.BinaryPencil.covers, #[
+    `FiniteHilbert.BinaryPencil.normalize,
+    `FiniteHilbert.BinaryPencil.reflect_order,
+    `FiniteHilbert.BinaryPencil.branch,
+    `FiniteHilbert.BinaryPencil.triple_below,
+    `FiniteHilbert.BinaryPencil.pure_below,
+    `FiniteHilbert.BinaryPencil.edge_iff,
+    `FiniteHilbert.BinaryPencil.Has.evaluate,
+    `FiniteHilbert.BinaryPencil.plucker],
+    "the complete order of binary cubic pencils"),
+  (`FiniteHilbert.BinaryPencil.integral_labels, #[
+    `FiniteHilbert.BinaryPencil.hasForm_iff,
+    `FiniteHilbert.BinaryPencil.Label.correct,
+    `FiniteHilbert.BinaryPencil.Label.matches,
+    `FiniteHilbert.BinaryPencil.twist_diagram],
+    "integral models and the rationality criterion"),
+  (`FiniteHilbert.BinaryPencil.dual_eq, #[
+    `FiniteHilbert.BinaryPencil.perp_equations,
+    `FiniteHilbert.BinaryPencil.Presented.presentation,
+    `FiniteHilbert.BinaryPencil.perpendicular_presentation,
+    `FiniteHilbert.Terminal.Paired.dual_class,
+    `FiniteHilbert.BinaryForms.polar_xy],
+    "the sign change via the polar pairing"),
+  (`FiniteHilbert.BinaryPencil.real_obstruction, #[
+    `FiniteHilbert.BinaryPencil.project_fiber,
+    `FiniteHilbert.BinaryPencil.project_form,
+    `FiniteHilbert.TerminalQuartic.integral_iff],
+    "the rational quartic with two nonreal lifts"),
+  (`FiniteHilbert.BinaryPencil.Input.answer, #[
+    `FiniteHilbert.BinaryPencil.rows_iff,
+    `FiniteHilbert.BinaryPencil.change_rows,
+    `FiniteHilbert.BinaryPencil.Label.targets_correct,
+    `FiniteHilbert.BinaryPencil.readback,
+    `FiniteHilbert.TerminalQuartic.Input.classify_correct],
+    "classification of the input rows and their immediate targets"),
+  (`FiniteHilbert.BinaryPencil.named_test, #[
+    `FiniteHilbert.BinaryPencil.labelled_six,
+    `FiniteHilbert.Terminal.Shape.sample_iff,
+    `FiniteHilbert.BinaryPencil.six_count],
+    "the sharp test with the six exceptional classes named"),
+  (`FiniteHilbert.TernaryCubic.unique_normal_form, #[
+    `FiniteHilbert.TernaryCubic.normal_form,
+    `FiniteHilbert.TernaryCubic.flex_listed,
+    `FiniteHilbert.TernaryCubic.binary_listed,
+    `FiniteHilbert.TernaryCubic.node_equiv,
+    `FiniteHilbert.TernaryCubic.same_key,
+    `FiniteHilbert.TernaryCubic.signature_weier,
+    `FiniteHilbert.TernaryCubic.signature_crossing,
+    `FiniteHilbert.TernaryCubic.nodal_separate,
+    `FiniteHilbert.TernaryCubic.null_separate],
+    "the projective classification of ternary cubics"),
+  (`FiniteHilbert.TernaryCubic.outputs, #[
+    `FiniteHilbert.TernaryCubic.algebra_surjective,
+    `FiniteHilbert.TernaryCubic.algebra_injective,
+    `FiniteHilbert.TernaryCubic.as_tensor,
+    `FiniteHilbert.TernaryCubic.point_iff,
+    `FiniteHilbert.TernaryCubic.separate,
+    `FiniteHilbert.TernaryCubic.polarPair],
+    "that both classifications use the action on the full truncation"),
+  (`FiniteHilbert.TernaryCubic.eight_singular, #[
+    `FiniteHilbert.TernaryCubic.smooth_iff,
+    `FiniteHilbert.TernaryCubic.node_singular,
+    `FiniteHilbert.TernaryCubic.regular_smooth,
+    `FiniteHilbert.TernaryCubic.discriminant],
+    "the smoothness criterion and all eight singular labels"),
+  (`FiniteHilbert.TernaryCubic.specialization_key, #[
+    `FiniteHilbert.TernaryCubic.specialize_poly,
+    `FiniteHilbert.TernaryCubic.limit_cut,
+    `FiniteHilbert.TernaryCubic.poly_I,
+    `FiniteHilbert.TernaryCubic.poly_J,
+    `FiniteHilbert.TernaryCubic.class_iff,
+    `FiniteHilbert.TernaryCubic.Signature.read,
+    `FiniteHilbert.TernaryCubic.Values.specialize],
+    "the invariant cut on the algebra orbit closure"),
+  (`FiniteHilbert.Terminal.Flow.stabilizer_dimension, #[
+    `FiniteHilbert.Terminal.Flow.free_generators,
+    `FiniteHilbert.Terminal.Flow.lift_assignment,
+    `FiniteHilbert.Terminal.Flow.descend,
+    `FiniteHilbert.Terminal.Flow.split_kernel,
+    `FiniteHilbert.Terminal.Flow.field_order,
+    `FiniteHilbert.Terminal.Flow.stabilizes],
+    "the exact stabilizer dimension including higher corrections"),
+  (`FiniteHilbert.Terminal.Flow.single_monomial, #[
+    `FiniteHilbert.Terminal.Flow.blocks_singleton,
+    `FiniteHilbert.Terminal.Flow.monomial_dimension,
+    `FiniteHilbert.Terminal.Flow.stabilizer_dimension,
+    `FiniteHilbert.Terminal.Flow.replace_entry],
+    "the single monomial dimension via all monomial planes"),
+  (`FiniteHilbert.TernaryCubic.dual_covers, #[
+    `FiniteHilbert.TernaryCubic.compare_iff,
+    `FiniteHilbert.TernaryCubic.specialization_key,
+    `FiniteHilbert.TernaryCubic.edge_iff,
+    `FiniteHilbert.TernaryCubic.reach,
+    `FiniteHilbert.TernaryCubic.tangent_le_secant,
+    `FiniteHilbert.TernaryCubic.tangent_le_cusp,
+    `FiniteHilbert.TernaryCubic.cusp_le_regular,
+    `FiniteHilbert.TernaryCubic.secant_le_node,
+    `FiniteHilbert.TernaryCubic.dim_double,
+    `FiniteHilbert.TernaryCubic.dim_triangle],
+    "the complete diagram of both ternary cubic profiles"),
+  (`FiniteHilbert.TernaryCubic.Panel.named_test, #[
+    `FiniteHilbert.TernaryCubic.Panel.eight,
+    `FiniteHilbert.TernaryCubic.typical_iff_smooth,
+    `FiniteHilbert.TernaryCubic.common_iff_key,
+    `FiniteHilbert.TernaryCubic.smooth_iff],
+    "the test naming the eight singular cubic types"),
+  (`FiniteHilbert.TernaryCubic.Input.answer, #[
+    `FiniteHilbert.TernaryCubic.Input.probe_correct,
+    `FiniteHilbert.TernaryCubic.Input.recover_correct,
+    `FiniteHilbert.TernaryCubic.Input.rank_correct,
+    `FiniteHilbert.ExactRank.correct,
+    `FiniteHilbert.Terminal.Flow.sampled_rank,
+    `FiniteHilbert.TernaryCubic.Input.Label.counts_correct,
+    `FiniteHilbert.TernaryCubic.Input.Label.readback],
+    "recovery of both cubic diagrams from rational coefficients"),
+  (`FiniteHilbert.TernaryCubic.Input.Label.out_complete, #[
+    `FiniteHilbert.TernaryCubic.integral,
+    `FiniteHilbert.TernaryCubic.hasForm_iff,
+    `FiniteHilbert.TernaryCubic.relation_conjugate,
+    `FiniteHilbert.TernaryCubic.Input.Label.exists_iff],
+    "exhaustion of the integral cubic classes"),
+  (`FiniteHilbert.TernaryCubic.Input.tables_iff, #[
+    `FiniteHilbert.TernaryCubic.Input.relation_correct,
+    `FiniteHilbert.TernaryCubic.Input.output_correct,
+    `FiniteHilbert.IntegralTable.of_quotient,
+    `FiniteHilbert.IntegralTable.eval_removeAt,
+    `FiniteHilbert.Terminal.Paired.dual_coordinate,
+    `FiniteHilbert.TernaryCubic.Input.polar_coeff,
+    `FiniteHilbert.TernaryCubic.Input.power_expansion,
+    `FiniteHilbert.TernaryCubic.Input.classify_iff],
+    "the two multiplication tables of each nonzero ternary cubic"),
+  (`FiniteHilbert.TernaryCubic.Input.Label.all_outputs, #[
+    `FiniteHilbert.TernaryCubic.Input.Label.out_complete,
+    `FiniteHilbert.TernaryCubic.Input.Label.readback,
+    `FiniteHilbert.TernaryCubic.Input.tables_iff],
+    "uniqueness among the output tables of rational plane cubics"),
+  (`FiniteHilbert.Terminal.Shape.depth_iff, #[
+    `FiniteHilbert.Terminal.Shape.fill_irregular,
+    `FiniteHilbert.Diagrams.Tests.avoid,
+    `FiniteHilbert.Terminal.Shape.count_ordinary,
+    `FiniteHilbert.Diagrams.Tests.repetitions,
+    `FiniteHilbert.Terminal.Shape.short_sample],
+    "the optimal depth theorem"),
+  (`FiniteHilbert.TernaryCubic.Input.optimal, #[
+    `FiniteHilbert.TernaryCubic.Panel.force_node,
+    `FiniteHilbert.TernaryCubic.Panel.tests_iff,
+    `FiniteHilbert.Terminal.Shape.depth_iff,
+    `FiniteHilbert.TernaryCubic.Input.six_dimensions],
+    "the minimum plane cubic samples"),
+  (`FiniteHilbert.BinaryPencil.Sample.optimal, #[
+    `FiniteHilbert.BinaryPencil.six_forced,
+    `FiniteHilbert.BinaryPencil.match_fixed,
+    `FiniteHilbert.Diagrams.tests_two,
+    `FiniteHilbert.BinaryPencil.tests_many_iff,
+    `FiniteHilbert.BinaryPencil.same_high],
+    "the minimum signed cubic pencil samples"),
+  (`FiniteHilbert.TernaryCubic.Input.panel_row, #[
+    `FiniteHilbert.TernaryCubic.Input.Label.models,
+    `FiniteHilbert.TernaryCubic.Input.panel_targets,
+    `FiniteHilbert.TernaryCubic.Input.Label.dims_correct,
+    `FiniteHilbert.TernaryCubic.Input.Label.targets_correct],
+    "the two plane test rows"),
+  (`FiniteHilbert.BinaryPencil.Sample.panel_row, #[
+    `FiniteHilbert.BinaryPencil.Sample.panel_targets,
+    `FiniteHilbert.BinaryPencil.Label.dimensions_correct,
+    `FiniteHilbert.BinaryPencil.Label.targets_correct],
+    "the pencil test row"),
+  (`FiniteHilbert.SymSq.class_tensor, #[
+    `FiniteHilbert.SymSq.orbit_congruence,
+    `FiniteHilbert.Congruence.symmetrize,
+    `FiniteHilbert.Congruence.move_poly,
+    `FiniteHilbert.Congruence.square_mod,
+    `FiniteHilbert.Congruence.polynomial_root],
+    "the simultaneous congruence criterion"),
+  (`FiniteHilbert.SymSq.regular_classes, #[
+    `FiniteHilbert.Congruence.simultaneous,
+    `FiniteHilbert.Congruence.Transports.similar,
+    `FiniteHilbert.Congruence.Intertwines.transports,
+    `FiniteHilbert.Congruence.partner_pair,
+    `FiniteHilbert.Congruence.symmetrize],
+    "the simultaneous similarity criterion"),
+  (`FiniteHilbert.RegularPencil.class_iff, #[
+    `FiniteHilbert.RegularPencil.coefficients,
+    `FiniteHilbert.RegularPencil.fraction_of_transport,
+    `FiniteHilbert.RegularPencil.Fraction.injective,
+    `FiniteHilbert.Congruence.symmetrize],
+    "projective similarity of regular pencils"),
+  (`FiniteHilbert.LinearLift.on_image, #[
+    `FiniteHilbert.LinearLift.extend,
+    `FiniteHilbert.LinearLift.Lifts.improve,
+    `FiniteHilbert.LinearLift.start],
+    "lifting similarity from the image"),
+  (`FiniteHilbert.Operator.similar_iff, #[
+    `FiniteHilbert.Operator.part_same,
+    `FiniteHilbert.Operator.part_other,
+    `FiniteHilbert.Operator.SameRanks.smaller,
+    `FiniteHilbert.LinearLift.on_image],
+    "similarity by shifted ranks"),
+  (`FiniteHilbert.RegularPencil.dual_ranks_iff, #[
+    `FiniteHilbert.RegularPencil.class_iff,
+    `FiniteHilbert.RegularPencil.RankChange.realize,
+    `FiniteHilbert.Operator.SameRanks.similar,
+    `FiniteHilbert.RegularPencil.Fraction.powers],
+    "the complete rank criterion for both quadratic profiles"),
+  (`FiniteHilbert.SingularPencil.five_iff, #[
+    `FiniteHilbert.SingularPencil.Five.two,
+    `FiniteHilbert.SingularPencil.Five.proportional,
+    `FiniteHilbert.SingularPencil.Five.link],
+    "the five-member singularity test"),
+  (`FiniteHilbert.SingularPencil.Frame.active_value, #[
+    `FiniteHilbert.SingularPencil.Frame.transverse,
+    `FiniteHilbert.SingularPencil.Frame.full_four,
+    `FiniteHilbert.SingularPencil.Frame.read],
+    "the transverse entry of the singular pencil"),
+  (`FiniteHilbert.SingularPencil.dual_unique, #[
+    `FiniteHilbert.SingularPencil.AllSingular.normal_four,
+    `FiniteHilbert.SingularPencil.AllSingular.normal_three,
+    `FiniteHilbert.SingularPencil.straighten,
+    `FiniteHilbert.SingularPencil.unique],
+    "uniqueness on both sides of duality"),
+  (`FiniteHilbert.SingularPencil.FourVariables.polar_iff, #[
+    `FiniteHilbert.SingularPencil.FourVariables.singular,
+    `FiniteHilbert.SingularPencil.FourVariables.essential,
+    `FiniteHilbert.SingularPencil.dual_unique],
+    "the essential quaternary singular model"),
+  (`FiniteHilbert.SymSq.restricts_iff, #[
+    `FiniteHilbert.SymSq.pull_specializes,
+    `FiniteHilbert.SymSq.orbit_restriction,
+    `FiniteHilbert.SymSq.perturb_good],
+    "the closure of rectangular restrictions"),
+  (`FiniteHilbert.SymSq.adjoin_arrow, #[
+    `FiniteHilbert.SymSq.adjoin_lower,
+    `FiniteHilbert.SymSq.adjoin_range,
+    `FiniteHilbert.SymSq.active_mono,
+    `FiniteHilbert.SymSq.reduce_inputs],
+    "invariance of covers under adjoining generators"),
+  (`FiniteHilbert.SingularPencil.lower, #[
+    `FiniteHilbert.SingularPencil.singular_iff,
+    `FiniteHilbert.SingularPencil.EntirelySingular.specialize,
+    `FiniteHilbert.SingularPencil.read_poly],
+    "closure of the singular locus"),
+  (`FiniteHilbert.SingularPencil.FourVariables.second_below, #[
+    `FiniteHilbert.SingularPencil.FourVariables.old_test,
+    `FiniteHilbert.SingularPencil.FourVariables.section_square,
+    `FiniteHilbert.SymSq.Restricts.of_pull],
+    "the actual specialization to the second ternary orbit"),
+  (`FiniteHilbert.SingularPencil.FourVariables.below_iff, #[
+    `FiniteHilbert.SingularPencil.FourVariables.first_excluded,
+    `FiniteHilbert.SingularPencil.FourVariables.mixed_det,
+    `FiniteHilbert.SingularPencil.FourVariables.disc_zero,
+    `FiniteHilbert.SingularPencil.FourVariables.second_below],
+    "all comparisons to the essential singular pencil"),
+  (`FiniteHilbert.SingularPencil.FourVariables.counts, #[
+    `FiniteHilbert.SingularPencil.FourVariables.singular_cases,
+    `FiniteHilbert.SingularPencil.FourVariables.below_iff,
+    `FiniteHilbert.SingularPencil.FourVariables.embed_range,
+    `FiniteHilbert.SingularPencil.FourVariables.dualDiagram,
+    `FiniteHilbert.SingularPencil.FourVariables.nine],
+    "the two nine-element orders and their covers"),
+  (`FiniteHilbert.Segre.record, #[
+    `FiniteHilbert.Segre.Records.grow_at,
+    `FiniteHilbert.Segre.ker_part_sum,
+    `FiniteHilbert.Operator.part_other,
+    `FiniteHilbert.Segre.grow_same],
+    "the image induction recovering block lengths"),
+  (`FiniteHilbert.Segre.dual_iff, #[
+    `FiniteHilbert.Segre.Records.projective_iff,
+    `FiniteHilbert.Segre.Records.permutation,
+    `FiniteHilbert.Segre.difference,
+    `FiniteHilbert.RegularPencil.class_iff],
+    "projective equivalence of block lists on both sides"),
+  (`FiniteHilbert.Segre.jordan_record, #[
+    `FiniteHilbert.Segre.step_nullity,
+    `FiniteHilbert.Segre.jordan_injective,
+    `FiniteHilbert.Segre.step_nil],
+    "the one-block nullities"),
+  (`FiniteHilbert.Segre.admits, #[
+    `FiniteHilbert.Segre.record,
+    `FiniteHilbert.Segre.realize,
+    `FiniteHilbert.Segre.anti_jordan,
+    `FiniteHilbert.Segre.Records.similar_iff],
+    "realization by symmetric pairings"),
+  (`FiniteHilbert.Segre.admissible_iff, #[
+    `FiniteHilbert.Segre.pencil_of_admits,
+    `FiniteHilbert.Segre.onto_iff,
+    `FiniteHilbert.Segre.Records.nonscalar,
+    `FiniteHilbert.Segre.realize],
+    "existence for every admissible list"),
+  (`FiniteHilbert.Segre.dual_spec, #[
+    `FiniteHilbert.Segre.classification,
+    `FiniteHilbert.Segre.dualClassification,
+    `FiniteHilbert.Segre.regular_chart,
+    `FiniteHilbert.Segre.admissible_iff],
+    "the complete parameterization of regular pencils"),
+  (`FiniteHilbert.Segre.Match.score_eq, #[
+    `FiniteHilbert.Segre.move_inj,
+    `FiniteHilbert.Segre.score_move,
+    `FiniteHilbert.Segre.score_perm],
+    "both sums of squares under projective changes"),
+  (`FiniteHilbert.Segre.Four.discrete_injective, #[
+    `FiniteHilbert.Segre.Match.score_eq,
+    `FiniteHilbert.Segre.Four.score_injective,
+    `FiniteHilbert.Segre.Four.table_admissible],
+    "the twelve pairwise inequivalent discrete entries"),
+  (`FiniteHilbert.Segre.Four.exhaustive, #[
+    `FiniteHilbert.Segre.Four.first_pair,
+    `FiniteHilbert.Segre.Four.three_blocks,
+    `FiniteHilbert.Segre.Four.to_three,
+    `FiniteHilbert.Segre.Four.size_four],
+    "exhaustion by the five partitions and equalities of roots"),
+  (`FiniteHilbert.Segre.Four.regular_cases, #[
+    `FiniteHilbert.Segre.Four.exhaustive,
+    `FiniteHilbert.Segre.regular_iff,
+    `FiniteHilbert.Segre.Represents.eq_iff],
+    "the split between twelve discrete and simple spectra"),
+  (`FiniteHilbert.Segre.Four.regular_classes, #[
+    `FiniteHilbert.Segre.Four.regular_cases,
+    `FiniteHilbert.Segre.Four.parameter_of_roots,
+    `FiniteHilbert.Segre.Four.binary_eq,
+    `FiniteHilbert.TerminalQuartic.valencies_regular],
+    "the projective parameter on the simple spectra"),
+  (`FiniteHilbert.Segre.Four.counts, #[
+    `FiniteHilbert.Segre.Four.fixed_injective,
+    `FiniteHilbert.Segre.Four.regular_classes,
+    `FiniteHilbert.Segre.Four.complement,
+    `FiniteHilbert.SingularPencil.FourVariables.diagram],
+    "the complement counts in the two algebra diagrams"),
+  (`FiniteHilbert.Segre.evaluation, #[
+    `FiniteHilbert.Segre.Records.determinant,
+    `FiniteHilbert.Segre.det_block,
+    `FiniteHilbert.Segre.det_similar,
+    `FiniteHilbert.Segre.read_member],
+    "the determinant on the regular chart"),
+  (`FiniteHilbert.Segre.ratio_limit, #[
+    `FiniteHilbert.Segre.clear,
+    `FiniteHilbert.Segre.class_test,
+    `FiniteHilbert.Segre.vanishes],
+    "open chart specialization for quadratic laws"),
+  (`FiniteHilbert.Segre.Roots.transform, #[
+    `FiniteHilbert.Segre.product_move,
+    `FiniteHilbert.Segre.root_factor,
+    `FiniteHilbert.BinaryForms.descent],
+    "the common change of all roots"),
+  (`FiniteHilbert.Segre.roots_le, #[
+    `FiniteHilbert.Segre.coefficient_limit,
+    `FiniteHilbert.Segre.elementary_read,
+    `FiniteHilbert.Segre.ratio_limit,
+    `FiniteHilbert.Segre.Roots.transform,
+    `FiniteHilbert.BinaryForms.algebra_le_coefficients],
+    "the order implication for determinants"),
+  (`FiniteHilbert.Segre.Four.generic_test, #[
+    `FiniteHilbert.Segre.roots_le,
+    `FiniteHilbert.Segre.Four.quartic_values,
+    `FiniteHilbert.Segre.Four.table_roots,
+    `FiniteHilbert.Segre.Four.quartic_regular],
+    "the obstruction from a simple determinant"),
+  (`FiniteHilbert.Segre.Five.collision, #[
+    `FiniteHilbert.Segre.Five.different,
+    `FiniteHilbert.Segre.Lists.eq_iff,
+    `FiniteHilbert.Segre.total_move],
+    "the failure of the two scores in size five"),
+  (`FiniteHilbert.Segre.Four.Fits.orbit, #[
+    `FiniteHilbert.Segre.Records.projective_iff,
+    `FiniteHilbert.RegularPencil.classification,
+    `FiniteHilbert.SymSq.pull_invertible],
+    "the chain certificate in the actual law orbit"),
+  (`FiniteHilbert.Segre.Four.Fits.row3, #[
+    `FiniteHilbert.Segre.Four.Fits.label,
+    `FiniteHilbert.Segre.Four.Fits.orbit,
+    `FiniteHilbert.Segre.Four.class_3,
+    `FiniteHilbert.Segre.Four.score_injective],
+    "the label of a moving repeated-root family"),
+  (`FiniteHilbert.SymSq.Arc.le, #[
+    `FiniteHilbert.SymSq.Arc.poly,
+    `FiniteHilbert.closure_of_curve,
+    `FiniteHilbert.orbit_closure_invariant],
+    "specialization by polynomial products"),
+  (`FiniteHilbert.Segre.Four.piece_roots, #[
+    `FiniteHilbert.Segre.Records.transfer,
+    `FiniteHilbert.Segre.Records.prod,
+    `FiniteHilbert.Segre.jordan_record],
+    "the two distinct eigenvalues of a moving piece"),
+  (`FiniteHilbert.Segre.Four.twin_fits, #[
+    `FiniteHilbert.Segre.Four.twin_regular,
+    `FiniteHilbert.Segre.Records.prod,
+    `FiniteHilbert.Segre.Records.transfer],
+    "concatenation for two pieces"),
+  (`FiniteHilbert.Segre.Four.split59, #[
+    `FiniteHilbert.Segre.Four.twin_fits,
+    `FiniteHilbert.Segre.Four.piece_block,
+    `FiniteHilbert.Segre.Four.piece_scalar,
+    `FiniteHilbert.Segre.Four.piece_roots,
+    `FiniteHilbert.SymSq.Arc.zero,
+    `FiniteHilbert.Segre.Four.Fits.row5,
+    `FiniteHilbert.Segre.Four.Fits.row9],
+    "a length-two block splitting at the triple root"),
+  (`FiniteHilbert.Segre.Four.merge35, #[
+    `FiniteHilbert.Segre.Four.twin_fits,
+    `FiniteHilbert.Segre.Four.pair_roots,
+    `FiniteHilbert.Segre.Four.pair_special,
+    `FiniteHilbert.SymSq.Arc.le,
+    `FiniteHilbert.Segre.Four.Fits.row3,
+    `FiniteHilbert.Segre.Four.Fits.row5],
+    "a collision of two simple eigenvalues"),
+  (`FiniteHilbert.Segre.Four.pencil_arc, #[
+    `FiniteHilbert.Segre.Four.Gram.Moves.curve,
+    `FiniteHilbert.Segre.Four.tensor_pencil,
+    `FiniteHilbert.Segre.Four.Gram.system_symm],
+    "the polynomial family in Gram coordinates"),
+  (`FiniteHilbert.Segre.Four.tri_simple, #[
+    `FiniteHilbert.Segre.Four.tri_frame,
+    `FiniteHilbert.Segre.Four.chains1111,
+    `FiniteHilbert.Segre.Four.tri_ratio,
+    `FiniteHilbert.Segre.Four.tri_regular],
+    "the three-root frame with a fourth singleton"),
+  (`FiniteHilbert.Segre.Four.merge57, #[
+    `FiniteHilbert.Segre.Four.tri_double,
+    `FiniteHilbert.Segre.Four.tri_chain,
+    `FiniteHilbert.Segre.Four.tri_arc,
+    `FiniteHilbert.Segre.Four.Fits.row5,
+    `FiniteHilbert.SymSq.Arc.zero],
+    "the collision from (21)1 to (31)"),
+  (`FiniteHilbert.Segre.Four.generic_to_one, #[
+    `FiniteHilbert.Segre.Four.contract_arc,
+    `FiniteHilbert.Segre.Four.contract_general,
+    `FiniteHilbert.Segre.Four.contract_special,
+    `FiniteHilbert.Segre.Four.focus_changes,
+    `FiniteHilbert.Segre.Four.match_of_roots,
+    `FiniteHilbert.Segre.Four.tri_simple,
+    `FiniteHilbert.SymSq.Arc.le],
+    "the specialization from every simple parameter"),
+  (`FiniteHilbert.Segre.Four.merge24, #[
+    `FiniteHilbert.Segre.Four.four_two,
+    `FiniteHilbert.Segre.Four.four_chain,
+    `FiniteHilbert.Segre.Four.four_frame,
+    `FiniteHilbert.Segre.Four.chains22,
+    `FiniteHilbert.SymSq.Arc.zero],
+    "the collision of two double roots into one chain"),
+  (`FiniteHilbert.Segre.Four.split15, #[
+    `FiniteHilbert.Segre.Four.breakThree_general,
+    `FiniteHilbert.Segre.Four.breakThree_special,
+    `FiniteHilbert.Segre.Four.breakThree_regular,
+    `FiniteHilbert.Segre.Four.chains211,
+    `FiniteHilbert.Segre.Four.chains31],
+    "the splitting at a triple root"),
+  (`FiniteHilbert.Segre.Four.split47, #[
+    `FiniteHilbert.Segre.Four.breakFour_general,
+    `FiniteHilbert.Segre.Four.breakFour_special,
+    `FiniteHilbert.Segre.Four.breakFour_regular,
+    `FiniteHilbert.Segre.Four.chains4,
+    `FiniteHilbert.Segre.Four.three_one_model],
+    "the specialization from 4 to (31)"),
+  (`FiniteHilbert.Segre.Four.splitSeven, #[
+    `FiniteHilbert.Segre.Four.balance_general,
+    `FiniteHilbert.Segre.Four.balance_special,
+    `FiniteHilbert.Segre.Four.hyper_regular,
+    `FiniteHilbert.Segre.Four.chains22,
+    `FiniteHilbert.Segre.Four.chains31],
+    "the specialization from (31) to (22)"),
+  (`FiniteHilbert.Segre.Four.seven_D, #[
+    `FiniteHilbert.Segre.Four.seven_point,
+    `FiniteHilbert.Segre.Four.toEssential_general,
+    `FiniteHilbert.Segre.Four.toEssential_special,
+    `FiniteHilbert.SymSq.Arc.zero],
+    "the essential singular limit"),
+  (`FiniteHilbert.Segre.Four.section_test, #[
+    `FiniteHilbert.Segre.Four.section_iff,
+    `FiniteHilbert.SingularPencil.zero_of_restriction,
+    `FiniteHilbert.Pencils.outputFamily_poly],
+    "the ternary restriction obstruction"),
+  (`FiniteHilbert.Segre.Four.eight_open, #[
+    `FiniteHilbert.Segre.Four.eight_model,
+    `FiniteHilbert.Segre.Four.section_of,
+    `FiniteHilbert.SymSq.Restricts.of_pull],
+    "the open ternary limit of (11)(11)"),
+  (`FiniteHilbert.Segre.Four.ten_second, #[
+    `FiniteHilbert.Segre.Four.balance_special,
+    `FiniteHilbert.Segre.Four.section_of,
+    `FiniteHilbert.SymSq.squares_ext],
+    "the second ternary limit of (22)"),
+  (`FiniteHilbert.Segre.Four.core_counts, #[
+    `FiniteHilbert.SmallOrder.covers,
+    `FiniteHilbert.SmallOrder.edge_iff,
+    `FiniteHilbert.Segre.Four.coreOrder],
+    "the transitive reduction on the twenty-one labels"),
+  (`FiniteHilbert.Segre.Four.core_mono, #[
+    `FiniteHilbert.Segre.Four.core_step,
+    `FiniteHilbert.Segre.Four.regular_step,
+    `FiniteHilbert.Segre.Four.sing_step,
+    `FiniteHilbert.Segre.Four.merge01,
+    `FiniteHilbert.Segre.Four.merge02,
+    `FiniteHilbert.Segre.Four.split03,
+    `FiniteHilbert.Segre.Four.merge14,
+    `FiniteHilbert.Segre.Four.split15,
+    `FiniteHilbert.Segre.Four.merge24,
+    `FiniteHilbert.Segre.Four.split26,
+    `FiniteHilbert.Segre.Four.merge35,
+    `FiniteHilbert.Segre.Four.merge36,
+    `FiniteHilbert.Segre.Four.split47,
+    `FiniteHilbert.Segre.Four.merge57,
+    `FiniteHilbert.Segre.Four.split59,
+    `FiniteHilbert.Segre.Four.merge67,
+    `FiniteHilbert.Segre.Four.split68,
+    `FiniteHilbert.Segre.Four.splitSeven,
+    `FiniteHilbert.Segre.Four.seven_D,
+    `FiniteHilbert.Segre.Four.seven_open,
+    `FiniteHilbert.Segre.Four.mergeEight,
+    `FiniteHilbert.Segre.Four.eight_open,
+    `FiniteHilbert.Segre.Four.mergeNine,
+    `FiniteHilbert.Segre.Four.splitTen,
+    `FiniteHilbert.Segre.Four.ten_second,
+    `FiniteHilbert.Segre.Four.eleven_third,
+    `FiniteHilbert.reach_iff],
+    "all twenty-three specializations from regular fixed vertices and the ten singular covers"),
+  (`FiniteHilbert.Segre.Four.generic_arrow, #[
+    `FiniteHilbert.Segre.Four.under_one,
+    `FiniteHilbert.Segre.Four.fixed_le_generic,
+    `FiniteHilbert.Segre.Four.generic_test,
+    `FiniteHilbert.Segre.Four.generic_to_one,
+    `FiniteHilbert.Segre.Four.core_le],
+    "the unique outgoing cover of a simple class"),
+  (`FiniteHilbert.Segre.Four.separated_iff, #[
+    `FiniteHilbert.Segre.Four.Separated.necessary,
+    `FiniteHilbert.Segre.Four.regular_cases_test,
+    `FiniteHilbert.Segre.Four.cross_cases_test,
+    `FiniteHilbert.Segre.Four.discrete_test,
+    `FiniteHilbert.Segre.Four.sing_comparison,
+    `FiniteHilbert.Segre.Four.core_le],
+    "the reduction to four exclusions"),
+  (`FiniteHilbert.Segre.Four.nine_excludes, #[
+    `FiniteHilbert.Segre.Four.square_excludes,
+    `FiniteHilbert.Segre.Four.nine_model,
+    `FiniteHilbert.Segre.Four.section_square,
+    `FiniteHilbert.Pencils.square_test,
+    `FiniteHilbert.Segre.Four.section_test],
+    "the square-member obstruction"),
+  (`FiniteHilbert.Segre.Four.Presents.restriction, #[
+    `FiniteHilbert.Segre.Four.Presents.gram,
+    `FiniteHilbert.Segre.Four.sandwich,
+    `FiniteHilbert.Segre.Four.minor_zero,
+    `FiniteHilbert.Segre.Four.section_form],
+    "the ternary restriction formula on the adjugate"),
+  (`FiniteHilbert.Segre.Four.ten_excludes, #[
+    `FiniteHilbert.Segre.Four.balanced_factor,
+    `FiniteHilbert.Segre.Four.balanced_adjugate,
+    `FiniteHilbert.Segre.Four.Presents.restriction,
+    `FiniteHilbert.Segre.Four.section_test,
+    `FiniteHilbert.Pencils.disc_test],
+    "the repeated-factor obstruction"),
+  (`FiniteHilbert.Segre.Four.grid_poly, #[
+    `FiniteHilbert.Segre.Four.cofactor_poly,
+    `FiniteHilbert.Segre.Four.member4_poly,
+    `FiniteHilbert.Segre.Four.raw_poly,
+    `FiniteHilbert.law_linear],
+    "the determinant polynomial for a sample of the adjugate"),
+  (`FiniteHilbert.Segre.Four.Adjugates.test, #[
+    `FiniteHilbert.Segre.Four.Adjugates.vanish,
+    `FiniteHilbert.Segre.Four.short_factor,
+    `FiniteHilbert.Segre.Four.Presents.pull,
+    `FiniteHilbert.Segre.Four.grid_poly,
+    `FiniteHilbert.SingularPencil.zero_of_restriction],
+    "the rank bound after arbitrary changes and specialization"),
+  (`FiniteHilbert.Segre.Four.three_span, #[
+    `FiniteHilbert.Segre.Four.cofactors,
+    `FiniteHilbert.Segre.Four.repeatedMatrix],
+    "the three-dimensional bound on the adjugates"),
+  (`FiniteHilbert.Segre.Four.three_excludes, #[
+    `FiniteHilbert.Segre.Four.three_span,
+    `FiniteHilbert.Segre.Four.Adjugates.test,
+    `FiniteHilbert.Segre.Four.cyclic_sample,
+    `FiniteHilbert.Segre.Four.presents_four,
+    `FiniteHilbert.Segre.Four.four_model],
+    "the nonvanishing sample at a length-four block"),
+  (`FiniteHilbert.Segre.Four.fixed_arrow, #[
+    `FiniteHilbert.Segre.Four.separated_iff,
+    `FiniteHilbert.Segre.Four.three_excludes,
+    `FiniteHilbert.Segre.Four.eight_excludes,
+    `FiniteHilbert.Segre.Four.nine_excludes,
+    `FiniteHilbert.Segre.Four.ten_excludes,
+    `FiniteHilbert.SmallOrder.edge_iff],
+    "the complete fixed Hasse diagram with all four obstructions"),
+  (`FiniteHilbert.Segre.Four.dual_covers, #[
+    `FiniteHilbert.Segre.Four.vertex_covers,
+    `FiniteHilbert.Segre.Four.covers,
+    `FiniteHilbert.Segre.Four.fixed_arrow,
+    `FiniteHilbert.Segre.Four.generic_arrow,
+    `FiniteHilbert.Segre.Four.compare,
+    `FiniteHilbert.Segre.Four.value_bijective,
+    `FiniteHilbert.SingularPencil.FourVariables.polar],
+    "the full dual Hasse diagram of quaternary pencils"),
+  (`FiniteHilbert.Segre.Four.determinant_spec, #[
+    `FiniteHilbert.Segre.Four.hasDet,
+    `FiniteHilbert.Segre.Four.HasDet.mono,
+    `FiniteHilbert.Segre.Four.hasDet_generic,
+    `FiniteHilbert.Segre.Four.hasDet_discrete,
+    `FiniteHilbert.Segre.roots_le],
+    "the determinant of each regular pencil"),
+  (`FiniteHilbert.Segre.Four.HasDet.greatest, #[
+    `FiniteHilbert.Segre.Four.HasDet.unique,
+    `FiniteHilbert.Segre.Four.discrete_iff,
+    `FiniteHilbert.Segre.Four.fixed_iff,
+    `FiniteHilbert.Segre.Four.cyclic_type],
+    "the largest pencil of each determinant type"),
+  (`FiniteHilbert.Segre.Four.cyclic_iff, #[
+    `FiniteHilbert.Segre.Four.connection,
+    `FiniteHilbert.Segre.Four.singular_below,
+    `FiniteHilbert.Segre.Four.HasDet.greatest,
+    `FiniteHilbert.Segre.Four.cyclic_mono,
+    `FiniteHilbert.Segre.Four.hasDet_cyclic],
+    "the lower ideals of cyclic pencils"),
+  (`FiniteHilbert.SymSq.stabilizer_pull, #[
+    `FiniteHilbert.SymSq.stabilizer_iff_tensor,
+    `FiniteHilbert.SymSq.descends,
+    `FiniteHilbert.SymSq.split_surj,
+    `FiniteHilbert.SymSq.tensor_pull],
+    "the stabilizer of a pulled back system"),
+  (`FiniteHilbert.SymSq.variationsEquiv, #[
+    `FiniteHilbert.SymSq.variations_surj,
+    `FiniteHilbert.SymSq.variations_ker,
+    `FiniteHilbert.SymSq.stabilizer_pull,
+    `FiniteHilbert.SymSq.quotientVariations],
+    "the direct sum of infinitesimal variations"),
+  (`FiniteHilbert.SymSq.adjoin_dimension, #[
+    `FiniteHilbert.SymSq.presentation_pull,
+    `FiniteHilbert.SymSq.presentation_quotient,
+    `FiniteHilbert.SymSq.variationsEquiv,
+    `FiniteHilbert.SymSq.split_ker_dim,
+    `FiniteHilbert.SymSq.active_rank,
+    `FiniteHilbert.SymSq.Adds.eq],
+    "the orbit dimension shift for unused generators"),
+  (`FiniteHilbert.Pencils.active_eq, #[
+    `FiniteHilbert.Pencils.active_four,
+    `FiniteHilbert.Pencils.active_five,
+    `FiniteHilbert.Pencils.active_six,
+    `FiniteHilbert.Pencils.active_iff,
+    `FiniteHilbert.Pencils.translation,
+    `FiniteHilbert.Pencils.active_bounds,
+    `FiniteHilbert.SymSq.active_mono],
+    "the active ranks of the eight ternary pencils"),
+  (`FiniteHilbert.Segre.Four.nine_bound, #[
+    `FiniteHilbert.Segre.Four.rotations_mem,
+    `FiniteHilbert.Segre.Four.five_injective,
+    `FiniteHilbert.Segre.Four.repeated_nine,
+    `FiniteHilbert.SymSq.stabilizer_iff_tensor,
+    `FiniteHilbert.SymSq.presentation_dim],
+    "the five infinitesimal directions at the triple semisimple root"),
+  (`FiniteHilbert.Segre.Four.fixed_dimension, #[
+    `FiniteHilbert.Segre.Four.adjoined_dim,
+    `FiniteHilbert.Segre.Four.dimensions_forced,
+    `FiniteHilbert.Segre.Four.fixed_arrow,
+    `FiniteHilbert.Segre.Four.nine_bound,
+    `FiniteHilbert.SymSq.adjoin_dimension,
+    `FiniteHilbert.Pencils.active_eq,
+    `FiniteHilbert.Pencils.output_dimensions],
+    "the fixed quaternary dimensions from the order"),
+  (`FiniteHilbert.Segre.Four.law_dimensions, #[
+    `FiniteHilbert.Segre.Four.dimensions,
+    `FiniteHilbert.Segre.Four.generic_dimension,
+    `FiniteHilbert.Segre.Four.fixed_dimension,
+    `FiniteHilbert.Segre.Four.dual_dimensions,
+    `FiniteHilbert.Calculator.dimensionData_spec],
+    "the law and derivation dimensions on both quaternary diagrams"),
+  (`FiniteHilbert.Segre.Four.drop_counts, #[
+    `FiniteHilbert.Segre.Four.exception_bijective,
+    `FiniteHilbert.Segre.Four.exceptions_injective,
+    `FiniteHilbert.Segre.Four.drops,
+    `FiniteHilbert.Segre.Four.exception_drop,
+    `FiniteHilbert.Segre.Four.dimensions,
+    `FiniteHilbert.Segre.Four.dual_dimensions,
+    `FiniteHilbert.Segre.Four.fixed_drop],
+    "all four drops greater than one in both quaternary diagrams"),
+  (`FiniteHilbert.Symmetry.idealScore_rigid, #[
+    `FiniteHilbert.Symmetry.idealScore_perm,
+    `FiniteHilbert.Symmetry.idealWeight_perm,
+    `FiniteHilbert.Symmetry.perm_rel],
+    "the principal-ideal rigidity test"),
+  (`FiniteHilbert.Segre.Four.principal_rigid, #[
+    `FiniteHilbert.Segre.Four.core_rigid,
+    `FiniteHilbert.Segre.Four.principal,
+    `FiniteHilbert.Symmetry.idealScore_rigid],
+    "the rigidity of the fixed pencil diagram"),
+  (`FiniteHilbert.Segre.Four.lower_counts, #[
+    `FiniteHilbert.Segre.Four.common_eq,
+    `FiniteHilbert.Segre.Four.exceptional_eq,
+    `FiniteHilbert.Segre.Four.typical_iff,
+    `FiniteHilbert.Segre.Four.underOneEquiv,
+    `FiniteHilbert.Segre.Four.fixed_counts],
+    "the two canonical lower sets of quaternary pencils"),
+  (`FiniteHilbert.Segre.Four.onParameters_bijective, #[
+    `FiniteHilbert.Segre.Four.fixed_by,
+    `FiniteHilbert.Segre.Four.principal_rigid,
+    `FiniteHilbert.Segre.Four.generic_apply,
+    `FiniteHilbert.Segre.Four.typical_iff,
+    `FiniteHilbert.CofiniteDiagram.extend_typical],
+    "all order automorphisms of quaternary pencils"),
+  (`FiniteHilbert.Segre.Four.shifts, #[
+    `FiniteHilbert.Segre.Four.match_fixed,
+    `FiniteHilbert.Segre.Four.match_generic,
+    `FiniteHilbert.Segre.Four.law_dimensions,
+    `FiniteHilbert.Segre.Four.dimensions,
+    `FiniteHilbert.Segre.Four.dual_dimensions,
+    `FiniteHilbert.Segre.Four.identifications],
+    "the uniform shifts across all isomorphisms of the two orders"),
+  (`FiniteHilbert.Diagrams.depth_profileTest, #[
+    `FiniteHilbert.Diagrams.depth_incompTest,
+    `FiniteHilbert.Diagrams.depth_iInf_le,
+    `FiniteHilbert.Diagrams.depth_iExs],
+    "the two-quantifier bound for incomparable witnesses"),
+  (`FiniteHilbert.Diagrams.Tests.force_level, #[
+    `FiniteHilbert.Diagrams.Tests.probes,
+    `FiniteHilbert.Diagrams.depth_profileTest,
+    `FiniteHilbert.Diagrams.realize_profileTest],
+    "the forcing of finite levels by their answer patterns"),
+  (`FiniteHilbert.Segre.Four.Panel.named_test, #[
+    `FiniteHilbert.Segre.Four.Panel.count,
+    `FiniteHilbert.Segre.Four.Panel.irregular,
+    `FiniteHilbert.Segre.Four.Panel.regular,
+    `FiniteHilbert.Terminal.Shape.sample_iff],
+    "the exact size criterion with all fixed pencils named"),
+  (`FiniteHilbert.Segre.Four.Panel.recover, #[
+    `FiniteHilbert.Segre.Four.Panel.read_probe,
+    `FiniteHilbert.Segre.Four.separates,
+    `FiniteHilbert.Segre.Four.Panel.orbit],
+    "the five separating levels for the fixed vertices"),
+  (`FiniteHilbert.Segre.Four.Panel.fixed_required, #[
+    `FiniteHilbert.Segre.Four.Panel.lower_required,
+    `FiniteHilbert.Segre.Four.Panel.recover,
+    `FiniteHilbert.Segre.Four.Panel.full_probes,
+    `FiniteHilbert.Segre.Four.Panel.distinguish,
+    `FiniteHilbert.Diagrams.Tests.force_level],
+    "the forcing of all fixed classes at depth two"),
+  (`FiniteHilbert.Segre.Four.Panel.tests_iff, #[
+    `FiniteHilbert.Segre.Four.Panel.fixed_required,
+    `FiniteHilbert.Segre.Four.Panel.lower_bound,
+    `FiniteHilbert.Segre.Four.Panel.minimum_eq,
+    `FiniteHilbert.Terminal.Shape.sufficient],
+    "the depth criterion from depth two on"),
+  (`FiniteHilbert.Segre.Four.Panel.thin_optimal, #[
+    `FiniteHilbert.Segre.Four.Panel.one_iff,
+    `FiniteHilbert.Segre.Four.representative_dim,
+    `FiniteHilbert.Segre.Four.level_index,
+    `FiniteHilbert.Diagrams.tests_one],
+    "the eleven-point depth-one test"),
+  (`FiniteHilbert.Segre.Four.Panel.minimal_lower, #[
+    `FiniteHilbert.Segre.Four.Panel.one_lower_iff,
+    `FiniteHilbert.Segre.Four.Panel.moving_ideal,
+    `FiniteHilbert.Segre.Four.Panel.count,
+    `FiniteHilbert.Segre.Four.Panel.root_ideal],
+    "all seventeen-point minimum lower tests"),
+  (`FiniteHilbert.Segre.Four.five_needed, #[
+    `FiniteHilbert.Segre.Four.complete_iff,
+    `FiniteHilbert.Segre.Four.distinguishes_pair,
+    `FiniteHilbert.Segre.Four.choices_disjoint,
+    `FiniteHilbert.Segre.Four.complete_lists],
+    "the five necessary groups of single-level probes"),
+  (`FiniteHilbert.Segre.Four.Panel.recognizes_iff, #[
+    `FiniteHilbert.Segre.Four.complete_iff,
+    `FiniteHilbert.Segre.Four.Panel.sees_iff,
+    `FiniteHilbert.Segre.Four.Panel.moving_probe,
+    `FiniteHilbert.Segre.Four.Panel.core_moving],
+    "the exact recognition criterion in both orders"),
+  (`FiniteHilbert.Segre.Four.Label.targets_correct, #[
+    `FiniteHilbert.Segre.Four.vertex_covers,
+    `FiniteHilbert.Segre.Four.Label.targets,
+    `FiniteHilbert.Segre.Four.Label.vertex],
+    "the ambient targets at all rational labels"),
+  (`FiniteHilbert.Segre.Four.Sample.sample_spec, #[
+    `FiniteHilbert.Segre.Four.Sample.numbered_injective,
+    `FiniteHilbert.Segre.Four.Sample.base,
+    `FiniteHilbert.Segre.Four.Sample.sample],
+    "the lists of consecutive parameters without repetition"),
+  (`FiniteHilbert.Segre.Four.Sample.optimal, #[
+    `FiniteHilbert.Segre.Four.Panel.minimum_eq,
+    `FiniteHilbert.Segre.Four.Panel.tests_iff,
+    `FiniteHilbert.Segre.Four.Panel.minimal_lower,
+    `FiniteHilbert.Segre.Four.Panel.thin_optimal,
+    `FiniteHilbert.Segre.Four.Panel.one_bound,
+    `FiniteHilbert.Segre.Four.Sample.sample_size,
+    `FiniteHilbert.Segre.Four.Sample.contains],
+    "attainment for both quaternary minimum sizes at every depth"),
+  (`FiniteHilbert.Segre.Four.Label.exact_rows, #[
+    `FiniteHilbert.Segre.Four.Label.inherited_iff,
+    `FiniteHilbert.Segre.Four.Label.coversIn_correct,
+    `FiniteHilbert.Segre.Four.Label.all_targets,
+    `FiniteHilbert.Segre.Four.Label.mem_below],
+    "agreement of the two cover relations on sampled lower sets"),
+  (`FiniteHilbert.Segre.Four.Sample.panel_row, #[
+    `FiniteHilbert.Segre.Four.Label.dims_correct,
+    `FiniteHilbert.Segre.Four.Label.targets_correct,
+    `FiniteHilbert.Segre.Four.Label.coversIn_correct,
+    `FiniteHilbert.Segre.Four.Label.inherited_correct,
+    `FiniteHilbert.Segre.Four.Label.distinct_rows],
+    "the two cover lists and both dimension triples for test samples"),
+  (`FiniteHilbert.Segre.Four.presented_quartic, #[
+    `FiniteHilbert.Segre.Four.monic_quartic,
+    `FiniteHilbert.BinaryForms.output_presented,
+    `FiniteHilbert.BinaryForms.monic_affine],
+    "the normalized quartic presentation on the root chart"),
+  (`FiniteHilbert.Segre.detMap_apply, #[
+    `FiniteHilbert.Segre.has_roots,
+    `FiniteHilbert.Segre.Represents.roots,
+    `FiniteHilbert.Segre.roots_exist,
+    `FiniteHilbert.Segre.roots_le],
+    "the order preserving determinant map for every regular pencil size"),
+  (`FiniteHilbert.Segre.Four.det_chart, #[
+    `FiniteHilbert.Segre.Four.scale_by_line,
+    `FiniteHilbert.Segre.Four.presented_quartic,
+    `FiniteHilbert.Segre.Four.root_value,
+    `FiniteHilbert.Segre.Four.detMap_quartic,
+    `FiniteHilbert.Segre.evaluation,
+    `FiniteHilbert.Segre.roots_exist],
+    "the chart formula for the determinant class"),
+  (`FiniteHilbert.Segre.Four.from_value, #[
+    `FiniteHilbert.Segre.Four.determinant_value,
+    `FiniteHilbert.Segre.Four.shift_bijective,
+    `FiniteHilbert.Segre.Four.shift_value,
+    `FiniteHilbert.Segre.Four.det_chart,
+    `FiniteHilbert.TerminalQuartic.shear_iff],
+    "the determinant in an arbitrary pencil basis"),
+  (`FiniteHilbert.Segre.Four.det_matrix, #[
+    `FiniteHilbert.Segre.Four.read_entry,
+    `FiniteHilbert.Segre.Four.Gram.matrix_apply,
+    `FiniteHilbert.Segre.Four.tensor_pencil,
+    `FiniteHilbert.Segre.read_member],
+    "the conversion between symmetric matrices and the intrinsic determinant"),
+  (`FiniteHilbert.Segre.Four.linear_value, #[
+    `FiniteHilbert.Segre.Four.linear_det,
+    `FiniteHilbert.Segre.Four.det_matrix,
+    `FiniteHilbert.Segre.Four.linearization],
+    "the sparse symmetric linearization"),
+  (`FiniteHilbert.Segre.Four.moving_model, #[
+    `FiniteHilbert.Segre.Four.linearization_class,
+    `FiniteHilbert.Segre.Four.simple_fibre,
+    `FiniteHilbert.Segre.Four.linear_surj,
+    `FiniteHilbert.Segre.Four.linear_value,
+    `FiniteHilbert.Segre.Four.from_value,
+    `FiniteHilbert.Segre.Four.hasDet_generic],
+    "the representative of every simple parameter without extracting roots"),
+  (`FiniteHilbert.SymSq.form_of_projection, #[
+    `FiniteHilbert.SymSq.twist_productBasis,
+    `FiniteHilbert.SymSq.invariant_entry,
+    `FiniteHilbert.SymSq.twistSplit_mul,
+    `FiniteHilbert.Parameters.transported_coord,
+    `FiniteHilbert.Parameters.form_iff_radical_table],
+    "descent from a fixed projection in split coordinates"),
+  (`FiniteHilbert.Segre.Four.move_generic, #[
+    `FiniteHilbert.Segre.Four.conjugate_linearization,
+    `FiniteHilbert.Segre.Four.move_normal,
+    `FiniteHilbert.Segre.Four.moving_model,
+    `FiniteHilbert.SymSq.twistProjection_mem],
+    "the Galois action on the simple representatives"),
+  (`FiniteHilbert.SymSq.form_of_kernel, #[
+    `FiniteHilbert.SymSq.normalized_columns,
+    `FiniteHilbert.SymSq.change_output,
+    `FiniteHilbert.SymSq.form_of_projection,
+    `FiniteHilbert.SymSq.twist_ker,
+    `FiniteHilbert.Presentation.select_basis],
+    "normalization of a projection with invariant kernel"),
+  (`FiniteHilbert.SymSq.products_from_table, #[
+    `FiniteHilbert.SymSq.select_inputs,
+    `FiniteHilbert.SymSq.projection_in_orbit,
+    `FiniteHilbert.SymSq.pull_invertible,
+    `FiniteHilbert.Presentation.select_basis],
+    "selection of quadratic products from a given radical basis"),
+  (`FiniteHilbert.SymSq.form_iff_kernel, #[
+    `FiniteHilbert.SymSq.kernel_of_form,
+    `FiniteHilbert.SymSq.products_kernel,
+    `FiniteHilbert.SymSq.products_from_table,
+    `FiniteHilbert.SymSq.form_of_kernel],
+    "the field criterion for all quadratic presentations"),
+  (`FiniteHilbert.SymSq.DualPair.form_iff, #[
+    `FiniteHilbert.SymSq.DualPair.form,
+    `FiniteHilbert.SymSq.DualPair.other,
+    `FiniteHilbert.SymSq.DefinedKernel.perp_of,
+    `FiniteHilbert.SymSq.twist_perp,
+    `FiniteHilbert.SymSq.perp_projection,
+    `FiniteHilbert.SymSq.kernel_of_form,
+    `FiniteHilbert.SymSq.form_of_kernel],
+    "preservation of fields of definition by polar duality"),
+  (`FiniteHilbert.Segre.Four.moduli_fields, #[
+    `FiniteHilbert.Segre.Four.invariant,
+    `FiniteHilbert.Segre.Four.dual_invariant,
+    `FiniteHilbert.Segre.Four.move_diagram,
+    `FiniteHilbert.Segre.Four.move_dual,
+    `FiniteHilbert.Segre.Four.fixed_by,
+    `FiniteHilbert.Segre.Four.move_generic,
+    `FiniteHilbert.SymSq.DualPair.conjugate,
+    `FiniteHilbert.Parameters.ScalarInvariant.moduli],
+    "the moduli field on both quaternary diagrams"),
+  (`FiniteHilbert.Segre.Four.moving_form, #[
+    `FiniteHilbert.Segre.Four.regular_mem,
+    `FiniteHilbert.Segre.Four.moving_model,
+    `FiniteHilbert.Segre.Four.linearization_form,
+    `FiniteHilbert.Segre.Four.required,
+    `FiniteHilbert.SymSq.form_of_projection],
+    "descent at every simple parameter"),
+  (`FiniteHilbert.SymSq.polar_weight, #[
+    `FiniteHilbert.SymSq.polar_weight_basis,
+    `FiniteHilbert.SymSq.polar_product,
+    `FiniteHilbert.SymSq.quad_basis],
+    "the factor of two on the nondiagonal relations"),
+  (`FiniteHilbert.SymSq.Columns.Writes.relation, #[
+    `FiniteHilbert.SymSq.Columns.weighted,
+    `FiniteHilbert.SymSq.polar_weight,
+    `FiniteHilbert.SymSq.mem_perp],
+    "the two integer equations in the polar algebra"),
+  (`FiniteHilbert.SymSq.Columns.Writes.minor_exists, #[
+    `FiniteHilbert.SymSq.Columns.Writes.minor_value,
+    `FiniteHilbert.SymSq.Columns.wedge,
+    `FiniteHilbert.SymSq.weight_ne],
+    "existence of a nonzero minor of the two weighted rows"),
+  (`FiniteHilbert.SymSq.Columns.Writes.pivots_some, #[
+    `FiniteHilbert.SymSq.Columns.pivots,
+    `FiniteHilbert.SymSq.Columns.Writes.minor_exists,
+    `FiniteHilbert.SymSq.Columns.monomialEnum],
+    "the exhaustive search for two monomial pivots"),
+  (`FiniteHilbert.IntegralTable.eval_encode, #[
+    `FiniteHilbert.IntegralTable.eval_flat,
+    `FiniteHilbert.IntegralTable.eval_term,
+    `FiniteHilbert.IntegralTable.eval_append],
+    "evaluation on all enumerated integer rows"),
+  (`FiniteHilbert.SymSq.Columns.eliminate_sum, #[
+    `FiniteHilbert.SymSq.Columns.eliminate_p,
+    `FiniteHilbert.SymSq.Columns.eliminate_q,
+    `FiniteHilbert.SymSq.Columns.split_sum,
+    `FiniteHilbert.SymSq.Columns.minor_zero],
+    "the integer elimination identity for the two omitted monomials"),
+  (`FiniteHilbert.SymSq.Columns.Writes.relation_correct, #[
+    `FiniteHilbert.SymSq.Columns.Writes.remainder_correct,
+    `FiniteHilbert.SymSq.Columns.Writes.relation,
+    `FiniteHilbert.SymSq.Columns.Writes.pivots_some,
+    `FiniteHilbert.SymSq.Columns.eliminate_sum,
+    `FiniteHilbert.SymSq.DualPair.other,
+    `FiniteHilbert.SymSq.tableZ_correct,
+    `FiniteHilbert.IntegralTable.eval_encode],
+    "integer representatives of the polar classes for pencils in every size"),
+  (`FiniteHilbert.SymSq.Columns.table_test, #[
+    `FiniteHilbert.SymSq.Columns.Writes.pivots_iff,
+    `FiniteHilbert.SymSq.Columns.Writes.surjective,
+    `FiniteHilbert.SymSq.Columns.Writes.minor_value,
+    `FiniteHilbert.SymSq.Columns.pivot_ne],
+    "the exact dependence test for integer pencils"),
+  (`FiniteHilbert.Segre.Four.moving_descent, #[
+    `FiniteHilbert.Segre.Four.moving_form,
+    `FiniteHilbert.Segre.Four.dual_moving_form,
+    `FiniteHilbert.Segre.Four.invariant,
+    `FiniteHilbert.Segre.Four.dual_invariant,
+    `FiniteHilbert.SymSq.DualPair.form_iff],
+    "descent of every moving vertex to its own field of moduli"),
+  (`FiniteHilbert.Segre.Four.MatrixPair.writes, #[
+    `FiniteHilbert.Segre.Four.MatrixPair.entries,
+    `FiniteHilbert.Segre.Four.Gram.cast_matrix,
+    `FiniteHilbert.Segre.Four.tensor_pencil],
+    "the unscaled product coordinates of an integer pair"),
+  (`FiniteHilbert.Segre.Four.sparse_orbit, #[
+    `FiniteHilbert.Segre.Four.MatrixPair.of_squares,
+    `FiniteHilbert.SymSq.pull_invertible],
+    "simultaneous denominator clearing on the sparse pencil"),
+  (`FiniteHilbert.Segre.Four.moving_integral, #[
+    `FiniteHilbert.Segre.Four.sparse_orbit,
+    `FiniteHilbert.Segre.Four.moving_model,
+    `FiniteHilbert.Segre.Four.denominator],
+    "integer representatives over the full rational parameter line"),
+  (`FiniteHilbert.Segre.Four.twins_model, #[
+    `FiniteHilbert.SymSq.hom_ext,
+    `FiniteHilbert.Segre.Four.tensor_twin],
+    "the two integral pieces against the block construction"),
+  (`FiniteHilbert.Segre.Four.regular_integral, #[
+    `FiniteHilbert.Segre.Four.twins_model,
+    `FiniteHilbert.Segre.Four.triple_model,
+    `FiniteHilbert.Segre.Four.fourth_model,
+    `FiniteHilbert.Segre.Four.twin_fits,
+    `FiniteHilbert.Segre.Four.four_chain],
+    "all twelve fixed regular labels"),
+  (`FiniteHilbert.Segre.Four.extended_orbit, #[
+    `FiniteHilbert.Segre.Four.drop_zero,
+    `FiniteHilbert.SymSq.Adds.eq,
+    `FiniteHilbert.SymSq.split_mutual],
+    "the effect of the zero row and column on the orbit"),
+  (`FiniteHilbert.Segre.Four.ternary_integral, #[
+    `FiniteHilbert.Segre.Four.extended_orbit,
+    `FiniteHilbert.Segre.Four.MatrixPair.of_squares,
+    `FiniteHilbert.Segre.Four.ternary_value,
+    `FiniteHilbert.Pencils.output_witness],
+    "the eight padded ternary pairs with the factor two"),
+  (`FiniteHilbert.Segre.Four.Label.onto, #[
+    `FiniteHilbert.Segre.Four.MatrixPair.projection,
+    `FiniteHilbert.Segre.Four.Label.represents,
+    `FiniteHilbert.Segre.Four.regular_integral,
+    `FiniteHilbert.Segre.Four.moving_integral,
+    `FiniteHilbert.Segre.Four.ternary_integral,
+    `FiniteHilbert.Segre.Four.essential_integral],
+    "surjectivity of every selected integer pair"),
+  (`FiniteHilbert.Segre.Four.Label.integral, #[
+    `FiniteHilbert.Segre.Four.Label.output_correct,
+    `FiniteHilbert.Segre.Four.Label.relation_correct,
+    `FiniteHilbert.Segre.Four.Label.has_table,
+    `FiniteHilbert.SymSq.Columns.Writes.relation_correct,
+    `FiniteHilbert.SymSq.Columns.Writes.output_correct],
+    "both radical tables from the same two matrices"),
+  (`FiniteHilbert.SymSq.DualPair.table_iff, #[
+    `FiniteHilbert.SymSq.DualPair.integral_iff,
+    `FiniteHilbert.SymSq.DualPair.rational_iff,
+    `FiniteHilbert.SymSq.DualPair.form_iff,
+    `FiniteHilbert.Descent.integral_iff_table],
+    "integral representability under polarity in every size"),
+  (`FiniteHilbert.Segre.Four.descends, #[
+    `FiniteHilbert.Segre.Four.relation_form_iff,
+    `FiniteHilbert.Segre.Four.fixed_models,
+    `FiniteHilbert.Segre.Four.moving_form,
+    `FiniteHilbert.Segre.Four.required,
+    `FiniteHilbert.SymSq.DualPair.form_iff],
+    "descent of both full diagrams to the exact moduli fields"),
+  (`FiniteHilbert.Segre.Four.table_pair, #[
+    `FiniteHilbert.Segre.Four.output_labels,
+    `FiniteHilbert.Segre.Four.Label.relation_iff,
+    `FiniteHilbert.Segre.Four.label_iff,
+    `FiniteHilbert.Segre.Four.Label.injective],
+    "joint uniqueness of the two table labels"),
+  (`FiniteHilbert.Segre.Four.relation_models, #[
+    `FiniteHilbert.Segre.Four.Panel.models,
+    `FiniteHilbert.Segre.Four.Panel.lower_of_fixed,
+    `FiniteHilbert.Segre.Four.Panel.elementary_iff,
+    `FiniteHilbert.Segre.Four.Sample.numbered_injective,
+    `FiniteHilbert.Segre.Four.Label.integral],
+    "elementary lower sets over every coefficient ring"),
+  (`FiniteHilbert.SymSq.Minors.of_basis, #[
+    `FiniteHilbert.SymSq.Minors.rows,
+    `FiniteHilbert.SymSq.Minors.minor],
+    "the alternating basis reduction for minors"),
+  (`FiniteHilbert.SymSq.Minors.width_eq, #[
+    `FiniteHilbert.SymSq.Minors.covariance,
+    `FiniteHilbert.SymSq.Minors.change_minor],
+    "the common action on every system of minors"),
+  (`FiniteHilbert.SymSq.Minors.Complete.span, #[
+    `FiniteHilbert.SymSq.Minors.Complete.test,
+    `FiniteHilbert.SymSq.Minors.Complete.perm,
+    `FiniteHilbert.SymSq.Minors.of_basis],
+    "one ordering of each minor index set"),
+  (`FiniteHilbert.SymSq.Minors.chart, #[
+    `FiniteHilbert.SymSq.Minors.chart_minor,
+    `FiniteHilbert.SymSq.Minors.point],
+    "the polynomial degree and the coefficient at infinity"),
+  (`FiniteHilbert.SymSq.Minors.Complete.width_eq, #[
+    `FiniteHilbert.SymSq.Minors.Complete.span,
+    `FiniteHilbert.SymSq.Minors.chart,
+    `FiniteHilbert.SymSq.Minors.probe_zero,
+    `FiniteHilbert.SymSq.Minors.probe_inj],
+    "the injectivity of evaluation on the whole minor system"),
+  (`FiniteHilbert.ColumnRank.pivot, #[
+    `FiniteHilbert.ColumnRank.ker_eliminate,
+    `FiniteHilbert.ColumnRank.eliminate],
+    "the kernel of one pivot elimination"),
+  (`FiniteHilbert.ColumnRank.space_pivot, #[
+    `FiniteHilbert.ColumnRank.map_space,
+    `FiniteHilbert.ColumnRank.extend_mem,
+    `FiniteHilbert.ColumnRank.pivot],
+    "the span after elimination over a ring"),
+  (`FiniteHilbert.ColumnRank.columns, #[
+    `FiniteHilbert.ColumnRank.count_eq,
+    `FiniteHilbert.ColumnRank.space_pivot,
+    `FiniteHilbert.ColumnRank.space_skip],
+    "both branches of division-free elimination"),
+  (`FiniteHilbert.SymSq.Minors.measure_eq, #[
+    `FiniteHilbert.SymSq.Minors.Complete.width_eq,
+    `FiniteHilbert.ColumnRank.columns],
+    "the rank of the exact sample array"),
+  (`FiniteHilbert.Segre.Four.Probe.complete_triples, #[
+    `FiniteHilbert.Segre.Four.Probe.triples,
+    `FiniteHilbert.SymSq.Minors.Complete],
+    "the enumeration of all distinct triples"),
+  (`FiniteHilbert.Segre.Four.Probe.map_read, #[
+    `FiniteHilbert.Segre.Four.Probe.map_entry,
+    `FiniteHilbert.SymSq.Minors.coord],
+    "submatrix evaluation under scalar extension"),
+  (`FiniteHilbert.Segre.Four.Probe.width_three, #[
+    `FiniteHilbert.Segre.Four.Probe.map_cubic,
+    `FiniteHilbert.Segre.Four.Probe.complete_triples,
+    `FiniteHilbert.SymSq.Minors.measure_eq],
+    "the sampled width of cubic minors"),
+  (`FiniteHilbert.Segre.Four.Probe.fixed_width, #[
+    `FiniteHilbert.Segre.Four.Probe.results_eq,
+    `FiniteHilbert.Segre.Four.Probe.compute,
+    `FiniteHilbert.Segre.Four.Probe.width_two,
+    `FiniteHilbert.Segre.Four.Probe.width_three,
+    `FiniteHilbert.SymSq.Minors.width_eq,
+    `FiniteHilbert.Segre.Four.fixed_integral],
+    "all twenty-one width pairs in the full orbits"),
+  (`FiniteHilbert.SymSq.Minors.equivalent_lines, #[
+    `FiniteHilbert.SymSq.Minors.generator,
+    `FiniteHilbert.SymSq.Minors.covariance,
+    `FiniteHilbert.SymSq.Minors.changed_point],
+    "projective transfer of a generator"),
+  (`FiniteHilbert.SymSq.Minors.select_spec, #[
+    `FiniteHilbert.SymSq.Minors.select_mem,
+    `FiniteHilbert.SymSq.Minors.probe_zero,
+    `FiniteHilbert.SymSq.Minors.exists_nonzero],
+    "the first nonzero minor column"),
+  (`FiniteHilbert.Segre.Four.Probe.map_qrank, #[
+    `FiniteHilbert.Segre.Four.Probe.map_delta,
+    `FiniteHilbert.ColumnRank.extend],
+    "quadratic rank after scalar extension"),
+  (`FiniteHilbert.Segre.Four.Probe.quadratic_distinct, #[
+    `FiniteHilbert.Segre.Four.Probe.probe_two,
+    `FiniteHilbert.Segre.Four.Probe.coefficients,
+    `FiniteHilbert.Segre.Four.Probe.delta],
+    "two independent binary factors"),
+  (`FiniteHilbert.Segre.Four.Probe.cubic_distinct, #[
+    `FiniteHilbert.Segre.Four.Probe.probe_three,
+    `FiniteHilbert.Segre.Four.Probe.hessian,
+    `FiniteHilbert.Segre.Four.Probe.delta],
+    "rank two of the three-root Hessian"),
+  (`FiniteHilbert.Segre.Four.Probe.three_value, #[
+    `FiniteHilbert.Segre.Four.Probe.topThree,
+    `FiniteHilbert.Segre.Four.ternaryZ],
+    "the cubic leading minors of the five ternary models"),
+  (`FiniteHilbert.Segre.Four.Probe.cubic_type, #[
+    `FiniteHilbert.Segre.Four.Probe.cubic_triple,
+    `FiniteHilbert.Segre.Four.Probe.cubic_double,
+    `FiniteHilbert.Segre.Four.Probe.cubic_distinct,
+    `FiniteHilbert.Segre.Four.Probe.three_ne,
+    `FiniteHilbert.SymSq.Minors.equivalent_lines],
+    "the Hessian rank on each cubic line in arbitrary coordinates"),
+  (`FiniteHilbert.Segre.Four.Probe.cubic_correct, #[
+    `FiniteHilbert.Segre.Four.Probe.cubic_type,
+    `FiniteHilbert.Segre.Four.Probe.map_qrank,
+    `FiniteHilbert.Segre.Four.Probe.map_hessian,
+    `FiniteHilbert.SymSq.Minors.select_spec],
+    "a nonzero sampled cubic and its Hessian"),
+  (`FiniteHilbert.Segre.Four.Probe.singular_correct, #[
+    `FiniteHilbert.Segre.Four.Probe.cubic_correct,
+    `FiniteHilbert.Segre.Four.Probe.quadratic_correct,
+    `FiniteHilbert.Segre.Four.Probe.width_two,
+    `FiniteHilbert.Segre.Four.Probe.width_three,
+    `FiniteHilbert.Segre.Four.Probe.fixed_width,
+    `FiniteHilbert.Segre.Four.Probe.sing_table],
+    "the entire singular branch"),
+  (`FiniteHilbert.Segre.Four.Probe.interpolate_eq, #[
+    `FiniteHilbert.Segre.Four.Probe.binomial_eval,
+    `FiniteHilbert.Segre.Four.Probe.interpolate],
+    "reconstruction of a quartic in the binomial basis"),
+  (`FiniteHilbert.Segre.Four.Probe.map_det, #[
+    `FiniteHilbert.Segre.Four.Probe.det₄_correct,
+    `FiniteHilbert.Segre.Four.Probe.map_entry],
+    "expansion of the four-row determinant"),
+  (`FiniteHilbert.Segre.Four.Probe.det_input_eval, #[
+    `FiniteHilbert.Segre.Four.Probe.det_chart_eq,
+    `FiniteHilbert.Segre.Four.Probe.binomial_eval,
+    `FiniteHilbert.SymSq.Minors.chart_minor,
+    `FiniteHilbert.Segre.Four.Probe.map_det],
+    "the five determinant samples and their entire chart"),
+  (`FiniteHilbert.Segre.Four.Probe.det_none, #[
+    `FiniteHilbert.Segre.Four.Probe.zero_top,
+    `FiniteHilbert.Segre.Four.Probe.det_some,
+    `FiniteHilbert.SingularPencil.read_det,
+    `FiniteHilbert.Segre.Four.determinant_value],
+    "the singular locus and determinant label on its complement"),
+  (`FiniteHilbert.Segre.Four.Probe.regular_correct, #[
+    `FiniteHilbert.Segre.Four.Probe.regular_table,
+    `FiniteHilbert.Segre.Four.Probe.regular_moving,
+    `FiniteHilbert.Segre.Four.Probe.fixed_width,
+    `FiniteHilbert.Segre.Four.HasDet.unique],
+    "recovery of every regular label from its quartic and minor ranks"),
+  (`FiniteHilbert.Segre.Four.Probe.independent, #[
+    `FiniteHilbert.Segre.Four.Probe.outputRank_eq,
+    `FiniteHilbert.Segre.Four.Probe.column_range,
+    `FiniteHilbert.Segre.Four.Probe.column_cast,
+    `FiniteHilbert.ColumnRank.columns],
+    "the criterion for two independent outputs"),
+  (`FiniteHilbert.Segre.Four.Probe.classify_iff, #[
+    `FiniteHilbert.Segre.Four.Probe.decode_correct,
+    `FiniteHilbert.Segre.Four.Probe.regular_correct,
+    `FiniteHilbert.Segre.Four.Probe.singular_correct,
+    `FiniteHilbert.Segre.Four.Probe.det_none,
+    `FiniteHilbert.Segre.Four.Probe.det_some,
+    `FiniteHilbert.Segre.Four.Probe.independent],
+    "the complex orbit criterion on arbitrary rational input"),
+  (`FiniteHilbert.Segre.Four.Probe.round_trip, #[
+    `FiniteHilbert.Segre.Four.Probe.classify_iff,
+    `FiniteHilbert.Segre.Four.Probe.rational_eq,
+    `FiniteHilbert.Segre.Four.Label.represents],
+    "reclassification of every canonical representative"),
+  (`FiniteHilbert.SymSq.RationalColumns.writes, #[
+    `FiniteHilbert.SymSq.RationalColumns.cast,
+    `FiniteHilbert.SymSq.RationalColumns.divides,
+    `FiniteHilbert.SymSq.RationalColumns.positive],
+    "the least common denominator of every pencil"),
+  (`FiniteHilbert.Segre.Four.Probe.input_writes, #[
+    `FiniteHilbert.SymSq.RationalColumns.writes,
+    `FiniteHilbert.Segre.Four.Probe.column_cast],
+    "the supplied matrix coordinates after clearing denominators"),
+  (`FiniteHilbert.Segre.Four.Probe.answer_correct, #[
+    `FiniteHilbert.Segre.Four.Probe.answer_iff,
+    `FiniteHilbert.Segre.Four.Probe.input_writes,
+    `FiniteHilbert.SymSq.Columns.Writes.relation_correct,
+    `FiniteHilbert.SymSq.Columns.Writes.output_correct,
+    `FiniteHilbert.Segre.Four.Label.relation_correct,
+    `FiniteHilbert.Segre.Four.Label.output_correct],
+    "the input and canonical tables for both polar classes"),
+  (`FiniteHilbert.SymSq.Minors.Matches.align, #[
+    `FiniteHilbert.SymSq.Minors.change_system,
+    `FiniteHilbert.SymSq.pull_invertible],
+    "alignment without changing the algebra class"),
+  (`FiniteHilbert.Segre.Four.Probe.top_span, #[
+    `FiniteHilbert.SymSq.Minors.Complete.span,
+    `FiniteHilbert.Segre.Four.Probe.top],
+    "the equality of the top system with the determinant span"),
+  (`FiniteHilbert.Segre.Four.Probe.common_quartic, #[
+    `FiniteHilbert.Segre.Four.Probe.top_quartic,
+    `FiniteHilbert.Segre.Four.Probe.width_top_one,
+    `FiniteHilbert.SymSq.Minors.Matches.align,
+    `FiniteHilbert.Segre.Four.determinant_value,
+    `FiniteHilbert.SymSq.Minors.generator],
+    "a common quartic class for aligned nonzero determinant lines"),
+  (`FiniteHilbert.Segre.Four.Probe.regular_unique, #[
+    `FiniteHilbert.Segre.Four.Probe.common_quartic,
+    `FiniteHilbert.Segre.Four.Probe.generic_of_unlabeled,
+    `FiniteHilbert.Segre.Four.Probe.regular_correct],
+    "regular completeness at all complex parameters"),
+  (`FiniteHilbert.SymSq.Minors.Matches.share, #[
+    `FiniteHilbert.SymSq.Minors.Matches.align,
+    `FiniteHilbert.SymSq.Minors.Reading],
+    "the use of a single generator for each matching line"),
+  (`FiniteHilbert.Segre.Four.Probe.singular_unique, #[
+    `FiniteHilbert.Segre.Four.Probe.read_singular,
+    `FiniteHilbert.Segre.Four.Probe.sing_table,
+    `FiniteHilbert.SymSq.Minors.Matches.share,
+    `FiniteHilbert.Segre.Four.Probe.cubic_type,
+    `FiniteHilbert.Segre.Four.Probe.quadratic_type],
+    "singular completeness using separate projective changes"),
+  (`FiniteHilbert.Segre.Four.Probe.classes_iff, #[
+    `FiniteHilbert.Segre.Four.Probe.regular_unique,
+    `FiniteHilbert.Segre.Four.Probe.singular_unique,
+    `FiniteHilbert.SymSq.Minors.of_tensor,
+    `FiniteHilbert.SymSq.class_tensor],
+    "the complete minor criterion for quaternary pencils"),
+  (`FiniteHilbert.Segre.Four.Probe.compare_orbits, #[
+    `FiniteHilbert.Segre.Four.Probe.compare_panel,
+    `FiniteHilbert.Segre.Four.Probe.decode_law,
+    `FiniteHilbert.Segre.Four.Probe.answer_label,
+    `FiniteHilbert.Segre.Four.Label.targets_correct,
+    `FiniteHilbert.Segre.Four.Label.below_correct],
+    "comparison by equality, strict degeneration and covers"),
+  (`FiniteHilbert.SymSq.Minors.Chart.expand, #[
+    `FiniteHilbert.SymSq.Minors.mon_point,
+    `FiniteHilbert.SymSq.Minors.form_ext,
+    `FiniteHilbert.SymSq.Minors.Chart.scale],
+    "the homogeneous expansion of every order"),
+  (`FiniteHilbert.SymSq.Minors.hyperplane, #[
+    `FiniteHilbert.SymSq.Minors.initial_le,
+    `FiniteHilbert.SymSq.Minors.Chart.expand,
+    `FiniteHilbert.SymSq.Minors.chart],
+    "the hyperplane from its first monomials and a common zero"),
+  (`FiniteHilbert.SymSq.Minors.zero_rows, #[
+    `FiniteHilbert.SymSq.Minors.of_basis,
+    `FiniteHilbert.SymSq.Minors.minor,
+    `FiniteHilbert.SymSq.Minors.system],
+    "the row support test for arbitrary systems"),
+  (`FiniteHilbert.SymSq.Minors.det_span, #[
+    `FiniteHilbert.SymSq.Minors.Complete.span,
+    `FiniteHilbert.SymSq.Minors.determinant],
+    "the basis determinant line for arbitrary systems"),
+  (`FiniteHilbert.SymSq.Minors.Simultaneous.align, #[
+    `FiniteHilbert.SymSq.Minors.change_system,
+    `FiniteHilbert.SymSq.pull_invertible],
+    "alignment by one output change"),
+  (`FiniteHilbert.SymSq.Minors.regular_system, #[
+    `FiniteHilbert.SymSq.Minors.det_span,
+    `FiniteHilbert.SymSq.Minors.determinant_zero,
+    `FiniteHilbert.SingularPencil.read_det],
+    "regularity from the last system in any size"),
+  (`FiniteHilbert.SymSq.Minors.det_cover, #[
+    `FiniteHilbert.SymSq.Minors.outside],
+    "the row and column support bound"),
+  (`FiniteHilbert.SymSq.Minors.system_cover, #[
+    `FiniteHilbert.SymSq.Minors.det_cover,
+    `FiniteHilbert.SymSq.Minors.of_basis,
+    `FiniteHilbert.SymSq.Minors.minor_symm],
+    "the support bound on the minor spaces"),
+  (`FiniteHilbert.SymSq.Minors.LinearPencil.block_eval, #[
+    `FiniteHilbert.SymSq.Minors.LinearPencil.eval_entry,
+    `FiniteHilbert.SymSq.Minors.LinearPencil.entry,
+    `FiniteHilbert.SymSq.Minors.LinearPencil.linear],
+    "entries and minors of a symmetric matrix pencil"),
+  (`FiniteHilbert.SymSq.Minors.five_det, #[
+    `Matrix.det_succ_row_zero],
+    "the five by five expansion"),
+  (`FiniteHilbert.Segre.Five.MinorExample.block_eval, #[
+    `FiniteHilbert.SymSq.Minors.LinearPencil.eval_entry,
+    `FiniteHilbert.SymSq.Minors.LinearPencil.entry,
+    `FiniteHilbert.Segre.Five.MinorExample.matrix],
+    "the two size-five matrix pencils"),
+  (`FiniteHilbert.Segre.Five.MinorExample.lower, #[
+    `FiniteHilbert.Segre.Five.MinorExample.mon1,
+    `FiniteHilbert.Segre.Five.MinorExample.mon2,
+    `FiniteHilbert.Segre.Five.MinorExample.mon3,
+    `FiniteHilbert.SymSq.Minors.full],
+    "all systems of sizes one through three"),
+  (`FiniteHilbert.Segre.Five.MinorExample.four, #[
+    `FiniteHilbert.Segre.Five.MinorExample.mon4,
+    `FiniteHilbert.SymSq.Minors.four_det,
+    `FiniteHilbert.Segre.Five.MinorExample.vanish,
+    `FiniteHilbert.SymSq.Minors.hyperplane,
+    `FiniteHilbert.SymSq.Minors.zero_rows],
+    "the common hyperplane of fourth minors"),
+  (`FiniteHilbert.Segre.Five.MinorExample.right_line, #[
+    `FiniteHilbert.Segre.Five.MinorExample.right_top,
+    `FiniteHilbert.SymSq.Minors.four_det,
+    `FiniteHilbert.SymSq.Minors.five_det,
+    `FiniteHilbert.SymSq.Minors.det_span],
+    "the line of the second determinant"),
+  (`FiniteHilbert.Segre.Five.MinorExample.separate, #[
+    `FiniteHilbert.Segre.Five.MinorExample.equal_below,
+    `FiniteHilbert.Segre.Five.MinorExample.exchange_mon,
+    `FiniteHilbert.Segre.Five.MinorExample.left_line,
+    `FiniteHilbert.Segre.Five.MinorExample.right_line,
+    `FiniteHilbert.Segre.Five.MinorExample.four,
+    `FiniteHilbert.Segre.Five.MinorExample.lower],
+    "all separate projective identifications"),
+  (`FiniteHilbert.Segre.Five.MinorExample.inequivalent, #[
+    `FiniteHilbert.Segre.Five.MinorExample.conflict,
+    `FiniteHilbert.SymSq.Minors.changed_point,
+    `FiniteHilbert.SymSq.Minors.covariance],
+    "the obstruction to a simultaneous identification"),
+  (`FiniteHilbert.Segre.Five.MinorExample.counterexample, #[
+    `FiniteHilbert.Segre.Five.MinorExample.separate,
+    `FiniteHilbert.Segre.Five.MinorExample.incompatible,
+    `FiniteHilbert.Segre.Five.MinorExample.regular,
+    `FiniteHilbert.Segre.Five.MinorExample.dual_distinct,
+    `FiniteHilbert.SymSq.class_tensor],
+    "the size-five counterexample in both polarities"),
+  (`FiniteHilbert.Segre.Six.MinorExample.onto, #[
+    `FiniteHilbert.Segre.Six.MinorExample.pencil,
+    `FiniteHilbert.SymSq.Minors.LinearPencil.onto],
+    "independence in the singular examples"),
+  (`FiniteHilbert.Segre.Six.MinorExample.lower, #[
+    `FiniteHilbert.Segre.Six.MinorExample.mon1,
+    `FiniteHilbert.Segre.Six.MinorExample.mon2,
+    `FiniteHilbert.Segre.Six.MinorExample.mon3,
+    `FiniteHilbert.SymSq.Minors.full],
+    "the small systems of the singular examples"),
+  (`FiniteHilbert.Segre.Six.MinorExample.upper, #[
+    `FiniteHilbert.Segre.Six.MinorExample.entry,
+    `FiniteHilbert.SymSq.Minors.system_cover],
+    "vanishing above order four"),
+  (`FiniteHilbert.Segre.Six.MinorExample.shared, #[
+    `FiniteHilbert.Segre.Six.MinorExample.lower,
+    `FiniteHilbert.Segre.Six.MinorExample.upper,
+    `FiniteHilbert.Segre.Six.MinorExample.four,
+    `FiniteHilbert.Segre.Six.MinorExample.equal,
+    `FiniteHilbert.SymSq.Minors.full],
+    "identity on all minor systems"),
+  (`FiniteHilbert.Segre.Six.MinorExample.inequivalent, #[
+    `FiniteHilbert.Segre.Six.MinorExample.kernel,
+    `FiniteHilbert.Segre.Six.MinorExample.trivial,
+    `FiniteHilbert.Segre.Six.MinorExample.recover,
+    `FiniteHilbert.Segre.Six.MinorExample.entry],
+    "different common radicals"),
+  (`FiniteHilbert.Segre.Six.MinorExample.counterexample, #[
+    `FiniteHilbert.Segre.Six.MinorExample.singular,
+    `FiniteHilbert.Segre.Six.MinorExample.shared,
+    `FiniteHilbert.Segre.Six.MinorExample.dual_distinct,
+    `FiniteHilbert.Segre.Six.MinorExample.inequivalent,
+    `FiniteHilbert.SymSq.class_tensor],
+    "distinct singular classes on both sides of polarity"),
+  (`FiniteHilbert.PencilIndex.eval_mul, #[
+    `FiniteHilbert.PencilIndex.evaluate],
+    "the polynomial action on vector evaluations"),
+  (`FiniteHilbert.PencilIndex.eval_lattice, #[
+    `FiniteHilbert.PencilIndex.eval_mul,
+    `FiniteHilbert.PencilIndex.eval_const,
+    `FiniteHilbert.PencilIndex.relation],
+    "the evaluation of truncated relations"),
+  (`FiniteHilbert.PencilIndex.mem_iff, #[
+    `FiniteHilbert.PencilIndex.reduction,
+    `FiniteHilbert.PencilIndex.eval_lattice,
+    `FiniteHilbert.PencilIndex.reduces],
+    "the exact polynomial relation space"),
+  (`FiniteHilbert.PencilIndex.dimension, #[
+    `FiniteHilbert.PencilIndex.mem_iff,
+    `FiniteHilbert.PencilIndex.quotientEquiv,
+    `FiniteHilbert.PencilIndex.eval_const],
+    "the truncated quotient dimension"),
+  (`FiniteHilbert.PencilIndex.Cutoff.divides, #[
+    `FiniteHilbert.PencilIndex.Cutoff.rank],
+    "the cutoff on all Smith factors"),
+  (`FiniteHilbert.PencilIndex.Cutoff.product, #[
+    `FiniteHilbert.PencilIndex.Cutoff.sum,
+    `FiniteHilbert.PencilIndex.associated_power,
+    `FiniteHilbert.PencilIndex.Cutoff.divides],
+    "the full product of elementary divisors"),
+  (`FiniteHilbert.PencilIndex.Cutoff.select, #[
+    `FiniteHilbert.PencilIndex.Cutoff.product,
+    `FiniteHilbert.PencilIndex.Cutoff.divides,
+    `FiniteHilbert.PencilIndex.select_product],
+    "the contribution from missing indices"),
+  (`FiniteHilbert.PencilIndex.Cutoff.weighted, #[
+    `FiniteHilbert.PencilIndex.Cutoff.select,
+    `FiniteHilbert.PencilIndex.Cutoff.on_basis],
+    "the Smith bound on alternating forms"),
+  (`FiniteHilbert.PencilIndex.Cutoff.full_iff, #[
+    `FiniteHilbert.PencilIndex.Cutoff.attained,
+    `FiniteHilbert.PencilIndex.Cutoff.weighted],
+    "sharpness on a Smith basis"),
+  (`FiniteHilbert.PencilIndex.on_span, #[
+    `Submodule.span_le],
+    "the multilinear test on generators"),
+  (`FiniteHilbert.PencilIndex.Bound.mixed, #[
+    `FiniteHilbert.PencilIndex.Bound.pure,
+    `FiniteHilbert.PencilIndex.generators],
+    "weighted expansion along cutoff rows"),
+  (`FiniteHilbert.PencilIndex.bound_iff, #[
+    `FiniteHilbert.PencilIndex.Bound.le,
+    `FiniteHilbert.PencilIndex.alternates,
+    `FiniteHilbert.PencilIndex.on_span,
+    `FiniteHilbert.PencilIndex.Cutoff.full_iff,
+    `FiniteHilbert.PencilIndex.dimension,
+    `FiniteHilbert.PencilIndex.Bound.mixed],
+    "the weighted minor criterion for all fields"),
+  (`FiniteHilbert.PencilIndex.eval_relation, #[
+    `FiniteHilbert.PencilIndex.extend_lift,
+    `FiniteHilbert.PencilIndex.extend_single],
+    "polynomial extension of covectors"),
+  (`FiniteHilbert.PencilIndex.operator_iff, #[
+    `FiniteHilbert.PencilIndex.alternates,
+    `FiniteHilbert.PencilIndex.Bound.le,
+    `FiniteHilbert.PencilIndex.operatorMinor_proj],
+    "the covector version of the criterion"),
+  (`FiniteHilbert.SymSq.Minors.local_iff, #[
+    `FiniteHilbert.SymSq.Minors.localSpace],
+    "the evaluation test for local vanishing"),
+  (`FiniteHilbert.SymSq.Minors.ratio_minor, #[
+    `FiniteHilbert.SymSq.Minors.ratio_entry,
+    `FiniteHilbert.PencilIndex.eval_operatorMinor,
+    `FiniteHilbert.Congruence.ratio_spec],
+    "pencil minors in a regular chart"),
+  (`FiniteHilbert.SymSq.Minors.nullity_anti, #[
+    `FiniteHilbert.SymSq.Minors.localBound_iff,
+    `FiniteHilbert.SymSq.Minors.LocalBound.transfer,
+    `FiniteHilbert.SymSq.Minors.ratio_minor,
+    `FiniteHilbert.PencilIndex.operator_iff],
+    "all shifted kernel inequalities"),
+  (`FiniteHilbert.PencilIndex.nonzero, #[
+    `FiniteHilbert.PencilIndex.frame,
+    `FiniteHilbert.PencilIndex.eval_operatorMinor],
+    "the high-rank case of the cutoff test"),
+  (`FiniteHilbert.PencilIndex.extra_vector, #[
+    `LinearMap.finrank_le_finrank_of_injective],
+    "the spare direction for a small rank"),
+  (`FiniteHilbert.PencilIndex.pad, #[
+    `FiniteHilbert.PencilIndex.extra_vector,
+    `FiniteHilbert.PencilIndex.extend_row],
+    "padding by a kernel vector"),
+  (`FiniteHilbert.PencilIndex.AtOrder.down, #[
+    `FiniteHilbert.PencilIndex.AtOrder.le,
+    `FiniteHilbert.PencilIndex.nonzero,
+    `FiniteHilbert.PencilIndex.pad],
+    "the descent through small orders"),
+  (`FiniteHilbert.PencilIndex.upper_half, #[
+    `FiniteHilbert.PencilIndex.descend,
+    `FiniteHilbert.PencilIndex.AtOrder.down,
+    `FiniteHilbert.PencilIndex.operator_iff],
+    "the upper half for every operator"),
+  (`FiniteHilbert.SymSq.Minors.upper_nullity, #[
+    `FiniteHilbert.SymSq.Minors.upper_iff,
+    `FiniteHilbert.PencilIndex.upper_half,
+    `FiniteHilbert.SymSq.Minors.localBound_iff],
+    "upper-order inclusion in a regular chart"),
+  (`FiniteHilbert.SymSq.Minors.similar_of_upper, #[
+    `FiniteHilbert.SymSq.Minors.upper_nullity,
+    `FiniteHilbert.Operator.SameRanks.similar],
+    "similarity from the upper minor orders"),
+  (`FiniteHilbert.SymSq.Minors.regular_member, #[
+    `FiniteHilbert.SymSq.Minors.regular_at,
+    `FiniteHilbert.SymSq.Minors.det_span,
+    `FiniteHilbert.SingularPencil.read_det],
+    "the regular locus in parameter space"),
+  (`FiniteHilbert.SymSq.Minors.congruent, #[
+    `FiniteHilbert.SymSq.Minors.regular_member,
+    `FiniteHilbert.SymSq.Minors.normalize,
+    `FiniteHilbert.SymSq.Minors.similar_of_upper,
+    `FiniteHilbert.SymSq.Minors.congruent_of_similar],
+    "ordered congruence of pencils"),
+  (`FiniteHilbert.SymSq.Minors.simultaneous_iff, #[
+    `FiniteHilbert.SymSq.Minors.finite_test,
+    `FiniteHilbert.SymSq.Minors.fixed_iff,
+    `FiniteHilbert.SymSq.Minors.congruent,
+    `FiniteHilbert.SymSq.Minors.covariance],
+    "the fixed change of pencil coordinates"),
+  (`FiniteHilbert.SymSq.Minors.dual_classes_iff, #[
+    `FiniteHilbert.SymSq.Minors.classes_iff,
+    `FiniteHilbert.SymSq.Minors.simultaneous_iff,
+    `FiniteHilbert.SymSq.class_tensor],
+    "recognition after duality"),
+  (`FiniteHilbert.SymSq.Minors.upper_dual, #[
+    `FiniteHilbert.SymSq.Minors.upper_classes,
+    `FiniteHilbert.SymSq.Minors.dual_classes_iff,
+    `FiniteHilbert.SymSq.Minors.fixed_iff,
+    `FiniteHilbert.PencilIndex.upper_half],
+    "upper-order recognition in both polarities"),
+  (`FiniteHilbert.SymSq.Minors.unweight, #[
+    `FiniteHilbert.SymSq.Minors.remove_weight],
+    "the weighted local test"),
+  (`FiniteHilbert.SymSq.Minors.weighted_order, #[
+    `FiniteHilbert.SymSq.Minors.le_commonOrder,
+    `FiniteHilbert.SymSq.Minors.unweight,
+    `FiniteHilbert.SymSq.Minors.local_mono],
+    "infinite order of the zero system and weighted orders"),
+  (`FiniteHilbert.SymSq.Minors.minimum_formula, #[
+    `FiniteHilbert.SymSq.Minors.weighted_order,
+    `FiniteHilbert.SymSq.Minors.polynomial_space,
+    `FiniteHilbert.SymSq.Minors.upper_iff,
+    `FiniteHilbert.PencilIndex.upper_half],
+    "the minimum formula for root multiplicities of minors"),
+  (`FiniteHilbert.Segre.sum_total_iff, #[
+    `FiniteHilbert.Segre.sum_total_le,
+    `FiniteHilbert.Segre.rootsOf],
+    "the full set of block roots"),
+  (`FiniteHilbert.Segre.Records.similar_on_roots, #[
+    `FiniteHilbert.Segre.perm_of_roots,
+    `FiniteHilbert.Segre.roots_subset,
+    `FiniteHilbert.Segre.profile_total],
+    "the one-sided spectral test"),
+  (`FiniteHilbert.SymSq.Minors.orders_iff, #[
+    `FiniteHilbert.SymSq.Minors.OrderData.minimum,
+    `FiniteHilbert.SymSq.Minors.minimum_formula,
+    `FiniteHilbert.Segre.Records.similar_on_roots,
+    `FiniteHilbert.SymSq.Minors.congruent_of_similar],
+    "numerical recognition with the ordered output fixed"),
+  (`FiniteHilbert.SymSq.Minors.det_support, #[
+    `FiniteHilbert.SymSq.Minors.det_root,
+    `FiniteHilbert.SymSq.Minors.product_root,
+    `FiniteHilbert.Segre.evaluation,
+    `FiniteHilbert.Segre.roots_card],
+    "the finite determinant support"),
+  (`FiniteHilbert.SymSq.Minors.root_systems, #[
+    `FiniteHilbert.SymSq.Minors.root_iff,
+    `FiniteHilbert.SymSq.Minors.orders_iff,
+    `FiniteHilbert.SymSq.Minors.det_root,
+    `FiniteHilbert.SymSq.Minors.systems_of_fixed],
+    "numerical recovery of every minor space"),
+  (`FiniteHilbert.SymSq.Minors.numerical_dual, #[
+    `FiniteHilbert.SymSq.Minors.numerical_classes,
+    `FiniteHilbert.SymSq.Minors.root_iff,
+    `FiniteHilbert.SymSq.Minors.minimum_formula,
+    `FiniteHilbert.SymSq.orbit_congruence],
+    "recognition of both algebra classes at one finite root set"),
+  (`FiniteHilbert.PencilIndex.operator_degree, #[
+    `FiniteHilbert.PencilIndex.operator_matrix],
+    "the polynomial matrix expansion"),
+  (`FiniteHilbert.PencilIndex.DualFrame.degree, #[
+    `FiniteHilbert.PencilIndex.DualFrame.top,
+    `FiniteHilbert.PencilIndex.operator_degree],
+    "the top coefficient and the degree bound"),
+  (`FiniteHilbert.PencilIndex.StableRows.factor, #[
+    `FiniteHilbert.PencilIndex.StableRows.interpolate],
+    "the invariant row interpolation"),
+  (`FiniteHilbert.PencilIndex.pivot_minor, #[
+    `FiniteHilbert.PencilIndex.pivotRows,
+    `Matrix.det_eq_of_forall_row_eq_smul_add_const],
+    "the determinant identity for the pivot"),
+  (`FiniteHilbert.PencilIndex.cofactor_dvd, #[
+    `Matrix.det_succ_row],
+    "the expansion along the removed row"),
+  (`FiniteHilbert.PencilIndex.reduce_rows, #[
+    `FiniteHilbert.PencilIndex.choose_pivot,
+    `FiniteHilbert.PencilIndex.DualFrame.delete,
+    `FiniteHilbert.PencilIndex.column_expansion,
+    `FiniteHilbert.PencilIndex.pivot_minor,
+    `FiniteHilbert.PencilIndex.cofactor_dvd],
+    "both cofactor expansions and the change of rows"),
+  (`FiniteHilbert.PencilIndex.drop_degree, #[
+    `Polynomial.natDegree_le_iff_coeff_eq_zero],
+    "the coefficient bound on the remainder"),
+  (`FiniteHilbert.PencilIndex.row_iff, #[
+    `FiniteHilbert.PencilIndex.reduce_rows,
+    `FiniteHilbert.PencilIndex.drop_degree,
+    `FiniteHilbert.PencilIndex.row_stable,
+    `FiniteHilbert.PencilIndex.row_dvd],
+    "the invariant case and induction on the frame size"),
+  (`FiniteHilbert.PencilIndex.row_local, #[
+    `FiniteHilbert.PencilIndex.row_iff,
+    `FiniteHilbert.PencilIndex.of_linear_factors],
+    "the splitting argument and the row span criterion"),
+  (`FiniteHilbert.PencilIndex.linear_row, #[
+    `FiniteHilbert.PencilIndex.arrange,
+    `Matrix.detRowAlternating],
+    "the linearity of the alternating determinant"),
+  (`FiniteHilbert.PencilIndex.joint, #[
+    `FiniteHilbert.PencilIndex.avoid,
+    `Subspace.exists_eq_top_of_iUnion_eq_univ],
+    "the subspace covering theorem"),
+  (`FiniteHilbert.PencilIndex.row_tests, #[
+    `FiniteHilbert.PencilIndex.joint,
+    `FiniteHilbert.PencilIndex.linear_row],
+    "the simultaneous choice of input vectors"),
+  (`FiniteHilbert.PencilIndex.frame_iff, #[
+    `FiniteHilbert.PencilIndex.DualFrame.top,
+    `FiniteHilbert.PencilIndex.operator_coeff,
+    `Matrix.mul_nonsing_inv],
+    "the leading matrix inverse"),
+  (`FiniteHilbert.PencilIndex.DualFrame.spectrum, #[
+    `FiniteHilbert.PencilIndex.eval_operatorMinor,
+    `FiniteHilbert.PencilIndex.DualFrame.degree],
+    "evaluation away from the spectrum and the degree bound"),
+  (`FiniteHilbert.PencilIndex.joint_frame, #[
+    `FiniteHilbert.PencilIndex.row_tests,
+    `FiniteHilbert.PencilIndex.standard_frame,
+    `FiniteHilbert.PencilIndex.frame_iff,
+    `FiniteHilbert.PencilIndex.DualFrame.spectrum],
+    "the finite eigenvalue and leading coefficient tests"),
+  (`FiniteHilbert.PencilIndex.full_span, #[
+    `FiniteHilbert.PencilIndex.one_frame,
+    `FiniteHilbert.PencilIndex.row_local,
+    `FiniteHilbert.PencilIndex.row_dvd],
+    "the single frame and local factor argument"),
+  (`FiniteHilbert.SymSq.Minors.Chart.eq_of_restrict, #[
+    `FiniteHilbert.SymSq.Minors.Chart.expand,
+    `Polynomial.eq_of_infinite_eval_eq],
+    "agreement at infinitely many points and homogeneous expansion"),
+  (`FiniteHilbert.SymSq.Minors.local_line, #[
+    `FiniteHilbert.SymSq.Minors.local_iff,
+    `Polynomial.comp_assoc],
+    "the two inverse substitutions"),
+  (`FiniteHilbert.SymSq.Minors.ratio_image, #[
+    `FiniteHilbert.SymSq.Minors.ratio_line,
+    `FiniteHilbert.PencilIndex.all_le,
+    `FiniteHilbert.PencilIndex.all_mem],
+    "the evaluation identity and both inclusions"),
+  (`FiniteHilbert.SymSq.Minors.complete_series, #[
+    `FiniteHilbert.SymSq.Minors.Chart.eq_of_restrict,
+    `FiniteHilbert.SymSq.Minors.ratio_image,
+    `FiniteHilbert.PencilIndex.full_span,
+    `FiniteHilbert.SymSq.Minors.local_line,
+    `FiniteHilbert.SymSq.Minors.system_local],
+    "the full polynomial span and injective restriction"),
+  (`FiniteHilbert.SymSq.Minors.system_eq_iff, #[
+    `FiniteHilbert.SymSq.Minors.system_le_iff,
+    `FiniteHilbert.SymSq.Minors.complete_series,
+    `FiniteHilbert.SymSq.Minors.le_commonOrder],
+    "the two inclusion tests and the complete linear system"),
+  (`FiniteHilbert.SymSq.Minors.order_off, #[
+    `FiniteHilbert.SymSq.Minors.order_positive,
+    `FiniteHilbert.PencilIndex.DualFrame.spectrum,
+    `FiniteHilbert.SymSq.Minors.det_root,
+    `FiniteHilbert.Segre.profile_off],
+    "the finite spectrum and determinant support"),
+  (`FiniteHilbert.SymSq.Minors.inclusion_set, #[
+    `FiniteHilbert.SymSq.Minors.inclusion_test,
+    `FiniteHilbert.SymSq.Minors.system_le_iff,
+    `FiniteHilbert.SymSq.Minors.order_off,
+    `FiniteHilbert.SymSq.Minors.det_support],
+    "the finite support and single-size comparison"),
+  (`FiniteHilbert.PencilIndex.bordered, #[
+    `FiniteHilbert.PencilIndex.signedMinor,
+    `Matrix.det_succ_column_zero],
+    "expansion along the first column"),
+  (`FiniteHilbert.PencilIndex.replaced_row, #[
+    `Matrix.det_updateRow_sum,
+    `Matrix.det_succ_row],
+    "row replacement and cofactor expansion"),
+  (`FiniteHilbert.PencilIndex.nested_product, #[
+    `FiniteHilbert.PencilIndex.bordered,
+    `FiniteHilbert.PencilIndex.replaced_row,
+    `FiniteHilbert.PencilIndex.signed_zero],
+    "the product of the two outer minors"),
+  (`FiniteHilbert.PencilIndex.nested_choice, #[
+    `FiniteHilbert.PencilIndex.joint,
+    `FiniteHilbert.PencilIndex.linear_row],
+    "the simultaneous avoidance argument on nested rows"),
+  (`FiniteHilbert.PencilIndex.product_order, #[
+    `Polynomial.rootMultiplicity_mul],
+    "additivity of root multiplicities"),
+  (`FiniteHilbert.PencilIndex.ExactOrder.convex, #[
+    `FiniteHilbert.PencilIndex.ExactOrder.attain,
+    `FiniteHilbert.PencilIndex.nested_choice,
+    `FiniteHilbert.PencilIndex.nested_product,
+    `FiniteHilbert.PencilIndex.product_order],
+    "the nested choice and the product bound"),
+  (`FiniteHilbert.PencilIndex.ConvexOnRange.minimum, #[
+    `FiniteHilbert.PencilIndex.ConvexOnRange.up,
+    `FiniteHilbert.PencilIndex.ConvexOnRange.down],
+    "both directions of the slope comparison"),
+  (`FiniteHilbert.PencilIndex.ConvexOnRange.supporting, #[
+    `FiniteHilbert.PencilIndex.ConvexOnRange.minimum,
+    `FiniteHilbert.PencilIndex.ConvexOnRange.weighted,
+    `FiniteHilbert.PencilIndex.ConvexOnRange.nondec],
+    "an integral supporting slope"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.inverse, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.contact,
+    `FiniteHilbert.PencilIndex.MinimumPair.upper,
+    `FiniteHilbert.PencilIndex.ConvexOnRange.supporting],
+    "the contact index and all upper bounds"),
+  (`FiniteHilbert.PencilIndex.exact_exists, #[
+    `FiniteHilbert.PencilIndex.standard_frame,
+    `FiniteHilbert.PencilIndex.DualFrame.top,
+    `Polynomial.X_pow_dvd_iff],
+    "the nonzero top coefficient"),
+  (`FiniteHilbert.PencilIndex.maximum_order, #[
+    `FiniteHilbert.PencilIndex.operator_pair,
+    `FiniteHilbert.PencilIndex.MinimumPair.inverse,
+    `FiniteHilbert.PencilIndex.exact_exists,
+    `FiniteHilbert.PencilIndex.ExactOrder.convex,
+    `FiniteHilbert.PencilIndex.operator_iff],
+    "convexity and the weighted lattice test"),
+  (`FiniteHilbert.SymSq.Minors.orderAt_exact, #[
+    `FiniteHilbert.SymSq.Minors.coe_orderAt,
+    `FiniteHilbert.SymSq.Minors.le_commonOrder,
+    `FiniteHilbert.SymSq.Minors.ratio_minor,
+    `FiniteHilbert.SymSq.Minors.local_iff],
+    "the shift to the origin"),
+  (`FiniteHilbert.SymSq.Minors.maximum_formula, #[
+    `FiniteHilbert.SymSq.Minors.order_pair,
+    `FiniteHilbert.PencilIndex.MinimumPair.inverse,
+    `FiniteHilbert.SymSq.Minors.coe_orderAt],
+    "the discrete inverse and the operator exponent"),
+  (`FiniteHilbert.SymSq.Minors.ordered_upper, #[
+    `FiniteHilbert.SymSq.Minors.ordered_roots,
+    `FiniteHilbert.SymSq.Minors.upper_nullity,
+    `FiniteHilbert.PencilIndex.MinimumPair.le_iff,
+    `FiniteHilbert.SymSq.Minors.inclusion_test],
+    "the inverse inequality and upper orders"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.at_most, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.upper,
+    `FiniteHilbert.PencilIndex.MinimumPair.contact],
+    "the contact slope and all supporting inequalities"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.split_eq, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.le_iff,
+    `FiniteHilbert.PencilIndex.MinimumPair.at_most,
+    `FiniteHilbert.PencilIndex.MinimumPair.upper],
+    "the inverse inequalities around the first power"),
+  (`FiniteHilbert.Segre.MinorSharp.admissible, #[
+    `FiniteHilbert.Segre.MinorSharp.doubles_valid,
+    `FiniteHilbert.Segre.MinorSharp.doubles_profile,
+    `FiniteHilbert.Segre.MinorSharp.sizes,
+    `FiniteHilbert.Segre.profile_ones],
+    "both profile bounds for the split records"),
+  (`FiniteHilbert.Segre.MinorSharp.agree_later, #[
+    `FiniteHilbert.Segre.MinorSharp.left_zero,
+    `FiniteHilbert.Segre.MinorSharp.doubles_profile,
+    `FiniteHilbert.Segre.profile_ones],
+    "the two repeated block profiles"),
+  (`FiniteHilbert.Segre.MinorSharp.split_signature, #[
+    `FiniteHilbert.Segre.MinorSharp.agree_later,
+    `FiniteHilbert.Segre.MinorSharp.agree_away,
+    `FiniteHilbert.PencilIndex.MinimumPair.split_eq],
+    "the unchanged indices and single changed power"),
+  (`FiniteHilbert.Segre.MinorSharp.cyclic_signature, #[
+    `FiniteHilbert.Segre.MinorSharp.cyclic_bounds,
+    `FiniteHilbert.PencilIndex.MinimumPair.vanish],
+    "the uniform bound on cyclic profiles"),
+  (`FiniteHilbert.Segre.MinorSharp.records, #[
+    `FiniteHilbert.Segre.MinorSharp.cyclic_signature,
+    `FiniteHilbert.Segre.MinorSharp.cyclic_different,
+    `FiniteHilbert.Segre.MinorSharp.split_signature,
+    `FiniteHilbert.Segre.MinorSharp.admissible,
+    `FiniteHilbert.Segre.MinorSharp.different],
+    "the determinant and all intermediate counterexamples"),
+  (`FiniteHilbert.Segre.MinorSharp.witness, #[
+    `FiniteHilbert.Segre.MinorSharp.records,
+    `FiniteHilbert.Segre.admissible_iff,
+    `FiniteHilbert.Segre.Represents.eq_iff,
+    `FiniteHilbert.SymSq.Minors.system_eq_iff,
+    `FiniteHilbert.SymSq.Minors.profile_pair],
+    "the class realization and agreement in other sizes"),
+  (`FiniteHilbert.SymSq.Minors.linear_change, #[
+    `FiniteHilbert.SymSq.Minors.first_space,
+    `FiniteHilbert.SymSq.Minors.linear_minor,
+    `FiniteHilbert.SymSq.hom_ext],
+    "surjectivity and the symmetric square generators"),
+  (`FiniteHilbert.SymSq.Minors.selected_iff, #[
+    `FiniteHilbert.SymSq.Minors.linear_change,
+    `FiniteHilbert.SymSq.Minors.upper_classes,
+    `FiniteHilbert.SymSq.Minors.UpperMatch.all],
+    "the size-one space and upper system theorem"),
+  (`FiniteHilbert.SymSq.Minors.recognizes_iff, #[
+    `FiniteHilbert.SymSq.Minors.selected_iff,
+    `FiniteHilbert.SymSq.Minors.omitted,
+    `FiniteHilbert.Segre.MinorSharp.witness],
+    "sufficiency and the realized missing-size witnesses"),
+  (`FiniteHilbert.SymSq.Minors.recognizes_dual_iff, #[
+    `FiniteHilbert.SymSq.Minors.recognizes_dual,
+    `FiniteHilbert.SymSq.Minors.recognizes_iff,
+    `FiniteHilbert.SymSq.dual_exists],
+    "the same tests on polar algebras"),
+  (`FiniteHilbert.SymSq.Minors.minimum_polar_sizes, #[
+    `FiniteHilbert.SymSq.Minors.minimum_sizes,
+    `FiniteHilbert.SymSq.Minors.recognizes_dual,
+    `FiniteHilbert.SymSq.Minors.required_count,
+    `FiniteHilbert.SymSq.Minors.recognizes_finset],
+    "the minimality and exact cardinality argument"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.stop, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.minimum,
+    `FiniteHilbert.PencilIndex.MinimumPair.cap,
+    `FiniteHilbert.PencilIndex.MinimumPair.bound],
+    "the endpoint and minimum formula"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.long_power_le, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.next_power,
+    `FiniteHilbert.PencilIndex.MinimumPair.power_growth,
+    `FiniteHilbert.PencilIndex.MinimumPair.realized],
+    "the short nullity comparison"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.small_le, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.prev_order,
+    `FiniteHilbert.PencilIndex.MinimumPair.order_growth,
+    `FiniteHilbert.PencilIndex.MinimumPair.contact],
+    "the backward recurrence on orders"),
+  (`FiniteHilbert.SymSq.Minors.order_sum, #[
+    `FiniteHilbert.SymSq.Minors.order_total,
+    `FiniteHilbert.PencilIndex.MinimumPair.stop,
+    `FiniteHilbert.Segre.sum_total_iff],
+    "the multiplicities of all roots in the record"),
+  (`FiniteHilbert.SymSq.Minors.short_orders_iff, #[
+    `FiniteHilbert.SymSq.Minors.order_match,
+    `FiniteHilbert.SymSq.Minors.inclusion_test,
+    `FiniteHilbert.PencilIndex.MinimumPair.small_le],
+    "the truncated order table and equality of top lines"),
+  (`FiniteHilbert.SymSq.Minors.short_powers_iff, #[
+    `FiniteHilbert.SymSq.Minors.order_match,
+    `FiniteHilbert.SymSq.Minors.ordered_roots,
+    `FiniteHilbert.PencilIndex.MinimumPair.long_power_le],
+    "the truncated nullity comparison"),
+  (`FiniteHilbert.PencilIndex.MinimumPair.short_powers, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.long_power_le,
+    `FiniteHilbert.PencilIndex.MinimumPair.inverse,
+    `FiniteHilbert.PencilIndex.MinimumPair.le_iff],
+    "equivalence of the local comparisons"),
+  (`FiniteHilbert.SymSq.Minors.mixed_congruence, #[
+    `FiniteHilbert.SymSq.Minors.mixed_test_iff,
+    `FiniteHilbert.SymSq.Minors.root_iff,
+    `FiniteHilbert.PencilIndex.MinimumPair.short_powers,
+    `FiniteHilbert.PencilIndex.MinimumPair.short_values],
+    "both choices of local signature"),
+  (`FiniteHilbert.SymSq.Minors.mixed_dual, #[
+    `FiniteHilbert.SymSq.Minors.numerical_dual,
+    `FiniteHilbert.SymSq.Minors.mixed_match_iff,
+    `FiniteHilbert.SymSq.Minors.mixed_test_iff],
+    "the mixed and numerical class tests"),
+  (`FiniteHilbert.SymSq.Minors.query_bound, #[
+    `FiniteHilbert.SymSq.Minors.query_count,
+    `FiniteHilbert.SymSq.Minors.query_parity,
+    `FiniteHilbert.SymSq.Minors.order_sum],
+    "the exact count and parity correction"),
+  (`FiniteHilbert.SymSq.Minors.table_congruence, #[
+    `FiniteHilbert.SymSq.Minors.table_mixed,
+    `FiniteHilbert.SymSq.Minors.mixed_congruence,
+    `FiniteHilbert.SymSq.Minors.query_mem],
+    "the finite set of requested entries"),
+  (`FiniteHilbert.SymSq.Minors.simple_test, #[
+    `FiniteHilbert.SymSq.Minors.mixed_congruence,
+    `FiniteHilbert.SymSq.Minors.systems_of_fixed],
+    "the vanishing of all additional tests at simple roots"),
+  (`FiniteHilbert.Segre.LocalTest.Contrast.not_perm, #[
+    `FiniteHilbert.Segre.LocalTest.Contrast.distinct,
+    `List.Perm.sum_eq],
+    "the change in a truncated block sum"),
+  (`FiniteHilbert.Segre.LocalTest.first_contrast, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.vanish],
+    "the vanishing below two-block rank"),
+  (`FiniteHilbert.Segre.LocalTest.single_power, #[
+    `FiniteHilbert.Segre.LocalTest.part_steps,
+    `FiniteHilbert.Segre.LocalTest.part_sum,
+    `FiniteHilbert.Segre.LocalTest.part_pos],
+    "the optional residual block"),
+  (`FiniteHilbert.Segre.LocalTest.single_order, #[
+    `FiniteHilbert.PencilIndex.MinimumPair.split_eq,
+    `FiniteHilbert.Segre.LocalTest.repeated_steps,
+    `FiniteHilbert.Segre.LocalTest.repeated_sum],
+    "the padded two-block split"),
+  (`FiniteHilbert.Segre.LocalTest.contrast, #[
+    `FiniteHilbert.Segre.LocalTest.single_power,
+    `FiniteHilbert.Segre.LocalTest.single_order,
+    `FiniteHilbert.Segre.LocalTest.first_contrast],
+    "both families and the small multiplicities"),
+  (`FiniteHilbert.Segre.LocalTest.rest_zero, #[
+    `FiniteHilbert.Segre.profile_off,
+    `FiniteHilbert.Segre.LocalTest.rest],
+    "the support after deletion"),
+  (`FiniteHilbert.Segre.LocalTest.Shape.total_eq, #[
+    `FiniteHilbert.Segre.LocalTest.replace_other,
+    `FiniteHilbert.Segre.LocalTest.rest_zero,
+    `FiniteHilbert.Segre.profile_total],
+    "the prescribed total at one root and all other profiles"),
+  (`FiniteHilbert.Segre.LocalTest.Contrast.separates, #[
+    `FiniteHilbert.Segre.LocalTest.lengths,
+    `FiniteHilbert.Segre.LocalTest.Contrast.not_perm,
+    `List.perm_append_right_iff],
+    "cancellation of the common block lengths"),
+  (`FiniteHilbert.Segre.LocalTest.foreign_entry, #[
+    `FiniteHilbert.Segre.LocalTest.replace_other,
+    `FiniteHilbert.PencilIndex.MinimumPair.agree,
+    `FiniteHilbert.SymSq.Minors.profile_pair],
+    "the unchanged profiles and their inverse sequences"),
+  (`FiniteHilbert.Segre.LocalTest.build, #[
+    `FiniteHilbert.Segre.LocalTest.Shape.admissible,
+    `FiniteHilbert.Segre.LocalTest.Shape.size_eq,
+    `FiniteHilbert.Segre.LocalTest.same_determinant,
+    `FiniteHilbert.Segre.admissible_iff],
+    "admissibility and equality of the determinant line"),
+  (`FiniteHilbert.Segre.LocalTest.omit_query, #[
+    `FiniteHilbert.Segre.LocalTest.build,
+    `FiniteHilbert.Segre.LocalTest.contrast,
+    `FiniteHilbert.Segre.LocalTest.Contrast.separates,
+    `FiniteHilbert.Segre.Represents.eq_iff,
+    `FiniteHilbert.Segre.LocalTest.local_entry,
+    `FiniteHilbert.Segre.LocalTest.foreign_entry],
+    "the two replacement records and distinct classes"),
+  (`FiniteHilbert.Segre.LocalTest.class_of_table, #[
+    `FiniteHilbert.Segre.LocalTest.agree_iff,
+    `FiniteHilbert.SymSq.Minors.table_congruence,
+    `FiniteHilbert.SymSq.class_tensor],
+    "congruence from a complete table"),
+  (`FiniteHilbert.Segre.LocalTest.sharp_entry, #[
+    `FiniteHilbert.Segre.LocalTest.omit_query,
+    `FiniteHilbert.Segre.LocalTest.class_of_table],
+    "the discarded coordinate and full table"),
+  (`FiniteHilbert.Segre.LocalTest.essential_polar, #[
+    `FiniteHilbert.Segre.LocalTest.essential,
+    `FiniteHilbert.Segre.LocalTest.polar_equiv,
+    `FiniteHilbert.SymSq.dual_exists],
+    "the polar transfer and essential coordinate test"),
+  (`FiniteHilbert.Segre.Deformation.regular_often, #[
+    `FiniteHilbert.Segre.Deformation.leading_curve,
+    `FiniteHilbert.Segre.leading_iff],
+    "the polynomial test for regularity"),
+  (`FiniteHilbert.Segre.Deformation.specialize, #[
+    `FiniteHilbert.Segre.Deformation.regular_often,
+    `FiniteHilbert.Segre.Deformation.in_orbit,
+    `FiniteHilbert.SymSq.Arc.le],
+    "the cofinite orbit test along a polynomial arc"),
+  (`FiniteHilbert.Segre.Deformation.ratio_records, #[
+    `FiniteHilbert.Segre.Deformation.ratio_similar,
+    `FiniteHilbert.Segre.Records.transfer],
+    "automatic invertibility on the regular locus"),
+  (`FiniteHilbert.Segre.Deformation.Pair.regular, #[
+    `FiniteHilbert.Segre.Deformation.Pair.tensor_eq,
+    `FiniteHilbert.SymSq.lift_mul],
+    "regularity after changing coordinates"),
+  (`FiniteHilbert.Segre.Deformation.PolynomialPair.le, #[
+    `FiniteHilbert.Segre.Deformation.PolynomialPair.arc,
+    `FiniteHilbert.Segre.Deformation.Pair.present,
+    `FiniteHilbert.Segre.Deformation.ratio_records,
+    `FiniteHilbert.Segre.Deformation.specialize],
+    "the criterion for polynomial pairs"),
+  (`FiniteHilbert.Segre.Deformation.Presents.sum, #[
+    `FiniteHilbert.Segre.Deformation.sumForm,
+    `FiniteHilbert.Segre.Deformation.Presents],
+    "the direct sum of presentations"),
+  (`FiniteHilbert.Segre.Deformation.Deforms.sum, #[
+    `FiniteHilbert.Segre.Deformation.constant_pair,
+    `FiniteHilbert.Segre.Deformation.Presents.sum,
+    `FiniteHilbert.Segre.Deformation.PolynomialPair.sum,
+    `FiniteHilbert.Segre.Deformation.sum_injective],
+    "the constant complementary summand"),
+  (`FiniteHilbert.Segre.Deformation.Deforms.translate, #[
+    `FiniteHilbert.Segre.Deformation.Presents.translate,
+    `FiniteHilbert.Segre.Deformation.Pair.translate],
+    "the translation of ratio presentations"),
+  (`FiniteHilbert.Segre.Deformation.power_atom, #[
+    `FiniteHilbert.Segre.Deformation.step_atom,
+    `FiniteHilbert.Segre.Deformation.atom_apply],
+    "the reversed coordinate convention"),
+  (`FiniteHilbert.Segre.Deformation.anti_atoms, #[
+    `FiniteHilbert.Segre.anti_left,
+    `FiniteHilbert.Segre.Deformation.atom_apply],
+    "the antidiagonal chain pairing"),
+  (`FiniteHilbert.Segre.Deformation.conv_delta, #[
+    `FiniteHilbert.Segre.Deformation.conv,
+    `FiniteHilbert.Segre.Deformation.delta],
+    "the unique surviving coefficient"),
+  (`FiniteHilbert.Segre.Deformation.conv_long, #[
+    `FiniteHilbert.Segre.Deformation.conv_delta,
+    `FiniteHilbert.Segre.Deformation.shear_zero,
+    `FiniteHilbert.Segre.Deformation.shear_succ],
+    "the first cancellation in the moving basis"),
+  (`FiniteHilbert.Segre.Deformation.conv_cross, #[
+    `FiniteHilbert.Segre.Deformation.conv_delta,
+    `FiniteHilbert.Segre.Deformation.shear_product],
+    "the second cancellation and monomial exponents"),
+  (`FiniteHilbert.Segre.Deformation.short_entry, #[
+    `FiniteHilbert.Segre.Deformation.conv_cross,
+    `FiniteHilbert.Segre.Deformation.conv_long,
+    `FiniteHilbert.Segre.Deformation.shifted_left,
+    `FiniteHilbert.Segre.Deformation.atom_shifted,
+    `FiniteHilbert.Segre.Deformation.hankel_atoms],
+    "the short block after the shear"),
+  (`FiniteHilbert.Segre.Deformation.moving_entry, #[
+    `FiniteHilbert.Segre.Deformation.short_entry,
+    `FiniteHilbert.Segre.Deformation.cross_left,
+    `FiniteHilbert.Segre.Deformation.nil_apply,
+    `FiniteHilbert.Segre.Deformation.power_atom,
+    `FiniteHilbert.Segre.Deformation.power_shifted],
+    "the moving vectors at all shifts"),
+  (`FiniteHilbert.Segre.Deformation.gram_curve, #[
+    `FiniteHilbert.Segre.Deformation.scalar_sum,
+    `FiniteHilbert.Segre.Deformation.gram_eval],
+    "polynomial evaluation of Gram forms"),
+  (`FiniteHilbert.Segre.Deformation.moving_presents, #[
+    `FiniteHilbert.Segre.Deformation.moving_entry,
+    `FiniteHilbert.Segre.Deformation.gram_subst],
+    "the moving presentation for nonzero parameters"),
+  (`FiniteHilbert.Segre.Deformation.split_gram, #[
+    `FiniteHilbert.Segre.Deformation.split_entry,
+    `FiniteHilbert.Segre.Deformation.anti_atoms,
+    `FiniteHilbert.Segre.Deformation.short_zero,
+    `FiniteHilbert.Segre.Deformation.form_ext],
+    "the special fiber with opposite signs"),
+  (`FiniteHilbert.Segre.Deformation.jordan_deforms, #[
+    `FiniteHilbert.Segre.Deformation.nil_deforms,
+    `FiniteHilbert.Segre.Deformation.Deforms.translate,
+    `FiniteHilbert.Segre.Deformation.moving_presents,
+    `FiniteHilbert.Segre.Deformation.split_gram,
+    `FiniteHilbert.Segre.Deformation.split_injective,
+    `FiniteHilbert.Segre.Deformation.family_curve],
+    "the explicit family for one Jordan transfer"),
+  (`FiniteHilbert.Segre.Deformation.single_record, #[
+    `FiniteHilbert.Segre.jordan_record,
+    `FiniteHilbert.Segre.Deformation.singleBlock],
+    "the zero-length block convention"),
+  (`FiniteHilbert.Segre.Deformation.transfer_le, #[
+    `FiniteHilbert.Segre.Deformation.jordan_deforms,
+    `FiniteHilbert.Segre.Deformation.Deforms.sum,
+    `FiniteHilbert.Segre.Deformation.Deforms.le,
+    `FiniteHilbert.Segre.Deformation.single_record,
+    `FiniteHilbert.Segre.realize],
+    "the algebra specialization for one transfer"),
+  (`FiniteHilbert.Segre.Deformation.Dominates.totals, #[
+    `FiniteHilbert.Segre.profile_total,
+    `FiniteHilbert.Segre.sum_total_iff,
+    `FiniteHilbert.Segre.sum_total_le],
+    "conservation of multiplicities by profile comparison"),
+  (`FiniteHilbert.Segre.Deformation.Dominates.interval, #[
+    `FiniteHilbert.Segre.Deformation.Dominates.full,
+    `FiniteHilbert.Segre.profile_iff],
+    "the first strict interval"),
+  (`FiniteHilbert.Segre.Deformation.StrictInterval.blocks, #[
+    `FiniteHilbert.Segre.Deformation.Dominates.endpoint,
+    `FiniteHilbert.Segre.difference],
+    "the source blocks at the endpoints"),
+  (`FiniteHilbert.Segre.Deformation.StrictInterval.extract, #[
+    `FiniteHilbert.Segre.Deformation.StrictInterval.blocks,
+    `FiniteHilbert.Segre.Deformation.single_pos],
+    "extraction of both endpoint blocks"),
+  (`FiniteHilbert.Segre.Deformation.StrictInterval.advance, #[
+    `FiniteHilbert.Segre.Deformation.profile_transfer,
+    `FiniteHilbert.Segre.Deformation.pair_profile,
+    `FiniteHilbert.Segre.Deformation.single_profile],
+    "the unit change on precisely the strict interval"),
+  (`FiniteHilbert.Segre.Deformation.transfer_lt, #[
+    `FiniteHilbert.Segre.Deformation.transfer_drop,
+    `FiniteHilbert.Segre.Deformation.pair_square,
+    `FiniteHilbert.Segre.Deformation.single_square],
+    "the strictly decreasing integer"),
+  (`FiniteHilbert.Segre.Deformation.Path.bound, #[
+    `FiniteHilbert.Segre.Deformation.transfer_drop,
+    `FiniteHilbert.Segre.Deformation.Path],
+    "the length bound for transfer paths"),
+  (`FiniteHilbert.Segre.Deformation.path_iff, #[
+    `FiniteHilbert.Segre.Deformation.Dominates.path,
+    `FiniteHilbert.Segre.Deformation.Dominates.interval,
+    `FiniteHilbert.Segre.Deformation.StrictInterval.extract,
+    `FiniteHilbert.Segre.Deformation.StrictInterval.advance,
+    `FiniteHilbert.Segre.Deformation.transfer_lt,
+    `FiniteHilbert.Segre.Deformation.Path.mono],
+    "factorization into strict transfers"),
+  (`FiniteHilbert.Segre.Deformation.dominance_le, #[
+    `FiniteHilbert.Segre.Deformation.Dominates.path,
+    `FiniteHilbert.Segre.Deformation.Path.le,
+    `FiniteHilbert.Segre.Deformation.Path.source_admissible,
+    `FiniteHilbert.Segre.Deformation.transfer_le,
+    `FiniteHilbert.Segre.admissible_iff],
+    "realization of every intermediate algebra class"),
+  (`FiniteHilbert.Segre.Deformation.dominance_lt, #[
+    `FiniteHilbert.Segre.Deformation.dominance_le,
+    `FiniteHilbert.Segre.Deformation.dominant_eq_iff,
+    `FiniteHilbert.Segre.Deformation.Path.strict_drop,
+    `FiniteHilbert.Segre.Match.score_eq],
+    "strictness even up to projectivity"),
+  (`FiniteHilbert.SymSq.Fixed.Limit.trans, #[
+    `FiniteHilbert.SymSq.Fixed.Limit.orbit,
+    `FiniteHilbert.SymSq.Fixed.invariant,
+    `FiniteHilbert.SymSq.restrict_poly,
+    `FiniteHilbert.map_closure],
+    "polynomial transport of ordered input orbits"),
+  (`FiniteHilbert.SymSq.Fixed.PolyValue.closure, #[
+    `FiniteHilbert.SymSq.Fixed.PolyValue.coord,
+    `FiniteHilbert.mem_lawClosure,
+    `Submodule.exists_le_ker_of_notMem],
+    "linear separation of polynomial values"),
+  (`FiniteHilbert.SymSq.Fixed.PolyValue.det, #[
+    `FiniteHilbert.SymSq.Fixed.PolyValue.prod,
+    `FiniteHilbert.SymSq.Fixed.PolyValue.sum,
+    `FiniteHilbert.SymSq.Fixed.PolyValue.const_mul],
+    "polynomial dependence of the determinant"),
+  (`FiniteHilbert.SymSq.Fixed.read_polynomial, #[
+    `FiniteHilbert.SymSq.Fixed.PolyValue.det,
+    `FiniteHilbert.SymSq.Fixed.PolyValue.linear,
+    `FiniteHilbert.SymSq.Fixed.readEntry],
+    "the ambient minor polynomial"),
+  (`FiniteHilbert.SymSq.Fixed.Limit.inclusion, #[
+    `FiniteHilbert.SymSq.Fixed.PolyValue.closure,
+    `FiniteHilbert.SymSq.Fixed.read_polynomial,
+    `FiniteHilbert.SymSq.Fixed.read_minor,
+    `FiniteHilbert.SymSq.Fixed.orbit_minor],
+    "the necessary minor inclusion in every output dimension"),
+  (`FiniteHilbert.SymSq.Fixed.Has.orbit, #[
+    `FiniteHilbert.SymSq.Minors.congruent_of_similar,
+    `FiniteHilbert.Segre.Records.similar_iff,
+    `FiniteHilbert.SymSq.Fixed.of_congruent],
+    "congruence from equal records"),
+  (`FiniteHilbert.SymSq.Fixed.of_deforms, #[
+    `FiniteHilbert.Segre.Deformation.regular_often,
+    `FiniteHilbert.Segre.Deformation.ratio_records,
+    `FiniteHilbert.closure_of_curve,
+    `FiniteHilbert.SymSq.Fixed.Has.orbit],
+    "the ordered polynomial family argument"),
+  (`FiniteHilbert.SymSq.Fixed.of_dominance, #[
+    `FiniteHilbert.SymSq.Fixed.of_path,
+    `FiniteHilbert.SymSq.Fixed.transfer,
+    `FiniteHilbert.SymSq.Fixed.of_deforms,
+    `FiniteHilbert.Segre.Deformation.Dominates.path,
+    `FiniteHilbert.Segre.Deformation.jordan_deforms],
+    "the complete ordered transfer path"),
+  (`FiniteHilbert.SymSq.Fixed.limit_iff, #[
+    `FiniteHilbert.SymSq.Fixed.of_dominance,
+    `FiniteHilbert.SymSq.Fixed.Limit.inclusion,
+    `FiniteHilbert.SymSq.Minors.nullity_anti],
+    "both directions of the ordered closure criterion"),
+  (`FiniteHilbert.SymSq.Fixed.change_iff, #[
+    `FiniteHilbert.SymSq.Fixed.Limit.post,
+    `FiniteHilbert.SymSq.Fixed.cancel_output,
+    `FiniteHilbert.map_closure],
+    "postcomposition and inverse change of basis"),
+  (`FiniteHilbert.SymSq.Fixed.regular_target, #[
+    `FiniteHilbert.SymSq.Fixed.change_iff,
+    `FiniteHilbert.SymSq.Fixed.upper_iff,
+    `FiniteHilbert.SymSq.Fixed.regular_source,
+    `FiniteHilbert.SymSq.Minors.normalize],
+    "the common regular chart in the source and target"),
+  (`FiniteHilbert.SymSq.Fixed.mixed_iff, #[
+    `FiniteHilbert.SymSq.Fixed.limit_iff,
+    `FiniteHilbert.SymSq.Minors.short_powers_iff,
+    `FiniteHilbert.SymSq.Minors.short_orders_iff,
+    `FiniteHilbert.PencilIndex.MinimumPair.small_le,
+    `FiniteHilbert.PencilIndex.MinimumPair.long_power_le],
+    "the two one-sided short tests at independent roots"),
+  (`FiniteHilbert.SymSq.Fixed.Limit.polar, #[
+    `FiniteHilbert.SymSq.Fixed.Limit.le,
+    `FiniteHilbert.SymSq.Fixed.input_subset,
+    `FiniteHilbert.SymSq.Fixed.polar_le_iff,
+    `FiniteHilbert.SymSq.dualOrderIso],
+    "the comparison of algebra classes on both sides of polarity"),
+  (`FiniteHilbert.SymSq.Fixed.Limit.polar_strict_iff, #[
+    `FiniteHilbert.SymSq.Fixed.Limit.strict_iff,
+    `FiniteHilbert.SymSq.Fixed.Limit.reverse_iff,
+    `FiniteHilbert.Segre.Deformation.dominant_eq_iff,
+    `FiniteHilbert.SymSq.Fixed.polar_le_iff],
+    "strict algebra and polar specialization"),
+  (`FiniteHilbert.SymSq.Fixed.decides_iff, #[
+    `FiniteHilbert.SymSq.Fixed.selected,
+    `FiniteHilbert.SymSq.Fixed.regular_target,
+    `FiniteHilbert.Segre.MinorSharp.witness,
+    `FiniteHilbert.SymSq.Fixed.Limit.le],
+    "the minimum set of sizes for ordered closure"),
+  (`FiniteHilbert.SymSq.Fixed.fiber_iff, #[
+    `FiniteHilbert.SymSq.Fixed.mixed_iff,
+    `FiniteHilbert.Segre.LocalTest.Fiber.orders,
+    `FiniteHilbert.SymSq.Minors.query_mem],
+    "the componentwise order on the entire local table"),
+  (`FiniteHilbert.SymSq.Fixed.Limit.range_le, #[
+    `FiniteHilbert.SymSq.Fixed.read_product,
+    `FiniteHilbert.SymSq.Fixed.PolyValue.closure,
+    `FiniteHilbert.SymSq.hom_ext],
+    "the output range along arbitrary ordered limits"),
+  (`FiniteHilbert.SymSq.Fixed.between, #[
+    `FiniteHilbert.SymSq.Fixed.Limit.surjective,
+    `FiniteHilbert.SymSq.Fixed.regular_source,
+    `FiniteHilbert.SymSq.Minors.top_equal],
+    "regularity and surjectivity of every intermediate pencil"),
+  (`FiniteHilbert.SymSq.Fixed.exists_jump, #[
+    `FiniteHilbert.Segre.LocalTest.sharp_entry,
+    `FiniteHilbert.SymSq.Fixed.Jump],
+    "the strict jump and the deletion witness"),
+  (`FiniteHilbert.SymSq.Fixed.query_cover, #[
+    `FiniteHilbert.SymSq.Fixed.exists_jump,
+    `FiniteHilbert.SymSq.Fixed.Jump.minimal,
+    `FiniteHilbert.SymSq.Fixed.Jump.cover,
+    `FiniteHilbert.SymSq.Fixed.between,
+    `FiniteHilbert.SymSq.Fixed.Limit.reverse_iff],
+    "the ordered cover witnessing each query"),
+  (`FiniteHilbert.Segre.Deformation.Move.strict, #[
+    `FiniteHilbert.Segre.Deformation.Move.interval,
+    `FiniteHilbert.Segre.Deformation.Move.formula],
+    "the strict increase on a nonempty interval"),
+  (`FiniteHilbert.Segre.Deformation.Move.nested, #[
+    `FiniteHilbert.Segre.Deformation.Move.support,
+    `FiniteHilbert.Segre.Deformation.StrictInterval.inside],
+    "both endpoint inequalities at the same label"),
+  (`FiniteHilbert.Segre.Deformation.Move.no_middle, #[
+    `FiniteHilbert.Segre.Deformation.Move.endpoints,
+    `FiniteHilbert.Segre.Deformation.Move.reached,
+    `FiniteHilbert.Segre.Deformation.Dominates.interval],
+    "the forced equality of the two intervals"),
+  (`FiniteHilbert.Segre.Deformation.pair_of_blocks, #[
+    `FiniteHilbert.Segre.Deformation.single_pos,
+    `List.perm_cons_erase],
+    "the choice of a prescribed pair"),
+  (`FiniteHilbert.Segre.Deformation.Move.proper, #[
+    `FiniteHilbert.Segre.Deformation.Move.interval,
+    `FiniteHilbert.Segre.Deformation.Move.formula],
+    "the missed endpoint in a proper submove"),
+  (`FiniteHilbert.Segre.Deformation.Move.middle, #[
+    `FiniteHilbert.Segre.Deformation.Move.subpair,
+    `FiniteHilbert.Segre.Deformation.pair_of_blocks,
+    `FiniteHilbert.Segre.Deformation.Move.proper,
+    `FiniteHilbert.Segre.Deformation.Move.submove],
+    "the explicit intermediate list"),
+  (`FiniteHilbert.Segre.Deformation.profile_cover_iff, #[
+    `FiniteHilbert.Segre.Deformation.ProfileCover.move,
+    `FiniteHilbert.Segre.Deformation.Move.no_middle,
+    `FiniteHilbert.Segre.Deformation.Move.middle],
+    "the necessity and sufficiency of the adjacent cases"),
+  (`FiniteHilbert.Segre.Deformation.block_cover_iff, #[
+    `FiniteHilbert.Segre.Deformation.Move.lists,
+    `FiniteHilbert.Segre.Deformation.profile_cover_iff,
+    `FiniteHilbert.Segre.Deformation.move_of_pair],
+    "the common complementary list and length rule"),
+  (`FiniteHilbert.SymSq.Fixed.covers_iff, #[
+    `FiniteHilbert.SymSq.Fixed.covers_profile,
+    `FiniteHilbert.Segre.Deformation.block_cover_iff,
+    `FiniteHilbert.SymSq.Fixed.regular_source,
+    `FiniteHilbert.SymSq.Fixed.realize_record],
+    "the ordered Hasse rule on block records"),
+  (`FiniteHilbert.SymSq.Fixed.six_split, #[
+    `FiniteHilbert.SymSq.Fixed.covers_iff,
+    `FiniteHilbert.Segre.Deformation.BlockCover],
+    "the edge creating a third block in size six"),
+  (`FiniteHilbert.BinaryForms.Relative.factor, #[
+    `FiniteHilbert.BinaryForms.Relative.elementary_value,
+    `FiniteHilbert.BinaryForms.Relative.elementary_comp],
+    "the relative elementary symmetric factorization"),
+  (`FiniteHilbert.BinaryForms.Relative.separate, #[
+    `FiniteHilbert.BinaryForms.Relative.Joint],
+    "simultaneous separation of all orderings"),
+  (`FiniteHilbert.BinaryForms.Relative.lift, #[
+    `FiniteHilbert.BinaryForms.Relative.factor,
+    `FiniteHilbert.BinaryForms.Relative.separate,
+    `FiniteHilbert.BinaryForms.Relative.norm_symmetric],
+    "the joint lift of an unordered root tuple"),
+  (`FiniteHilbert.Segre.Collision.joint_lift, #[
+    `FiniteHilbert.BinaryForms.Relative.lift,
+    `FiniteHilbert.Segre.Collision.atLaw],
+    "the lift over a fixed limiting law"),
+  (`FiniteHilbert.Segre.Collision.clear_joint, #[
+    `FiniteHilbert.Segre.Collision.atPoint,
+    `FiniteHilbert.Segre.Collision.Coeffs],
+    "joint denominator clearing"),
+  (`FiniteHilbert.Segre.Collision.graph_limit, #[
+    `FiniteHilbert.Segre.Collision.clear_joint],
+    "the joint graph limit"),
+  (`FiniteHilbert.Segre.Collision.positions, #[
+    `FiniteHilbert.Segre.Collision.indexed,
+    `FiniteHilbert.Segre.Collision.mem_zero],
+    "the distinct root positions"),
+  (`FiniteHilbert.Segre.Collision.track, #[
+    `FiniteHilbert.Segre.Collision.Positions.move,
+    `FiniteHilbert.Segre.Collision.relabel],
+    "the matched root and record transformation"),
+  (`FiniteHilbert.Segre.Collision.lifted, #[
+    `FiniteHilbert.Segre.Collision.graph_limit,
+    `FiniteHilbert.Segre.Collision.joint_lift,
+    `FiniteHilbert.Segre.Collision.track],
+    "the ordered limiting tuple over a pencil"),
+  (`FiniteHilbert.Segre.Collision.joint_dvd, #[
+    `FiniteHilbert.Segre.Collision.joint_zero,
+    `Polynomial.map_modByMonic],
+    "monic division at the joint limit"),
+  (`FiniteHilbert.Segre.Collision.order_sum, #[
+    `FiniteHilbert.Segre.Collision.joint_dvd,
+    `FiniteHilbert.Segre.Collision.divisor_value,
+    `FiniteHilbert.Segre.Collision.divisor_monic],
+    "the sum of orders at colliding roots"),
+  (`FiniteHilbert.Segre.Collision.variable_eval, #[
+    `FiniteHilbert.Segre.Collision.component_value,
+    `FiniteHilbert.Segre.Collision.variableMinor],
+    "the variable determinant identity"),
+  (`FiniteHilbert.Segre.Collision.minor_sum, #[
+    `FiniteHilbert.Segre.Collision.variable_eval,
+    `FiniteHilbert.Segre.Collision.order_sum,
+    `FiniteHilbert.Segre.Collision.order_iff],
+    "the minor order bound on a cluster"),
+  (`FiniteHilbert.Segre.Collision.relabel_order, #[
+    `FiniteHilbert.Segre.Collision.relabel_profile,
+    `FiniteHilbert.SymSq.Minors.profile_order],
+    "the orders at tracked positions"),
+  (`FiniteHilbert.Segre.Collision.necessary, #[
+    `FiniteHilbert.Segre.Collision.lifted,
+    `FiniteHilbert.Segre.Collision.lifted_roots,
+    `FiniteHilbert.Segre.Collision.joint_bounds,
+    `FiniteHilbert.Segre.Collision.minor_sum,
+    `FiniteHilbert.Segre.Collision.relabel_order],
+    "the necessary inequalities for one common assignment"),
+  (`FiniteHilbert.Segre.Collision.Thin.pack_perm, #[
+    `FiniteHilbert.Segre.Collision.Thin.profile_eq,
+    `FiniteHilbert.Segre.Collision.pack_valid,
+    `FiniteHilbert.Segre.Collision.pack_total,
+    `FiniteHilbert.Segre.profile_iff],
+    "packing a row without changing it"),
+  (`FiniteHilbert.Segre.Collision.head_perm, #[
+    `FiniteHilbert.Segre.Collision.maxAt_mem,
+    `FiniteHilbert.Segre.Collision.le_maxAt],
+    "the longest row"),
+  (`FiniteHilbert.Segre.Collision.ranked_exists, #[
+    `FiniteHilbert.Segre.Collision.head_perm,
+    `FiniteHilbert.Segre.Collision.head_ne],
+    "simultaneous sorting of all local partitions"),
+  (`FiniteHilbert.Segre.Collision.Ranked.cut_eq, #[
+    `FiniteHilbert.Segre.Collision.profile_max,
+    `FiniteHilbert.Segre.Collision.maxAt_le,
+    `FiniteHilbert.Segre.Collision.Thin.profile_eq],
+    "equality in the cut bound"),
+  (`FiniteHilbert.Segre.Collision.Ranked.order, #[
+    `FiniteHilbert.Segre.Collision.Ranked.cut_le,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_eq,
+    `FiniteHilbert.SymSq.Minors.profile_pair],
+    "the residual formula for minor orders"),
+  (`FiniteHilbert.Segre.Collision.Ranked.joined_perm, #[
+    `FiniteHilbert.Segre.Collision.Thin.pack_perm,
+    `FiniteHilbert.Segre.Collision.Thin.relabel],
+    "the merge at distinct labels"),
+  (`FiniteHilbert.Segre.Collision.total_mono, #[
+    `FiniteHilbert.Segre.Collision.total_fiber],
+    "sums of lengths over a fibre"),
+  (`FiniteHilbert.Segre.Collision.Ranked.merge, #[
+    `FiniteHilbert.Segre.Collision.total_mono,
+    `FiniteHilbert.Segre.Collision.Thin.total_le,
+    `FiniteHilbert.Segre.Collision.Ranked.thin_mem],
+    "preservation of sorting under arbitrary collisions"),
+  (`FiniteHilbert.Segre.Collision.Ranked.sum_orders, #[
+    `FiniteHilbert.Segre.Collision.Ranked.order,
+    `FiniteHilbert.Segre.Collision.joined_total,
+    `FiniteHilbert.Segre.Collision.total_fiber,
+    `FiniteHilbert.Segre.Collision.support_drop],
+    "the residual cluster sums"),
+  (`FiniteHilbert.Segre.Collision.Ranked.bounds_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.sum_orders,
+    `FiniteHilbert.Segre.Collision.Ranked.merge,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_eq,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_le,
+    `FiniteHilbert.SymSq.Minors.profile_pair],
+    "the equivalence between collision inequalities and dominance"),
+  (`FiniteHilbert.Segre.Collision.reduce_onto, #[
+    `FiniteHilbert.Segre.Collision.reduce_mk,
+    `FiniteHilbert.Segre.Collision.eval_divisor],
+    "reduction along a divisor"),
+  (`FiniteHilbert.Segre.Collision.times_nullity, #[
+    `FiniteHilbert.Segre.Collision.times_range,
+    `FiniteHilbert.Segre.Collision.reduce_onto,
+    `FiniteHilbert.Segre.Collision.reduce_zero],
+    "nullity of multiplication in a polynomial quotient"),
+  (`FiniteHilbert.Segre.Collision.factor_nullity, #[
+    `FiniteHilbert.Segre.Collision.factor_bezout,
+    `FiniteHilbert.Segre.Collision.times_nullity],
+    "the power of a factor in a quotient"),
+  (`FiniteHilbert.Segre.Collision.companion_nullity, #[
+    `FiniteHilbert.Segre.Collision.companion_shift,
+    `FiniteHilbert.Segre.Collision.times_pow,
+    `FiniteHilbert.Segre.Collision.factor_nullity],
+    "the shifted nullities of a cyclic operator"),
+  (`FiniteHilbert.Segre.Collision.row_degree, #[
+    `FiniteHilbert.Segre.Collision.row_monic,
+    `FiniteHilbert.Segre.Collision.row_cons],
+    "the degree of a row polynomial"),
+  (`FiniteHilbert.Segre.Collision.cyclic_record, #[
+    `FiniteHilbert.Segre.Collision.row_factor,
+    `FiniteHilbert.Segre.Collision.companion_nullity,
+    `FiniteHilbert.Segre.Collision.pack_size,
+    `FiniteHilbert.Segre.Collision.pack_total],
+    "the packed cyclic record"),
+  (`FiniteHilbert.Segre.Collision.residue_detects, #[
+    `FiniteHilbert.Segre.Collision.residue_mk],
+    "the top coefficient functional"),
+  (`FiniteHilbert.Segre.Collision.product_injective, #[
+    `FiniteHilbert.Segre.Collision.productForm,
+    `FiniteHilbert.Segre.Collision.residue_detects],
+    "nondegeneracy of the product pairing"),
+  (`FiniteHilbert.Segre.Collision.power_entry, #[
+    `FiniteHilbert.Segre.Collision.powerMap_apply,
+    `FiniteHilbert.Segre.Collision.times_mk,
+    `FiniteHilbert.Segre.Collision.residue_mk],
+    "the fixed power coordinates"),
+  (`FiniteHilbert.Segre.Collision.hankel_injective, #[
+    `FiniteHilbert.Segre.Collision.hankel_apply,
+    `FiniteHilbert.Segre.Collision.power_entry,
+    `FiniteHilbert.Segre.Collision.product_injective],
+    "the invertible Hankel form"),
+  (`FiniteHilbert.Segre.Collision.hankel_poly, #[
+    `FiniteHilbert.Segre.Collision.entry_poly,
+    `FiniteHilbert.Segre.Collision.entry_map,
+    `FiniteHilbert.Segre.Collision.row_map],
+    "polynomial dependence of Hankel matrices"),
+  (`FiniteHilbert.Segre.Collision.Carries.standard, #[
+    `FiniteHilbert.Segre.Deformation.ratio_records,
+    `FiniteHilbert.Segre.Deformation.Pair.regular],
+    "the record in standard coordinates"),
+  (`FiniteHilbert.Segre.Collision.row_carries, #[
+    `FiniteHilbert.Segre.Collision.carries_hankel,
+    `FiniteHilbert.Segre.Collision.cyclic_record,
+    `FiniteHilbert.Segre.Collision.row_relabel,
+    `FiniteHilbert.Segre.Collision.hankel_injective],
+    "the Hankel realization of one merged row"),
+  (`FiniteHilbert.Segre.Collision.varies_row, #[
+    `FiniteHilbert.Segre.Collision.hankel_poly],
+    "a polynomial family of pairs"),
+  (`FiniteHilbert.Segre.Collision.Ranked.family, #[
+    `FiniteHilbert.Segre.Collision.row_carries,
+    `FiniteHilbert.Segre.Collision.varies_row,
+    `FiniteHilbert.Segre.Collision.Varies.sum,
+    `FiniteHilbert.Segre.Collision.Carries.sum],
+    "the polynomial family of merged records"),
+  (`FiniteHilbert.Segre.Collision.Ranked.projections, #[
+    `FiniteHilbert.Segre.Collision.Ranked.family,
+    `FiniteHilbert.Segre.Collision.Carries.standard,
+    `FiniteHilbert.Segre.Collision.Varies.standard,
+    `FiniteHilbert.Segre.Collision.Ranked.joined_size],
+    "standard projection coordinates for the family"),
+  (`FiniteHilbert.Segre.Collision.family_limit, #[
+    `FiniteHilbert.Segre.Collision.family_coordinate,
+    `FiniteHilbert.mem_lawClosure,
+    `FiniteHilbert.mem_equations],
+    "closure under a polynomial family of tensors"),
+  (`FiniteHilbert.Segre.Collision.Positions.match_image, #[
+    `FiniteHilbert.Segre.Collision.Positions.assignment,
+    `FiniteHilbert.Segre.Collision.Positions.move],
+    "matching an actual projective image"),
+  (`FiniteHilbert.Segre.Collision.Ranked.rep_image, #[
+    `FiniteHilbert.Segre.Collision.Positions.rep_image,
+    `FiniteHilbert.Segre.Collision.Positions.match_image,
+    `FiniteHilbert.Segre.Collision.Ranked.joined_perm,
+    `FiniteHilbert.Segre.Collision.relabel_admissible],
+    "the original algebra class before a collision"),
+  (`FiniteHilbert.Segre.Collision.Ranked.merged_le, #[
+    `FiniteHilbert.Segre.Collision.Ranked.rep_image,
+    `FiniteHilbert.Segre.Collision.Ranked.projections,
+    `FiniteHilbert.Segre.Collision.family_limit,
+    `FiniteHilbert.Segre.Deformation.in_orbit],
+    "the actual specialization by merging rows"),
+  (`FiniteHilbert.Segre.Collision.Ranked.factor, #[
+    `FiniteHilbert.Segre.Collision.Ranked.merged_le,
+    `FiniteHilbert.Segre.Deformation.dominance_le],
+    "the intermediate regular class"),
+  (`FiniteHilbert.Segre.Collision.le_iff, #[
+    `FiniteHilbert.Segre.Collision.necessary,
+    `FiniteHilbert.Segre.Collision.sufficient,
+    `FiniteHilbert.Segre.Collision.Ranked.specialize,
+    `FiniteHilbert.Segre.Collision.Ranked.bounds_iff],
+    "necessity and sufficiency of the collision bounds"),
+  (`FiniteHilbert.Segre.Collision.Ranked.limit_iff, #[
+    `FiniteHilbert.Segre.Collision.necessary,
+    `FiniteHilbert.Segre.Collision.Ranked.specialize,
+    `FiniteHilbert.Segre.Collision.Ranked.bounds_iff],
+    "the source tuple formulation of the algebra order"),
+  (`FiniteHilbert.BinaryForms.constant_limit, #[
+    `FiniteHilbert.BinaryForms.tuple_limit,
+    `FiniteHilbert.BinaryForms.descent,
+    `FiniteHilbert.BinaryForms.Mobius.affine],
+    "the affine contraction to a constant"),
+  (`FiniteHilbert.BinaryForms.collapse_image, #[
+    `FiniteHilbert.BinaryForms.descent,
+    `FiniteHilbert.BinaryForms.collapse],
+    "the projective contraction with one exceptional root"),
+  (`FiniteHilbert.BinaryForms.ordered_limit_iff, #[
+    `FiniteHilbert.BinaryForms.ordered_limit,
+    `FiniteHilbert.BinaryForms.exception_limit,
+    `FiniteHilbert.BinaryForms.constant_limit,
+    `FiniteHilbert.BinaryForms.collapse_image],
+    "the exact projective closure of an ordered tuple"),
+  (`FiniteHilbert.Segre.Collision.Allowed.limit, #[
+    `FiniteHilbert.Segre.Collision.move_image,
+    `FiniteHilbert.Segre.Collision.avoids_tuple,
+    `FiniteHilbert.BinaryForms.exception_limit],
+    "sufficiency of the allowed root assignments"),
+  (`FiniteHilbert.Segre.Collision.Positions.allowed, #[
+    `FiniteHilbert.Segre.Collision.Positions.assignment,
+    `FiniteHilbert.BinaryForms.ordered_limit],
+    "necessity of the allowed root assignments"),
+  (`FiniteHilbert.Segre.Collision.Positions.joined, #[
+    `FiniteHilbert.Segre.Collision.joined_congr,
+    `FiniteHilbert.Segre.Collision.Positions],
+    "the reduction to the finite support"),
+  (`FiniteHilbert.Segre.Collision.Ranked.regular_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.limit_iff,
+    `FiniteHilbert.Segre.Collision.Allowed.limit,
+    `FiniteHilbert.Segre.Collision.Positions.allowed,
+    `FiniteHilbert.Segre.Collision.Positions.joined],
+    "the regular algebra order in every size"),
+  (`FiniteHilbert.Segre.Collision.polar_minor_iff, #[
+    `FiniteHilbert.Segre.Collision.minor_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.bounds_iff,
+    `FiniteHilbert.SymSq.Fixed.polar_le_iff],
+    "the common minor test for polar algebras"),
+  (`FiniteHilbert.Segre.Collision.upper_bounds_iff, #[
+    `FiniteHilbert.Segre.Collision.UpperBounds.all,
+    `FiniteHilbert.SymSq.Minors.minimum_formula,
+    `FiniteHilbert.Segre.Collision.Ranked.sum_orders,
+    `FiniteHilbert.Segre.Collision.Ranked.bounds_iff],
+    "the upper-half reduction for an arbitrary assignment"),
+  (`FiniteHilbert.Segre.Collision.Ranked.support, #[
+    `FiniteHilbert.Segre.Collision.Ranked.multiplicity,
+    `FiniteHilbert.Segre.Collision.joined_length,
+    `FiniteHilbert.Segre.Deformation.Dominates.totals],
+    "the image of the support after collision"),
+  (`FiniteHilbert.Segre.Collision.polar_finite_iff, #[
+    `FiniteHilbert.Segre.Collision.finite_iff,
+    `FiniteHilbert.Segre.Collision.tuple_iff,
+    `FiniteHilbert.Segre.Collision.upper_bounds_iff,
+    `FiniteHilbert.BinaryForms.ordered_limit_iff,
+    `FiniteHilbert.Segre.Collision.le_iff],
+    "the finite tuple and minor comparison"),
+  (`FiniteHilbert.Segre.Collision.Ranked.merge_tails, #[
+    `FiniteHilbert.Segre.Collision.Ranked.drop,
+    `FiniteHilbert.Segre.Collision.Ranked.joined_size],
+    "invariance of cut totals"),
+  (`FiniteHilbert.Segre.Collision.Ranked.dominates_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.contact,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_eq,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_le],
+    "the two formulas for dominance"),
+  (`FiniteHilbert.Segre.Collision.Ranked.tails_perm, #[
+    `FiniteHilbert.Segre.Collision.Ranked.dominates_iff,
+    `FiniteHilbert.Segre.Collision.totals_eq,
+    `FiniteHilbert.Segre.profile_iff],
+    "rigidity at equality of cut totals"),
+  (`FiniteHilbert.Segre.Collision.Ranked.tails_mono, #[
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.merge_tails,
+    `FiniteHilbert.Segre.Collision.Ranked.tails_le],
+    "monotonicity under specialization"),
+  (`FiniteHilbert.Segre.Collision.Allowed.image_of_inj, #[
+    `FiniteHilbert.Segre.Collision.tuple_support,
+    `FiniteHilbert.BinaryForms.mobius_of_few,
+    `FiniteHilbert.Segre.Collision.move_image],
+    "projective realization of injective assignments"),
+  (`FiniteHilbert.Segre.Collision.Ranked.equal, #[
+    `FiniteHilbert.Segre.Collision.Ranked.aligned,
+    `FiniteHilbert.Segre.Collision.Ranked.inj_rep,
+    `FiniteHilbert.Segre.Collision.Ranked.pure],
+    "rigidity up to projective alignment"),
+  (`FiniteHilbert.Segre.Collision.support_loss, #[
+    `FiniteHilbert.Segre.Collision.Allowed.small_image,
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.support],
+    "the support bound after collision"),
+  (`FiniteHilbert.Segre.Collision.RootStep.interval, #[
+    `FiniteHilbert.Segre.Collision.support_le,
+    `FiniteHilbert.Segre.Collision.support_loss],
+    "the possible intermediate root counts"),
+  (`FiniteHilbert.Segre.Collision.Ranked.collision_cover, #[
+    `FiniteHilbert.Segre.Collision.RootStep.interval,
+    `FiniteHilbert.Segre.Collision.Ranked.equal,
+    `FiniteHilbert.Segre.Collision.interval_record,
+    `FiniteHilbert.Segre.Collision.Ranked.tails_mono],
+    "the sufficient condition for a collision cover"),
+  (`FiniteHilbert.Segre.Collision.Ranked.covBy_tails, #[
+    `FiniteHilbert.Segre.Collision.Ranked.between,
+    `FiniteHilbert.Segre.Collision.Ranked.merge_tails,
+    `FiniteHilbert.Segre.Collision.Ranked.tails_mono],
+    "necessity of unchanged cut totals"),
+  (`FiniteHilbert.Segre.Collision.Ranked.isolate, #[
+    `FiniteHilbert.Segre.Collision.Ranked.merge_support,
+    `FiniteHilbert.Segre.Collision.admissible_of_two,
+    `FiniteHilbert.Segre.Collision.isolate_image,
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff],
+    "existence of the two-root merger"),
+  (`FiniteHilbert.Segre.Collision.Ranked.single_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.tails_mono,
+    `FiniteHilbert.Segre.Collision.Ranked.single_length,
+    `FiniteHilbert.Segre.Collision.constant_length,
+    `FiniteHilbert.Segre.Collision.Ranked.dominates_iff],
+    "the one-root numerical comparison"),
+  (`FiniteHilbert.Segre.Collision.Ranked.root_step, #[
+    `FiniteHilbert.Segre.Collision.Ranked.intermediate,
+    `FiniteHilbert.Segre.Collision.Ranked.isolate,
+    `FiniteHilbert.Segre.Collision.Ranked.single_iff,
+    `FiniteHilbert.Segre.Collision.support_loss],
+    "exclusion of skipped root counts"),
+  (`FiniteHilbert.Segre.Collision.Ranked.pure_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.drop_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.collision_cover,
+    `FiniteHilbert.Segre.Collision.Ranked.covBy_tails,
+    `FiniteHilbert.Segre.Collision.Ranked.root_step],
+    "the full root-loss cover criterion"),
+  (`FiniteHilbert.Segre.Collision.replace_profile, #[
+    `FiniteHilbert.Segre.Collision.omit_profile,
+    `FiniteHilbert.Segre.Collision.copy_profile],
+    "the single-label substitution"),
+  (`FiniteHilbert.Segre.Collision.local_interval, #[
+    `FiniteHilbert.Segre.Collision.replace_valid,
+    `FiniteHilbert.Segre.Collision.replace_profile,
+    `FiniteHilbert.Segre.Collision.monotone_size],
+    "local rigidity of a profile cover"),
+  (`FiniteHilbert.Segre.Collision.aligned_profiles, #[
+    `FiniteHilbert.Segre.Collision.Ranked.aligned,
+    `FiniteHilbert.Segre.Collision.Ranked.joined_perm,
+    `FiniteHilbert.Segre.Collision.relabel_profile],
+    "alignment of the local profiles"),
+  (`FiniteHilbert.Segre.Collision.local_strict, #[
+    `FiniteHilbert.Segre.Collision.aligned_profiles,
+    `FiniteHilbert.Segre.Collision.profileSum],
+    "a strict local witness"),
+  (`FiniteHilbert.Segre.Collision.move_sum, #[
+    `FiniteHilbert.Segre.Collision.move_root,
+    `FiniteHilbert.Segre.Deformation.Move.formula,
+    `FiniteHilbert.Segre.Collision.profileSum],
+    "localization of the change in statistics"),
+  (`FiniteHilbert.Segre.Collision.separated_interval, #[
+    `FiniteHilbert.Segre.Collision.past_mono,
+    `FiniteHilbert.Segre.Collision.reached_mono],
+    "separation by two monotone indicators"),
+  (`FiniteHilbert.Segre.Collision.strict_segment, #[
+    `FiniteHilbert.Segre.Collision.segment_endpoints,
+    `FiniteHilbert.Segre.Collision.local_strict,
+    `FiniteHilbert.Segre.Collision.profileSum_mono,
+    `FiniteHilbert.Segre.Collision.move_sum,
+    `FiniteHilbert.Segre.Collision.separated_interval],
+    "unit separation of strict subintervals"),
+  (`FiniteHilbert.Segre.Collision.fixed_iff, #[
+    `FiniteHilbert.Segre.Collision.fixed_cover,
+    `FiniteHilbert.Segre.Collision.strict_segment,
+    `FiniteHilbert.Segre.Collision.interval_record,
+    `FiniteHilbert.Segre.Deformation.dominance_le],
+    "descent and reflection of profile covers"),
+  (`FiniteHilbert.Segre.Collision.Ranked.stable_iff, #[
+    `FiniteHilbert.Segre.Collision.block_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.cover_of_inj,
+    `FiniteHilbert.Segre.Collision.Ranked.inj_rep,
+    `FiniteHilbert.Segre.Collision.fixed_iff],
+    "the fixed-root-count criterion"),
+  (`FiniteHilbert.Segre.Collision.Ranked.polar_cover_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.cover_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.pure_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.stable_iff,
+    `FiniteHilbert.Segre.Collision.polar_cover],
+    "the two alternatives in both Hasse diagrams"),
+  (`FiniteHilbert.Segre.Collision.Allowed.section_on, #[
+    `FiniteHilbert.Segre.Collision.reverse_move,
+    `FiniteHilbert.Segre.Collision.Allowed],
+    "the explicit sections on the support"),
+  (`FiniteHilbert.Segre.Collision.normalized_support, #[
+    `FiniteHilbert.Segre.Collision.Allowed.section_on,
+    `FiniteHilbert.Segre.Collision.projective_rep,
+    `FiniteHilbert.Segre.Collision.Ranked.support,
+    `FiniteHilbert.Segre.Collision.relabel_roots],
+    "normalization on source labels"),
+  (`FiniteHilbert.Segre.Collision.record_word, #[
+    `FiniteHilbert.Segre.Collision.word_prefix,
+    `FiniteHilbert.Segre.Collision.words],
+    "the block-to-word construction"),
+  (`FiniteHilbert.Segre.Collision.record_iff, #[
+    `FiniteHilbert.Segre.Collision.word_valid,
+    `FiniteHilbert.Segre.Collision.record_word,
+    `FiniteHilbert.Segre.Collision.recordOf],
+    "exact enumeration by words"),
+  (`FiniteHilbert.Segre.Collision.interval_finite, #[
+    `FiniteHilbert.Segre.Collision.regular_finite,
+    `FiniteHilbert.Segre.Collision.regular_bound,
+    `FiniteHilbert.Segre.Collision.represented_word,
+    `FiniteHilbert.Segre.Collision.normalized_support,
+    `FiniteHilbert.SingularPencil.lower],
+    "finiteness of regular lower sets and intervals"),
+  (`FiniteHilbert.Segre.Collision.distinct_iff, #[
+    `FiniteHilbert.Segre.Collision.distinct_pos,
+    `FiniteHilbert.Segre.Collision.Positions.allowed,
+    `FiniteHilbert.Segre.Collision.tuple_iff,
+    `FiniteHilbert.BinaryForms.exception_limit],
+    "restriction to distinct roots"),
+  (`FiniteHilbert.Segre.Collision.record_bounds_iff, #[
+    `FiniteHilbert.Segre.Collision.upper_bounds_iff,
+    `FiniteHilbert.SymSq.Minors.profile_order,
+    `FiniteHilbert.Segre.Collision.orderNumber],
+    "the record formula for upper-half orders"),
+  (`FiniteHilbert.Segre.Collision.compare_eq, #[
+    `FiniteHilbert.Segre.Collision.compare_iff,
+    `FiniteHilbert.Segre.Collision.distinct_iff,
+    `FiniteHilbert.Segre.Collision.record_bounds_iff,
+    `FiniteHilbert.Segre.Collision.record_image,
+    `FiniteHilbert.Segre.Collision.minor_iff],
+    "finite comparison and equality on block lists"),
+  (`FiniteHilbert.Segre.Collision.point_onto, #[
+    `FiniteHilbert.Segre.Collision.represented_word,
+    `FiniteHilbert.Segre.Collision.compare_iff,
+    `FiniteHilbert.Segre.Collision.point_rep],
+    "the surjection to actual classes"),
+  (`FiniteHilbert.Segre.Collision.node_eq, #[
+    `FiniteHilbert.Segre.Collision.compare_eq,
+    `FiniteHilbert.Segre.Collision.point_rep,
+    `FiniteHilbert.Segre.Collision.node],
+    "exactness of quotienting by mutual comparison"),
+  (`FiniteHilbert.Segre.Collision.node_edge, #[
+    `FiniteHilbert.Segre.Collision.node_cover,
+    `FiniteHilbert.Segre.Collision.Ranked.cover_iff,
+    `FiniteHilbert.Segre.Collision.below_cover,
+    `FiniteHilbert.Segre.Collision.point_rep],
+    "full Hasse edges from the quotient"),
+  (`FiniteHilbert.Segre.Collision.polar_node_cover, #[
+    `FiniteHilbert.Segre.Collision.node_cover,
+    `FiniteHilbert.Segre.Collision.polar_cover,
+    `FiniteHilbert.Segre.Collision.polarIso_spec,
+    `FiniteHilbert.Segre.Collision.polarNodes],
+    "the polar Hasse edges of the finite quotient"),
+  (`FiniteHilbert.Segre.Collision.path_iff, #[
+    `FiniteHilbert.Segre.Collision.regular_finite,
+    `FiniteHilbert.Segre.Collision.below_cover,
+    `FiniteHilbert.Segre.Collision.elementary_iff,
+    `FiniteHilbert.reach_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.cover_iff],
+    "generation by elementary transfers and collisions"),
+  (`FiniteHilbert.Segre.Collision.chart_cover, #[
+    `FiniteHilbert.SymSq.Fixed.covers_profile,
+    `FiniteHilbert.SymSq.Fixed.regular_source,
+    `FiniteHilbert.Segre.Collision.fixed_iff],
+    "ordered cover descent in a regular chart"),
+  (`FiniteHilbert.Segre.Collision.ordered_polar_cover, #[
+    `FiniteHilbert.Segre.Collision.ordered_cover,
+    `FiniteHilbert.Segre.Collision.chart_cover,
+    `FiniteHilbert.Segre.Collision.covers_change,
+    `FiniteHilbert.SymSq.Minors.normalize,
+    `FiniteHilbert.Segre.Collision.polar_cover],
+    "forgetting the output basis with regular target"),
+  (`FiniteHilbert.Segre.Collision.query_polar_edge, #[
+    `FiniteHilbert.Segre.Collision.query_edge,
+    `FiniteHilbert.SymSq.Fixed.query_cover,
+    `FiniteHilbert.Segre.Collision.chart_cover,
+    `FiniteHilbert.Segre.Collision.polar_cover],
+    "sharpness on algebra and polar covers"),
+  (`FiniteHilbert.Segre.Four.Chart.good_iff, #[
+    `FiniteHilbert.Segre.Four.Chart.slopes,
+    `FiniteHilbert.Segre.Four.Chart.Good],
+    "the three excluded slopes"),
+  (`FiniteHilbert.Segre.Four.Chart.normalize_finite, #[
+    `FiniteHilbert.Segre.Four.Chart.normalize_of_value,
+    `FiniteHilbert.Segre.Four.Chart.good_iff],
+    "a normalization without poles"),
+  (`FiniteHilbert.Segre.Four.Chart.generic_normal, #[
+    `FiniteHilbert.Segre.Four.Chart.simple_normal,
+    `FiniteHilbert.Segre.Four.Chart.chart_match,
+    `FiniteHilbert.Segre.Four.Chart.normalize_finite],
+    "exhaustion of the simple classes"),
+  (`FiniteHilbert.Segre.Four.Chart.not_null, #[
+    `FiniteHilbert.Segre.Four.Chart.form_I,
+    `FiniteHilbert.Segre.Four.Chart.form_J],
+    "the two centred invariants"),
+  (`FiniteHilbert.Segre.Four.Chart.generic_iff, #[
+    `FiniteHilbert.Segre.Four.Chart.chart_value,
+    `FiniteHilbert.Segre.Four.Chart.form_has,
+    `FiniteHilbert.Segre.Four.Chart.not_null],
+    "the class of a simple diagonal pencil"),
+  (`FiniteHilbert.Segre.Four.Chart.label_eq, #[
+    `FiniteHilbert.Segre.Four.Chart.label_formula,
+    `FiniteHilbert.Segre.Four.Chart.form_I,
+    `FiniteHilbert.Segre.Four.Chart.form_J,
+    `FiniteHilbert.Segre.Four.Chart.not_null],
+    "clearing across the harmonic fibre"),
+  (`FiniteHilbert.Segre.Four.Chart.squares, #[
+    `FiniteHilbert.Segre.Four.Chart.factor,
+    `FiniteHilbert.Segre.Four.Chart.square_factor],
+    "the three rational transforms"),
+  (`FiniteHilbert.Segre.Four.Chart.separate, #[
+    `FiniteHilbert.Segre.Four.Chart.left,
+    `FiniteHilbert.Segre.Four.Chart.right],
+    "noncoincidence of opposite pairs"),
+  (`FiniteHilbert.Segre.Four.Chart.mates_count, #[
+    `FiniteHilbert.Segre.Four.Chart.mates_pair,
+    `FiniteHilbert.Segre.Four.Chart.mates_three,
+    `FiniteHilbert.Segre.Four.Chart.separate,
+    `FiniteHilbert.Segre.Four.Chart.pair_card],
+    "the centred solution count"),
+  (`FiniteHilbert.Segre.Four.Chart.fiber_count, #[
+    `FiniteHilbert.Segre.Four.Chart.generic_normal,
+    `FiniteHilbert.Segre.Four.Chart.centered_fiber,
+    `FiniteHilbert.Segre.Four.Chart.mates_count,
+    `FiniteHilbert.Segre.Four.Chart.zero_iff,
+    `FiniteHilbert.Segre.Four.Chart.pole_iff],
+    "the exact normalized fibre sizes"),
+  (`FiniteHilbert.Segre.Diagonal.kernel_rank, #[
+    `FiniteHilbert.Segre.Diagonal.restrict_bijective,
+    `FiniteHilbert.Segre.Diagonal.power_apply],
+    "coordinate restriction on a shifted kernel"),
+  (`FiniteHilbert.Segre.Diagonal.record, #[
+    `FiniteHilbert.Segre.Diagonal.kernel_rank,
+    `FiniteHilbert.Segre.Diagonal.profile_singles,
+    `FiniteHilbert.Segre.Diagonal.size_singles],
+    "the diagonal Segre record"),
+  (`FiniteHilbert.Segre.Diagonal.ratio_eq, #[
+    `FiniteHilbert.Segre.Diagonal.regular,
+    `FiniteHilbert.Segre.Diagonal.pencil,
+    `FiniteHilbert.Segre.Diagonal.operator],
+    "the prescribed diagonal ratio"),
+  (`FiniteHilbert.Segre.Diagonal.law_iff, #[
+    `FiniteHilbert.Segre.Diagonal.has,
+    `FiniteHilbert.Segre.Diagonal.ratio_eq,
+    `FiniteHilbert.Segre.Diagonal.record],
+    "the actual diagonal law"),
+  (`FiniteHilbert.Segre.Diagonal.products, #[
+    `FiniteHilbert.Segre.Diagonal.axis_product,
+    `FiniteHilbert.Segre.Diagonal.output_pair],
+    "the diagonal multiplication table"),
+  (`FiniteHilbert.Segre.Diagonal.injective_of_generic, #[
+    `FiniteHilbert.Segre.Diagonal.injective_of_le,
+    `FiniteHilbert.Segre.Diagonal.injective_of_card],
+    "distinctness forced by the target"),
+  (`FiniteHilbert.Segre.Four.Chart.family_count, #[
+    `FiniteHilbert.Segre.Four.Chart.family_iff,
+    `FiniteHilbert.Segre.Diagonal.law_iff,
+    `FiniteHilbert.Segre.Four.Chart.fiber_count],
+    "normalized law fibres"),
+  (`FiniteHilbert.Segre.Four.Chart.bad_iff, #[
+    `FiniteHilbert.Segre.Four.Chart.bad_class,
+    `FiniteHilbert.Segre.Four.Chart.chart_value,
+    `FiniteHilbert.Segre.Diagonal.law_iff],
+    "the repeated class"),
+  (`FiniteHilbert.Segre.Four.Chart.family_orbit, #[
+    `FiniteHilbert.Segre.Four.Chart.family_iff,
+    `FiniteHilbert.Segre.Four.Chart.bad_iff,
+    `FiniteHilbert.Segre.Four.Chart.special_iff],
+    "equality along the entire line"),
+  (`FiniteHilbert.Segre.Four.Chart.change_bijective, #[
+    `FiniteHilbert.Segre.Four.Chart.change_front,
+    `FiniteHilbert.Segre.Four.Chart.onOutputs],
+    "the change of radical basis"),
+  (`FiniteHilbert.Segre.Four.Chart.change_product, #[
+    `FiniteHilbert.Segre.Four.Chart.direction,
+    `FiniteHilbert.Segre.Four.Chart.scaled_product,
+    `HilbertModality.Pencil.law_apply],
+    "multiplicativity under the basis change"),
+  (`FiniteHilbert.Segre.Four.Chart.scaled_orbit, #[
+    `FiniteHilbert.Segre.Four.Chart.change_product,
+    `FiniteHilbert.Segre.Four.Chart.change_bijective],
+    "rescaling the generator axes"),
+  (`FiniteHilbert.Segre.Four.Chart.companion_orbit, #[
+    `FiniteHilbert.Segre.Four.Chart.ordinary_chart,
+    `FiniteHilbert.Segre.Four.Chart.pole_chart,
+    `FiniteHilbert.Segre.Four.Chart.family_of_directions],
+    "the companion chart at the pole"),
+  (`FiniteHilbert.Segre.Four.Chart.to_good, #[
+    `FiniteHilbert.Segre.Four.Chart.from_to,
+    `FiniteHilbert.Segre.Four.Chart.to_ne],
+    "the affine inverse and its exceptions"),
+  (`FiniteHilbert.Segre.Four.Chart.companion_fiber, #[
+    `FiniteHilbert.Segre.Four.Chart.in_companion,
+    `FiniteHilbert.Segre.Four.Chart.pole_mem,
+    `FiniteHilbert.Segre.Four.Chart.to_from,
+    `FiniteHilbert.Segre.Four.Chart.from_to],
+    "the extra harmonic parameter"),
+  (`FiniteHilbert.Segre.Four.Chart.companion_count, #[
+    `FiniteHilbert.Segre.Four.Chart.companion_fiber,
+    `FiniteHilbert.Segre.Four.Chart.fiber_count,
+    `FiniteHilbert.Segre.Four.Chart.from_inj],
+    "the three companion fibre sizes"),
+  (`FiniteHilbert.Segre.Four.Chart.six_bound, #[
+    `FiniteHilbert.Segre.Four.Chart.companion_possible,
+    `FiniteHilbert.Segre.Four.Chart.affine_count,
+    `FiniteHilbert.Segre.Four.Chart.companion_count],
+    "the uniform sharp bound"),
+  (`FiniteHilbert.Segre.Four.Chart.family_poly, #[
+    `FiniteHilbert.Segre.Four.Chart.family_apply,
+    `FiniteHilbert.Segre.Four.Chart.tensor_affine],
+    "affine linearity of the diagonal line"),
+  (`FiniteHilbert.Segre.Four.Chart.fiber_subset, #[
+    `FiniteHilbert.Segre.Four.Chart.centered_fiber,
+    `FiniteHilbert.Segre.Four.Chart.mates_subset,
+    `FiniteHilbert.Segre.Four.Chart.mates_three],
+    "simultaneous rationality"),
+  (`FiniteHilbert.Segre.Four.Chart.split_all, #[
+    `FiniteHilbert.Segre.Four.Chart.split_iff,
+    `FiniteHilbert.Segre.Four.Chart.chart_match,
+    `FiniteHilbert.Segre.Four.Chart.fiber_subset],
+    "the split spectrum criterion"),
+  (`FiniteHilbert.Segre.Four.Chart.real_root, #[
+    `FiniteHilbert.Segre.Four.Chart.real_denominator,
+    `FiniteHilbert.Segre.Four.Chart.difference],
+    "the real range of the parameter"),
+  (`FiniteHilbert.Segre.Four.Chart.finite_label, #[
+    `FiniteHilbert.Segre.Four.Chart.label_formula,
+    `FiniteHilbert.Segre.Four.Chart.equation_denominator],
+    "the exact cleared equation"),
+  (`FiniteHilbert.Segre.Four.Chart.Split.form, #[
+    `FiniteHilbert.Segre.Four.Chart.split_parameter,
+    `FiniteHilbert.Segre.Four.moving_form],
+    "descent from a split spectrum"),
+  (`FiniteHilbert.Segre.Four.Chart.split_real, #[
+    `FiniteHilbert.Segre.Four.Chart.split_real_value,
+    `FiniteHilbert.Segre.Four.Chart.real_root,
+    `FiniteHilbert.Segre.Four.Chart.split_harmonic,
+    `FiniteHilbert.Segre.Four.Chart.split_parameter],
+    "the real split locus"),
+  (`FiniteHilbert.Segre.Four.Chart.line_modality, #[
+    `HilbertModality.modalityAtLeast_one_of_family,
+    `HilbertModality.affineLine],
+    "the affine line criterion"),
+  (`FiniteHilbert.Segre.Four.Chart.line_infinite, #[
+    `FiniteHilbert.Segre.Four.Chart.companion_line,
+    `FiniteHilbert.Segre.Four.Chart.line_family,
+    `FiniteHilbert.Segre.Four.Chart.six_bound,
+    `FiniteHilbert.Segre.Four.Chart.line_modality,
+    `HilbertModality.Pencil.law_mem,
+    `HilbertModality.Pencil.law_poly],
+    "the companion modality witness"),
+  (`FiniteHilbert.Parameters.scalar_degree, #[
+    `FiniteHilbert.Parameters.scalar_tuple,
+    `FiniteHilbert.Parameters.conjugates_degree,
+    `FiniteHilbert.Parameters.conjugates_finite_extension],
+    "the degree of a scalar"),
+  (`FiniteHilbert.Parameters.StableScalars.degree_dvd, #[
+    `FiniteHilbert.Parameters.StableScalars.dvd,
+    `FiniteHilbert.Parameters.StableScalars.diff,
+    `FiniteHilbert.Parameters.scalar_degree],
+    "the common degree divisor"),
+  (`FiniteHilbert.Parameters.StableScalars.prime_point, #[
+    `FiniteHilbert.Parameters.StableScalars.dvd,
+    `FiniteHilbert.Parameters.StableScalars.orbit_dvd,
+    `FiniteHilbert.Parameters.scalar_one],
+    "the prime degree fixed point test"),
+  (`FiniteHilbert.Segre.Four.Chart.single_slope, #[
+    `FiniteHilbert.Segre.Four.Chart.slope_le,
+    `FiniteHilbert.Segre.Four.Chart.split_iff,
+    `FiniteHilbert.Segre.Four.Chart.slope_mem],
+    "the least field of the directions"),
+  (`FiniteHilbert.Segre.Four.Chart.degree_six, #[
+    `FiniteHilbert.Segre.Four.Chart.fiber_stable,
+    `FiniteHilbert.Segre.Four.Chart.degree_dvd,
+    `FiniteHilbert.Parameters.StableScalars.degree_dvd,
+    `FiniteHilbert.Segre.Four.Chart.fiber_count],
+    "the degree divisor for slope fields"),
+  (`FiniteHilbert.Segre.Four.Chart.squared_count, #[
+    `FiniteHilbert.Segre.Four.Chart.squared_eq,
+    `FiniteHilbert.Segre.Four.Chart.squared_pair,
+    `FiniteHilbert.Segre.Four.Chart.mates_three,
+    `FiniteHilbert.Segre.Four.Chart.separate],
+    "the odd number of centred squares"),
+  (`FiniteHilbert.Segre.Four.Chart.cubic_iff, #[
+    `FiniteHilbert.Segre.Four.Chart.finite_label,
+    `FiniteHilbert.Segre.Four.Chart.cubic,
+    `FiniteHilbert.Segre.Four.Chart.squared],
+    "the cubic root test"),
+  (`FiniteHilbert.Segre.Four.Chart.radical_sq, #[
+    `FiniteHilbert.Segre.Four.Chart.finite_label,
+    `FiniteHilbert.Segre.Four.Chart.equation_denominator,
+    `FiniteHilbert.Segre.Four.Chart.difference],
+    "the square root of the quadratic expression"),
+  (`FiniteHilbert.Segre.Four.Chart.split_two, #[
+    `FiniteHilbert.Segre.Four.Chart.root_iff,
+    `FiniteHilbert.Segre.Four.Chart.delta_iff,
+    `FiniteHilbert.Segre.Four.Chart.recover_mem,
+    `FiniteHilbert.Segre.Four.Chart.reconstruct],
+    "the joint splitting criterion"),
+  (`FiniteHilbert.Segre.Four.Chart.twice_dvd, #[
+    `FiniteHilbert.Segre.Four.Chart.square_degree,
+    `FiniteHilbert.Parameters.scalar_degree,
+    `FiniteHilbert.Parameters.scalar_one],
+    "the quadratic subextension"),
+  (`FiniteHilbert.Segre.Four.Chart.degree_three, #[
+    `FiniteHilbert.Segre.Four.Chart.square_generator,
+    `FiniteHilbert.Segre.Four.Chart.recover_mem,
+    `FiniteHilbert.Segre.Four.Chart.squared_count,
+    `FiniteHilbert.Parameters.StableScalars.degree_dvd],
+    "the odd degree case"),
+  (`FiniteHilbert.Segre.Four.Chart.root_degree_iff, #[
+    `FiniteHilbert.Segre.Four.Chart.root_degree,
+    `FiniteHilbert.Segre.Four.Chart.root_of_two,
+    `FiniteHilbert.Segre.Four.Chart.squared_odd,
+    `FiniteHilbert.Parameters.StableScalars.prime_point],
+    "the factor three of the degree"),
+  (`FiniteHilbert.Segre.Four.Chart.finite_degree, #[
+    `FiniteHilbert.Segre.Four.Chart.degree_three,
+    `FiniteHilbert.Segre.Four.Chart.degree_even,
+    `FiniteHilbert.Segre.Four.Chart.root_degree_iff,
+    `FiniteHilbert.Segre.Four.Chart.degree_six,
+    `FiniteHilbert.Segre.Four.Chart.split_two],
+    "the exact splitting degree"),
+  (`FiniteHilbert.Segre.Four.Chart.squared_recover, #[
+    `FiniteHilbert.Segre.Four.Chart.transform_identity,
+    `FiniteHilbert.Segre.Four.Chart.transform_square,
+    `FiniteHilbert.Segre.Four.Chart.zero_iff],
+    "reconstruction from two squares"),
+  (`FiniteHilbert.Segre.Four.Chart.sextic_roots, #[
+    `FiniteHilbert.Segre.Four.Chart.eval_sextic,
+    `FiniteHilbert.Segre.Four.Chart.finite_label,
+    `FiniteHilbert.Segre.Four.Chart.sextic_ne],
+    "the actual sextic over the ground field"),
+  (`FiniteHilbert.Segre.Four.Chart.cubic_splitting, #[
+    `FiniteHilbert.Segre.Four.Chart.adjoin_squares,
+    `FiniteHilbert.Segre.Four.Chart.cubic_roots,
+    `FiniteHilbert.Segre.Four.Chart.squared_recover],
+    "the ordinary cubic splitting field"),
+  (`FiniteHilbert.Segre.Four.Chart.slope_card, #[
+    `FiniteHilbert.Segre.Four.Chart.slope_finite,
+    `FiniteHilbert.Segre.Four.Chart.slope_galois,
+    `FiniteHilbert.Segre.Four.Chart.sextic_splitting],
+    "the Galois property of the slope field"),
+  (`FiniteHilbert.Parameters.StableScalars.full, #[
+    `FiniteHilbert.Parameters.StableScalars.faithful,
+    `FiniteHilbert.Parameters.StableScalars.action,
+    `FiniteHilbert.Parameters.StableScalars.aut_mem,
+    `FiniteHilbert.Parameters.extend_embedding],
+    "the full permutation criterion"),
+  (`FiniteHilbert.Segre.Four.Chart.six_permutations, #[
+    `FiniteHilbert.Segre.Four.Chart.ordinary_of_six,
+    `FiniteHilbert.Segre.Four.Chart.adjoin_squares,
+    `FiniteHilbert.Segre.Four.Chart.slope_card,
+    `FiniteHilbert.Parameters.StableScalars.full],
+    "the symmetric group of the three roots"),
+  (`FiniteHilbert.Segre.Four.Chart.rational_cases, #[
+    `FiniteHilbert.Segre.Four.Chart.integral_root,
+    `FiniteHilbert.Segre.Four.Chart.integer_cases],
+    "the integral rational-root argument"),
+  (`FiniteHilbert.Segre.Four.Chart.integral_test, #[
+    `FiniteHilbert.Segre.Four.Chart.from_prime,
+    `FiniteHilbert.Segre.Four.Chart.transformed_cubic,
+    `FiniteHilbert.Segre.Four.Chart.rational_cases],
+    "the integral slice of the cubic"),
+  (`FiniteHilbert.Segre.Four.Chart.integer_square, #[
+    `FiniteHilbert.Segre.Four.Chart.integral_square,
+    `FiniteHilbert.Segre.Four.Chart.from_prime],
+    "the integer square test"),
+  (`FiniteHilbert.Segre.Four.Chart.integral_degree, #[
+    `FiniteHilbert.Segre.Four.Chart.finite_degree,
+    `FiniteHilbert.Segre.Four.Chart.integral_test,
+    `FiniteHilbert.Segre.Four.Chart.integer_square,
+    `FiniteHilbert.Segre.Four.Chart.not_five],
+    "the full integral slice"),
+  (`FiniteHilbert.Segre.Four.Chart.Gives.rational, #[
+    `FiniteHilbert.Segre.Four.Chart.Gives.stable_fiber,
+    `FiniteHilbert.Segre.Four.Chart.label_action,
+    `FiniteHilbert.Segre.Four.Chart.images_twist,
+    `FiniteHilbert.Parameters.fixed_iff_mem],
+    "rationality of a stable configuration"),
+  (`FiniteHilbert.Segre.Four.Chart.Gives.exact_field, #[
+    `FiniteHilbert.Segre.Four.Chart.Gives.le,
+    `FiniteHilbert.Segre.Four.Chart.Gives.fixed_match,
+    `FiniteHilbert.Parameters.fixed_iff_mem],
+    "recovery from the ordered projective stabilizer"),
+  (`FiniteHilbert.Segre.Four.Chart.fixed_finite, #[
+    `FiniteHilbert.Segre.Four.Chart.fixed_identical,
+    `FiniteHilbert.BinaryForms.cross_iff,
+    `FiniteHilbert.BinaryForms.line_unique],
+    "finiteness of the exceptional fixed locus"),
+  (`FiniteHilbert.Segre.Four.Chart.fourth_finite, #[
+    `FiniteHilbert.Segre.Four.Chart.Gives.matching,
+    `FiniteHilbert.BinaryForms.images.fixed],
+    "the fourth-point fibres"),
+  (`FiniteHilbert.Segre.Four.Chart.fourth_recovery, #[
+    `FiniteHilbert.Segre.Four.Chart.Gives.rational,
+    `FiniteHilbert.Segre.Four.Chart.Gives.exact_field,
+    `FiniteHilbert.Segre.Four.Chart.ordered_fixed],
+    "recovery after adding a fourth point"),
+  (`FiniteHilbert.Segre.Four.Chart.infinite_classes, #[
+    `FiniteHilbert.Segre.Four.Chart.infinite_fourth,
+    `FiniteHilbert.Segre.Four.Chart.fourth_finite,
+    `FiniteHilbert.Segre.Four.Chart.fourth_recovery,
+    `FiniteHilbert.Segre.Four.Chart.exceptional_finite,
+    `FiniteHilbert.Segre.Four.generic_injective],
+    "infinite realization of a stable triple"),
+  (`FiniteHilbert.Segre.Four.Chart.opposite_classes, #[
+    `FiniteHilbert.Segre.Four.Chart.opposite_field,
+    `FiniteHilbert.Segre.Four.Chart.opposite_stable,
+    `FiniteHilbert.Segre.Four.Chart.infinite_classes],
+    "the opposite pair and zero"),
+  (`FiniteHilbert.Segre.Four.Chart.occurs_iff_infinite, #[
+    `FiniteHilbert.Segre.Four.Chart.triple_iff,
+    `FiniteHilbert.Segre.Four.Chart.classes_iff,
+    `FiniteHilbert.Segre.Four.Chart.slope_triple,
+    `FiniteHilbert.Segre.Four.Chart.infinite_classes],
+    "the empty or infinite alternative"),
+  (`FiniteHilbert.Segre.Four.Chart.rational_infinite, #[
+    `FiniteHilbert.Segre.Four.Chart.degree_infinite,
+    `FiniteHilbert.Segre.Four.Chart.rational_degrees,
+    `FiniteHilbert.Segre.Four.Chart.integral_degree,
+    `FiniteHilbert.Segre.Four.Chart.degree_six],
+    "all four rational degree strata"),
+  (`FiniteHilbert.Parameters.StableScalars.polynomial, #[
+    `FiniteHilbert.Parameters.StableScalars.product,
+    `FiniteHilbert.Parameters.fixed_iff_mem,
+    `FiniteHilbert.Dense.distinctProduct_separable],
+    "the polynomial associated with a stable set"),
+  (`FiniteHilbert.Segre.Four.Chart.cubic_occurs, #[
+    `FiniteHilbert.Segre.Four.Chart.occurs_iff_infinite,
+    `FiniteHilbert.Segre.Four.Chart.cubic_field_iff,
+    `FiniteHilbert.Parameters.StableScalars.polynomial,
+    `FiniteHilbert.Parameters.roots_stable],
+    "the cubic field characterization"),
+  (`FiniteHilbert.Segre.Four.Chart.field_line, #[
+    `FiniteHilbert.Segre.Four.Chart.cubic_field_iff,
+    `FiniteHilbert.Segre.Four.Chart.fourth_line,
+    `FiniteHilbert.Segre.Four.Chart.fourth_finite,
+    `FiniteHilbert.Segre.Four.Chart.fourth_recovery],
+    "a base-field parameter with finite fibres"),
+  (`FiniteHilbert.Segre.Four.Chart.field_cardinality, #[
+    `FiniteHilbert.Segre.Four.Chart.field_line,
+    `FiniteHilbert.BinaryForms.card_of_parameters,
+    `FiniteHilbert.BinaryForms.models_algebraic,
+    `FiniteHilbert.Segre.Four.Chart.class_form],
+    "exact cardinality by field"),
+  (`FiniteHilbert.Segre.Four.Chart.polar_class, #[
+    `FiniteHilbert.Segre.Four.Chart.field_arrow,
+    `FiniteHilbert.Segre.Four.Chart.class_form,
+    `FiniteHilbert.SymSq.DualPair.form_iff],
+    "descent and the polar Hasse edge"),
+  (`FiniteHilbert.Segre.Collision.Thin.dominates, #[
+    `FiniteHilbert.Segre.Collision.min_total_le,
+    `FiniteHilbert.Segre.Deformation.Dominates.totals],
+    "cyclic dominance"),
+  (`FiniteHilbert.Segre.Collision.Thin.regular_iff, #[
+    `FiniteHilbert.Segre.Collision.Thin.ranked,
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff,
+    `FiniteHilbert.Segre.Collision.Thin.dominates],
+    "the cyclic determinant criterion"),
+  (`FiniteHilbert.Segre.Collision.reduced_perm, #[
+    `FiniteHilbert.Segre.Collision.reduced_total,
+    `FiniteHilbert.Segre.Collision.min_total_le,
+    `FiniteHilbert.Segre.profile_iff],
+    "simple multiplicities"),
+  (`FiniteHilbert.Segre.Collision.simple_weights, #[
+    `FiniteHilbert.Segre.Collision.exception_total,
+    `FiniteHilbert.Segre.Collision.reduced_total],
+    "the two collision masses"),
+  (`FiniteHilbert.Segre.Collision.simple_le, #[
+    `FiniteHilbert.Segre.Collision.Thin.regular_iff,
+    `FiniteHilbert.Segre.Collision.reduced_perm,
+    `FiniteHilbert.Segre.Collision.simple_weights],
+    "the simple regular order"),
+  (`FiniteHilbert.Segre.Collision.pair_le, #[
+    `FiniteHilbert.Segre.Collision.Thin.regular_iff,
+    `FiniteHilbert.Segre.Collision.pair_total,
+    `FiniteHilbert.Segre.Collision.pair_rep],
+    "the cyclic pair order"),
+  (`FiniteHilbert.Segre.Collision.simple_cover, #[
+    `FiniteHilbert.Segre.Collision.simple_lt,
+    `FiniteHilbert.Segre.Collision.firstPair_lt,
+    `FiniteHilbert.SingularPencil.lower],
+    "the unique regular cover"),
+  (`FiniteHilbert.Segre.Collision.parts_iff, #[
+    `FiniteHilbert.Segre.Collision.parts_count],
+    "the local partitions"),
+  (`FiniteHilbert.Segre.Collision.label_total, #[
+    `FiniteHilbert.Segre.Collision.label_parts,
+    `FiniteHilbert.Segre.Collision.parts_sum],
+    "the labelled partition totals"),
+  (`FiniteHilbert.Segre.Collision.label_admissible, #[
+    `FiniteHilbert.Segre.Collision.parts_card,
+    `FiniteHilbert.Segre.Collision.card_parts_lt],
+    "the excluded partition"),
+  (`FiniteHilbert.Segre.Collision.duo_rep, #[
+    `FiniteHilbert.Segre.Collision.duoList,
+    `FiniteHilbert.Segre.Collision.duo_roots,
+    `FiniteHilbert.Segre.Collision.admissible_of_two],
+    "two-root realizations"),
+  (`FiniteHilbert.Segre.Collision.duo_eq, #[
+    `FiniteHilbert.Segre.Collision.duo_rep,
+    `FiniteHilbert.Segre.Collision.duo_match,
+    `FiniteHilbert.Segre.Represents.eq_iff],
+    "the independence of positions"),
+  (`FiniteHilbert.Segre.Collision.duo_eq_iff, #[
+    `FiniteHilbert.Segre.Collision.duo_perm,
+    `FiniteHilbert.Segre.Collision.duo_match,
+    `FiniteHilbert.Segre.Collision.parts_iff],
+    "the two-root identification"),
+  (`FiniteHilbert.Segre.Collision.unordered_apply, #[
+    `FiniteHilbert.Segre.Collision.unorderedPair,
+    `FiniteHilbert.Segre.Collision.duo_eq_iff],
+    "the unordered pair"),
+  (`FiniteHilbert.Segre.Collision.recover_duo, #[
+    `FiniteHilbert.Segre.Collision.duo_eq,
+    `FiniteHilbert.Segre.Collision.parts_zero,
+    `FiniteHilbert.Segre.Collision.partitionAt],
+    "partition recovery"),
+  (`FiniteHilbert.Segre.Collision.pair_range, #[
+    `FiniteHilbert.Segre.Collision.recover_duo,
+    `FiniteHilbert.Segre.Collision.recover_one,
+    `FiniteHilbert.Segre.Collision.one_below,
+    `FiniteHilbert.Segre.Collision.duo_below,
+    `FiniteHilbert.Segre.Collision.pair_le],
+    "the disjoint decomposition"),
+  (`FiniteHilbert.Segre.Collision.duo_count_eq, #[
+    `FiniteHilbert.Segre.Collision.unorderedPair,
+    `FiniteHilbert.Segre.Collision.count_range],
+    "the symmetric count"),
+  (`FiniteHilbert.Segre.Collision.cyclic_count, #[
+    `FiniteHilbert.Segre.Collision.pair_range,
+    `FiniteHilbert.Segre.Collision.pair_disjoint,
+    `FiniteHilbert.Segre.Collision.one_count,
+    `FiniteHilbert.Segre.Collision.duo_count_eq,
+    `FiniteHilbert.Segre.Collision.duo_count_ne],
+    "the cyclic pair count"),
+  (`FiniteHilbert.Segre.Collision.simple_count, #[
+    `FiniteHilbert.Segre.Collision.simple_below,
+    `FiniteHilbert.Segre.Collision.first_count,
+    `FiniteHilbert.Segre.Collision.partCount_pos],
+    "the simple count"),
+  (`FiniteHilbert.Segre.Collision.partCount_eq, #[
+    `FiniteHilbert.Segre.Collision.listedEquiv,
+    `FiniteHilbert.Segre.Collision.listPartition_inj,
+    `FiniteHilbert.BinaryForms.Exact.mem_partitions],
+    "the partition enumerator"),
+  (`FiniteHilbert.Segre.Collision.generic_count, #[
+    `FiniteHilbert.Segre.Collision.simple_count,
+    `FiniteHilbert.Segre.Collision.small_counts,
+    `FiniteHilbert.Segre.Four.simple_represents],
+    "the small counts"),
+  (`FiniteHilbert.Segre.Collision.descending_ranked, #[
+    `FiniteHilbert.Segre.Collision.rows_ranked,
+    `FiniteHilbert.Segre.Collision.rowsAt],
+    "descending partition rows"),
+  (`FiniteHilbert.Segre.Collision.Ranked.local_iff, #[
+    `FiniteHilbert.Segre.Collision.Ranked.cut_eq,
+    `FiniteHilbert.Segre.Collision.Ranked.cut_le,
+    `FiniteHilbert.Segre.Collision.Ranked.contact],
+    "the local cut test"),
+  (`FiniteHilbert.Segre.Collision.partProfile_iff, #[
+    `FiniteHilbert.Segre.Collision.descending_profile,
+    `FiniteHilbert.Segre.Collision.Ranked.local_iff,
+    `FiniteHilbert.Segre.Collision.partTail_eq],
+    "the two partition tests"),
+  (`FiniteHilbert.Segre.Collision.Ranked.duo_tail, #[
+    `FiniteHilbert.Segre.Collision.Ranked.local_part,
+    `FiniteHilbert.Segre.Collision.support_drop,
+    `FiniteHilbert.Segre.sum_total_iff],
+    "the residual lengths of a pair"),
+  (`FiniteHilbert.Segre.Collision.cross_order, #[
+    `FiniteHilbert.Segre.Collision.one_model,
+    `FiniteHilbert.Segre.Collision.duo_model,
+    `FiniteHilbert.Segre.Collision.Ranked.single_iff],
+    "the comparison across layers"),
+  (`FiniteHilbert.Segre.Collision.cross_cover, #[
+    `FiniteHilbert.Segre.Collision.cross_order,
+    `FiniteHilbert.Segre.Collision.Ranked.drop_iff,
+    `FiniteHilbert.Segre.Collision.Ranked.duo_tail],
+    "the equality for a collision cover"),
+  (`FiniteHilbert.Segre.Collision.addRows_sorted, #[
+    `FiniteHilbert.Segre.Collision.addRows_le,
+    `FiniteHilbert.Segre.Collision.addRows],
+    "the row sum"),
+  (`FiniteHilbert.Segre.Collision.tail_add, #[
+    `FiniteHilbert.Segre.Collision.descending_add,
+    `FiniteHilbert.Segre.Collision.addRows_drop,
+    `FiniteHilbert.Segre.Collision.addRows_sum],
+    "the tails of a sum"),
+  (`FiniteHilbert.Segre.Collision.combined_iff, #[
+    `FiniteHilbert.Segre.Collision.combined_arrow,
+    `FiniteHilbert.Segre.Collision.cross_unique,
+    `FiniteHilbert.Segre.Collision.tail_add],
+    "the unique edge across the layers"),
+  (`FiniteHilbert.Segre.Collision.partitionEdge_iff, #[
+    `FiniteHilbert.Segre.Collision.partitionEdge,
+    `FiniteHilbert.Segre.Collision.partition_le,
+    `FiniteHilbert.Segre.Collision.partTail_injective],
+    "the intrinsic dominance covers"),
+  (`FiniteHilbert.Segre.Collision.FixedTotals.cover, #[
+    `FiniteHilbert.Segre.Collision.FixedTotals.profile_cover,
+    `FiniteHilbert.Segre.Collision.fixed_iff,
+    `FiniteHilbert.Segre.Deformation.Dominates.totals],
+    "cover reflection with fixed multiplicities"),
+  (`FiniteHilbert.Segre.Collision.one_arrow, #[
+    `FiniteHilbert.Segre.Collision.single_fixed,
+    `FiniteHilbert.Segre.Collision.FixedTotals.cover,
+    `FiniteHilbert.Segre.Collision.one_order],
+    "the one-root arrows"),
+  (`FiniteHilbert.Segre.Collision.product_cover, #[
+    `FiniteHilbert.Segre.Collision.duo_fixed,
+    `FiniteHilbert.Segre.Collision.FixedTotals.cover,
+    `Prod.covBy_iff],
+    "the product rule"),
+  (`FiniteHilbert.Segre.Collision.duo_routes, #[
+    `FiniteHilbert.Segre.Collision.aligned_profiles,
+    `FiniteHilbert.Segre.Collision.pair_zero_one,
+    `FiniteHilbert.Segre.Collision.partProfile_iff],
+    "the two root alignments"),
+  (`FiniteHilbert.Segre.Collision.duo_order, #[
+    `FiniteHilbert.Segre.Collision.duo_routes,
+    `FiniteHilbert.Segre.Collision.product_le,
+    `FiniteHilbert.Segre.Collision.duo_swap],
+    "the order after exchange"),
+  (`FiniteHilbert.Segre.Collision.unordered_arrow, #[
+    `FiniteHilbert.Segre.Collision.product_arrow,
+    `FiniteHilbert.Segre.Collision.product_cover,
+    `FiniteHilbert.Segre.Collision.unordered_le,
+    `FiniteHilbert.Segre.Collision.duo_swap],
+    "the unordered arrows"),
+  (`FiniteHilbert.Segre.Collision.count_inside, #[
+    `FiniteHilbert.Segre.Collision.arrows,
+    `FiniteHilbert.Segre.Collision.inside,
+    `FiniteHilbert.Edges],
+    "the count in a range"),
+  (`FiniteHilbert.Segre.Collision.layer_count, #[
+    `FiniteHilbert.Segre.Collision.across_count,
+    `FiniteHilbert.Segre.Collision.finite_arrows],
+    "the crossing contribution"),
+  (`FiniteHilbert.Segre.Collision.product_count, #[
+    `FiniteHilbert.Segre.Collision.productSteps,
+    `FiniteHilbert.Segre.Collision.leftStep,
+    `FiniteHilbert.Segre.Collision.rightStep],
+    "the product count"),
+  (`FiniteHilbert.Segre.Collision.exchange_count, #[
+    `FiniteHilbert.Segre.Collision.exchange_injective,
+    `Prod.covBy_iff],
+    "counting through the exchange quotient"),
+  (`FiniteHilbert.Segre.Collision.duo_edges, #[
+    `FiniteHilbert.Segre.Collision.duo_edges_ne,
+    `FiniteHilbert.Segre.Collision.duo_edges_eq,
+    `FiniteHilbert.Segre.Collision.product_count,
+    `FiniteHilbert.Segre.Collision.exchange_count],
+    "the two-root edges"),
+  (`FiniteHilbert.Segre.Collision.column_edge, #[
+    `FiniteHilbert.Segre.Collision.column_le,
+    `FiniteHilbert.Segre.Collision.near_ne,
+    `FiniteHilbert.Segre.Collision.near_le],
+    "the unique cover of the column"),
+  (`FiniteHilbert.Segre.Collision.count_delete_bottom, #[
+    `FiniteHilbert.Segre.Collision.inside_univ,
+    `FiniteHilbert.Segre.Collision.count_inside],
+    "the bottom correction"),
+  (`FiniteHilbert.Segre.Collision.one_edges, #[
+    `FiniteHilbert.Segre.Collision.subtype_count,
+    `FiniteHilbert.Segre.Collision.count_delete_bottom,
+    `FiniteHilbert.Segre.Collision.column_edge,
+    `FiniteHilbert.Segre.Collision.one_arrow],
+    "the one-root edges"),
+  (`FiniteHilbert.Segre.Collision.cyclic_edges, #[
+    `FiniteHilbert.Segre.Collision.pair_range,
+    `FiniteHilbert.Segre.Collision.layer_count,
+    `FiniteHilbert.Segre.Collision.one_target,
+    `FiniteHilbert.Segre.Collision.one_edges,
+    `FiniteHilbert.Segre.Collision.duo_edges],
+    "all cyclic pair edges"),
+  (`FiniteHilbert.Segre.Collision.simple_numbers, #[
+    `FiniteHilbert.Segre.Collision.simple_count,
+    `FiniteHilbert.Segre.Collision.simple_edges,
+    `FiniteHilbert.Segre.Collision.cyclic_edges,
+    `FiniteHilbert.Segre.Collision.simple_cover],
+    "the simple diagram totals"),
+  (`FiniteHilbert.Segre.Collision.polar_simple, #[
+    `FiniteHilbert.Segre.Collision.polar_numbers,
+    `FiniteHilbert.Segre.Collision.polar_below_cover,
+    `FiniteHilbert.Segre.Collision.regular_edges,
+    `FiniteHilbert.Segre.Collision.simple_numbers],
+    "the polar diagram totals"),
+  (`FiniteHilbert.Segre.Collision.transfer_iff, #[
+    `FiniteHilbert.Segre.Collision.single_fixed,
+    `FiniteHilbert.Segre.Deformation.profile_cover_iff,
+    `FiniteHilbert.Segre.Collision.block_at],
+    "the endpoints of a transfer"),
+  (`FiniteHilbert.Segre.Collision.Transfer.realize, #[
+    `FiniteHilbert.Segre.Collision.single_fixed,
+    `FiniteHilbert.Segre.Deformation.pair_of_blocks,
+    `FiniteHilbert.Segre.Deformation.move_of_pair],
+    "the destination partition"),
+  (`FiniteHilbert.Segre.Collision.transfer_part, #[
+    `FiniteHilbert.Segre.Collision.transfer_gap,
+    `FiniteHilbert.Segre.Collision.HasPart],
+    "the movable sizes"),
+  (`FiniteHilbert.Segre.Collision.partEdges_sum, #[
+    `FiniteHilbert.Segre.Collision.marked_bijective,
+    `FiniteHilbert.Segre.Collision.MovesTo.endpoints,
+    `FiniteHilbert.Segre.Collision.Transfer.unique_lower],
+    "indexing by the larger part"),
+  (`FiniteHilbert.Segre.Collision.prescribed_count, #[
+    `FiniteHilbert.Segre.Collision.addParts_bijective,
+    `FiniteHilbert.Segre.Collision.containing_sum],
+    "removal of prescribed parts"),
+  (`FiniteHilbert.Segre.Collision.atPair_count, #[
+    `FiniteHilbert.Segre.Collision.atSize_count,
+    `FiniteHilbert.Segre.Collision.prescribed_count],
+    "consecutive pairs"),
+  (`FiniteHilbert.Segre.Collision.triple_succ, #[
+    `FiniteHilbert.Segre.Collision.atPair_count,
+    `FiniteHilbert.Segre.Collision.prescribed_count],
+    "consecutive triples"),
+  (`FiniteHilbert.Segre.Collision.size_balance, #[
+    `FiniteHilbert.Segre.Collision.marked_balance,
+    `FiniteHilbert.Segre.Collision.partEdges_sum,
+    `FiniteHilbert.Segre.Collision.atSize_count,
+    `FiniteHilbert.Segre.Collision.atPair_count],
+    "the contribution of each size"),
+  (`FiniteHilbert.Segre.Collision.triple_shifts, #[
+    `FiniteHilbert.Segre.Collision.triple_zero,
+    `FiniteHilbert.Segre.Collision.triple_succ,
+    `FiniteHilbert.Segre.Collision.shift_zero],
+    "the shifts by multiples of three"),
+  (`FiniteHilbert.Segre.Collision.partition_edge_formula, #[
+    `FiniteHilbert.Segre.Collision.size_balance,
+    `FiniteHilbert.Segre.Collision.odd_even_shifts,
+    `FiniteHilbert.Segre.Collision.triple_shifts],
+    "the dominance edge formula"),
+  (`FiniteHilbert.Segre.Collision.restricted_base, #[
+    `FiniteHilbert.Segre.Collision.restricted_empty],
+    "the initial row"),
+  (`FiniteHilbert.Segre.Collision.restricted_rec, #[
+    `FiniteHilbert.Segre.Collision.restricted_split,
+    `FiniteHilbert.Segre.Collision.insertPart,
+    `FiniteHilbert.Segre.Collision.omitPart],
+    "the partition recurrence"),
+  (`FiniteHilbert.Segre.Collision.countRow_spec, #[
+    `FiniteHilbert.Segre.Collision.countRow_size,
+    `FiniteHilbert.Segre.Collision.restricted_base,
+    `FiniteHilbert.Segre.Collision.restricted_rec],
+    "the dynamic row"),
+  (`FiniteHilbert.Segre.Collision.table_spec, #[
+    `FiniteHilbert.Segre.Collision.countRows_spec,
+    `FiniteHilbert.Segre.Collision.countRow_spec,
+    `FiniteHilbert.Segre.Collision.restricted_one],
+    "the complete partition table"),
+  (`FiniteHilbert.Segre.Collision.tableEdges_spec, #[
+    `FiniteHilbert.Segre.Collision.tableShift_spec,
+    `FiniteHilbert.Segre.Collision.partition_edge_formula,
+    `FiniteHilbert.Segre.Collision.table_spec],
+    "the executable edge count"),
+  (`FiniteHilbert.Segre.Collision.pairStats_spec, #[
+    `FiniteHilbert.Segre.Collision.cyclic_count,
+    `FiniteHilbert.Segre.Collision.cyclic_edges,
+    `FiniteHilbert.Segre.Collision.tableEdges_spec],
+    "the cyclic pair calculator"),
+  (`FiniteHilbert.Segre.Collision.simpleStats_spec, #[
+    `FiniteHilbert.Segre.Collision.simple_two,
+    `FiniteHilbert.Segre.Collision.pairStats_spec,
+    `FiniteHilbert.Segre.Collision.simple_count,
+    `FiniteHilbert.Segre.Collision.simple_edges],
+    "the simple calculator"),
+  (`FiniteHilbert.Segre.Collision.generic_numbers, #[
+    `FiniteHilbert.Segre.Collision.simpleStats_spec,
+    `FiniteHilbert.Segre.Four.simple_represents],
+    "the quaternary example"),
+  (`FiniteHilbert.Segre.Collision.mem_names, #[
+    `FiniteHilbert.Segre.Collision.listPartition,
+    `FiniteHilbert.BinaryForms.Exact.mem_partitions,
+    `FiniteHilbert.Segre.Collision.descending_coe],
+    "the decreasing partition names"),
+  (`FiniteHilbert.Segre.Collision.MovesTo.name, #[
+    `FiniteHilbert.Segre.Collision.MovesTo.change_parts,
+    `List.perm_orderedInsert],
+    "the transfer on lists"),
+  (`FiniteHilbert.Segre.Collision.mem_children, #[
+    `FiniteHilbert.Segre.Collision.transfer_iff,
+    `FiniteHilbert.Segre.Collision.Transfer.realize,
+    `FiniteHilbert.Segre.Collision.MovesTo.name],
+    "the partition neighbor test"),
+  (`FiniteHilbert.Segre.Collision.duoKey_eq, #[
+    `FiniteHilbert.Segre.Collision.duo_eq_iff,
+    `FiniteHilbert.Segre.Collision.pairKey_eq],
+    "the equality test on keys"),
+  (`FiniteHilbert.Segre.Collision.mem_oneKeys, #[
+    `FiniteHilbert.Segre.Collision.mem_names,
+    `FiniteHilbert.Segre.Collision.card_parts_lt],
+    "the one-root list"),
+  (`FiniteHilbert.Segre.Collision.duoKeys_nodup, #[
+    `FiniteHilbert.Segre.Collision.names_nodup,
+    `FiniteHilbert.Segre.Collision.pairKey_eq,
+    `FiniteHilbert.Segre.Collision.name_size],
+    "the absence of duplicate two-root keys"),
+  (`FiniteHilbert.Segre.Collision.mem_datumNodes, #[
+    `FiniteHilbert.Segre.Collision.pair_range,
+    `FiniteHilbert.Segre.Collision.datumNode],
+    "the range of the parametrization"),
+  (`FiniteHilbert.Segre.Collision.lower_pair, #[
+    `FiniteHilbert.Segre.Collision.addRows_comm,
+    `FiniteHilbert.Segre.Collision.nextPairs_comm],
+    "the symmetric neighbor rule"),
+  (`FiniteHilbert.Segre.Collision.mem_duoNeighbors, #[
+    `FiniteHilbert.Segre.Collision.mem_nextPairs,
+    `FiniteHilbert.Segre.Collision.ordered_arrow,
+    `FiniteHilbert.Segre.Collision.unordered_arrow,
+    `FiniteHilbert.Segre.Collision.product_arrow],
+    "the two-root rows"),
+  (`FiniteHilbert.Segre.Collision.lower_datum, #[
+    `FiniteHilbert.Segre.Collision.lower_single,
+    `FiniteHilbert.Segre.Collision.lower_duo,
+    `FiniteHilbert.Segre.Collision.no_return,
+    `FiniteHilbert.Segre.Collision.combined_iff],
+    "the full cyclic rows"),
+  (`FiniteHilbert.Segre.Collision.descendKeys, #[
+    `FiniteHilbert.Segre.Collision.KeyModel,
+    `Classical.choose],
+    "the descent of the labeling"),
+  (`FiniteHilbert.Segre.Collision.cyclicKeyModel, #[
+    `FiniteHilbert.Segre.Collision.duo_top,
+    `FiniteHilbert.Segre.Collision.descendKeys,
+    `FiniteHilbert.Segre.Collision.lower_datum,
+    `FiniteHilbert.Segre.Collision.mem_cyclicKeys,
+    `FiniteHilbert.Segre.Collision.datum_eq],
+    "the cyclic diagram certificate"),
+  (`FiniteHilbert.Segre.Collision.extendNodes, #[
+    `FiniteHilbert.Segre.Collision.simple_below,
+    `FiniteHilbert.Segre.Collision.extendNode],
+    "the one-vertex extension"),
+  (`FiniteHilbert.Segre.Collision.simpleKeyModel, #[
+    `FiniteHilbert.Segre.Collision.cyclicKeyModel,
+    `FiniteHilbert.Segre.Collision.simple_two,
+    `FiniteHilbert.Segre.Collision.extendLower,
+    `FiniteHilbert.Segre.Collision.simple_cover],
+    "the simple diagram certificate"),
+  (`FiniteHilbert.Segre.Collision.KeyModel.step, #[
+    `FiniteHilbert.Segre.Collision.KeyModel.steps,
+    `FiniteHilbert.Segre.Collision.mem_keyArrows],
+    "the edge-list interpretation"),
+  (`FiniteHilbert.Segre.Collision.KeyModel.lengths, #[
+    `FiniteHilbert.Segre.Collision.KeyModel.vertices_length,
+    `FiniteHilbert.Segre.Collision.KeyModel.arrows_length,
+    `Set.ncard_congr],
+    "the two list lengths"),
+  (`FiniteHilbert.Segre.Collision.KeyModel.path, #[
+    `FiniteHilbert.Segre.Collision.below_cover,
+    `FiniteHilbert.reach_iff,
+    `FiniteHilbert.Segre.Collision.KeyModel.step],
+    "reachability in the regular diagram"),
+  (`FiniteHilbert.Segre.Collision.simpleDiagram_correct, #[
+    `FiniteHilbert.Segre.Collision.simpleKeyModel,
+    `FiniteHilbert.Segre.Collision.simpleStats_spec,
+    `FiniteHilbert.Segre.Collision.KeyModel.correct,
+    `FiniteHilbert.Segre.Collision.KeyModel.path],
+    "the diagram and count commands"),
+  (`FiniteHilbert.Segre.Collision.KeyModel.polar, #[
+    `FiniteHilbert.Segre.Collision.polarIso,
+    `FiniteHilbert.Segre.Collision.polar_numbers,
+    `FiniteHilbert.Segre.Collision.polar_below_cover,
+    `FiniteHilbert.Segre.Collision.KeyModel.path],
+    "the polar interpretation of the computed rows"),
+  (`FiniteHilbert.Segre.Collision.equal_pair_sizes, #[
+    `FiniteHilbert.Segre.Collision.cyclicDiagram_correct,
+    `FiniteHilbert.Segre.Collision.pairStats],
+    "the symmetric example"),
+  (`FiniteHilbert.Segre.Collision.readRegular_valid, #[
+    `FiniteHilbert.Segre.Collision.readRegular_iff,
+    `FiniteHilbert.Segre.Collision.RegCommand.read_args],
+    "the domain of the regular commands"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.realized, #[
+    `FiniteHilbert.Segre.Diagonal.ofSlopes,
+    `FiniteHilbert.Segre.Diagonal.represents],
+    "existence for both kinds of input"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.sizes, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.diagram,
+    `FiniteHilbert.Segre.Collision.RegCommand.realized,
+    `FiniteHilbert.Segre.Collision.cyclicDiagram_correct,
+    `FiniteHilbert.Segre.Collision.simpleDiagram_correct],
+    "the agreement of both evaluation methods"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.edges_eq, #[
+    `FiniteHilbert.Segre.Collision.keyArrows,
+    `FiniteHilbert.Segre.Collision.RegCommand.rows,
+    `FiniteHilbert.Segre.Collision.RegKey.write],
+    "the nested integer labels"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.distinct, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.edges_eq,
+    `FiniteHilbert.Segre.Collision.writePair_injective,
+    `FiniteHilbert.Segre.Collision.RegKey.write_injective],
+    "the encoded output without repetitions"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.lift_path, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.mem_edge,
+    `FiniteHilbert.Segre.Collision.RegKey.write_injective],
+    "the equivalence of encoded paths"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.model, #[
+    `FiniteHilbert.Segre.Collision.simpleKeyModel_top,
+    `FiniteHilbert.Segre.Collision.cyclicKeyModel],
+    "the top key of every command"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.output, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.written,
+    `FiniteHilbert.Segre.Collision.RegCommand.model,
+    `FiniteHilbert.Segre.Collision.RegCommand.lift_path,
+    `FiniteHilbert.Segre.Collision.RegCommand.counts_correct,
+    `FiniteHilbert.Segre.Collision.RegCommand.distinct],
+    "the machine-readable diagram on algebra classes"),
+  (`FiniteHilbert.Segre.Collision.RegCommand.polar_output, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.written,
+    `FiniteHilbert.Segre.Collision.polarIso_spec,
+    `FiniteHilbert.Segre.Collision.polar_below_cover,
+    `FiniteHilbert.Segre.Collision.polar_numbers],
+    "the encoded diagram after polarity"),
+  (`FiniteHilbert.Segre.Collision.generic_written, #[
+    `FiniteHilbert.Segre.Collision.RegCommand.written,
+    `FiniteHilbert.Segre.Four.simple_represents],
+    "the simple quaternary example"),
+  (`FiniteHilbert.Segre.Compression.residue_multiple, #[
+    `FiniteHilbert.Segre.Collision.residue_mk,
+    `Polynomial.coeff_mul_of_natDegree_le],
+    "residues in a larger quotient"),
+  (`FiniteHilbert.Segre.Compression.residue_equal, #[
+    `FiniteHilbert.Segre.Compression.residue_split,
+    `FiniteHilbert.Segre.Compression.residue_small],
+    "Bézout matching of low moments"),
+  (`FiniteHilbert.Segre.Compression.weighted_injective, #[
+    `FiniteHilbert.Segre.Collision.product_injective,
+    `FiniteHilbert.Segre.Compression.weighted],
+    "nondegeneracy after a unit twist"),
+  (`FiniteHilbert.Segre.Compression.recover_short, #[
+    `FiniteHilbert.Segre.Compression.embedShort_eq,
+    `FiniteHilbert.Segre.Compression.unit_of_bezout],
+    "recovery of reduced representatives"),
+  (`FiniteHilbert.Segre.Compression.compress_pair, #[
+    `FiniteHilbert.Segre.Compression.compress_moment,
+    `FiniteHilbert.Segre.Compression.residue_equal,
+    `FiniteHilbert.Segre.Compression.recover_short],
+    "simultaneous compression of two moments"),
+  (`FiniteHilbert.Segre.Compression.Cut.trans, #[
+    `FiniteHilbert.Segre.Compression.Cut.pull,
+    `FiniteHilbert.SymSq.restrict_poly],
+    "composition of ordered restrictions"),
+  (`FiniteHilbert.Segre.Compression.cut_iff, #[
+    `FiniteHilbert.Segre.Compression.singular_input,
+    `FiniteHilbert.SymSq.perturb_good],
+    "ordered congruence in equal size"),
+  (`FiniteHilbert.Segre.Compression.display_has, #[
+    `FiniteHilbert.Segre.Compression.weighted_injective,
+    `FiniteHilbert.Segre.Compression.display_eq],
+    "weighted symmetric realization"),
+  (`FiniteHilbert.Segre.Compression.cyclic_coordinates, #[
+    `FiniteHilbert.Segre.Compression.packed_display,
+    `FiniteHilbert.Segre.Collision.cyclic_record],
+    "unit-weight coordinates for cyclic pencils"),
+  (`FiniteHilbert.Segre.Compression.exact_compression, #[
+    `FiniteHilbert.Segre.Compression.cyclic_coordinates,
+    `FiniteHilbert.Segre.Compression.compress_tensor],
+    "injective compression with coprime spectra"),
+  (`FiniteHilbert.Segre.Compression.separated_poly, #[
+    `FiniteHilbert.Segre.Compression.separated_factor,
+    `FiniteHilbert.Segre.Collision.row_factor],
+    "coprimeness of the two record polynomials"),
+  (`FiniteHilbert.Segre.Compression.regularAway_iff, #[
+    `FiniteHilbert.Segre.Compression.off_support,
+    `FiniteHilbert.Segre.Compression.ratio_at],
+    "finite regularity test"),
+  (`FiniteHilbert.Segre.Compression.cut_away, #[
+    `FiniteHilbert.Segre.Compression.cut_separated,
+    `FiniteHilbert.Segre.Compression.regularAway_iff,
+    `FiniteHilbert.Segre.Compression.exact_compression],
+    "ordered limits at disjoint spectra"),
+  (`FiniteHilbert.Segre.Compression.regular_direction, #[
+    `FiniteHilbert.SymSq.perturb_good,
+    `FiniteHilbert.Congruence.Regular.pairing],
+    "perturbation at one functional"),
+  (`FiniteHilbert.Segre.Compression.regularAway_induction, #[
+    `FiniteHilbert.Segre.Compression.away_direction,
+    `FiniteHilbert.Segre.Compression.regular_direction,
+    `FiniteHilbert.Segre.Diagonal.has],
+    "simultaneous regularity in a dense family"),
+  (`FiniteHilbert.Segre.Compression.every_cut, #[
+    `FiniteHilbert.Segre.Compression.regularAway_induction,
+    `FiniteHilbert.Segre.Compression.cut_away,
+    `FiniteHilbert.Segre.Compression.cut_arc],
+    "universal smaller restrictions"),
+  (`FiniteHilbert.Segre.Compression.adjoin_below, #[
+    `FiniteHilbert.Segre.Compression.inactive_below,
+    `FiniteHilbert.Segre.Compression.inactive_limit,
+    `FiniteHilbert.SymSq.adjoin_spec],
+    "singular specializations with a common radical"),
+  (`FiniteHilbert.Segre.Compression.padded_family, #[
+    `FiniteHilbert.Segre.Compression.padded_under,
+    `FiniteHilbert.Segre.Four.generic_arrow,
+    `FiniteHilbert.SymSq.adjoin_arrow],
+    "padded quaternary covers"),
+  (`FiniteHilbert.Segre.Compression.small_ideal, #[
+    `FiniteHilbert.Segre.Compression.small_locus,
+    `FiniteHilbert.Segre.Four.core_full,
+    `FiniteHilbert.Segre.Collision.regular_finite],
+    "small pencil ideals"),
+  (`FiniteHilbert.Segre.Compression.ideal_finite_iff, #[
+    `FiniteHilbert.Segre.Compression.boundary_continuum,
+    `FiniteHilbert.Segre.Compression.padded_family,
+    `FiniteHilbert.Segre.Compression.small_ideal],
+    "sharp finiteness threshold for cyclic pencils"),
+  (`FiniteHilbert.Segre.Compression.cut_affine, #[
+    `FiniteHilbert.Segre.Compression.law_sum,
+    `FiniteHilbert.SymSq.restrict_poly,
+    `FiniteHilbert.map_closure],
+    "specialization with an affine shift"),
+  (`FiniteHilbert.Segre.Compression.cut_residual, #[
+    `FiniteHilbert.Segre.Compression.regularAway_induction,
+    `FiniteHilbert.Segre.Compression.affine_arc,
+    `FiniteHilbert.Segre.Compression.cut_arc],
+    "free specialization of the residual block"),
+  (`FiniteHilbert.Segre.Compression.cut_constant, #[
+    `FiniteHilbert.Segre.Compression.quadratic_arc,
+    `FiniteHilbert.Segre.Compression.cut_arc],
+    "quadratic specialization"),
+  (`FiniteHilbert.Segre.Compression.cut_laurent, #[
+    `FiniteHilbert.Segre.Compression.cut_constant,
+    `FiniteHilbert.Segre.Compression.Cut.of_pull],
+    "cancellation in a Laurent family"),
+  (`FiniteHilbert.Segre.Compression.short_orthogonal, #[
+    `FiniteHilbert.Segre.Compression.residue_small,
+    `FiniteHilbert.Segre.Compression.recover_short,
+    `FiniteHilbert.Segre.Compression.short_degree],
+    "orthogonality of low polynomials"),
+  (`FiniteHilbert.Segre.Compression.evaluation_vectors, #[
+    `FiniteHilbert.Segre.Compression.weighted_injective,
+    `FiniteHilbert.Segre.Compression.short],
+    "evaluation vectors in the quotient"),
+  (`FiniteHilbert.Segre.Compression.node_nonzero, #[
+    `Lagrange.eval_basis_not_at_node,
+    `Lagrange.nodalWeight_ne_zero],
+    "normalization at a spare point"),
+  (`FiniteHilbert.Segre.Compression.cross_vectors, #[
+    `FiniteHilbert.Segre.Compression.evaluation_vectors,
+    `FiniteHilbert.Segre.Compression.short_isotropic,
+    `FiniteHilbert.Segre.Compression.short_orthogonal,
+    `FiniteHilbert.Segre.Compression.node_nonzero],
+    "the common column of a singular block"),
+  (`FiniteHilbert.Segre.Compression.combine_cross, #[
+    `FiniteHilbert.Segre.Compression.combine_left,
+    `FiniteHilbert.Segre.Compression.cross,
+    `FiniteHilbert.Segre.Compression.combine],
+    "linearity of the two cross products"),
+  (`FiniteHilbert.Segre.Compression.cross_model, #[
+    `FiniteHilbert.Segre.Compression.cross_vectors,
+    `FiniteHilbert.Segre.Compression.combine_cross,
+    `FiniteHilbert.Segre.Compression.cut_laurent,
+    `FiniteHilbert.Segre.Compression.compress_tensor],
+    "simultaneous realization by an ordered limit"),
+  (`FiniteHilbert.Segre.Compression.cross_separated, #[
+    `FiniteHilbert.Segre.Compression.cross_model,
+    `FiniteHilbert.Segre.Compression.cut_affine,
+    `FiniteHilbert.SymSq.Fixed.of_dominance],
+    "packing at fixed residual spectrum"),
+  (`FiniteHilbert.Segre.Compression.split_cut, #[
+    `FiniteHilbert.Segre.Compression.cross_cut,
+    `FiniteHilbert.Segre.Compression.cross_separated,
+    `FiniteHilbert.Segre.Compression.cut_residual],
+    "arbitrary residual pencils"),
+  (`FiniteHilbert.Segre.Compression.independent_relation, #[
+    `exists_linearIndependent',
+    `Submodule.mem_span_range_iff_exists_fun],
+    "selection of independent rows"),
+  (`FiniteHilbert.Segre.Compression.coordinates_surjective, #[
+    `FiniteHilbert.Segre.Compression.apply_basis,
+    `LinearMap.dualMap_injective_iff],
+    "surjectivity of the row coordinates"),
+  (`FiniteHilbert.Segre.Compression.ray_separate, #[
+    `FiniteHilbert.Segre.Compression.atSlope_ray,
+    `FiniteHilbert.Segre.Compression.ray],
+    "separation of the value directions"),
+  (`FiniteHilbert.Segre.Compression.frame_exists, #[
+    `FiniteHilbert.Segre.Compression.independent_relation,
+    `FiniteHilbert.Segre.Compression.coordinates_surjective,
+    `FiniteHilbert.SingularPencil.singular_iff],
+    "existence of a singular frame"),
+  (`FiniteHilbert.Segre.Compression.Frame.row_zero, #[
+    `FiniteHilbert.Segre.Compression.Frame.off,
+    `FiniteHilbert.Segre.Compression.ray_separate],
+    "vanishing on the selected rows"),
+  (`FiniteHilbert.Segre.Compression.Frame.map_row, #[
+    `FiniteHilbert.Segre.Compression.rowMap_apply,
+    `FiniteHilbert.Segre.Compression.combine_left,
+    `FiniteHilbert.Segre.Compression.cross],
+    "cross terms on the chosen span"),
+  (`FiniteHilbert.Segre.Compression.Frame.injective, #[
+    `FiniteHilbert.Segre.Compression.Frame.map_row,
+    `FiniteHilbert.Segre.Compression.cross_basis,
+    `FiniteHilbert.Segre.Compression.ray_separate],
+    "independence including the distinguished vector"),
+  (`FiniteHilbert.Segre.Compression.nested_dimension, #[
+    `FiniteHilbert.Segre.Compression.nested_surjective,
+    `LinearMap.finrank_range_add_finrank_ker],
+    "dimension of the complementary space"),
+  (`FiniteHilbert.Segre.Compression.complement_exists, #[
+    `FiniteHilbert.Segre.Compression.nested_dimension,
+    `LinearMap.exists_leftInverse_of_injective],
+    "simultaneous splitting of the two spaces"),
+  (`FiniteHilbert.Segre.Compression.extend_values, #[
+    `FiniteHilbert.Segre.Compression.combine_basis,
+    `FiniteHilbert.Segre.Compression.combine],
+    "extension along coordinate lifts"),
+  (`FiniteHilbert.Segre.Compression.symmetric_ext, #[
+    `FiniteHilbert.Segre.Compression.lift_ext],
+    "componentwise tests for the two forms"),
+  (`FiniteHilbert.Segre.Compression.resolve_rays, #[
+    `FiniteHilbert.Segre.Compression.component,
+    `FiniteHilbert.Segre.Compression.ray_of_zero],
+    "resolution along two rays"),
+  (`FiniteHilbert.Segre.Compression.cross_matrix, #[
+    `FiniteHilbert.Segre.Compression.resolve_rays,
+    `FiniteHilbert.Segre.Compression.adjust_zero],
+    "the diagonal and off-diagonal adjustments"),
+  (`FiniteHilbert.Segre.Compression.cross_recognition, #[
+    `FiniteHilbert.Segre.Compression.cross_matrix,
+    `FiniteHilbert.Segre.Compression.adjusted_ray,
+    `FiniteHilbert.Segre.Compression.symmetric_ext,
+    `FiniteHilbert.Segre.Compression.extend_values],
+    "recognition of a singular block"),
+  (`FiniteHilbert.Segre.Compression.match_mixed, #[
+    `FiniteHilbert.Segre.Compression.extend_values,
+    `FiniteHilbert.Congruence.Regular],
+    "solution for the mixed entries"),
+  (`FiniteHilbert.Segre.Compression.Frame.mixed, #[
+    `FiniteHilbert.Segre.Compression.Frame.map_row,
+    `FiniteHilbert.Segre.Compression.cross_basis,
+    `FiniteHilbert.Segre.Compression.tensor_sub_pull],
+    "subtraction of the residual pair"),
+  (`FiniteHilbert.Segre.Compression.Frame.split, #[
+    `FiniteHilbert.Segre.Compression.Frame.mixed,
+    `FiniteHilbert.Segre.Compression.Frame.kernel_pair,
+    `FiniteHilbert.Segre.Compression.match_mixed,
+    `FiniteHilbert.Segre.Compression.cross_recognition],
+    "splitting with a regular complement"),
+  (`FiniteHilbert.Segre.Compression.Frame.replace, #[
+    `FiniteHilbert.Segre.Compression.remainder_apply,
+    `FiniteHilbert.Segre.Compression.combine_basis],
+    "replacement of the residual pair"),
+  (`FiniteHilbert.Segre.Compression.singular_limit, #[
+    `FiniteHilbert.Segre.Compression.frame_exists,
+    `FiniteHilbert.Segre.Compression.Frame.injective,
+    `FiniteHilbert.Segre.Compression.complement_exists,
+    `FiniteHilbert.Segre.Compression.Frame.cut,
+    `FiniteHilbert.Segre.Compression.cross_cut,
+    `FiniteHilbert.Segre.Compression.Frame.split,
+    `FiniteHilbert.Segre.Compression.Frame.replace],
+    "all singular targets without a radical hypothesis"),
+  (`FiniteHilbert.Segre.Compression.determinant_chart, #[
+    `FiniteHilbert.Segre.Compression.singular_det,
+    `FiniteHilbert.SymSq.Minors.order_total,
+    `FiniteHilbert.SymSq.Minors.order_match],
+    "the regular and singular cases for the determinant"),
+  (`FiniteHilbert.Segre.Compression.determinant_iff, #[
+    `FiniteHilbert.Segre.Compression.top_iff,
+    `FiniteHilbert.Segre.Compression.determinant_chart,
+    `FiniteHilbert.Segre.Compression.singular_limit,
+    `FiniteHilbert.SymSq.Fixed.Limit.inclusion],
+    "the ordered determinant criterion including zero"),
+  (`FiniteHilbert.Segre.Compression.CyclicSystem.determinant, #[
+    `FiniteHilbert.Segre.Compression.CyclicSystem.top,
+    `FiniteHilbert.SymSq.Fixed.change_iff,
+    `FiniteHilbert.Segre.Compression.top_iff],
+    "change of the regular chart"),
+  (`FiniteHilbert.Segre.Compression.cyclic_iff, #[
+    `FiniteHilbert.Segre.Compression.singular_below,
+    `FiniteHilbert.Segre.Compression.singular_limit,
+    `FiniteHilbert.Segre.Collision.Thin.regular_iff],
+    "the full cyclic order"),
+  (`FiniteHilbert.Segre.Compression.simple_arrow, #[
+    `FiniteHilbert.Segre.Compression.simple_strict,
+    `FiniteHilbert.Segre.Compression.singular_below,
+    `FiniteHilbert.Segre.Collision.simple_lt],
+    "the first cover in the full diagram"),
+  (`FiniteHilbert.Segre.Compression.polar_simple_arrow, #[
+    `FiniteHilbert.Segre.Compression.simple_arrow,
+    `FiniteHilbert.Segre.Collision.polar_cover],
+    "the polar first arrow"),
+  (`FiniteHilbert.Segre.Compression.max_of_three, #[
+    `FiniteHilbert.Segre.Compression.strict_support,
+    `FiniteHilbert.Segre.Compression.equal_support,
+    `FiniteHilbert.Segre.Collision.support_loss],
+    "maximality via the number of roots"),
+  (`FiniteHilbert.Segre.Compression.packed_strict, #[
+    `FiniteHilbert.Segre.Deformation.dominance_lt,
+    `FiniteHilbert.Segre.Collision.pack_dominates],
+    "strict increase by packing"),
+  (`FiniteHilbert.Segre.Compression.small_weights, #[
+    `FiniteHilbert.Segre.Compression.two_totals,
+    `FiniteHilbert.Segre.Compression.one_weight,
+    `FiniteHilbert.Segre.sum_total_iff],
+    "the one-root and two-root masses"),
+  (`FiniteHilbert.Segre.Compression.above_small, #[
+    `FiniteHilbert.Segre.Compression.small_weights,
+    `FiniteHilbert.Segre.Compression.triple_admissible,
+    `FiniteHilbert.Segre.Collision.exception_total],
+    "a strict three-root source"),
+  (`FiniteHilbert.Segre.Compression.maximal_iff, #[
+    `FiniteHilbert.Segre.Compression.maximal_record,
+    `FiniteHilbert.Segre.Compression.thin_of_max,
+    `FiniteHilbert.Segre.Compression.above_small,
+    `FiniteHilbert.Segre.Compression.max_of_three,
+    `FiniteHilbert.Segre.Compression.singular_below],
+    "all maximal vertices"),
+  (`FiniteHilbert.Segre.Compression.Cut.inclusion, #[
+    `FiniteHilbert.SymSq.Fixed.read_polynomial,
+    `FiniteHilbert.SymSq.Fixed.read_minor],
+    "rectangular minor inclusion"),
+  (`FiniteHilbert.Segre.Compression.cut_bound, #[
+    `FiniteHilbert.Segre.Compression.Cut.inclusion,
+    `FiniteHilbert.SymSq.Minors.profile_pair,
+    `FiniteHilbert.SymSq.Minors.system_le_iff],
+    "the geometric multiplicity bound"),
+  (`FiniteHilbert.Segre.Compression.thin_iff, #[
+    `FiniteHilbert.Segre.Collision.min_total_le,
+    `FiniteHilbert.Segre.Collision.total_pos],
+    "geometric multiplicity one"),
+  (`FiniteHilbert.Segre.Compression.hyperplane_iff, #[
+    `FiniteHilbert.Segre.Compression.witness_iff,
+    `FiniteHilbert.Segre.Compression.cut_bound,
+    `FiniteHilbert.Segre.Compression.every_cut,
+    `FiniteHilbert.Segre.Compression.thin_iff],
+    "one separated hyperplane test"),
+  (`FiniteHilbert.Segre.Compression.unpad, #[
+    `FiniteHilbert.Segre.Compression.Cut.pull,
+    `FiniteHilbert.Segre.Compression.cut_iff,
+    `FiniteHilbert.SymSq.split_over,
+    `FiniteHilbert.SymSq.pull_back],
+    "restriction to a section"),
+  (`FiniteHilbert.Segre.Compression.detector_iff, #[
+    `FiniteHilbert.Segre.Compression.singular_iff,
+    `FiniteHilbert.Segre.Compression.inactive_iff,
+    `FiniteHilbert.Segre.Compression.unpad,
+    `FiniteHilbert.Segre.Compression.hyperplane_iff,
+    `FiniteHilbert.Segre.Compression.determinant_iff],
+    "converses for cyclic pencils"),
+  (`FiniteHilbert.Segre.Compression.intrinsic_detector, #[
+    `FiniteHilbert.Segre.Compression.intrinsic_singular,
+    `FiniteHilbert.Segre.Compression.singular_iff,
+    `FiniteHilbert.Segre.Compression.CyclicSystem.determinant],
+    "intrinsic cyclicity of regular pencils"),
+  (`FiniteHilbert.Segre.Compression.fiber_top_iff, #[
+    `FiniteHilbert.Segre.Compression.packed_test,
+    `FiniteHilbert.SymSq.Minors.top_equal,
+    `FiniteHilbert.SymSq.Fixed.of_dominance],
+    "the greatest orbit of a determinant fibre"),
+  (`FiniteHilbert.Segre.Determinants.roots_iff, #[
+    `Polynomial.roots_multiset_prod_X_sub_C,
+    `FiniteHilbert.Segre.expanded_product],
+    "the expanded multiset of determinant roots"),
+  (`FiniteHilbert.Segre.Determinants.comparison, #[
+    `FiniteHilbert.Segre.Determinants.assigned,
+    `FiniteHilbert.Segre.Collision.Thin.regular_iff,
+    `FiniteHilbert.BinaryForms.order_lift,
+    `FiniteHilbert.Segre.roots_le],
+    "the determinant comparison in both directions"),
+  (`FiniteHilbert.Segre.Determinants.section_exists, #[
+    `FiniteHilbert.Segre.Determinants.packed_tuple,
+    `FiniteHilbert.Segre.Determinants.roots_singles,
+    `FiniteHilbert.Segre.detMap_apply],
+    "existence of the cyclic section"),
+  (`FiniteHilbert.Segre.Determinants.insertion, #[
+    `FiniteHilbert.Segre.Determinants.connection,
+    `FiniteHilbert.Segre.Determinants.comparison,
+    `FiniteHilbert.Segre.Determinants.det_cyclic],
+    "the regular determinant adjunction"),
+  (`FiniteHilbert.Segre.Determinants.profiles, #[
+    `FiniteHilbert.Segre.Determinants.profile_push,
+    `FiniteHilbert.Segre.Determinants.total_push,
+    `FiniteHilbert.Segre.Collision.Ranked.regular_iff],
+    "the pointwise collision inequality"),
+  (`FiniteHilbert.Segre.Determinants.upper, #[
+    `FiniteHilbert.Segre.Determinants.thin_of_le,
+    `FiniteHilbert.Segre.Determinants.profiles,
+    `FiniteHilbert.Segre.Compression.thin_iff],
+    "upward closure of cyclicity"),
+  (`FiniteHilbert.Segre.Determinants.incoming, #[
+    `FiniteHilbert.Segre.Determinants.cover,
+    `FiniteHilbert.Segre.Determinants.upper,
+    `FiniteHilbert.Segre.Determinants.range_lift],
+    "every incoming arrow at a cyclic pencil"),
+  (`FiniteHilbert.Segre.Determinants.least_above, #[
+    `FiniteHilbert.Segre.Determinants.leastValue_le,
+    `FiniteHilbert.Segre.Determinants.lift_iff,
+    `FiniteHilbert.Segre.Compression.singular_below],
+    "the least cyclic class above each pencil"),
+  (`FiniteHilbert.Segre.Determinants.full_finite_iff, #[
+    `FiniteHilbert.Segre.Determinants.finite_nonbottom,
+    `FiniteHilbert.Segre.Determinants.bottom_iff,
+    `FiniteHilbert.Segre.Compression.ideal_finite_iff],
+    "finite fibres of the full determinant adjunction"),
+  (`FiniteHilbert.Segre.Determinants.two_number, #[
+    `FiniteHilbert.Segre.Determinants.incoming_number,
+    `FiniteHilbert.Segre.Determinants.sourcesEquiv,
+    `FiniteHilbert.BinaryForms.Diagram.valencies_two],
+    "the incoming numbers at two-root vertices"),
+  (`FiniteHilbert.Segre.Determinants.pair_incoming, #[
+    `FiniteHilbert.Segre.Determinants.lift_pair,
+    `FiniteHilbert.Segre.Determinants.pair_roots,
+    `FiniteHilbert.Segre.Determinants.two_number],
+    "compatibility with the two-root labels"),
+  (`FiniteHilbert.Segre.Determinants.shared_eq, #[
+    `FiniteHilbert.Segre.Determinants.shared_iff,
+    `FiniteHilbert.Segre.Determinants.incoming,
+    `FiniteHilbert.BinaryForms.Common.arrows_iff],
+    "simultaneous incoming arrows"),
+  (`FiniteHilbert.Segre.Determinants.shared_count, #[
+    `FiniteHilbert.Segre.Determinants.shared_eq,
+    `FiniteHilbert.BinaryForms.Common.size_full],
+    "the three possible common-source counts"),
+  (`FiniteHilbert.Segre.Determinants.twisted_det, #[
+    `FiniteHilbert.Segre.Determinants.twisted_entries,
+    `FiniteHilbert.Segre.Four.read_entry,
+    `RingEquiv.map_det],
+    "conjugation of all determinant evaluations"),
+  (`FiniteHilbert.Segre.Determinants.twisted_map, #[
+    `FiniteHilbert.Segre.Determinants.twisted_roots,
+    `FiniteHilbert.Segre.Determinants.twisted_regular,
+    `FiniteHilbert.Segre.evaluation,
+    `FiniteHilbert.SymSq.twistProjection_mem],
+    "the equivariant determinant"),
+  (`FiniteHilbert.Segre.Determinants.twisted_lift, #[
+    `FiniteHilbert.Segre.Determinants.twisted_value,
+    `FiniteHilbert.Segre.Determinants.leastValue_le,
+    `FiniteHilbert.Segre.Determinants.twisted_map],
+    "the equivariant cyclic section"),
+  (`FiniteHilbert.Segre.Determinants.lift_field, #[
+    `FiniteHilbert.Segre.Determinants.lift_moduli,
+    `FiniteHilbert.Segre.Determinants.lift_stabilizer,
+    `FiniteHilbert.Parameters.classField_moduliField],
+    "the fields attached to a cyclic lift"),
+  (`FiniteHilbert.Segre.Determinants.regular_field, #[
+    `FiniteHilbert.Segre.Determinants.closed_under_specialization,
+    `FiniteHilbert.Segre.Determinants.lift_field,
+    `FiniteHilbert.Parameters.field_of_equivariant,
+    `FiniteHilbert.Segre.Collision.regular_finite],
+    "the least closed field for every regular pencil"),
+  (`FiniteHilbert.Segre.Determinants.realize_profile, #[
+    `FiniteHilbert.Segre.Determinants.move_profile,
+    `FiniteHilbert.BinaryForms.SameProfile.reindex,
+    `FiniteHilbert.Segre.Collision.relabel_admissible],
+    "the full range of determinants in a fixed type"),
+  (`FiniteHilbert.Segre.Determinants.type_spectrum, #[
+    `FiniteHilbert.Segre.Determinants.realize_profile,
+    `FiniteHilbert.Segre.Determinants.count_from_roots,
+    `FiniteHilbert.BinaryForms.profile_rank,
+    `FiniteHilbert.Segre.Determinants.support_bound],
+    "the parameter spectrum of a fixed Segre type"),
+  (`FiniteHilbert.Segre.Determinants.count_dichotomy, #[
+    `FiniteHilbert.Segre.Determinants.determinant_drop,
+    `FiniteHilbert.Segre.Determinants.regular_field,
+    `FiniteHilbert.Segre.Determinants.support_bound,
+    `FiniteHilbert.Parameters.count_eq_of_field],
+    "the parameter dichotomy on regular limits"),
+  (`FiniteHilbert.Segre.Determinants.dimension_of_available, #[
+    `FiniteHilbert.Segre.Determinants.dimension_of_spectrum,
+    `FiniteHilbert.Moduli.Constructible.countable_base,
+    `FiniteHilbert.Parameters.FixedFamily.code_dimension],
+    "the uniform dimension test"),
+  (`FiniteHilbert.Segre.Determinants.shared_dimension, #[
+    `FiniteHilbert.Segre.Determinants.shared_spectrum,
+    `FiniteHilbert.Segre.Determinants.shared_constructible,
+    `FiniteHilbert.BinaryForms.Common.spectrum,
+    `FiniteHilbert.Segre.Determinants.lift_count],
+    "the dimension and spectrum of common sources"),
+  (`FiniteHilbert.Segre.Determinants.constructible_of_family, #[
+    `FiniteHilbert.Parameters.tableCode_eq,
+    `FiniteHilbert.Parameters.tableCode_graph,
+    `FiniteHilbert.Parameters.code_constructible_iff],
+    "constructibility via algebra codes"),
+  (`FiniteHilbert.Segre.Determinants.on_domain, #[
+    `FiniteHilbert.Segre.Determinants.relabel_congr,
+    `FiniteHilbert.Segre.Collision.Positions.at_root],
+    "realization on the label domain"),
+  (`FiniteHilbert.Segre.Determinants.type_constructible, #[
+    `FiniteHilbert.Segre.Determinants.constructible_of_family,
+    `FiniteHilbert.Segre.Determinants.family_of_type,
+    `FiniteHilbert.Segre.Collision.Ranked.projections,
+    `FiniteHilbert.Segre.Determinants.on_domain,
+    `FiniteHilbert.Segre.Determinants.label_constructible],
+    "constructibility of a complete regular Segre type"),
+  (`FiniteHilbert.Segre.Determinants.type_finite_iff, #[
+    `FiniteHilbert.Segre.Determinants.type_singleton,
+    `FiniteHilbert.Segre.Determinants.type_continuum,
+    `FiniteHilbert.Segre.Determinants.type_dimension,
+    `FiniteHilbert.Segre.Determinants.type_spectrum],
+    "the size and dimension of one regular type"),
+  (`FiniteHilbert.Segre.Determinants.type_relabel, #[
+    `FiniteHilbert.Segre.Determinants.reverse_relabel,
+    `FiniteHilbert.Segre.Determinants.type_subset,
+    `FiniteHilbert.Segre.Determinants.relabel_comp],
+    "reversibility of injective relabelings"),
+  (`FiniteHilbert.Segre.Determinants.equal_of_inter, #[
+    `FiniteHilbert.Segre.Determinants.type_of_member,
+    `FiniteHilbert.Segre.Determinants.type_relabel,
+    `FiniteHilbert.Segre.Determinants.match_type,
+    `FiniteHilbert.Segre.Determinants.type_perm],
+    "the disjointness of distinct types"),
+  (`FiniteHilbert.Segre.Determinants.type_word, #[
+    `FiniteHilbert.Segre.Collision.positions,
+    `FiniteHilbert.Segre.Collision.record_iff,
+    `FiniteHilbert.Segre.Determinants.type_relabel],
+    "the grid realization of a regular type"),
+  (`FiniteHilbert.Segre.Determinants.finite_types, #[
+    `FiniteHilbert.Segre.Determinants.grid_card,
+    `FiniteHilbert.Segre.Determinants.type_word],
+    "finiteness of the disjoint stratification"),
+  (`FiniteHilbert.Segre.Determinants.realize_constructible, #[
+    `FiniteHilbert.Segre.Determinants.constructible_union,
+    `FiniteHilbert.Segre.Determinants.finite_types,
+    `FiniteHilbert.Segre.Determinants.types_constructible,
+    `FiniteHilbert.Segre.Determinants.selected_cover],
+    "constructibility for arbitrary unions of types"),
+  (`FiniteHilbert.Segre.Determinants.family_dimension, #[
+    `FiniteHilbert.Segre.Determinants.type_spectrum,
+    `FiniteHilbert.Segre.Determinants.family_spectrum,
+    `FiniteHilbert.Segre.Determinants.dimension_of_available,
+    `FiniteHilbert.Segre.Determinants.realize_constructible],
+    "the dimension and parameter counts of a union of types"),
+  (`FiniteHilbert.Segre.Determinants.realize_support, #[
+    `FiniteHilbert.Segre.Determinants.residues_support,
+    `FiniteHilbert.Segre.Determinants.grid_card,
+    `FiniteHilbert.Segre.Determinants.packed_tuple,
+    `FiniteHilbert.Segre.Determinants.root_support],
+    "the endpoint and intermediate support sizes"),
+  (`FiniteHilbert.Segre.Determinants.stratum_dimension, #[
+    `FiniteHilbert.Segre.Determinants.peak_stratum,
+    `FiniteHilbert.Segre.Determinants.support_stable,
+    `FiniteHilbert.Segre.Determinants.family_dimension,
+    `FiniteHilbert.Segre.Determinants.realize_support],
+    "dimensions of the exact support strata"),
+  (`FiniteHilbert.Segre.Determinants.maximal_dimension, #[
+    `FiniteHilbert.Segre.Determinants.max_set,
+    `FiniteHilbert.Segre.Determinants.peak_full,
+    `FiniteHilbert.Segre.Determinants.family_dimension,
+    `FiniteHilbert.Segre.Compression.maximal_iff],
+    "the dimensions at the top of the algebra order"),
+  (`FiniteHilbert.Segre.Determinants.simple_record, #[
+    `FiniteHilbert.Segre.Collision.reduced_perm,
+    `FiniteHilbert.Segre.Diagonal.injective_of_card,
+    `FiniteHilbert.Segre.Determinants.root_support],
+    "simple spectra at full support"),
+  (`FiniteHilbert.Segre.Determinants.noncyclic_dimension, #[
+    `FiniteHilbert.Segre.Determinants.noncyclic_peak,
+    `FiniteHilbert.Segre.Determinants.short_of_noncyclic,
+    `FiniteHilbert.Segre.Determinants.realize_noncyclic,
+    `FiniteHilbert.Segre.Determinants.family_dimension],
+    "the dimension of the noncyclic regular locus"),
+  (`FiniteHilbert.Segre.Determinants.nonmaximal_dimension, #[
+    `FiniteHilbert.Segre.Determinants.nonmaximal_peak,
+    `FiniteHilbert.Segre.Determinants.maximal_simple,
+    `FiniteHilbert.Segre.Compression.maximal_record,
+    `FiniteHilbert.Segre.Determinants.family_dimension],
+    "the dimension of nonmaximal regular pencils"),
+  (`FiniteHilbert.Segre.Determinants.full_nonmaximal_finite, #[
+    `FiniteHilbert.Segre.Determinants.full_nonmaximal_large,
+    `FiniteHilbert.Segre.Determinants.nonmaximal_small,
+    `FiniteHilbert.Segre.Compression.small_locus,
+    `FiniteHilbert.Segre.Determinants.full_nonmaximal],
+    "the sharp finite threshold for all nonmaximal classes"),
+  (`FiniteHilbert.Segre.Compression.FreeRows.bound, #[
+    `FiniteHilbert.Segre.Compression.FreeRows.independent,
+    `FiniteHilbert.SingularPencil.singular_iff],
+    "the length bound for independent kernel rows"),
+  (`FiniteHilbert.Segre.Compression.first_relation, #[
+    `FiniteHilbert.Segre.Compression.FreeRows.bound,
+    `FiniteHilbert.Segre.Compression.empty_free,
+    `Fin.sum_univ_castSucc],
+    "the first integral relation"),
+  (`FiniteHilbert.Segre.Compression.RowRelation.fill, #[
+    `FiniteHilbert.Segre.Compression.row_at,
+    `div_mul_cancel₀],
+    "lifting a dependence at a missing node"),
+  (`FiniteHilbert.Segre.Compression.RowRelation.support, #[
+    `FiniteHilbert.Segre.Compression.RowRelation.fill,
+    `FiniteHilbert.Segre.Compression.FreeRows],
+    "nonvanishing of all selected vectors"),
+  (`FiniteHilbert.Segre.Compression.minimal_frame, #[
+    `FiniteHilbert.Segre.Compression.first_relation,
+    `FiniteHilbert.Segre.Compression.RowRelation.support,
+    `FiniteHilbert.Segre.Compression.coordinates_surjective],
+    "selection of a minimal frame over the fixed grid"),
+  (`FiniteHilbert.Segre.Compression.Frame.range_row, #[
+    `FiniteHilbert.Segre.Compression.solve_cross,
+    `FiniteHilbert.Segre.Compression.Frame.vanish,
+    `FiniteHilbert.Segre.Compression.lift_ext],
+    "the row range of the singular block"),
+  (`FiniteHilbert.Segre.Compression.Frame.lift_kernel, #[
+    `FiniteHilbert.Segre.Compression.Frame.range_row,
+    `FiniteHilbert.Segre.Compression.Frame.kernel_pair],
+    "lifting from the residual kernel"),
+  (`FiniteHilbert.Segre.Compression.FreeRows.spare_sum, #[
+    `FiniteHilbert.Segre.Compression.row_at,
+    `FiniteHilbert.Segre.Compression.FreeRows],
+    "independence against the spare slope"),
+  (`FiniteHilbert.Segre.Compression.Frame.residual_independent, #[
+    `FiniteHilbert.Segre.Compression.FreeRows.spare_sum,
+    `FiniteHilbert.Segre.Compression.Frame.lift_kernel,
+    `FiniteHilbert.Segre.Compression.Frame.in_spare],
+    "independence of the residual kernels"),
+  (`FiniteHilbert.Segre.Compression.simultaneous_extension, #[
+    `LinearMap.lsum_piSingle,
+    `LinearMap.exists_leftInverse_of_injective],
+    "simultaneous extension along independent subspaces"),
+  (`FiniteHilbert.Segre.Compression.row_iff, #[
+    `LinearMap.range_dualMap_eq_dualAnnihilator_ker,
+    `Module.evalEquiv],
+    "the exact row space of a symmetric form"),
+  (`FiniteHilbert.Segre.Compression.correct_rows, #[
+    `FiniteHilbert.Segre.Compression.simultaneous_extension,
+    `FiniteHilbert.Segre.Compression.row_iff],
+    "the shared correction over an arbitrary field"),
+  (`FiniteHilbert.Segre.Compression.Frame.correct, #[
+    `FiniteHilbert.Segre.Compression.correct_rows,
+    `FiniteHilbert.Segre.Compression.Frame.residual_independent,
+    `FiniteHilbert.Segre.Compression.extend_values],
+    "correction of residual products"),
+  (`FiniteHilbert.Segre.Compression.Frame.adjusted, #[
+    `FiniteHilbert.Segre.Compression.Frame.map_row,
+    `FiniteHilbert.Segre.Compression.cross_basis,
+    `FiniteHilbert.Segre.Compression.tensor_sub_pull],
+    "the corrected cross term"),
+  (`FiniteHilbert.Segre.Compression.Frame.exact_cross, #[
+    `FiniteHilbert.Segre.Compression.cross_recognition,
+    `FiniteHilbert.Segre.Compression.Frame.adjusted,
+    `FiniteHilbert.Segre.Compression.Frame.correct],
+    "exact cross products for a singular complement"),
+  (`FiniteHilbert.Segre.Compression.Frame.zero_coordinates, #[
+    `FiniteHilbert.Segre.Compression.Frame.separate,
+    `FiniteHilbert.Segre.Compression.tensor_sub_pull],
+    "separation of the selected coordinates"),
+  (`FiniteHilbert.Segre.Compression.Frame.coordinate_equiv, #[
+    `FiniteHilbert.Segre.Compression.Frame.zero_coordinates,
+    `FiniteHilbert.Segre.Compression.chain_dim],
+    "the coordinate equivalence"),
+  (`FiniteHilbert.Segre.Compression.Frame.split_off, #[
+    `FiniteHilbert.Segre.Compression.Frame.coordinate_equiv,
+    `FiniteHilbert.Segre.Compression.Frame.exact_cross],
+    "exact splitting at all minimal frames"),
+  (`FiniteHilbert.Segre.Compression.split_singular, #[
+    `FiniteHilbert.Segre.Compression.Frame.split_off,
+    `FiniteHilbert.Segre.Compression.minimal_frame,
+    `FiniteHilbert.Segre.Compression.complement_exists,
+    `FiniteHilbert.Segre.Compression.Frame.injective],
+    "the existence of a canonical split block"),
+  (`FiniteHilbert.Segre.Compression.decomposition, #[
+    `FiniteHilbert.Segre.Compression.split_singular,
+    `FiniteHilbert.Segre.Compression.SplitBlock.smaller],
+    "decomposition down to a regular residual pair"),
+  (`FiniteHilbert.Segre.Kronecker.block_apply, #[
+    `FiniteHilbert.Segre.Kronecker.half_apply,
+    `FiniteHilbert.Segre.Compression.chainValue],
+    "the explicit ordered singular block"),
+  (`FiniteHilbert.Segre.Kronecker.split_iff, #[
+    `FiniteHilbert.Segre.Kronecker.block_apply,
+    `FiniteHilbert.Segre.Kronecker.orth,
+    `FiniteHilbert.Segre.Compression.SplitBlock],
+    "ordered congruence to the orthogonal sum"),
+  (`FiniteHilbert.Segre.Kronecker.leg_onto, #[
+    `FiniteHilbert.Segre.Kronecker.functional_chart,
+    `FiniteHilbert.Segre.Compression.solve_cross],
+    "surjectivity of the rectangular part"),
+  (`FiniteHilbert.Segre.Kronecker.block_kernel, #[
+    `FiniteHilbert.Segre.Kronecker.leg_onto,
+    `FiniteHilbert.Segre.Kronecker.block_pair,
+    `FiniteHilbert.Segre.Kronecker.coord_test],
+    "the kernel at each projective member"),
+  (`FiniteHilbert.Segre.Kronecker.block_nullity, #[
+    `FiniteHilbert.Segre.Kronecker.block_kernel,
+    `FiniteHilbert.Segre.Kronecker.leg_nullity],
+    "constant corank one of the singular block"),
+  (`FiniteHilbert.Segre.Kronecker.Congruent.nullity_eq, #[
+    `FiniteHilbert.Segre.Kronecker.subspace_dim,
+    `FiniteHilbert.Segre.Kronecker.kernel_iff],
+    "invariance of member nullities"),
+  (`FiniteHilbert.Segre.Kronecker.total_nullity, #[
+    `FiniteHilbert.Segre.Kronecker.split_nullity,
+    `FiniteHilbert.Segre.Kronecker.orth_nullity,
+    `FiniteHilbert.Segre.Kronecker.block_nullity],
+    "additivity of nullity in a decomposition"),
+  (`FiniteHilbert.Segre.Kronecker.list_nonempty_iff, #[
+    `FiniteHilbert.Segre.Kronecker.split_singular_of,
+    `FiniteHilbert.Segre.Kronecker.singular_iff_nullity],
+    "recognition by the occurrence of a singular block"),
+  (`FiniteHilbert.Segre.Kronecker.constant_iff, #[
+    `FiniteHilbert.Segre.Kronecker.all_regular_zero,
+    `FiniteHilbert.Segre.Kronecker.least_nullity,
+    `FiniteHilbert.Segre.Kronecker.total_nullity],
+    "the constant rank test"),
+  (`FiniteHilbert.Segre.Kronecker.corank_one_iff, #[
+    `FiniteHilbert.Segre.Compression.split_singular,
+    `FiniteHilbert.Segre.Kronecker.all_regular_zero,
+    `FiniteHilbert.Segre.Kronecker.discard_zero],
+    "recognition of a single block"),
+  (`FiniteHilbert.Segre.Kronecker.intrinsic_block, #[
+    `FiniteHilbert.Segre.Kronecker.realize_pair,
+    `FiniteHilbert.Segre.Kronecker.corank_one_iff],
+    "intrinsic recognition without prescribed coordinates"),
+  (`FiniteHilbert.Segre.Kronecker.output_block, #[
+    `FiniteHilbert.Segre.Kronecker.intrinsic_block,
+    `FiniteHilbert.Segre.Kronecker.output_nullity,
+    `FiniteHilbert.Segre.Kronecker.block_nullity],
+    "absorption of all changes of outputs"),
+  (`FiniteHilbert.Segre.Kronecker.change_decomposition, #[
+    `FiniteHilbert.Segre.Kronecker.change_split,
+    `FiniteHilbert.Segre.Kronecker.output_block,
+    `FiniteHilbert.Segre.Kronecker.change_regular],
+    "output changes on decomposed pencils"),
+  (`FiniteHilbert.Segre.Kronecker.realize_list, #[
+    `FiniteHilbert.Segre.Kronecker.add_block,
+    `FiniteHilbert.Segre.Kronecker.realize_pair],
+    "realization of arbitrary index lists"),
+  (`FiniteHilbert.Segre.Kronecker.permute, #[
+    `FiniteHilbert.Segre.Kronecker.swap_blocks,
+    `FiniteHilbert.Segre.Kronecker.add_block,
+    `FiniteHilbert.Segre.Kronecker.swap_orth],
+    "permutability of the extracted blocks"),
+  (`FiniteHilbert.Segre.Kronecker.lift_equivalence, #[
+    `FiniteHilbert.Segre.Kronecker.change_decomposition,
+    `FiniteHilbert.Segre.Kronecker.match_lists,
+    `FiniteHilbert.Segre.Kronecker.permute],
+    "sufficiency of matching lists and residuals"),
+  (`FiniteHilbert.Segre.Kronecker.surjective_iff, #[
+    `FiniteHilbert.Segre.Kronecker.nullity_full,
+    `FiniteHilbert.SymSq.hom_ext,
+    `LinearMap.dualMap_injective_iff],
+    "independence of the two output forms"),
+  (`FiniteHilbert.Segre.Kronecker.list_onto, #[
+    `FiniteHilbert.Segre.Kronecker.split_onto,
+    `FiniteHilbert.Segre.Kronecker.split_nullity,
+    `FiniteHilbert.Segre.Kronecker.surjective_iff],
+    "the exact admission test for algebra classes"),
+  (`FiniteHilbert.Segre.Kronecker.presents_iff, #[
+    `FiniteHilbert.Segre.Kronecker.realize_list,
+    `FiniteHilbert.Segre.Kronecker.list_onto,
+    `FiniteHilbert.SymSq.mem],
+    "the domain of presentations of algebra classes"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.eq, #[
+    `FiniteHilbert.Segre.Kronecker.class_iff,
+    `FiniteHilbert.Segre.Kronecker.lift_equivalence,
+    `FiniteHilbert.SymSq.orbit_congruence],
+    "lifting matching data to equality of quotient classes"),
+  (`FiniteHilbert.Segre.Kronecker.free_iff, #[
+    `FiniteHilbert.Segre.Kronecker.singular_of_dependency,
+    `FiniteHilbert.Segre.Compression.first_dependency,
+    `FiniteHilbert.Segre.Compression.Frame.split_off],
+    "detection of regularity by the integral nodes"),
+  (`FiniteHilbert.Segre.Kronecker.last_defect, #[
+    `FiniteHilbert.Segre.Kronecker.failure_bound,
+    `FiniteHilbert.Segre.Kronecker.regular_defect,
+    `FiniteHilbert.Segre.Kronecker.defect_zero],
+    "the integral relation test for regularity"),
+  (`FiniteHilbert.Segre.Kronecker.Congruent.defect_eq, #[
+    `FiniteHilbert.Segre.Kronecker.move_relations,
+    `FiniteHilbert.Segre.Kronecker.subspace_dim],
+    "invariance of the relation count"),
+  (`FiniteHilbert.Segre.Kronecker.split_defect, #[
+    `FiniteHilbert.Segre.Kronecker.orth_defect,
+    `FiniteHilbert.Segre.Kronecker.orth_relations,
+    `FiniteHilbert.Segre.Kronecker.Congruent.defect_eq],
+    "additivity of the relation numbers"),
+  (`FiniteHilbert.Segre.Kronecker.balance_single, #[
+    `FiniteHilbert.Segre.Kronecker.balance,
+    `LinearMap.lsum_piSingle],
+    "evaluation of the first-row sum"),
+  (`FiniteHilbert.Segre.Kronecker.block_defect_eq, #[
+    `FiniteHilbert.Segre.Kronecker.relationEquiv,
+    `FiniteHilbert.Segre.Kronecker.choices_relation,
+    `FiniteHilbert.Segre.Kronecker.block_kernel],
+    "the kernel model for the relations of one block"),
+  (`FiniteHilbert.Segre.Kronecker.basis_mem, #[
+    `FiniteHilbert.Segre.Kronecker.leg_node,
+    `FiniteHilbert.Segre.Kronecker.leg_basis,
+    `FiniteHilbert.Segre.Kronecker.balance_single],
+    "the independent coordinate rows"),
+  (`FiniteHilbert.Segre.Kronecker.block_defect, #[
+    `FiniteHilbert.Segre.Kronecker.balance_rank,
+    `FiniteHilbert.Segre.Kronecker.choices_dim,
+    `FiniteHilbert.Segre.Kronecker.block_defect_eq],
+    "the truncated difference formula for one block"),
+  (`FiniteHilbert.Segre.Kronecker.multiplicity, #[
+    `FiniteHilbert.Segre.Kronecker.total_defect,
+    `FiniteHilbert.Segre.Kronecker.block_defect,
+    `FiniteHilbert.Segre.Kronecker.second_difference],
+    "the exact multiplicity formula"),
+  (`FiniteHilbert.Segre.Kronecker.tests_iff, #[
+    `FiniteHilbert.Segre.Kronecker.block_bound,
+    `FiniteHilbert.Segre.Kronecker.multiplicity,
+    `List.perm_iff_count],
+    "recovery from a finite prefix of the relation numbers"),
+  (`FiniteHilbert.Segre.Kronecker.basic_relation, #[
+    `FiniteHilbert.Segre.Kronecker.leg_node,
+    `FiniteHilbert.Segre.Kronecker.leg_spare,
+    `FiniteHilbert.Segre.Kronecker.leg_basis],
+    "the first full relation on the block"),
+  (`FiniteHilbert.Segre.Kronecker.perp_iff, #[
+    `FiniteHilbert.Segre.Kronecker.perp_forward,
+    `FiniteHilbert.Segre.Kronecker.move_relations],
+    "the intrinsic relation complement"),
+  (`FiniteHilbert.Segre.Kronecker.sum_perp, #[
+    `FiniteHilbert.Segre.Kronecker.orth_relations,
+    `FiniteHilbert.Segre.Kronecker.orth],
+    "the relation complement on an orthogonal sum"),
+  (`FiniteHilbert.Segre.Kronecker.block_perp, #[
+    `FiniteHilbert.Segre.Kronecker.basic_relation,
+    `FiniteHilbert.Segre.Kronecker.block_kernel,
+    `FiniteHilbert.Segre.Kronecker.block_isotropic],
+    "the exact isotropic subspace of the singular block"),
+  (`FiniteHilbert.Segre.Kronecker.Recovers.adjoin, #[
+    `FiniteHilbert.Segre.Kronecker.sum_perp,
+    `FiniteHilbert.Segre.Kronecker.Recovers],
+    "stability of residual presentations"),
+  (`FiniteHilbert.Segre.Kronecker.recover_half, #[
+    `FiniteHilbert.Segre.Kronecker.Recovers.transport,
+    `FiniteHilbert.Segre.Kronecker.Recovers.adjoin,
+    `FiniteHilbert.Segre.Kronecker.perp_isotropic,
+    `FiniteHilbert.Segre.Kronecker.regular_perp],
+    "recovery at the half-size bound"),
+  (`FiniteHilbert.Segre.Kronecker.Recovers.unique, #[
+    `FiniteHilbert.Segre.Kronecker.Recovers,
+    `FiniteHilbert.Segre.Kronecker.rowPerp],
+    "cancellation for any two residual presentations"),
+  (`FiniteHilbert.Segre.Kronecker.residual_eq, #[
+    `FiniteHilbert.Segre.Kronecker.Recovers.unique,
+    `FiniteHilbert.Segre.Kronecker.active_residual,
+    `FiniteHilbert.Segre.Kronecker.recover],
+    "congruence of the regular residuals"),
+  (`FiniteHilbert.Segre.Kronecker.equivalent_iff, #[
+    `FiniteHilbert.Segre.Kronecker.ordered_iff,
+    `FiniteHilbert.Segre.Kronecker.residual_eq,
+    `FiniteHilbert.Segre.Kronecker.indices_eq,
+    `FiniteHilbert.Segre.Kronecker.output_block,
+    `FiniteHilbert.Segre.Kronecker.lift_equivalence],
+    "classification of all symmetric pairs"),
+  (`FiniteHilbert.Segre.Kronecker.classification, #[
+    `FiniteHilbert.Segre.Kronecker.presentation,
+    `FiniteHilbert.Segre.Kronecker.presents_iff,
+    `FiniteHilbert.Segre.Kronecker.Presents.eq_iff,
+    `FiniteHilbert.Segre.Kronecker.residual_eq,
+    `FiniteHilbert.Segre.Kronecker.multiplicity],
+    "the full classification on algebra isomorphism classes"),
+  (`FiniteHilbert.Segre.Kronecker.twist_singular, #[
+    `FiniteHilbert.Segre.Kronecker.twist_tensor,
+    `FiniteHilbert.SymSq.twistProjection_apply],
+    "conjugation of arbitrary residual pairs"),
+  (`FiniteHilbert.Segre.Kronecker.twist_block, #[
+    `FiniteHilbert.Segre.Kronecker.twist_cross,
+    `FiniteHilbert.Segre.Kronecker.twist_ray,
+    `FiniteHilbert.Segre.Kronecker.block_apply],
+    "conjugation on each standard singular block"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.stabilizer, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.twist,
+    `FiniteHilbert.Segre.Kronecker.twist_decomposition,
+    `FiniteHilbert.Segre.Kronecker.twist_block,
+    `FiniteHilbert.Segre.Kronecker.Presents.eq_iff],
+    "the stabilizer of a decomposition"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.count_eq, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.field,
+    `FiniteHilbert.Segre.Kronecker.Presents.moduli,
+    `FiniteHilbert.Segre.Kronecker.Presents.stabilizer,
+    `FiniteHilbert.Parameters.count_eq_of_field],
+    "field and count preservation under adjoining singular blocks"),
+  (`FiniteHilbert.Segre.Kronecker.Equivalent.independent, #[
+    `FiniteHilbert.Segre.Kronecker.Equivalent.size,
+    `FiniteHilbert.Segre.Kronecker.Congruent.nullity_eq,
+    `FiniteHilbert.Segre.Kronecker.surjective_iff],
+    "the output rank of an equivalent pair"),
+  (`FiniteHilbert.Segre.Kronecker.scalar_chart, #[
+    `FiniteHilbert.Segre.Kronecker.pair_chart,
+    `FiniteHilbert.Segre.Kronecker.first_row,
+    `FiniteHilbert.Segre.onto_iff],
+    "the scalar chart without output independence"),
+  (`FiniteHilbert.Segre.Kronecker.dependent_iff, #[
+    `FiniteHilbert.Segre.Kronecker.scalar_chart,
+    `FiniteHilbert.Segre.Kronecker.scalar_similar,
+    `FiniteHilbert.RegularPencil.classification],
+    "the unique scalar type in each dimension"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.zero, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.fixed,
+    `FiniteHilbert.Segre.Kronecker.dependent_equivalent,
+    `FiniteHilbert.Parameters.classOrbit_finite_iff],
+    "absolute invariance for a dependent residual"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.extends_iff, #[
+    `FiniteHilbert.Segre.Kronecker.residual_class,
+    `FiniteHilbert.Segre.Kronecker.Presents.independent],
+    "the exact domain of the residual algebra"),
+  (`FiniteHilbert.Segre.Kronecker.extension_unique, #[
+    `FiniteHilbert.Segre.Kronecker.extends_iff,
+    `FiniteHilbert.Segre.Kronecker.Extends.eq_iff,
+    `FiniteHilbert.Segre.Kronecker.presents_iff],
+    "unique extensions of regular classes"),
+  (`FiniteHilbert.Segre.Kronecker.extend_spectrum, #[
+    `FiniteHilbert.Segre.Kronecker.Extends.count_eq,
+    `FiniteHilbert.Segre.Kronecker.extends_iff],
+    "parameter counts of arbitrary extended families"),
+  (`FiniteHilbert.Segre.Kronecker.singular_bound, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.bound,
+    `FiniteHilbert.Segre.Kronecker.Presents.zero,
+    `FiniteHilbert.Segre.Kronecker.regular_count,
+    `FiniteHilbert.Segre.Determinants.support_bound],
+    "the sharper bound on a singular pencil"),
+  (`FiniteHilbert.Segre.Kronecker.full_residual_spectrum, #[
+    `FiniteHilbert.Segre.Kronecker.extend_spectrum,
+    `FiniteHilbert.Segre.Determinants.stratum_spectrum],
+    "all available counts with simple residuals"),
+  (`FiniteHilbert.Segre.Kronecker.singular_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.singular_constructible,
+    `FiniteHilbert.Segre.Kronecker.singular_spectrum,
+    `FiniteHilbert.Segre.Kronecker.singular_bound,
+    `FiniteHilbert.Segre.Kronecker.full_residual_spectrum,
+    `FiniteHilbert.Segre.Determinants.dimension_of_available],
+    "the exact dimension of the singular locus"),
+  (`FiniteHilbert.Segre.Kronecker.full_nonmaximal_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.full_nonmaximal_constructible,
+    `FiniteHilbert.Segre.Kronecker.full_nonmaximal_spectrum,
+    `FiniteHilbert.Segre.Kronecker.singular_bound,
+    `FiniteHilbert.Segre.Determinants.nonmaximal_spectrum],
+    "the full nonmaximal dimension"),
+  (`FiniteHilbert.Segre.Kronecker.cost_lower, #[
+    `FiniteHilbert.Segre.Kronecker.cost_cons,
+    `FiniteHilbert.Segre.Compression.blockSize],
+    "the sharp singular block size inequality"),
+  (`FiniteHilbert.Segre.Kronecker.singular_extremal, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.simple,
+    `FiniteHilbert.Segre.Kronecker.regular_extremal,
+    `FiniteHilbert.Segre.Kronecker.cost_one],
+    "positive equality on the singular locus"),
+  (`FiniteHilbert.Segre.Kronecker.all_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.all_spectrum,
+    `FiniteHilbert.Segre.Kronecker.all_bound,
+    `FiniteHilbert.Segre.Kronecker.regular_spectrum,
+    `FiniteHilbert.Segre.Determinants.dimension_of_available],
+    "the full pencil dimension"),
+  (`FiniteHilbert.Segre.Kronecker.nonsimple_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.nonsimple_constructible,
+    `FiniteHilbert.Segre.Kronecker.nonsimple_spectrum,
+    `FiniteHilbert.Segre.Kronecker.stratum_card,
+    `FiniteHilbert.Segre.Kronecker.nonsimple_bound],
+    "the dimension of the complement of simple spectrum"),
+  (`FiniteHilbert.Segre.Kronecker.nonmaximal_extremal, #[
+    `FiniteHilbert.Segre.Kronecker.nonsimple_extremal,
+    `FiniteHilbert.Segre.Kronecker.singular_extremal,
+    `FiniteHilbert.Segre.Determinants.maximal_simple],
+    "the two possibilities for positive extremal nonmaximal classes"),
+  (`FiniteHilbert.Segre.Kronecker.join_eq, #[
+    `FiniteHilbert.Segre.Kronecker.join_apply,
+    `FiniteHilbert.SymSq.tensor_pull,
+    `FiniteHilbert.SymSq.restrict_eq],
+    "the affine map for adding a fixed symmetric summand"),
+  (`FiniteHilbert.Segre.Kronecker.list_family, #[
+    `FiniteHilbert.Segre.Kronecker.block_chart,
+    `FiniteHilbert.Segre.Kronecker.join_eq,
+    `FiniteHilbert.Segre.Kronecker.join_congruent,
+    `FiniteHilbert.Segre.Kronecker.join_poly],
+    "the polynomial family of Kronecker extensions"),
+  (`FiniteHilbert.Segre.Kronecker.relation_of_family, #[
+    `FiniteHilbert.Segre.Kronecker.orbit_code,
+    `FiniteHilbert.Parameters.code_relation_iff,
+    `FiniteHilbert.Parameters.tableCode_graph],
+    "constructibility from joint families of multiplication tables"),
+  (`FiniteHilbert.Segre.Kronecker.table_domain, #[
+    `HilbertModality.Quad.law_poly,
+    `FiniteHilbert.Moduli.orbit_in_laws],
+    "the constructible domain in pencil coordinates"),
+  (`FiniteHilbert.Segre.Kronecker.extension_graph, #[
+    `FiniteHilbert.Segre.Kronecker.list_family,
+    `FiniteHilbert.Segre.Kronecker.table_domain,
+    `FiniteHilbert.Segre.Kronecker.relation_of_family],
+    "the constructible relation adjoining a prescribed singular list"),
+  (`FiniteHilbert.Segre.Kronecker.extend_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.extend_fixed,
+    `FiniteHilbert.Segre.Kronecker.extend_spectrum,
+    `FiniteHilbert.Segre.Kronecker.extend_constructible],
+    "dimension preservation on regular families"),
+  (`FiniteHilbert.Segre.Kronecker.extended_type_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.extend_dimension,
+    `FiniteHilbert.Segre.Determinants.type_dimension,
+    `FiniteHilbert.Segre.Kronecker.type_regular],
+    "the dimension for a fixed residual Segre type"),
+  (`FiniteHilbert.Segre.Kronecker.dependent_count, #[
+    `FiniteHilbert.Segre.Kronecker.dependent_nonempty,
+    `FiniteHilbert.Segre.Kronecker.dependent_unique],
+    "the scalar residual contribution"),
+  (`FiniteHilbert.Segre.Kronecker.index_constructible, #[
+    `FiniteHilbert.Segre.Kronecker.index_union,
+    `FiniteHilbert.Segre.Kronecker.extend_constructible,
+    `FiniteHilbert.Segre.Kronecker.dependent_constructible],
+    "constructibility of each locus with prescribed singular indices"),
+  (`FiniteHilbert.Segre.Kronecker.index_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.index_nonempty,
+    `FiniteHilbert.Segre.Kronecker.index_spectrum,
+    `FiniteHilbert.Segre.Kronecker.index_constructible],
+    "the parameter spectrum for a prescribed singular list"),
+  (`FiniteHilbert.Segre.Kronecker.index_card, #[
+    `FiniteHilbert.Segre.Kronecker.index_finite,
+    `FiniteHilbert.Segre.Kronecker.index_disjoint,
+    `FiniteHilbert.Segre.Kronecker.dependent_count,
+    `FiniteHilbert.Segre.Kronecker.extend_card],
+    "the finite count for prescribed minimal indices"),
+  (`FiniteHilbert.Segre.Kronecker.small_singular, #[
+    `FiniteHilbert.Segre.Kronecker.positive_three,
+    `FiniteHilbert.Segre.Kronecker.index_nonempty],
+    "the two possible singular lists in three variables"),
+  (`FiniteHilbert.Segre.Kronecker.regular_small, #[
+    `FiniteHilbert.Segre.Kronecker.regular_empty,
+    `FiniteHilbert.Segre.Kronecker.regular_two,
+    `FiniteHilbert.Segre.Kronecker.regular_three],
+    "the small regular counts from the finite diagrams"),
+  (`FiniteHilbert.Segre.Kronecker.closed_rank_bound, #[
+    `FiniteHilbert.rank_condition,
+    `FiniteHilbert.law_linear,
+    `FiniteHilbert.mem_lawClosure],
+    "the determinantal rank test on arbitrary law closures"),
+  (`FiniteHilbert.Segre.Kronecker.rankAtMost.restricts, #[
+    `FiniteHilbert.Segre.Kronecker.rankAtMost.pull,
+    `FiniteHilbert.Segre.Kronecker.closed_rank_bound,
+    `FiniteHilbert.Segre.Kronecker.compress_law],
+    "the normal rank bound for rectangular restrictions"),
+  (`FiniteHilbert.Segre.Kronecker.normal_adjoin, #[
+    `FiniteHilbert.Segre.Kronecker.normal_restricts,
+    `FiniteHilbert.SymSq.adjoin_spec],
+    "normal rank under adjoining inactive variables"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.normal, #[
+    `FiniteHilbert.Segre.Kronecker.normal_size,
+    `FiniteHilbert.Segre.Kronecker.normal_le],
+    "the minimum corank from the number of singular blocks"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.active, #[
+    `FiniteHilbert.Segre.Kronecker.radical_count,
+    `FiniteHilbert.Segre.Kronecker.first_defect,
+    `FiniteHilbert.SymSq.active_rank],
+    "the common radical from the first defect"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.tight, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.active,
+    `FiniteHilbert.Segre.Kronecker.Presents.normal,
+    `FiniteHilbert.Segre.Kronecker.cost_lower],
+    "equality in the active dimension and residual size bound"),
+  (`FiniteHilbert.Segre.Kronecker.rank_range, #[
+    `FiniteHilbert.Segre.Kronecker.active_bound,
+    `FiniteHilbert.Segre.Kronecker.normal_adjoin,
+    `FiniteHilbert.SymSq.adjoin_range],
+    "stabilization of the entire ideal of bounded rank"),
+  (`FiniteHilbert.Segre.Kronecker.nine_arrow, #[
+    `FiniteHilbert.Segre.Kronecker.nine_apply,
+    `FiniteHilbert.SymSq.adjoin_arrow,
+    `FiniteHilbert.SingularPencil.FourVariables.arrow_iff],
+    "the ambient covers of the rank three ideal"),
+  (`FiniteHilbert.Segre.Kronecker.identity_minor, #[
+    `FiniteHilbert.SymSq.split_over,
+    `Module.evalEquiv],
+    "an identity pairing matrix witnessing the rank"),
+  (`FiniteHilbert.Segre.Kronecker.rank_by_minors, #[
+    `FiniteHilbert.Segre.Kronecker.system_zero,
+    `FiniteHilbert.Segre.Kronecker.normal_le,
+    `FiniteHilbert.Segre.Kronecker.minor_finite],
+    "the normal rank criterion by minors"),
+  (`FiniteHilbert.Segre.Kronecker.rank_label, #[
+    `FiniteHilbert.Segre.Kronecker.rank_two_label,
+    `FiniteHilbert.Segre.Kronecker.normal_adjoin,
+    `FiniteHilbert.Segre.Kronecker.nine_apply],
+    "the normal ranks of the nine vertices"),
+  (`FiniteHilbert.Segre.Kronecker.three_range, #[
+    `FiniteHilbert.Segre.Kronecker.ternary_rank_two,
+    `FiniteHilbert.Segre.Kronecker.slot_le],
+    "the three vertices in the ternary lower ideal"),
+  (`FiniteHilbert.Segre.Kronecker.three_arrow, #[
+    `FiniteHilbert.Segre.Kronecker.three_apply,
+    `FiniteHilbert.Segre.Kronecker.slot_arrow,
+    `FiniteHilbert.SymSq.adjoin_arrow],
+    "the ambient covers in the rank two ideal"),
+  (`FiniteHilbert.Segre.Kronecker.coordinate_closure, #[
+    `FiniteHilbert.Segre.Kronecker.changes_subset,
+    `FiniteHilbert.Moduli.mem_closure,
+    `FiniteHilbert.SymSq.orbit_restriction],
+    "the comparison of quadratic and full law closures"),
+  (`FiniteHilbert.Segre.Kronecker.normal_closed, #[
+    `FiniteHilbert.Segre.Kronecker.closed_tests,
+    `FiniteHilbert.Segre.Kronecker.closed_rank_bound,
+    `FiniteHilbert.Segre.Kronecker.coordinate_closure],
+    "closed simultaneous rank conditions on the quotient"),
+  (`FiniteHilbert.Segre.Kronecker.rectangular_limit, #[
+    `FiniteHilbert.Segre.Kronecker.coordinate_closure,
+    `FiniteHilbert.Segre.Kronecker.changes_subset,
+    `FiniteHilbert.SymSq.Restricts.pull_right],
+    "limits through rectangular restrictions between two families"),
+  (`FiniteHilbert.Segre.Kronecker.adjoin_embedding, #[
+    `FiniteHilbert.Segre.Kronecker.adjoin_closure,
+    `FiniteHilbert.Segre.Kronecker.rectangular_limit,
+    `FiniteHilbert.Segre.Kronecker.active_closed],
+    "the closed embedding obtained by adding inactive generators"),
+  (`FiniteHilbert.Segre.Kronecker.rank_constructible, #[
+    `FiniteHilbert.Segre.Kronecker.rank_locallyClosed,
+    `FiniteHilbert.Segre.Kronecker.normal_closed,
+    `FiniteHilbert.Segre.Kronecker.active_closed],
+    "local closedness of both rank conditions"),
+  (`FiniteHilbert.Segre.Kronecker.Fits.short, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.ranks_iff,
+    `FiniteHilbert.Segre.Kronecker.short_length,
+    `FiniteHilbert.Segre.Kronecker.short_count],
+    "the two ranks on the shortest possible list"),
+  (`FiniteHilbert.Segre.Kronecker.rank_stratum_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.rank_stratum_spectrum,
+    `FiniteHilbert.Segre.Kronecker.Fits.witness,
+    `FiniteHilbert.Segre.Kronecker.rank_stratum_bound],
+    "the sharp parameter dimension at fixed ranks"),
+  (`FiniteHilbert.Segre.Kronecker.rank_stratum_finite, #[
+    `FiniteHilbert.Segre.Kronecker.finite_of_spectrum,
+    `FiniteHilbert.Segre.Kronecker.rank_stratum_spectrum,
+    `FiniteHilbert.Segre.Kronecker.rank_constructible],
+    "finiteness from the complete parameter spectrum"),
+  (`FiniteHilbert.Segre.Kronecker.rank_range_iff, #[
+    `FiniteHilbert.Segre.Kronecker.missed_rank,
+    `FiniteHilbert.Segre.Kronecker.rank_nonempty,
+    `FiniteHilbert.Segre.Kronecker.rank_range],
+    "sharpness of the rank stabilization threshold"),
+  (`FiniteHilbert.Segre.Kronecker.near_minimal, #[
+    `FiniteHilbert.Segre.Kronecker.short_zero,
+    `FiniteHilbert.Segre.Kronecker.short_one,
+    `FiniteHilbert.Segre.Kronecker.cost_lower],
+    "the classification of near-minimal index lists"),
+  (`FiniteHilbert.Segre.Kronecker.finite_lists, #[
+    `FiniteHilbert.Segre.Kronecker.near_minimal,
+    `FiniteHilbert.Segre.Kronecker.Presents.reorder,
+    `FiniteHilbert.Segre.Kronecker.short_data,
+    `FiniteHilbert.Segre.Kronecker.second_data],
+    "the two possibilities in the finite range"),
+  (`FiniteHilbert.Segre.Kronecker.rank_card, #[
+    `FiniteHilbert.Segre.Kronecker.finite_lists,
+    `FiniteHilbert.Segre.Kronecker.second_card,
+    `FiniteHilbert.Segre.Kronecker.size_disjoint,
+    `FiniteHilbert.Segre.Kronecker.index_card],
+    "the uniform count at fixed normal and active ranks"),
+  (`FiniteHilbert.Segre.Kronecker.rank_stratum_max, #[
+    `FiniteHilbert.Segre.Kronecker.minimal_list,
+    `FiniteHilbert.Segre.Kronecker.Presents.reorder,
+    `FiniteHilbert.Segre.Kronecker.Presents.simple],
+    "positive equality at prescribed ranks"),
+  (`FiniteHilbert.Segre.Kronecker.exact_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.between_spectrum,
+    `FiniteHilbert.Segre.Kronecker.exact_spectrum,
+    `FiniteHilbert.Segre.Kronecker.rank_ideal_bound],
+    "the dimension at prescribed normal rank"),
+  (`FiniteHilbert.Segre.Kronecker.ideal_finite, #[
+    `FiniteHilbert.Segre.Kronecker.ideal_spectrum,
+    `FiniteHilbert.Segre.Kronecker.ideal_constructible,
+    `FiniteHilbert.Segre.Kronecker.finite_of_spectrum],
+    "the finiteness threshold for a closed rank ideal"),
+  (`FiniteHilbert.Segre.Kronecker.exact_card, #[
+    `FiniteHilbert.Segre.Kronecker.rank_card,
+    `FiniteHilbert.Segre.Kronecker.exact_two,
+    `FiniteHilbert.Segre.Kronecker.exact_three,
+    `FiniteHilbert.Segre.Kronecker.nine_counts,
+    `FiniteHilbert.Segre.Kronecker.three_counts],
+    "the finite counts at exact normal rank"),
+  (`FiniteHilbert.Segre.Kronecker.closed_nullity, #[
+    `FiniteHilbert.Segre.Kronecker.closed_tests,
+    `LinearMap.finrank_range_add_finrank_ker],
+    "closedness of arbitrary nullity bounds"),
+  (`FiniteHilbert.Segre.Kronecker.row_kernel, #[
+    `FiniteHilbert.Segre.Kronecker.row_apply,
+    `FiniteHilbert.Segre.Kronecker.rowMatrix,
+    `FiniteHilbert.Segre.Kronecker.mem_relations],
+    "the equation matrix for simultaneous relations"),
+  (`FiniteHilbert.Segre.Kronecker.excess_le, #[
+    `FiniteHilbert.Segre.Kronecker.defect_mono,
+    `FiniteHilbert.Segre.Kronecker.defect_closed,
+    `FiniteHilbert.Segre.Kronecker.row_kernel,
+    `FiniteHilbert.Segre.Kronecker.closed_nullity],
+    "all the singular index inequalities under specialization"),
+  (`FiniteHilbert.Segre.Kronecker.stratum_arrow, #[
+    `FiniteHilbert.Moduli.locallyClosed_arrow,
+    `FiniteHilbert.Moduli.locallyClosed_convex,
+    `FiniteHilbert.Segre.Kronecker.rank_locallyClosed],
+    "ambient covers in locally closed families"),
+  (`FiniteHilbert.Segre.Kronecker.index_arrow, #[
+    `FiniteHilbert.Segre.Kronecker.index_locallyClosed,
+    `FiniteHilbert.Segre.Kronecker.index_iff_tests,
+    `FiniteHilbert.Segre.Kronecker.tests_iff,
+    `FiniteHilbert.Moduli.locallyClosed_arrow],
+    "the ambient arrows for prescribed singular indices"),
+  (`FiniteHilbert.Segre.Kronecker.residual_growth, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.linear,
+    `FiniteHilbert.Segre.Kronecker.excess_le,
+    `FiniteHilbert.Segre.Kronecker.Presents.rank_eq],
+    "parity and monotonicity of the regular size"),
+  (`FiniteHilbert.Segre.Kronecker.residual_arrow, #[
+    `FiniteHilbert.Segre.Kronecker.residual_locallyClosed,
+    `FiniteHilbert.Segre.Kronecker.residual_test,
+    `FiniteHilbert.Moduli.locallyClosed_arrow],
+    "local closedness at fixed rank and residual size"),
+  (`FiniteHilbert.Segre.Kronecker.pad_unique, #[
+    `FiniteHilbert.Segre.Kronecker.unpad,
+    `FiniteHilbert.Segre.Kronecker.mem_indexPartitions,
+    `List.eq_of_perm_of_sorted],
+    "uniqueness after removing zero indices"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.realize, #[
+    `FiniteHilbert.Segre.Kronecker.index_nonempty,
+    `FiniteHilbert.Segre.Kronecker.Compatible.cost,
+    `FiniteHilbert.Segre.Kronecker.pad_positive],
+    "realization of each allowed index partition"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.union, #[
+    `FiniteHilbert.Segre.Kronecker.Compatible.partition,
+    `FiniteHilbert.Segre.Kronecker.Compatible.subset,
+    `FiniteHilbert.Segre.Kronecker.exists_pad],
+    "the disjoint partition decomposition of a residual locus"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.count_selected, #[
+    `FiniteHilbert.Segre.Kronecker.uniform_union,
+    `FiniteHilbert.Segre.Kronecker.pad_disjoint,
+    `FiniteHilbert.Segre.Kronecker.index_card,
+    `FiniteHilbert.Segre.Kronecker.regular_small],
+    "uniform finite contributions for selected partitions"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.card, #[
+    `FiniteHilbert.Segre.Kronecker.Compatible.union,
+    `FiniteHilbert.Segre.Kronecker.Compatible.count_selected,
+    `FiniteHilbert.Segre.Kronecker.index_card],
+    "the restricted partition formula at fixed residual size"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.refined_card, #[
+    `FiniteHilbert.Segre.Kronecker.Compatible.refined_union,
+    `FiniteHilbert.Segre.Kronecker.Compatible.active,
+    `FiniteHilbert.Segre.Kronecker.Compatible.count_selected],
+    "the active dimension filter on restricted partitions"),
+  (`FiniteHilbert.Segre.Kronecker.removeColumn, #[
+    `FiniteHilbert.Segre.Kronecker.exists_pad,
+    `FiniteHilbert.Segre.Kronecker.addColumn_mem,
+    `FiniteHilbert.Segre.Kronecker.succ_sum],
+    "surjectivity of the partition column construction"),
+  (`FiniteHilbert.Segre.Kronecker.partition_step, #[
+    `FiniteHilbert.Segre.Kronecker.fullLength_card,
+    `FiniteHilbert.Segre.Kronecker.fullLength_add,
+    `FiniteHilbert.Segre.Kronecker.removeColumn],
+    "the bounded-length recurrence"),
+  (`FiniteHilbert.Segre.Kronecker.lengthCount_spec, #[
+    `FiniteHilbert.Segre.Kronecker.lengthRows_spec,
+    `FiniteHilbert.Segre.Kronecker.partition_step,
+    `FiniteHilbert.Segre.Collision.countRow_eval],
+    "the dynamic program for restricted partition numbers"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.selected_iff, #[
+    `FiniteHilbert.Segre.Kronecker.selectedCount_spec,
+    `FiniteHilbert.Segre.Kronecker.exactLengthCount_spec,
+    `FiniteHilbert.Segre.Kronecker.Compatible.refined_nonempty],
+    "the executable count with a prescribed active dimension"),
+  (`FiniteHilbert.Segre.Kronecker.report_correct, #[
+    `FiniteHilbert.Segre.Kronecker.finite_of_spectrum,
+    `FiniteHilbert.Segre.Determinants.dimension_of_available],
+    "interpretation of an answer in terms of dimension and actual classes"),
+  (`FiniteHilbert.Segre.Kronecker.rankQuery_spec, #[
+    `FiniteHilbert.Segre.Kronecker.exact_card,
+    `FiniteHilbert.Segre.Kronecker.rank_card,
+    `FiniteHilbert.Segre.Kronecker.exact_spectrum,
+    `FiniteHilbert.Segre.Kronecker.rank_stratum_spectrum],
+    "the normal rank command with optional active dimension"),
+  (`FiniteHilbert.Segre.Kronecker.Compatible.fitsLength, #[
+    `FiniteHilbert.Segre.Kronecker.selected_positive,
+    `FiniteHilbert.Segre.Kronecker.partition_positive,
+    `FiniteHilbert.Segre.Kronecker.Compatible.selected_iff],
+    "the arithmetic existence test for a prescribed length"),
+  (`FiniteHilbert.Segre.Kronecker.residualQuery_spec, #[
+    `FiniteHilbert.Segre.Kronecker.Compatible.fitsLength,
+    `FiniteHilbert.Segre.Kronecker.Compatible.refined_card,
+    `FiniteHilbert.Segre.Kronecker.Compatible.card,
+    `FiniteHilbert.Segre.Kronecker.reportFrom_eq],
+    "the residual size command with optional active dimension"),
+  (`FiniteHilbert.Segre.Kronecker.RankRequest.correct, #[
+    `FiniteHilbert.Segre.Kronecker.rankQuery_spec,
+    `FiniteHilbert.Segre.Kronecker.residualQuery_spec],
+    "correctness of the parsed rank and residual requests"),
+  (`FiniteHilbert.Segre.Kronecker.extension_limit, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.limit,
+    `FiniteHilbert.Segre.Kronecker.coordinate_closure,
+    `FiniteHilbert.Segre.Kronecker.list_family,
+    `FiniteHilbert.map_closure],
+    "continuity under extension"),
+  (`FiniteHilbert.Segre.Kronecker.move_kernel_bound, #[
+    `FiniteHilbert.Segre.Kronecker.onto_range_coordinates,
+    `FiniteHilbert.move_surjective_kernel],
+    "kernel motion under a dimension bound"),
+  (`FiniteHilbert.Segre.Kronecker.move_tests, #[
+    `FiniteHilbert.Segre.Kronecker.finite_tests,
+    `FiniteHilbert.Segre.Kronecker.move_kernel_bound,
+    `FiniteHilbert.polynomial_linear],
+    "lifting under simultaneous constraints"),
+  (`FiniteHilbert.Segre.Kronecker.perp_dimension, #[
+    `FiniteHilbert.Segre.Kronecker.split_perp_dimension,
+    `FiniteHilbert.Segre.Kronecker.block_perp,
+    `FiniteHilbert.Segre.Kronecker.regular_perp],
+    "the dimension of the recovered subspace"),
+  (`FiniteHilbert.Segre.Kronecker.move_relations_at, #[
+    `FiniteHilbert.Segre.Kronecker.move_kernel_bound,
+    `FiniteHilbert.Segre.Kronecker.row_kernel,
+    `FiniteHilbert.Segre.Kronecker.total_defect],
+    "polynomial motion of row relations"),
+  (`FiniteHilbert.Segre.Kronecker.moving_restriction, #[
+    `FiniteHilbert.Segre.Kronecker.read_tensor_poly,
+    `FiniteHilbert.SymSq.restrictLaw,
+    `HilbertModality.PolyOn.law_apply],
+    "polynomial evaluation on moving inputs"),
+  (`FiniteHilbert.Segre.Kronecker.move_perp, #[
+    `FiniteHilbert.Segre.Kronecker.move_relations_at,
+    `FiniteHilbert.Segre.Kronecker.perp_dimension,
+    `FiniteHilbert.Segre.Kronecker.move_tests,
+    `FiniteHilbert.Segre.Kronecker.read_tensor_poly],
+    "motion of the common orthogonal complement"),
+  (`FiniteHilbert.Segre.Kronecker.move_section, #[
+    `FiniteHilbert.Segre.Kronecker.move_perp],
+    "polynomial transport of a section"),
+  (`FiniteHilbert.Segre.Kronecker.recover_family, #[
+    `FiniteHilbert.Segre.Kronecker.move_section,
+    `FiniteHilbert.Segre.Kronecker.recover_half,
+    `FiniteHilbert.Segre.Kronecker.moving_restriction,
+    `FiniteHilbert.SymSq.restrict_eq],
+    "polynomial recovery without denominators"),
+  (`FiniteHilbert.Segre.Kronecker.Extends.realize, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.realize,
+    `FiniteHilbert.Segre.Kronecker.Equivalent.independent,
+    `FiniteHilbert.SymSq.orbit_congruence],
+    "recovery on all representatives"),
+  (`FiniteHilbert.Segre.Kronecker.Extends.closure_iff, #[
+    `FiniteHilbert.Segre.Kronecker.regular_open,
+    `FiniteHilbert.Segre.Kronecker.extension_limit,
+    `FiniteHilbert.Segre.Kronecker.cancel_extension,
+    `FiniteHilbert.Segre.Kronecker.recover_family,
+    `FiniteHilbert.Segre.Kronecker.changes_subset],
+    "topological cancellation on families"),
+  (`FiniteHilbert.Segre.Kronecker.extend_homeomorph, #[
+    `FiniteHilbert.Segre.Kronecker.extension_image,
+    `FiniteHilbert.Segre.Kronecker.extend_equiv,
+    `FiniteHilbert.Segre.Kronecker.Extends.closure_iff],
+    "the extension homeomorphism"),
+  (`FiniteHilbert.Segre.Kronecker.extend_orderIso, #[
+    `FiniteHilbert.Segre.Kronecker.Extends.le_iff,
+    `FiniteHilbert.Segre.Kronecker.Extends.singleton,
+    `FiniteHilbert.Segre.Kronecker.Extends.closure_iff,
+    `FiniteHilbert.Moduli.specializes_iff],
+    "order cancellation"),
+  (`FiniteHilbert.Segre.Kronecker.scalar_pull, #[
+    `FiniteHilbert.Segre.Kronecker.singular_iff_nullity,
+    `FiniteHilbert.Segre.Kronecker.nullity_full,
+    `FiniteHilbert.Segre.Kronecker.surjective_iff],
+    "the dependent regular pullback"),
+  (`FiniteHilbert.Segre.Kronecker.dependent_le, #[
+    `FiniteHilbert.Segre.Kronecker.dependent_lt,
+    `FiniteHilbert.Segre.Kronecker.scalar_pull,
+    `FiniteHilbert.Segre.Kronecker.Presents.limit,
+    `FiniteHilbert.Segre.Kronecker.dependent_unique],
+    "the bottom with dependent residual"),
+  (`FiniteHilbert.Segre.Kronecker.extend_locallyClosed, #[
+    `FiniteHilbert.Segre.Kronecker.index_locallyClosed,
+    `FiniteHilbert.Segre.Kronecker.extension_locus,
+    `FiniteHilbert.Segre.Kronecker.dependent_lt],
+    "local closedness of independent extensions"),
+  (`FiniteHilbert.Segre.Kronecker.Extends.arrow_iff, #[
+    `FiniteHilbert.Segre.Kronecker.extend_locallyClosed,
+    `FiniteHilbert.Segre.Kronecker.regular_open,
+    `FiniteHilbert.Segre.Kronecker.extend_orderIso,
+    `FiniteHilbert.Moduli.locallyClosed_arrow],
+    "ambient Hasse cancellation"),
+  (`FiniteHilbert.Segre.Kronecker.merge_admissible, #[
+    `FiniteHilbert.Segre.Kronecker.first_profile_bound,
+    `FiniteHilbert.Segre.Kronecker.first_profile_attained,
+    `FiniteHilbert.Segre.Collision.Ranked.merge],
+    "admissibility of all rowwise merges"),
+  (`FiniteHilbert.Segre.Kronecker.greatest_one_root, #[
+    `FiniteHilbert.Segre.Kronecker.one_root_merge,
+    `FiniteHilbert.Segre.Kronecker.merge_admissible,
+    `FiniteHilbert.Segre.Collision.Ranked.single_iff,
+    `FiniteHilbert.Segre.Collision.recover_one],
+    "the greatest one-root specialization"),
+  (`FiniteHilbert.Segre.Kronecker.regular_upper, #[
+    `FiniteHilbert.Segre.Kronecker.least_regular,
+    `FiniteHilbert.Segre.Kronecker.greatest_one_root,
+    `FiniteHilbert.Segre.Collision.near_le,
+    `FiniteHilbert.SingularPencil.lower],
+    "the least regular class"),
+  (`FiniteHilbert.Segre.Kronecker.dependent_arrow, #[
+    `FiniteHilbert.Segre.Kronecker.between_indices,
+    `FiniteHilbert.Segre.Kronecker.dependent_lt,
+    `FiniteHilbert.Segre.Kronecker.least_regular,
+    `FiniteHilbert.Segre.Kronecker.Extends.le_iff],
+    "the only same-index upper cover of the dependent class"),
+  (`FiniteHilbert.Segre.Kronecker.index_order_positive, #[
+    `FiniteHilbert.Segre.Kronecker.dependent_lt,
+    `FiniteHilbert.Segre.Kronecker.dependent_le,
+    `FiniteHilbert.Segre.Kronecker.extends_above_dependent,
+    `FiniteHilbert.Segre.Kronecker.Extends.le_iff],
+    "the complete order on a positive index locus"),
+  (`FiniteHilbert.Segre.Kronecker.regular_range, #[
+    `FiniteHilbert.Segre.Kronecker.ternary_rank_two,
+    `FiniteHilbert.Segre.Kronecker.regular_slot_le,
+    `FiniteHilbert.Segre.Kronecker.singular_iff_rank],
+    "the five regular labels in the ternary diagram"),
+  (`FiniteHilbert.Segre.Kronecker.regular_edges_small, #[
+    `FiniteHilbert.Segre.Kronecker.regularBinary,
+    `FiniteHilbert.Segre.Kronecker.regularTernary,
+    `FiniteHilbert.chain_coverCount],
+    "the regular edge counts"),
+  (`FiniteHilbert.Segre.Kronecker.withBot_edges, #[
+    `FiniteHilbert.Segre.Kronecker.withBot_edge,
+    `FiniteHilbert.Segre.Collision.count_delete_bottom,
+    `FiniteHilbert.Segre.Collision.count_inside],
+    "the count after adjoining a bottom"),
+  (`FiniteHilbert.Segre.Kronecker.index_ambient_edges, #[
+    `FiniteHilbert.Segre.Kronecker.index_edges,
+    `FiniteHilbert.Segre.Kronecker.index_order_zero,
+    `FiniteHilbert.Segre.Kronecker.index_order_positive,
+    `FiniteHilbert.Segre.Kronecker.index_arrow,
+    `FiniteHilbert.Segre.Kronecker.regular_edges_small,
+    `FiniteHilbert.Segre.Kronecker.withBot_edges],
+    "the ambient edge count at fixed indices"),
+  (`FiniteHilbert.Segre.Kronecker.balanced_iff, #[
+    `FiniteHilbert.Segre.Kronecker.excess_zero_iff,
+    `FiniteHilbert.Segre.Kronecker.excess_eq_iff],
+    "two tests for balanced indices"),
+  (`FiniteHilbert.Segre.Kronecker.BalancedAt.rigid, #[
+    `FiniteHilbert.Segre.Kronecker.balanced_iff,
+    `FiniteHilbert.Segre.Kronecker.excess_lower,
+    `FiniteHilbert.Segre.Kronecker.BalancedAt.perm],
+    "rigidity with two upper bounds"),
+  (`FiniteHilbert.Segre.Kronecker.OrthogonalTo.kernel, #[
+    `FiniteHilbert.Segre.Kronecker.OrthogonalTo.equations,
+    `FiniteHilbert.Segre.Kronecker.onRow],
+    "the restricted row equations"),
+  (`FiniteHilbert.Segre.Kronecker.OrthogonalTo.support, #[
+    `FiniteHilbert.Segre.Kronecker.OrthogonalTo.lower,
+    `FiniteHilbert.Segre.Kronecker.OrthogonalTo.kernel],
+    "the dimension of supported relations"),
+  (`FiniteHilbert.Segre.Kronecker.OrthogonalTo.perp, #[
+    `FiniteHilbert.Segre.Kronecker.OrthogonalTo.sharp,
+    `FiniteHilbert.Segre.Kronecker.BalancedAt.excess_eq],
+    "support at equality"),
+  (`FiniteHilbert.Segre.Kronecker.recovered_radical, #[
+    `FiniteHilbert.Segre.Kronecker.recover_half,
+    `FiniteHilbert.Segre.Kronecker.perp_dimension],
+    "the radical of the recovered restriction"),
+  (`FiniteHilbert.Segre.Kronecker.stable_space, #[
+    `FiniteHilbert.Segre.Kronecker.recovered_radical,
+    `FiniteHilbert.Segre.Kronecker.OrthogonalTo.perp,
+    `FiniteHilbert.Segre.Kronecker.tests_iff,
+    `FiniteHilbert.Segre.Kronecker.recovered_codim],
+    "the common recovered space"),
+  (`FiniteHilbert.Segre.Kronecker.balanced_congruence, #[
+    `FiniteHilbert.Segre.Kronecker.SameRestriction.recover,
+    `FiniteHilbert.Segre.Kronecker.stable_space,
+    `FiniteHilbert.Segre.Kronecker.match_lists],
+    "congruence on the open locus"),
+  (`FiniteHilbert.Segre.Kronecker.generic_nullity, #[
+    `FiniteHilbert.Segre.Kronecker.curve_avoids,
+    `FiniteHilbert.eval_curve,
+    `FiniteHilbert.Segre.Kronecker.closed_rank_bound],
+    "generic nullity on a curve"),
+  (`FiniteHilbert.Segre.Kronecker.curve_defects, #[
+    `FiniteHilbert.Segre.Kronecker.generic_nullity,
+    `FiniteHilbert.Segre.Kronecker.row_kernel],
+    "simultaneous generic defect bounds"),
+  (`FiniteHilbert.Segre.Kronecker.balanced_limit, #[
+    `FiniteHilbert.Segre.Kronecker.balanced_line,
+    `FiniteHilbert.Segre.Kronecker.curve_defects,
+    `FiniteHilbert.Segre.Kronecker.balanced_congruence,
+    `FiniteHilbert.closure_of_curve],
+    "the affine degeneration criterion"),
+  (`FiniteHilbert.Segre.Kronecker.balanced_embedding, #[
+    `FiniteHilbert.Segre.Kronecker.extend_embedding,
+    `FiniteHilbert.Segre.Kronecker.balanced_limit,
+    `FiniteHilbert.Segre.Kronecker.input_limit],
+    "transport of the restriction"),
+  (`FiniteHilbert.Segre.Kronecker.lift_completion, #[
+    `FiniteHilbert.map_closure],
+    "limits of completions"),
+  (`FiniteHilbert.Segre.Kronecker.balanced_cut, #[
+    `FiniteHilbert.Segre.Kronecker.balanced_embedding,
+    `FiniteHilbert.Segre.Kronecker.lift_completion,
+    `FiniteHilbert.Segre.Kronecker.recovered_cut,
+    `FiniteHilbert.Segre.Compression.cut_iff],
+    "the balanced criterion for a residual cut"),
+  (`FiniteHilbert.Segre.Kronecker.join_limit, #[
+    `FiniteHilbert.Segre.Kronecker.join_poly,
+    `FiniteHilbert.Segre.Kronecker.join_eq,
+    `FiniteHilbert.map_closure,
+    `FiniteHilbert.SymSq.Fixed.of_congruent],
+    "adjoining an arbitrary constant summand"),
+  (`FiniteHilbert.Segre.Kronecker.append_limit, #[
+    `FiniteHilbert.Segre.Kronecker.split_limit,
+    `FiniteHilbert.Segre.Kronecker.join_limit,
+    `FiniteHilbert.Segre.Kronecker.input_limit],
+    "a common prefix of singular blocks"),
+  (`FiniteHilbert.Segre.Kronecker.comap_exact, #[
+    `Submodule.finrank_quotient_add_finrank,
+    `LinearMap.finrank_range_add_finrank_ker],
+    "codimension of a surjective inverse image"),
+  (`FiniteHilbert.Segre.Kronecker.lift_plane, #[
+    `FiniteHilbert.Segre.Kronecker.comap_exact,
+    `FiniteHilbert.Segre.Kronecker.recover_half,
+    `FiniteHilbert.Segre.Compression.Cut.of_pull],
+    "the inverse image of a residual plane"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.transfer, #[
+    `FiniteHilbert.Segre.Kronecker.append_limit,
+    `FiniteHilbert.Segre.Kronecker.balanced_transfer,
+    `FiniteHilbert.Segre.Kronecker.lift_plane,
+    `FiniteHilbert.Segre.Kronecker.balanced_cut,
+    `FiniteHilbert.Segre.Kronecker.Presents.in_orbit,
+    `FiniteHilbert.SymSq.Fixed.Limit.le],
+    "a test entirely on the residuals"),
+  (`FiniteHilbert.Segre.Kronecker.balance_pair, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.balance,
+    `FiniteHilbert.Segre.Kronecker.Presents.transfer,
+    `FiniteHilbert.Segre.Kronecker.Presents.reorder],
+    "balancing two indices"),
+  (`FiniteHilbert.Segre.Kronecker.isotropic_line, #[
+    `IsAlgClosed.exists_pow_nat_eq,
+    `LinearMap.finrank_range_add_finrank_ker],
+    "a nonzero isotropic vector"),
+  (`FiniteHilbert.Segre.Kronecker.ker_to_line, #[
+    `FiniteHilbert.Segre.Kronecker.isotropic_line,
+    `Submodule.finrank_mono],
+    "an isotropic eigenvector"),
+  (`FiniteHilbert.Segre.Kronecker.isotropic_root, #[
+    `FiniteHilbert.Segre.Kronecker.repeated_weight,
+    `FiniteHilbert.Segre.Kronecker.ker_to_line,
+    `FiniteHilbert.Segre.profile_total,
+    `FiniteHilbert.Congruence.ratio_spec],
+    "the multiple root direction"),
+  (`FiniteHilbert.Segre.Kronecker.regular_slice, #[
+    `Module.Dual.range_eq_top_of_ne_zero],
+    "the nonsingular hyperplane slice"),
+  (`FiniteHilbert.Segre.Kronecker.radical_factor, #[
+    `FiniteHilbert.Segre.Compression.Cut.of_pull,
+    `FiniteHilbert.SymSq.tensor_pull],
+    "a common radical line in a pullback"),
+  (`FiniteHilbert.Segre.Kronecker.eigenline_reduction, #[
+    `FiniteHilbert.Segre.Kronecker.regular_slice,
+    `FiniteHilbert.Segre.Kronecker.regular_on_slice,
+    `FiniteHilbert.Segre.Kronecker.radical_factor,
+    `Module.Dual.finrank_ker_add_one_of_ne_zero],
+    "regular reduction along an eigenline"),
+  (`FiniteHilbert.Segre.Kronecker.tiny_unique, #[
+    `FiniteHilbert.Segre.Kronecker.tiny_dependent,
+    `FiniteHilbert.Segre.Kronecker.dependent_unique,
+    `FiniteHilbert.Segre.Kronecker.regular_size],
+    "uniqueness of the tiny residual class"),
+  (`FiniteHilbert.Segre.Kronecker.raise_index, #[
+    `FiniteHilbert.Segre.Kronecker.isotropic_root,
+    `FiniteHilbert.Segre.Kronecker.eigenline_reduction,
+    `FiniteHilbert.Segre.Kronecker.Presents.transfer,
+    `FiniteHilbert.Segre.Kronecker.Presents.residual_size],
+    "strict specialization from an incremented index"),
+  (`FiniteHilbert.Segre.Kronecker.nonsimple_below, #[
+    `FiniteHilbert.Segre.Kronecker.Extends.raise,
+    `FiniteHilbert.Segre.Kronecker.Extends.present,
+    `FiniteHilbert.Segre.Kronecker.raise_index,
+    `FiniteHilbert.Segre.Kronecker.tiny_unique],
+    "the residual class version"),
+  (`FiniteHilbert.Segre.Kronecker.orthogonal_radical_bound, #[
+    `FiniteHilbert.Segre.Kronecker.orthogonal_dimension,
+    `Subspace.finrank_add_finrank_dualAnnihilator_eq],
+    "a dimension bound with the radical"),
+  (`FiniteHilbert.Segre.Kronecker.radical_inside, #[
+    `FiniteHilbert.Segre.Kronecker.orthogonal_radical_bound,
+    `Submodule.eq_of_le_of_finrank_le],
+    "the kernel in the larger subspace"),
+  (`FiniteHilbert.Segre.Kronecker.support_in_flag, #[
+    `FiniteHilbert.Segre.Kronecker.eigenvector_inside,
+    `FiniteHilbert.Segre.Kronecker.radical_inside,
+    `FiniteHilbert.Segre.Compression.off_support,
+    `Module.End.eigenvectors_linearIndependent'],
+    "the support bound from an orthogonal flag"),
+  (`FiniteHilbert.Segre.Kronecker.rank_size_flag, #[
+    `FiniteHilbert.Segre.Kronecker.comap_bound,
+    `FiniteHilbert.Segre.Kronecker.recovered_radical,
+    `FiniteHilbert.Segre.Kronecker.perp_dimension],
+    "an orthogonal flag in every compression"),
+  (`FiniteHilbert.Segre.Kronecker.compression_support, #[
+    `FiniteHilbert.Segre.Kronecker.rank_size_flag,
+    `FiniteHilbert.Segre.Kronecker.support_in_flag,
+    `FiniteHilbert.Segre.Kronecker.orthogonal_dimension],
+    "the index bound on distinct roots"),
+  (`FiniteHilbert.Segre.Kronecker.elementary_support, #[
+    `FiniteHilbert.Segre.Kronecker.tuple_witness,
+    `FiniteHilbert.Segre.Kronecker.support_of_factor,
+    `FiniteHilbert.BinaryForms.order_lift,
+    `FiniteHilbert.BinaryForms.distinct_perm],
+    "closedness in elementary symmetric coordinates"),
+  (`FiniteHilbert.Segre.Kronecker.law_ratio_limit, #[
+    `FiniteHilbert.Segre.clear,
+    `FiniteHilbert.closure_nonzero,
+    `FiniteHilbert.mem_lawClosure],
+    "normalized coordinates at limits"),
+  (`FiniteHilbert.Segre.Kronecker.support_limit, #[
+    `FiniteHilbert.Segre.Kronecker.elementary_support,
+    `FiniteHilbert.Segre.Kronecker.law_ratio_limit,
+    `FiniteHilbert.Segre.elementary_read,
+    `FiniteHilbert.Segre.Determinants.root_support],
+    "the determinant bound on a family of laws"),
+  (`FiniteHilbert.Segre.Kronecker.support_lower, #[
+    `FiniteHilbert.Segre.Kronecker.support_closed,
+    `FiniteHilbert.Segre.Kronecker.support_limit,
+    `FiniteHilbert.Segre.Kronecker.coordinate_closure,
+    `FiniteHilbert.SymSq.restrict_poly],
+    "the closed lower set of support bounds"),
+  (`FiniteHilbert.Segre.Kronecker.support_obstruction, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.support,
+    `FiniteHilbert.Segre.Kronecker.Presents.realize,
+    `FiniteHilbert.Segre.Kronecker.compression_support,
+    `FiniteHilbert.Segre.Kronecker.support_lower],
+    "the obstruction for any algebra specialization"),
+  (`FiniteHilbert.Segre.Kronecker.trim_node, #[
+    `FiniteHilbert.Segre.Kronecker.leg_node,
+    `FiniteHilbert.Segre.Kronecker.block_kernel,
+    `FiniteHilbert.Segre.Kronecker.slope_ne],
+    "the roots on a hyperplane of one block"),
+  (`FiniteHilbert.Segre.Kronecker.translated_trim, #[
+    `FiniteHilbert.Segre.Kronecker.trim_first,
+    `FiniteHilbert.Segre.Kronecker.trim_node,
+    `FiniteHilbert.Segre.Kronecker.output_block,
+    `FiniteHilbert.RegularPencil.from_coeff],
+    "translation of the extra roots"),
+  (`FiniteHilbert.Segre.Kronecker.ShowsRoots.sum, #[
+    `FiniteHilbert.Segre.Kronecker.orth_nullity,
+    `FiniteHilbert.Segre.Kronecker.nullity_zero],
+    "the union of determinant roots"),
+  (`FiniteHilbert.Segre.Kronecker.extend_compression, #[
+    `FiniteHilbert.Segre.Kronecker.fresh_nodes,
+    `FiniteHilbert.Segre.Kronecker.translated_trim,
+    `FiniteHilbert.Segre.Kronecker.ShowsRoots.sum,
+    `FiniteHilbert.Segre.Kronecker.ShowsRoots.transport,
+    `FiniteHilbert.Segre.Kronecker.split_iff],
+    "the new roots contributed by one block"),
+  (`FiniteHilbert.Segre.Kronecker.witness_compression, #[
+    `FiniteHilbert.Segre.Kronecker.witness_flag,
+    `FiniteHilbert.Segre.Kronecker.extend_compression,
+    `FiniteHilbert.Segre.Compression.off_support],
+    "the simultaneous lower bound on support"),
+  (`FiniteHilbert.Segre.Kronecker.no_growth_simple, #[
+    `FiniteHilbert.Segre.Kronecker.residual_support_bound,
+    `FiniteHilbert.Segre.Kronecker.residual_growth,
+    `FiniteHilbert.Segre.Kronecker.witness_compression,
+    `FiniteHilbert.Segre.Kronecker.support_obstruction],
+    "the simple-spectrum obstruction"),
+  (`FiniteHilbert.Segre.Kronecker.tiny_raise_iff, #[
+    `FiniteHilbert.Segre.Kronecker.raise_iff,
+    `FiniteHilbert.Segre.Kronecker.raised_rank,
+    `FiniteHilbert.Segre.Kronecker.no_growth_simple,
+    `FiniteHilbert.Segre.Kronecker.nonsimple_below,
+    `FiniteHilbert.Segre.Kronecker.Extends.raise],
+    "the one-index criterion"),
+  (`FiniteHilbert.Segre.Kronecker.FactorsOn.kernel, #[
+    `FiniteHilbert.Segre.Kronecker.orthogonal_dimension,
+    `Submodule.equivMapOfInjective],
+    "the rank of a factored restriction"),
+  (`FiniteHilbert.Segre.Kronecker.FactorsOn.full, #[
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.kernel,
+    `LinearMap.finrank_range_add_finrank_ker],
+    "surjectivity in the equality case"),
+  (`FiniteHilbert.Segre.Kronecker.FactorsOn.away, #[
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.full,
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.flag,
+    `FiniteHilbert.Segre.Kronecker.eigenvector_inside],
+    "the eigenvectors at new roots"),
+  (`FiniteHilbert.Segre.Kronecker.FactorsOn.support, #[
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.away,
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.full,
+    `FiniteHilbert.Segre.Compression.off_support],
+    "the two-sided support bound"),
+  (`FiniteHilbert.Segre.Kronecker.pullback_factor, #[
+    `FiniteHilbert.Segre.Kronecker.recover_half,
+    `FiniteHilbert.Segre.Kronecker.perp_dimension,
+    `FiniteHilbert.Segre.Kronecker.comap_bound],
+    "the pullback of the residual projection"),
+  (`FiniteHilbert.Segre.Kronecker.Equivalent.root_count, #[
+    `FiniteHilbert.Segre.Records.projective_iff,
+    `FiniteHilbert.Segre.Roots.transform,
+    `FiniteHilbert.Segre.Determinants.root_support,
+    `FiniteHilbert.BinaryForms.images.distinct_eq],
+    "invariance of residual root counts"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.sharp_support, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.realize,
+    `FiniteHilbert.Segre.Kronecker.pullback_factor,
+    `FiniteHilbert.Segre.Kronecker.FactorsOn.support,
+    `FiniteHilbert.Segre.Kronecker.Equivalent.root_count],
+    "the sharp uniform upper bound"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.support_iff, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.sharp_support,
+    `FiniteHilbert.Segre.Kronecker.witness_compression],
+    "attainment of the sharp bound"),
+  (`FiniteHilbert.Segre.Kronecker.Presents.in_chart, #[
+    `FiniteHilbert.Segre.Kronecker.pair_chart,
+    `FiniteHilbert.Segre.Kronecker.presents_iff,
+    `FiniteHilbert.Segre.Kronecker.Presents.eq_iff],
+    "the regular chart for a presentation"),
+  (`FiniteHilbert.Segre.Kronecker.max_roots_le, #[
+    `FiniteHilbert.Segre.Kronecker.Presents.max_roots,
+    `FiniteHilbert.Segre.Kronecker.Presents.in_chart,
+    `FiniteHilbert.Segre.Kronecker.Presents.support_iff,
+    `csInf_Ici],
+    "the intrinsic maximum number of roots"),
+  (`FiniteHilbert.Segre.Kronecker.root_closed, #[
+    `FiniteHilbert.Segre.Kronecker.max_roots_le,
+    `FiniteHilbert.Segre.Kronecker.support_closed,
+    `FiniteHilbert.Segre.Kronecker.normal_closed],
+    "closed bounds including normal rank drops"),
+  (`FiniteHilbert.Segre.Kronecker.root_loss, #[
+    `FiniteHilbert.Segre.Kronecker.residual_growth,
+    `FiniteHilbert.Segre.Kronecker.max_roots_mono,
+    `FiniteHilbert.Segre.Kronecker.Presents.max_roots,
+    `FiniteHilbert.Segre.Kronecker.support_lower],
+    "the root loss inequality"),
+  (`FiniteHilbert.Segre.Kronecker.simple_iff_top, #[
+    `FiniteHilbert.Segre.Determinants.maximal_simple,
+    `FiniteHilbert.Segre.Determinants.nonempty_iff],
+    "the simple-spectrum criterion for a greatest regular class"),
+  (`FiniteHilbert.Segre.Kronecker.raise_record_iff, #[
+    `FiniteHilbert.Segre.Kronecker.raise_index,
+    `FiniteHilbert.Segre.Kronecker.residual_support_bound],
+    "the one-index criterion for arbitrary residuals"),
+  (`FiniteHilbert.Segre.Kronecker.dependent_below_raised, #[
+    `FiniteHilbert.Segre.Kronecker.raise_dependent,
+    `FiniteHilbert.Segre.Kronecker.tiny_unique],
+    "the comparison of the dependent class with the unique raised class"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.Marks.mem, #[
+    `FiniteHilbert.Segre.Kronecker.RankLabel.Marks,
+    `FiniteHilbert.Segre.Kronecker.index_union],
+    "membership of each labelled class in the union of the two index loci"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.Marks.le_iff, #[
+    `FiniteHilbert.Segre.Kronecker.raised_not_le,
+    `FiniteHilbert.Segre.Kronecker.tiny_raise_iff,
+    `FiniteHilbert.Segre.Kronecker.simple_iff_top,
+    `FiniteHilbert.Segre.Kronecker.dependent_below_raised],
+    "all comparisons between marked classes"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.Marks.unique, #[
+    `FiniteHilbert.Segre.Kronecker.Extends.eq_iff,
+    `FiniteHilbert.Segre.Kronecker.dependent_unique,
+    `FiniteHilbert.Segre.Kronecker.tiny_unique],
+    "uniqueness of the class carrying each realized label"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.diagram_on, #[
+    `FiniteHilbert.Segre.Kronecker.RankLabel.realize,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.label,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.Marks.unique,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.Marks.le_iff],
+    "the realization of the comparison table on the algebra quotient"),
+  (`FiniteHilbert.Segre.Kronecker.Fits.pair_lists, #[
+    `FiniteHilbert.Segre.Kronecker.finite_lists,
+    `FiniteHilbert.Segre.Kronecker.Fits.short,
+    `FiniteHilbert.Segre.Kronecker.Fits.second,
+    `FiniteHilbert.Segre.Kronecker.rank_append_one],
+    "the two possible lists at feasible joint ranks"),
+  (`FiniteHilbert.Segre.Kronecker.Fits.four_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.Fits.pair_lists,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.diagram,
+    `FiniteHilbert.Segre.Kronecker.four_label_le],
+    "the four-class diagram at residual bound two"),
+  (`FiniteHilbert.Segre.Kronecker.Fits.seven_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.Fits.pair_lists,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.diagram,
+    `FiniteHilbert.Segre.Kronecker.seven_label_le],
+    "the seven-class diagram at residual bound three"),
+  (`FiniteHilbert.Segre.Kronecker.equalRankOrder, #[
+    `FiniteHilbert.Segre.Kronecker.index_order_zero,
+    `FiniteHilbert.Segre.Kronecker.equal_rank_set],
+    "the padding isomorphism at equal ranks"),
+  (`FiniteHilbert.Segre.Kronecker.Fits.no_edges, #[
+    `FiniteHilbert.Segre.Kronecker.Fits.unique_list,
+    `FiniteHilbert.Segre.Kronecker.index_ambient_edges],
+    "the absence of internal covers at residual bound zero or one"),
+  (`FiniteHilbert.Segre.Kronecker.rank_ambient_edges, #[
+    `FiniteHilbert.Segre.Kronecker.joint_ambient,
+    `FiniteHilbert.Segre.Kronecker.Fits.no_edges,
+    `FiniteHilbert.Segre.Kronecker.Fits.four_diagram,
+    `FiniteHilbert.Segre.Kronecker.Fits.seven_diagram,
+    `FiniteHilbert.Segre.Kronecker.regular_edges_small],
+    "the ambient cover count at fixed joint ranks"),
+  (`FiniteHilbert.Segre.Kronecker.exact_pair_lists, #[
+    `FiniteHilbert.Segre.Kronecker.exact_split,
+    `FiniteHilbert.Segre.Kronecker.equal_rank_set,
+    `FiniteHilbert.Segre.Kronecker.Fits.unique_list],
+    "the possible index lists at normal rank two or three"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.exact_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.exact_pair_lists,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.diagram_on,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.exact_allowed],
+    "exclusion of the scalar label at exact small rank"),
+  (`FiniteHilbert.Segre.Kronecker.exact_two_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.RankLabel.exact_diagram,
+    `FiniteHilbert.Segre.Kronecker.three_label_le],
+    "the three-class diagram at exact rank two"),
+  (`FiniteHilbert.Segre.Kronecker.exact_three_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.RankLabel.exact_diagram,
+    `FiniteHilbert.Segre.Kronecker.six_label_le],
+    "the six-class diagram at exact rank three"),
+  (`FiniteHilbert.Segre.Kronecker.exact_ambient_edges, #[
+    `FiniteHilbert.Segre.Kronecker.exact_arrow,
+    `FiniteHilbert.Segre.Kronecker.exact_two_diagram,
+    `FiniteHilbert.Segre.Kronecker.exact_three_diagram,
+    `FiniteHilbert.Segre.Kronecker.regular_edges_small],
+    "the ambient cover count at exact rank two or three"),
+  (`FiniteHilbert.Segre.Kronecker.Listed.move, #[
+    `FiniteHilbert.Segre.Kronecker.listed_by],
+    "transport of a listing along an order isomorphism"),
+  (`FiniteHilbert.Segre.Kronecker.rank_sizes, #[
+    `FiniteHilbert.Segre.Kronecker.rankTable],
+    "the sizes of the seven tables"),
+  (`FiniteHilbert.Segre.Kronecker.regular_listed, #[
+    `FiniteHilbert.Segre.Kronecker.listed_by,
+    `FiniteHilbert.Segre.Kronecker.regularBinary,
+    `FiniteHilbert.Segre.Kronecker.regularTernary],
+    "the listings of the binary and ternary regular orders"),
+  (`FiniteHilbert.Segre.Kronecker.joint_listed, #[
+    `FiniteHilbert.Segre.Kronecker.regular_listed,
+    `FiniteHilbert.Segre.Kronecker.singleton_listed,
+    `FiniteHilbert.Segre.Kronecker.Fits.four_diagram,
+    `FiniteHilbert.Segre.Kronecker.Fits.seven_diagram],
+    "table selection at fixed joint ranks"),
+  (`FiniteHilbert.Segre.Kronecker.exact_listed, #[
+    `FiniteHilbert.Segre.Kronecker.regular_listed,
+    `FiniteHilbert.Segre.Kronecker.exact_two_diagram,
+    `FiniteHilbert.Segre.Kronecker.exact_three_diagram],
+    "table selection at exact normal rank"),
+  (`FiniteHilbert.Segre.Kronecker.Listed.correct, #[
+    `FiniteHilbert.Calculator.Listing.keys_distinct,
+    `FiniteHilbert.Calculator.Listing.pairs_distinct,
+    `FiniteHilbert.Calculator.Listing.edges,
+    `FiniteHilbert.Calculator.Listing.path_iff],
+    "the counts, ambient edges and paths on the class space"),
+  (`FiniteHilbert.Segre.Kronecker.RankReport.graph_iff, #[
+    `FiniteHilbert.Segre.Kronecker.RankReport.Spec,
+    `FiniteHilbert.Segre.Kronecker.RankReport.graph],
+    "the finiteness flag of a rank report"),
+  (`FiniteHilbert.Segre.Kronecker.rankQuery_correct, #[
+    `FiniteHilbert.Segre.Kronecker.rankQuery_listed,
+    `FiniteHilbert.Segre.Kronecker.Listed.correct,
+    `FiniteHilbert.Segre.Kronecker.exact_arrow,
+    `FiniteHilbert.Segre.Kronecker.stratum_arrow],
+    "the normal-rank table on the actual algebra classes"),
+  (`FiniteHilbert.Segre.Kronecker.NamedTable.correct, #[
+    `FiniteHilbert.Calculator.Listing.mem_keys,
+    `FiniteHilbert.Calculator.Listing.arrow_iff,
+    `FiniteHilbert.Calculator.Listing.path_iff],
+    "the use of one naming map for keys, edges and paths"),
+  (`FiniteHilbert.Segre.Kronecker.RankLabel.named, #[
+    `FiniteHilbert.Segre.Kronecker.RankLabel.Marks.label_eq,
+    `FiniteHilbert.Segre.Kronecker.named_by],
+    "the interpretation of names in the two-list classification"),
+  (`FiniteHilbert.Segre.Kronecker.equal_named, #[
+    `FiniteHilbert.Segre.Kronecker.regular_named,
+    `FiniteHilbert.Segre.Kronecker.equalRankOrder_extends],
+    "the residual classes of the padded regular vertices"),
+  (`FiniteHilbert.Segre.Kronecker.joint_named, #[
+    `FiniteHilbert.Segre.Kronecker.Fits.scalar_named,
+    `FiniteHilbert.Segre.Kronecker.equal_named,
+    `FiniteHilbert.Segre.Kronecker.RankLabel.named,
+    `FiniteHilbert.Segre.Kronecker.Fits.four_diagram,
+    `FiniteHilbert.Segre.Kronecker.Fits.seven_diagram],
+    "the names in all finite joint-rank strata"),
+  (`FiniteHilbert.Segre.Kronecker.rankQuery_certificate, #[
+    `FiniteHilbert.Segre.Kronecker.rankQuery_correct,
+    `FiniteHilbert.Segre.Kronecker.NamedTable.correct,
+    `FiniteHilbert.Segre.Kronecker.exact_named,
+    `FiniteHilbert.Segre.Kronecker.joint_named],
+    "the names and order for every normal-rank result"),
+  (`FiniteHilbert.Segre.Kronecker.readRank_diagram, #[
+    `FiniteHilbert.Segre.Kronecker.readRank_iff,
+    `FiniteHilbert.Segre.Kronecker.rankQuery_certificate,
+    `FiniteHilbert.Segre.Kronecker.rankQuery_graph_iff,
+    `FiniteHilbert.Segre.Kronecker.rankTable_readback],
+    "recovery of each labelled table from its rows of strings"),
+  (`FiniteHilbert.Segre.Kronecker.rankFamily_iso_iff, #[
+    `FiniteHilbert.Segre.Kronecker.rankFamily_unique_iso,
+    `FiniteHilbert.Segre.Kronecker.NamedCorrect.unique_iso,
+    `FiniteHilbert.Segre.Kronecker.rankQuery_by_card,
+    `FiniteHilbert.Segre.Kronecker.rankQuery_certificate],
+    "classification of finite rank orders by cardinality")
+]
+
+run_cmd do
+  checkPaths (← getEnv) requiredPaths

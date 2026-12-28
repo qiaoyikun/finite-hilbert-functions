@@ -1,0 +1,190 @@
+\section{Counting by length}\label{sec:counting}
+
+Write $\ell=\sum_i h_i$. For this length let $F_\ell$ count finite-type
+Hilbert functions. Let $M_\ell$ and $E_\ell$ be the total numbers of
+vertices and covers in the disjoint union of their Hasse diagrams.
+The closed orbits number $F_\ell$ and the components
+$F_\ell+\mathbf1_{\ell\ge7}$ by Corollary~\ref{cor:components}.
+
+\begin{theorem}\label{thm:counting}
+With $m=\lfloor(\ell+1)/4\rfloor$, as $\ell\to\infty$,
+\begin{align*}
+ F_\ell&=\tfrac54\ell+O(\log\ell),\\
+ M_\ell&=\frac{m(m+1)(m+5)}6+\binom{\ell-1}{2}+O(\ell)
+             \sim\frac{\ell^3}{384},\\
+ E_\ell&=\frac{m(m+1)(m+2)}3+\binom{\ell-2}{2}+O(\ell)
+             \sim\frac{\ell^3}{192}.
+\end{align*}
+Among all admissible functions of length $\ell$, the proportion
+of those of modality at most one, hence also of those of finite type,
+is $o(\ell^{-r})$ for each fixed integer $r\ge0$.
+Among finite-type functions the mean number of classes is asymptotic
+to $\ell^2/480$.
+\end{theorem}
+\begin{proof}
+For $\ell\ge7$ the functions $(1,n,1^{[\ell-1-n]})$, $1\le n\le\ell-1$,
+give $\ell-1$ choices including two endpoints of F1.
+In F4 the long tails have $2\le a\le m$ since $s=\ell-1-2a$.
+The two short cases together give one further choice by parity for
+$\ell\ge6$. Other full truncations have $\ell=\binom{n+e}e\ge
+2^{\min(n,e)}$ with $n,e\ge2$. Once the smaller index is fixed,
+strict monotonicity determines the other, giving $O(\log\ell)$
+choices. The remaining rows contribute $O(1)$ functions. This proves
+the first estimate. For the density assertion let $D_\ell$ count all
+admissible functions. If $t\ge1$ and $\binom{t+2}2\le\ell$, each
+subset of $\{1,\ldots,t\}$ gives a distinct function
+$(1,n,b_1,\ldots,b_j)$ by listing its elements in decreasing order
+and taking $n=\ell-1-\sum b_i$. Indeed $n\ge t$, so Macaulay growth
+holds \cite[Proposition~2.11]{hilbertModalityOne2026}.
+Thus $D_\ell\ge2^t$. Take $t=\lfloor\sqrt{2\ell}\rfloor-2$ for
+$\ell\ge5$ and use the count $2\ell+O(\log\ell)$ for modality
+at most one \cite[Corollary~15.3(ii)]{hilbertModalityOne2026}.
+
+F2 contributes $\sum_{n=2}^{\ell-2}n=\binom{\ell-1}{2}-1$ vertices
+and $\binom{\ell-2}{2}$ covers. In the long case of F4 the diagram
+has $\sum_{r=1}^a r+\sum_{r=1}^{a-1}(r+1)=a^2+a-1$ covers. Hence
+the long tails contribute
+\[
+ \sum_{a=2}^m\frac{a(a+3)}2=\frac{m(m+1)(m+5)}6-2,\qquad
+ \sum_{a=2}^m(a^2+a-1)=\frac{m(m+1)(m+2)}3-m-1 .
+\]
+The short F4 diagrams and F10 have linear size in both vertices
+and edges. All remaining contributions are $O(\ell)$ in total.
+Division by $F_\ell$ gives the mean.
+\end{proof}
+
+\paragraph{Small lengths.}
+For example, at $\ell=6$ all eight admissible functions have finite type.
+In order of increasing embedding dimension their contributions are
+\[
+\begin{array}{c|cccccccc}
+ H &(1,1^{[5]})&(1,2,1^{[3]})&(1,2,2,1)&(1,2,3)&
+ (1,3,1,1)&(1,3,2)&(1,4,1)&(1,5)\\ \hline
+ c(H)&1&2&5&1&3&8&4&1\\
+ b(H)&0&1&5&0&2&9&3&0
+\end{array}
+\]
+Thus $M_6=25$, agreeing with the local column of
+\cite[Table~2]{Poonen2008}, and $E_6=20$.
+At length seven, $(1,4,2)$ has infinitely many classes. Its presentation
+space has dimension $2(10-2)=16$, greater than $\dim\PGL_4=15$.
+
+\paragraph{Largest diagrams.}
+At each positive length except $19,21,86$ some finite-type function
+maximizes both counts. At these exceptions the cover maximizer has two
+fewer classes, gaining $2,2,32$ covers respectively. At length $88$ two
+functions tie at $505$ covers. Thereafter the unique maximizer of either
+count is F4 with $a=m$, $s=\ell-1-2m$.
+
+Indeed for $\ell\ge7$ compare F9, F10 (when $\ell\equiv2,4\bmod6$)
+and the largest long F4 grid. Smaller grids lose in both counts.
+Every other row is beaten by F9 or satisfies $c\le\ell-2+\mathbf1_{2\mid\ell}$
+and $2b\le3\ell-8$. Up to length $18$ F9 beats these bounds and
+the grid. When F10 occurs it loses to F9 at $8$ and beats it from
+$10$ on. For $19\le\ell\le22$ the grid gives $(20,29)$ against
+$(18,31)$ for F9. F10 wins both counts at the two even lengths,
+leaving the two odd exceptions. Through length six, Table~\ref{tab:classification}
+gives a common maximizer directly.
+
+For $\ell\ge23$ the grid beats F9 and both bounds above, using
+$m\ge6$ and $\ell\le4m+2$. If F10 occurs, put $h=\ell-4m\in\{0,2\}$.
+Subtracting its counts $(3\ell-8,6\ell-23)$ from those of the grid gives
+\[
+ \frac{m^2-21m+16-6h}{2},\qquad m^2-23m+22-6h .
+\]
+Both are negative for $6\le m\le20$ and positive for $m\ge23$.
+At $m=21,22$ the only lengths admitting F10 are $86,88$ respectively,
+giving differences $(2,-32)$ and $(19,0)$.
+
+\begin{theorem}\label{thm:orders}
+Among finite-type functions of fixed length, $(c,b)$ determines the
+unlabelled Hasse order. The number of distinct orders for $\ell\ge16$ is
+\[
+ U_\ell=\ell+\lfloor(\ell+1)/4\rfloor+
+ \mathbf1_{2\mid\ell}+\mathbf1_{\ell\bmod6\in\{2,4\}}.
+\]
+Without fixing length, the only ambiguous pair is $(9,11)$. Its two
+orders have four and five maximal chains.
+\end{theorem}
+\begin{proof}
+In Table~\ref{tab:classification} the chains are exactly the rows
+with $b=c-1$. In the two positive-tail rows of
+F4 and in F10, $2c-b$ equals $a+3$, $2a+1$ and $7$, respectively.
+Thus for short and long F4 indices $a',a$ to agree in both counts
+requires $a'=2a-2$ and $(a-2)(a-3)=0$. At $a=2$ both orders
+are the diamond with an extra minimum, also the order of F6.
+At $a=3$ the short row has length ten and the long row length at
+least eleven. Counting paths in \S\ref{bin:f4} gives four and five,
+respectively. The remaining comparisons in Table~\ref{tab:classification}
+give only the two identical pencil orders.
+
+For $\ell\ge16$ there are $\ell-2$ chains, all given by F1 and F2.
+F4 adds $\lfloor(\ell+1)/4\rfloor-1$ long rows and one short row
+for even $\ell$. F7, F9
+and F12 add one order each, and F10 supplies the last indicator.
+\end{proof}
+
+\begin{corollary}\label{cor:recoverable}
+Let $R_\ell$ count finite-type functions determined by $(\ell,c,b)$.
+For $\ell\ge17$,
+\[
+ U_\ell-R_\ell=3+[\ell\text{ odd}]+[8\ell+9\text{ is a square}].
+\]
+In particular $R_\ell/F_\ell\to1$. If $g_\ell$ counts functions of
+modality one, then $U_\ell+g_\ell=2\ell+5+[3\mid\ell]$ for $\ell\ge31$.
+\end{corollary}
+\begin{proof}
+Count orders with more than one function. The singleton comes from
+both endpoint truncations. The three-vertex chain comes from F2 and
+F5, and the five-vertex order from F4 and F6.
+The only other repetitions are chains already in F2. F4 with $s=0$
+gives one for odd $\ell$. F3 gives one when $\ell=n(n+3)/2$, exactly
+the square test. These cannot coincide since $n(n+3)/2>2n+1$ for
+$n\ge3$. The limit follows from Theorems~\ref{thm:counting}
+and~\ref{thm:orders}.
+
+For the last identity, subtract the two formulas of
+\cite[Theorem~15.2, (15.1)]{hilbertModalityOne2026}. With $m=\lfloor(\ell+1)/4\rfloor$
+this gives $g_\ell=\ell+3-m+2[\ell\text{ odd}]+[3\mid\ell]+[6\mid\ell]$.
+Adding $U_\ell$ cancels the floor and parity terms.
+At $\ell=30$ the sum is $38+29=67$ instead of $66$.
+\end{proof}
+
+\begin{theorem}\label{thm:recognition}
+At the closed class $A_0$ write $o=\dim O_{A_0}$ in law coordinates,
+$r=\dim\Aut(A_0)$ and $p=p(A_0)$. A subset of $\{\ell,c,b,o,r,p\}$
+determines every finite-type Hilbert function if and only if it
+contains at least one of $c,b$ and at least two of $\ell,o,r$.
+\end{theorem}
+\begin{proof}
+Put $d=\ell-1$. Since $o+r=d^2$, we know $d,r$. Take $i=c$ or
+$b+1$ and put $z=r-d=(n-1)d-p$. If $i=1$, then $d=0$ gives the field
+and $d>0$ gives the full truncation on $r/d$ generators at this length.
+For $i>1$, F2 gives $z=i(i-1)$, and F3 gives
+$z=(i-1)(d-1)\ge i(i-1)+2$. Use the inequality as the F3 test.
+The remaining rows satisfy $z<i(i-1)$ or $z=i(i-1)+1$.
+The latter value occurs for $(1,2,2)$ and $(1,2,3,3)$.
+In particular $(1,2,2)$ satisfies $z=(i-1)(d-1)$ but has $i=2$
+and $z=3$, explaining the threshold in the F3 test.
+
+Indeed the closed dimensions above give the following values of $z$,
+in the order of Table~\ref{tab:classification}.
+\[
+\begin{array}{c|ccccccccc}
+ &\mathrm{F4}&\mathrm{F5}&\mathrm{F6}&\mathrm{F7}&\mathrm{F8}&
+ \mathrm{F9}&\mathrm{F10}&\mathrm{F11}&\mathrm{F12}\\ \hline
+ z &a+1,a+2,2a&5&9&7&5+2u&7,8&k+5&11,25&18
+\end{array}
+\]
+Among the displayed rows other than F4 and F10 the pairs $(i,z)$ are distinct. Their only
+overlap with those families is $(b+1,z)=(10,11)$ for $(1,3,4)$
+and F4 with $a=10,s=0$, of different lengths. Within F4 and F10
+the four values of $d-2z$ are $-2,-3,\ge-2,-9$. In the first
+case $i=z-1$ and in the third $i>z$. The parameters now follow.
+
+For necessity, $(1,2,2,2)$ and $(1,2,2,1,1)$ agree in
+$(\ell,o,r,p)=(7,26,10,2)$. The remaining obstructions all have
+$(c,b,p)=(1,0,0)$. Compare $(1,2)$ with
+$(1,1,1)$ for the same $\ell$, with $(1,1)$ for the same $o$, and
+with $(1,1,1,1,1)$ for the same $r$.
+\end{proof}

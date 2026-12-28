@@ -1,0 +1,247 @@
+\section{Fields of definition of binary divisors}\label{sec:descent}
+
+An $L$-model in this section means a representative on the split line
+$\PP^1_L$, equivalently either of the two algebra models in
+Theorem~\ref{thm:binary-forms}. There are two different questions.
+How much must we extend the field of moduli to distinguish one of
+the original support points up to projectivity? How much to define
+the divisor without choosing a point? The first degree can grow with
+the support, while the second is at most two.
+
+\paragraph{Descent with a mark.}
+Continue to write $f=\prod_i(X+u_iY)$, with the $u_i$ repeated
+according to their multiplicities.
+Let $v_i(Z)$ be the canonical polynomial of \S\ref{bin:f56}
+obtained from $f(1-u_iZ,Z)$. It has degree
+$d-m_i$ for $m_i$ the multiplicity of $u_i$. Let $M$ be the field
+of moduli over $k$ and $K$ the coefficient field of the monic form
+over $k$. Then $M\subseteq K$. We call the coefficient vector $v_i$
+a mark. Two support points give the same mark exactly when an
+automorphism of the divisor sends one to the other. Let $N_m$ be
+the number of distinct marks coming from points of weight $m$.
+
+\begin{proposition}[Degree of a marking]\label{prop:mark}
+Write $s_m$ for the number of points of multiplicity $m$ and
+$s=\sum s_m$. For $M\subseteq L\subseteq K$ the minimum of
+$[L(v_i):L]$ is one if $s\le4$ and at most $\min_{s_m>0}s_m$ otherwise.
+Algebraically independent support coordinates over $k$ attain the bound.
+For $k=L=K=\mathbb Q$ every pattern also attains the bound
+on a monic form with rational coefficients.
+\end{proposition}
+\begin{proof}
+The normalization commutes with field automorphisms. Thus $[L(v_i):L]$
+is the orbit size among the $N_{m_i}\le s_{m_i}$ distinct vectors
+of its multiplicity. For $s\le3$ use triple transitivity. For four,
+mark a point of unique weight if possible. Otherwise the weights are
+constant or paired. A double transposition preserves the cross ratio,
+so marks of equal weight are equivalent.
+
+Suppose $s\ge5$. A projectivity permuting independent points cannot
+move $a$. Choose three points avoiding $a$ and its preimage. Their
+cross ratio with $a$ equals that of the four images, all avoiding $a$.
+After clearing denominators, specializing $a$ to the first point
+makes only one side zero. Thus $N_m=s_m$. Every exchange of points
+of equal weight extends to a field automorphism fixing $K$, so the
+$N_m$ vectors form one orbit whenever $s_m>0$.
+
+Over $\mathbb Q$ take the roots of $X^{s_m}-2$ for each occurring $m$
+and apply one integral polynomial per group. Each group remains
+transitive by Eisenstein and the monic form is rational. Require
+distinct points and the same cross-ratio inequalities as above.
+These open conditions are attainable by interpolation over $\C$,
+hence also on the Zariski dense integer grid of coefficients.
+\end{proof}
+
+\paragraph{A test without factoring.}
+Work modulo $f(X,1)$, so $-X$ records the $u_i$. Newton sums give
+$\prod_i(T-h_i)$ for any polynomial expression $h$ with values $h_i$
+at $X=-u_i$. Remove the power of $T$
+and invert $T$ modulo the remaining factor, obtaining $q$, zero
+for a constant factor. Then $hq(h)^2$ inverts $h$ off its zeros
+and vanishes there, so $1-h^2q(h)^2$ tests vanishing.
+These identities are pointwise on the reduced support. They allow
+each choice in the normalization, including tests for the degree
+and the nonzero coefficients, to be made by multiplying each branch
+by its indicator and adding. Newton sums still count repeated roots.
+
+Take the first integer $a$ maximizing the number $N$ of distinct
+$x_i=v_i(a)$ for $0\le a\le\binom d2(d-1)$. This separates the vectors,
+as each unequal pair excludes at most $d-1$ values. Keep $a$, the monic squarefree
+part $Q$ of $\prod_i(T-x_i)$ and the rows $\sum_i x_i^j(1,v_i)$
+for $0\le j<N$. For $Q(z)=0$, combine the rows with the coefficients
+of $Q(T)/(T-z)$. Only $x_i=z$ contribute. The first entry is their
+number times $Q'(z)$, so division recovers the vector. This invariant
+generates $M$, since it recovers the class and commutes with field
+automorphisms. Over any $L\supseteq M$ the irreducible factors of $Q$ correspond
+to orbits of marks, with degrees equal to orbit sizes.
+
+Before division let $D_r(z)$ be the entry for $[Z^r]v_i$.
+It is polynomial in $z$ by synthetic division. Starting at $G_0=Q$,
+take monic $G_m=\gcd(G_{m-1},D_{d-m})$ for $1\le m\le d$.
+This retains exactly the marks of multiplicity greater than $m$.
+Thus $G_{m-1}/G_m$ has degree $N_m$ and adjoining any of its roots
+gives a model for both algebras.
+
+For reduced divisors compare \cite[Lemma~26 and Theorem~31]{Bresciani}.
+Descent to an arbitrary genus-zero curve can allow a nonsplit conic.
+The algebra models here require a divisor on the split projective
+line. We also allow multiplicities.
+
+\begin{theorem}[Unmarked descent]\label{thm:unmarked}
+For every field $M\subseteq L\subseteq\C$, the two algebra classes
+have models over a common extension of $L$ of degree at most two.
+They have models over $L$ itself if the polynomial $Q$ of marks
+has an odd-degree factor over $L$. In particular this holds if $d$,
+$s$, or any one of the numbers $s_m,N_m$ is odd.
+\end{theorem}
+\begin{proof}
+\emph{Reduction to a set of marks.}
+We prove that any nonempty $\Gamma_L$-stable set $B$ of marks gives
+an extension of degree at most $q$, where $q=1$ for $|B|$ odd and
+$q=2$ for $|B|$ even. Taking all marks will then give the general
+bound. An odd-degree factor selects an odd set, as does an odd
+$N_m$. For odd $s_m$, select the marks of weight $m$ with an odd
+number of preimages on the support. This set is stable and odd,
+since the fibre sizes sum to $s_m$. If $s$ or $d$ is odd, some
+$s_m$ is odd by $s=\sum_m s_m$ and $d=\sum_m m s_m$.
+
+\emph{Auxiliary polynomials.}
+For $|B|\le2$ adjoin one mark and homogenize its polynomial.
+Otherwise order the points $u$ with
+repetitions. Select one index per class in $B$, pairing all but $q$.
+For each list $w$ put
+\[
+ D_w(Z)=\prod_{i\ {\rm single}}(Z-w_i)
+              \prod_{(j,k)\ {\rm paired}}(w_j-w_k).
+\]
+Coincidences and cross ratios classify ordered lists up to projectivity.
+For each $L$-conjugate $t$ of these data take the set $E_t$ of distinct
+reorderings of $u$ with data $t$. It is nonempty since $M\subseteq L$
+and the data classify the ordered configurations. The projective
+stabilizer of the weighted divisor acts transitively on $E_t$,
+and freely since there are at least three distinct points. Thus
+each $E_t$ has size $g$, the order of the stabilizer.
+Form $F_t=\prod_{w\in E_t}D_w$ and $G_t$ likewise
+with disjoint single indices among the same choices. At the original
+$t_0$ each index gives the same mark throughout $E_{t_0}$, hence these
+products have degree $qg$ and disjoint zeros.
+
+\emph{Equivariance.}
+Correct $\sigma\in\Aut(\C/L)$ by a projectivity carrying $\sigma u$
+to a reordering of $u$, thus bijecting $E_t$ with $E_{\sigma t}$.
+The products $F_t,G_t$ acquire a common factor independent of $t$.
+In fact for $h(z)=(az+b)/(cz+d)$ and the selected index set $I$,
+\[
+ D_{hw}(hZ)=
+ \frac{(ad-bc)^{(|B|+q)/2} D_w(Z)}
+ {(cZ+d)^q\prod_{i\in I}(cw_i+d)} .
+\]
+The selected indices still give $B$ in each $E_t$ because the set
+of marks is $\Gamma_L$-stable. As $w$ varies, the point for each
+chosen mark runs uniformly through its stabilizer orbit.
+The multiset of all selected values, hence the
+denominator product, is independent of $t$. Use homogeneous coordinates
+at poles.
+
+\emph{Choosing a point off the divisor.}
+Choose an integral linear form $\lambda$ taking distinct values on
+the finitely many data tuples. With integers $a,b$ to be chosen, put
+\[
+ R(Z)=\sum_t(F_t(Z)+aG_t(Z))\prod_{s'\ne t}(b-\lambda(s')).
+\]
+Avoid infinity, the support, and the fixed points of every
+nonidentity stabilizer element. Choose an integer $a$
+so $F_{t_0}+aG_{t_0}$ avoids them. Then $R$ does too for some
+integer $b$, since evaluation at $b=\lambda(t_0)$ rules out identical
+vanishing. Thus $\deg R=qg$ and all corrected actions preserve
+the root set. This includes every element of the stabilizer, by
+taking $\sigma$ to be the identity. Sending a root to infinity and normalizing gives
+the same vector for its $g$ distinct stabilizer images. The corrected
+actions permute these free orbits of roots, so at most $q$ conjugate
+vectors occur. Here the new point $\xi$ is outside the support, so
+$f(1-\xi Z,Z)$ has degree $d$. Its canonical polynomial is defined
+over an extension of degree at most $q$, and homogenization gives
+the two models there.
+\end{proof}
+
+\begin{corollary}[Sharpness]\label{cor:descent}
+A pattern guarantees descent to the field of moduli for every
+divisor of that pattern and every choice of base exactly when
+$s\le4$ or some $s_m$ is odd. Otherwise independent support over a countable
+$k\subseteq\mathbb R$ gives minimum degree two, and the Galois
+action on weighted marks alone cannot decide descent over $\mathbb Q$.
+\end{corollary}
+\begin{proof}
+Sufficiency follows from Proposition~\ref{prop:mark} and
+Theorem~\ref{thm:unmarked}. Otherwise pair points of equal weight.
+An automorphism over $k$ takes independent support to pairs
+$a+bi,-1/(a-bi)$ with all $s$ real parameters independent over $k$.
+Indeed $\C/\mathbb R$ is algebraic and one recovers $a,b$ from
+each pair over $\mathbb Q(i)$. Conjugating the configuration also
+transports its field of moduli and preserves all extension degrees.
+In these coordinates $z\mapsto-1/\bar z$ preserves
+the divisor, so conjugation fixes its field of moduli. The correction
+is unique by triviality of the stabilizer. It has no fixed point,
+whereas descent would conjugate this action to ordinary conjugation.
+
+Over $\mathbb Q$ compare with $a+bi,a-bi$. Both configurations retain
+trivial stabilizer for nearby rational parameters, by the finitely many
+cross-ratio inequations in Proposition~\ref{prop:mark}.
+Both now have rational field of moduli. In both, every root of $Q$
+generates $\mathbb Q(i)$ since corrected conjugation exchanges
+the marks of each pair. The ordinary pairs give a rational model by
+multiplying conjugate factors. The antipodal pairs still admit
+no real model.
+\end{proof}
+
+\begin{proposition}[The binary quartic]\label{prop:quartic}
+For $H=(1,2,3,4,1)$ write
+$(x^4,x^3y,x^2y^2,xy^3,y^4)=(a,b,c,d,e)z$ with $\m=(x,y)$
+and $\C z=\m^4$. A complete list without repetitions is
+\[
+\setlength{\arraycolsep}{3pt}\begin{array}{c|ccc|ccc}
+ &P&T&D&R_0&R_\infty&R_t\ (t\in\C^\times)\\\hline
+(a,b,c,d,e)&(1,0,0,0,0)&(0,0,0,1,0)&(0,0,1,0,0)&
+ (1,0,0,1,0)&(0,1,0,1,0)&(t,t,0,1,0).
+\end{array}
+\]
+For $(1,2,3,4,4)$ use the same list with the single relation
+$ax^4+4bx^3y+6cx^2y^2+4dxy^3+ey^4=0$.
+
+In either diagram $P,T,D,R_t$ have presentation orbit dimensions
+$1,2,2,3$. The covers are
+\[
+ R_t\longrightarrow T\longrightarrow P\quad(t\in\PP^1),\qquad
+ R_{-27/64}\longrightarrow D\longrightarrow P.
+\]
+In both diagrams each class descends to its field of moduli over $k$,
+namely $k(t)$ for finite $t$ and $k$ otherwise. Exactly $P,T,D,R_\infty$
+and $R_t$ with $t\in\mathbb Q$ admit finite free $\mathbb Z$-forms.
+\end{proposition}
+
+\begin{proof}
+By the pairing in \S\ref{sec:basic} the functional corresponds to
+the displayed quartic. Without a simple root we get $P$ or $D$.
+Otherwise move a simple root to $(0:1)$, so $e=0$ and $d\ne0$.
+In the multiplication table replace $x$ by $x-cy/(2d)$, killing
+$c$. Equivalently substitute $y-cx/(2d)$ for $y$ in the quartic.
+Scale $z$ to obtain
+$(A,B,0,1,0)$. Rescaling gives $(s^3A,s^2B,0,1,0)$, hence $T$ or
+$R_t$ with $t=B^3/A^2$ in projective notation.
+By differentiation $R_{-27/64}$ has multiplicities $2,1,1$ and
+the other $R_t$ have four distinct roots.
+
+Put $I=ae-4bd+3c^2$ and $J=ace+2bcd-ad^2-b^2e-c^3$.
+Substitution multiplies $I,J$ by the fourth and sixth powers of
+the determinant, as one checks on diagonal matrices, interchange
+of the variables and $y\mapsto y+sx$ by expansion.
+Thus $[-I^3:64J^2]$ is invariant wherever defined, and
+recovers $t$ at $R_t$. The multiplicities distinguish the other
+three classes. Theorem~\ref{thm:binary-forms} now gives all arrows
+and dimensions.
+
+Field automorphisms act on the list by their action on $t$, giving
+the asserted fields. An integral form implies a rational one, and
+Theorem~\ref{thm:binary-forms} gives the converse here. Explicitly, for
+$t=n/m\ne0$ replacing $(y,z)$ by $(ny,tz)$ gives $(1,n,0,mn^2,0)$.
+\end{proof}

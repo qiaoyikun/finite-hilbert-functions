@@ -1,0 +1,117 @@
+\subsection{Dimensions on the diagrams}\label{subsec:dimensions}
+
+\begin{theorem}\label{thm:dimensions}
+Outside Section~\ref{sec:basic}, let $\rho$ be rank from the bottom.
+The presentation dimension is $p_0+\rho$, with the following values of $p_0$.
+In the last two columns add one more at every nonminimal vertex.
+\[
+\begin{array}{c|cc|cccc|cc}
+ &\multicolumn{2}{c|}{\mathrm{F4}}&\mathrm{F5,F6,F7}&\mathrm{F8}&
+ \mathrm{F9}\ (s>0)&\mathrm{F10}&(1,3,5,7)&\mathrm{F12}\\[-2pt]
+ &s\le1&s\ge2a-2&&&&&&\\ \hline
+ p_0&a-1&s&s&u&2(e-1)&3(e-1)&5&2s
+\end{array}
+\]
+In every finite diagram, the drops greater than one occur without
+repetition and form an interval starting at two if nonempty.
+\end{theorem}
+\begin{proof}
+By Section~\ref{sec:prelim}, $p$ is the rank of the differentials of
+defining relations on arbitrary generator variations in $\m$. Indeed
+the kernel consists exactly of derivations, and the cutoff contributes
+nothing. Along a saturated path each step costs at least one dimension.
+Thus a lower bound at the bottom and an upper bound at each top suffice
+if their difference equals the path length. We give the bounds in turn.
+
+For the binary rows one can also read the top dimension from
+Brian\c con and Iarrobino, as stated in
+\cite[Theorem~2.4]{BayerChenJiang}. Indeed $Y_H$ is
+the punctual plane stratum of fixed Hilbert function since every
+ideal contains $(x,y)^{e+1}$. With $\delta_j=\max(0,h_{j-1}-h_j)$
+and $h_{e+1}=0$, its dimension is
+$\sum_{j=0}^e h_j-\sum_{j=1}^{e+1}\binom{\delta_j+1}{2}$.
+For example, F7 has three unit drops, giving $s+5$.
+
+\emph{F4.} At the bottom for $s\le1$, differentiating $y^2=0$
+fills $y\m$ of dimension $a-1$. For a long tail, $D(x^ay)$ fills
+$\m^{a+1}$ of dimension $s$. At the top the square relation costs
+at most $\dim\m^2=2a+s-2$ conditions. For $s=1$ the extra top relation
+costs at most one. For a long tail use $y^2=xy+x^{s+1}$.
+Multiplying its differential by $x^a$ gives $xD(x^ay)=0$, leaving
+at most one further condition in $\m^{a+1}$.
+
+\emph{F5, F6, F8.} In the scalar tails starting at degree $j=3,4$,
+$D(x^{j-1}y)$ fills $\m^j$ at the bottom. At the top this equation
+costs at most $s$ and the other $j-1$ equations take values in $\C x^e$,
+since each differentiated monomial on the left still involves $y$.
+For $j=e=3$ use simply the three cubic relations with one-dimensional
+target. In F8 the sole equation costs at most $\dim\m^3=3u$,
+and at the bottom $D(y^3)$ fills $y^2\m$ of dimension $u$.
+
+\emph{F7.} At $D_0$, $D(x^3y)$ fills $\m^4$. At $O_*$ take
+$y^3=x^2y$ and $xy^2=x^{e-1}$. They imply $x^3y=x^{e-1}y=0$
+by nilpotence, hence suffice by reduction. The differentials take
+values in $\m^3$ and $\langle x^2y,x^{e-1},x^e\rangle$, respectively,
+giving at most $(e-1)+3$ conditions.
+
+\emph{F9 with $s>0$.} At $C_0$, $D(xz)$ and $D(x^2y)$ jointly
+fill $\m^2\oplus\m^3$ by varying $z,y$. At $R_2$ the relations
+$xy=xz=0$, $y^2=z^2=x^e$ cost at most $e,e,2,2$ conditions,
+since $y\m,z\m\subseteq\langle yz,x^e\rangle$.
+At $S_1$ take $xy=xz=yz=0$, $z^2=y^3=x^e$. The costs are at most
+$e,e-1,2,1,1$, using $z\m=\C x^e$ and $y\m=\langle y^2,x^e\rangle$.
+Thus the components have dimensions $2e+4,2e+3$ in $Y_H$.
+Their intersection, the closure of $B_2$, has dimension $2e+2$.
+
+For $e=4$ this separates the two sets of \cite[Lemmas~4.6--4.8
+and Table~4.1]{CEVV}. Indeed the graded ideal at $R_2$ has quadrics
+$xy,xz,y^2,z^2$, whose multiples kill every cubic except $x^3$.
+At $S_1$ the quadrics are $xy,xz,yz,z^2$, so a cubic generator
+$y^3$ is needed. Hence their sets $U$ and $Z$ contain $R_2$ and
+$S_1$, respectively. By irreducibility and the dimensions $12,11$
+their closures are the respective orbit closures. The smaller one
+is not contained in the larger. Indeed $\Soc A\cap\m^2$ is the
+kernel of $\m^2\to\Hom(\m,A)$ given by multiplication. The source
+has constant dimension on the stratum, so the kernel dimension
+cannot fall from two at $R_2$ to one at $S_1$.
+
+\emph{F10.} At $00^-$ in the last layer the equations $y^2=xz=0$
+give $e-1$ and $2(e-1)$ independent conditions by varying $y,z$.
+At the top take $y^2=x^2$, $xz=yz=0$, $z^2=x^e$. The first two
+equations cost at most $2\dim\m^2$. Once $D(xz)=0$,
+$x^2D(z)=-xzD(x)=0$. Since $\m\ann(x^2)\subseteq\m^e$ by the
+word basis, the last two differentials then take values in the
+last plane. This gives at most $4(e-1)+4$ conditions.
+
+\emph{The last two columns.} For $(1,3,5,7)$ there are at most
+$\dim\m^2=12$ conditions. At $E_{1,0}$ the image is $x\m$ of
+dimension five. At $E_{1,1}$ the equation $x^2+y^3=0$ gives image
+$x\m+y^2\m$ of dimension seven. In F12 the two equations $x^2E=0$
+give $2s$ independent conditions by varying the pure powers in the
+two lifts. The other seven cubic equations take values in $\C x^e$
+upon differentiation. They contribute nothing at $O_0$ and at least
+two more conditions at $O_1$, since varying the basis of $E$ moves a
+rank-one form $B$ in a two-dimensional orbit while keeping $x^2E=0$.
+In each case the final drop is at least two, exhausting the available
+difference together with the other five steps.
+Section~\ref{sec:basic} supplies the remaining drops.
+\end{proof}
+
+\begin{corollary}\label{cor:pure}
+Each finite-type $H$ has a unique orbit of largest dimension.
+It is open and is dense except in Figure~\ref{fig:row9}, where it
+is $R_2$. The order admits a grading if and only if the boundary
+of every orbit is equidimensional, in either model.
+\end{corollary}
+\begin{proof}
+The first assertion follows from the maximal vertices and their
+dimensions. The dimension of a finite union is the largest dimension
+of its members. In the boundary of $O_A$ the irreducible components
+are precisely $\overline{O_B}$ for arrows $A\to B$, since these are
+the maximal orbit closures there. Thus equidimensionality asks for
+equal drops at a fixed source. In the chains this is automatic.
+In $(1,3,5,7)$ and F12 the final drop of two has no competing arrow.
+Only $O_4$ in the two pencils has unequal drops, to $O_5$ and $O_7$.
+These are also the only two diagrams without a grading, by
+Section~\ref{sec:prelim}.
+\end{proof}

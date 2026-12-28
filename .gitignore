@@ -22,3 +22,6 @@ __pycache__/
 # Editor backups
 *~
 *.swp
+
+# Compressed local research history and build records
+/.local/

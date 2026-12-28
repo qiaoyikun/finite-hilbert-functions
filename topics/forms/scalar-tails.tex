@@ -1,0 +1,150 @@
+\section{Binary algebras with a tail of ones}\label{bin:f56}
+
+We now compute explicit examples of the order and the fields above.
+Suppose the dimensions of the graded pieces agree with those of
+$\C[x,y]$ until they drop to one and stay there for at least two
+degrees. This singles out a direction in the tangent space. Keeping
+that direction leads to an affine action on polynomials, extending
+the calculation for $d\ge3$ in the proof of
+\cite[Lemma~5.3, pp.~25--26]{hilbertModalityOne2026} to the
+whole order. We include $d=2$ throughout.
+
+From here on the embedding dimension is two. We use $n$ for a
+polynomial degree bound. By the number of parameters of a
+constructible family of classes we mean the dimension of its image
+under the invariant of Theorem~\ref{thm:parameters}. Write $|\C|$
+for the cardinality of the continuum.
+
+\begin{theorem}[Long scalar tails]\label{prop:bin-scalar-F}
+For $2\le d<e$ let $H=(1,2,\ldots,d,1^{[e-d+1]})$ and $n=d-2$.
+The classes are polynomials $F$ of degree at most $n$ up to
+$F(z)\mapsto cF(a+bz)$, $bc\ne0$. Write $O=[0]$, $B_j=[z^j]$
+for $0\le j\le n$, and $A$ for any remaining class. If $A$ has
+degree $r$ with multiplicities $m_1,\ldots,m_s$ at its $s$ distinct
+roots, its covers and all others are
+\[
+ A\longrightarrow B_j\quad(j\in\{r,m_1,\ldots,m_s\}),\qquad
+ B_j\longrightarrow B_0\quad(1\le j\le n),\qquad B_0\longrightarrow O.
+\]
+The presentation dimensions at $O,B_0,B_j$ ($j>0$) and $A$ are
+$e-d+1$ plus $0,1,2,3$, respectively. The modality is $\max(0,n-2)$.
+
+For $n\ge2$ the immediate sources of $B_j$, $1\le j\le n$, have
+$\max(0,j-2,n-j-1)$ parameters. There is one source for $n=2$,
+two for $(n,j)=(3,2)$ and continuum many otherwise.
+
+For common immediate sources of $B_j$, $j\in J\ne\varnothing$, $1\le j\le n$,
+test the distinct degrees $r\in\{n,\max J\}$. Put $I=J\setminus\{r\}$,
+$w=\sum_{i\in I}i$ and $s_r=|I|+r-w$. Discard $w>r$ or $s_r<2$.
+No surviving degree means no sources. Otherwise there are
+$\max s_r-2$ parameters and continuum many classes if positive,
+one per surviving degree if zero.
+\end{theorem}
+
+\begin{proof}
+\emph{The chart.}
+By polarization every class meets the open chart $x^e\ne0$.
+Then $x^i\notin\m^{i+1}$ for $i\le e$, as multiplication by
+$x^{e-i}$ shows. Thus $x^d,\ldots,x^e$ form a basis of $\m^d$. Subtract from the second
+generator a unique polynomial $\sum_{i=1}^{e-d+1}a_i x^i$ to obtain
+$y$ with $x^{d-1}y=0$. Thus $y\m^d=0$, and $y\m^{d-1}$ lies
+in the kernel of multiplication by $x$ on $\m^d$, namely $\C x^e$.
+The remaining rows are
+\[
+ x^{d-i}y^i=t_i x^e\quad(2\le i\le d),\qquad
+ y^2(x+zy)^{d-2}=F(z)x^e,\quad
+ F(z)=\sum_{i=0}^n\binom ni t_{i+2}z^i .
+\]
+All $t_i$ are free. Multiplying these relations by $x$ or $y$
+just kills higher words involving $y$. Reading the rows in the
+word basis and undoing the triangular change of generator are
+regular, so the chart is the product of the affine space of the
+$a_i$ with the polynomial space.
+
+For another adapted pair $X,Y$ the linear parts are
+$\alpha(x+ay),\alpha by$, since $Y\m^d=0$ and $x^{d+1}\ne0$.
+In $Y^2(X+zY)^n$ replace the factors by their linear parts one
+at a time. Each difference contains a correction in $\m^2$ and
+at least one other factor $Y$ or $\alpha by$. Both annihilate
+$\m^d$, which contains the product of the correction and the
+remaining $d-2$ factors. Also $X^e=\alpha^e x^e$, so
+the new polynomial is $\alpha^{d-e}b^2 F(a+bz)$. Conversely choose
+$\alpha$ for the desired factor and correct $Y$ by a multiple of
+$X^{e-d+1}$ to kill $X^{d-1}Y$. This works since $X^{d-1}y\in\C x^e$.
+The chart therefore meets each presentation orbit in the product of
+an affine space of dimension $e-d+1$ and one polynomial orbit.
+Intersecting the closure with the open chart computes its relative
+closure, so the orders agree. The dimensions
+follow by counting affine images of up to two distinct roots and
+one scalar for a nonzero polynomial.
+
+\emph{Boundaries.}
+Translate a nonzero limit so it does not vanish at zero and
+normalize its constant term to one. For source roots $u_i$, the moving product is
+$\prod_i(1+v_i z)$ with $(a-u_i)v_i=b$. Its limits lift to ordered
+limits since the elementary symmetric map is finite. Zero entries
+account for a drop in degree. Coincidences persist, as do the equations
+\[
+ (u_i-u_k)v_i v_k(v_i-v_j)=(u_i-u_j)v_i v_j(v_i-v_k).
+\]
+Two different nonzero entries recover $b=(u_i-u_j)v_iv_j/(v_i-v_j)$
+and $a=u_i+b/v_i$, hence the original class. If $v_i\ne0=v_j$,
+the equation forces every surviving index $k$ to satisfy $u_k=u_i$.
+Thus the survivors form a whole block. With no zero entry the
+only new possibility is a single root of multiplicity $r$.
+
+Conversely use $\prod_i(z-tu_i)$ to coalesce all roots and
+$t^{-m}F(u+tz)$ to retain a root $u$ of multiplicity $m$.
+The latter expression is polynomial in $t$. The limits of
+$(1+tz)^j$ and $t$ give the last two steps.
+
+\emph{Parameter counts.}
+Sending two roots to $0,1$ leaves $s-2$ parameters up to finite
+choices. Taking $n$ simple roots gives the maximum for $n\ge2$,
+and the cases $n\le1$ are finite. At degree $r$ each $i\in I$ requires a distinct block of
+size $i$. Filling the rest with simple roots attains $s_r$, the
+largest possible support. If $s_r=2$ this forces a single pattern.
+If $r\in J$, then $r=\max J$. Otherwise increasing a feasible
+$r<n$ to $n$ strictly improves the bound.
+For $J=\{j\}$ the two tests give $s_j=j$ and $s_n=n-j+1$ when
+$n>j$, giving the stated counts.
+\end{proof}
+
+\paragraph{Order symmetries.}
+There are $n$ upper covers of $B_0$. For a class above the powers, call the set of
+indices of the powers it covers its lower labels. For $0<i<j$
+the exact lower labels $\{i,j\}$ occur iff $i\mid j$ (all parts $i$), once iff $j=2i$.
+For $j<r\le n$, $\{i,j,r\}$ occurs once iff $r=i+j$, as three distinct
+roots already move. For $n\ge3$ only $1$ pairs with every other label.
+Indeed each larger label has a consecutive neighbour greater than one.
+The only pair involving $1$ realized by a unique class is $\{1,2\}$.
+Inductively $\{1,j,j+1\}$ is the only triple containing $1,j$
+and a larger label that is realized by a unique class.
+Thus every order automorphism fixes the power labels for $n\ge3$.
+Only $n=2$ admits an exchange of two power labels. Within each
+family with identical lower labels all permutations work. Already
+the simple cubics give $2^{|\C|}$ automorphisms for $n\ge3$.
+
+\paragraph{Descent.}
+For later use we describe a canonical polynomial in each nonzero
+class, without a bound on its degree. For constants take $1$.
+Otherwise make the polynomial monic and translate the mean of its
+roots, counted with multiplicity, to zero. Its coefficients
+$c_i$ of $z^{r-i}$ now vary by $w^ic_i$. If $I=\{i>0:c_i\ne0\}$
+is nonempty, choose integers $b_i$ once for this index set, with
+$g=\gcd I=\sum_{i\in I} b_i i$ and set
+$u=\prod_{i\in I} c_i^{b_i}$. Taking $w^g=u^{-1}$ gives invariant
+coefficients $c_i/u^{i/g}$ for $i\in I$, leaving zero entries zero.
+For $I=\varnothing$ the polynomial is $z^r$.
+These rules commute with field automorphisms and give equal outputs
+exactly on equivalent inputs. Thus the normalized coefficients
+generate the field of moduli over $k$. Dividing them by the binomial
+factors in the word table gives a model over that field.
+The zero polynomial already has a rational table.
+
+\paragraph{Example.} For $d=5$ the classes above the powers are $[z(z-1)]$ and a projective
+line of classes of centered cubics $z^3+pz+q\ne z^3$ with $t=-4p^3/(27q^2)$.
+For $pq\ne0$ take $w=-2p/(3q)$ to get $z^3-3tz+2t$, and use
+$z^3+1,z^3+z$ at $0,\infty$. All these cubic classes cover $B_1,B_3$.
+Only $t=1$ also covers $B_2$, since for finite nonzero $t$ the
+discriminant is $108t^2(t-1)$.

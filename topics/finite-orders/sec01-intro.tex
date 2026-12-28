@@ -1,0 +1,112 @@
+\section{The list and the counts}\label{sec:intro}
+
+The function $(1,3,2)$ has eight isomorphism classes and a unique
+dense orbit. Append one or more ones and there are eighteen classes
+with two maximal orbits. In two generators the number can grow
+quadratically with the length. We determine the classes and all
+cover relations for each Hilbert function of finite type.
+
+Let $A$ be a finite-dimensional commutative unital local $\C$-algebra
+with residue field $\C$ and maximal ideal $\m$. We use
+\[
+ H=H_A=(1,h_1,\ldots,h_e),\qquad h_i=\dim_\C\m^i/\m^{i+1},
+ \qquad N_i(n)=\binom{n+i-1}{i}.
+\]
+We omit trailing zeros and write $a^{[t]}$ for $t$ copies of $a$.
+Call $H$ admissible if realized by such an algebra. Write $X(H)$
+for the set of unmarked isomorphism classes with this function and
+$c(H)=|X(H)|$. We say $H$ has finite type if $0<c(H)<\infty$.
+Write $b(H)$ for the number of covers in the order given by
+inclusion of orbit closures, with arrows pointing to specializations.
+The length is $\ell=\sum_i h_i$.
+
+\begin{theorem}\label{thm:classification}
+The field gives one class, no covers and $L((1))=\{0\}$.
+Table~\ref{tab:classification} lists all other
+finite-type functions, their numbers of classes and covers, and the
+possible lengths $L(H)$ of maximal chains, counted in arrows.
+Every finite-type class admits a finite free $\mathbb Z$-form,
+that is, a unital $\mathbb Z$-algebra free of finite rank giving the class
+after extending scalars to $\C$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering\small
+\renewcommand{\arraystretch}{1.09}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllllll@{}}
+\toprule
+ & $H$ & Range & $c(H)$ & $b(H)$ & $L(H)$ & Order\\
+\midrule
+F1 & $(1,N_1(n),\ldots,N_e(n))$ & $n,e\ge1$ & $1$ & $0$ & $0$ & \S\ref{sec:basic}\\
+F2 & $(1,n,1^{[s]})$ & $n\ge2,\ s\ge1$ & $n$ & $n-1$ & $n-1$ & \S\ref{sec:basic}\\
+F3 & $(1,n,N_2(n)-1)$ & $n\ge3$ & $n$ & $n-1$ & $n-1$ & \S\ref{sec:basic}\\
+\midrule
+F4 & $(1,2^{[a]},1^{[s]})$ & $a\ge2,\ s=0$ & $a$ & $a-1$ & $a-1$ & \S\ref{bin:f4}\\
+ & & $a\ge2,\ s=1$ & $2a+1$ & $3a-1$ & $a+1$ & \\
+ & & $a\ge2,\ s\ge2a-2$ & $a(a+3)/2$ & $a^2+a-1$ & $2a-1$ & \\
+F5 & $(1,2,3,1^{[s]})$ & $s\ge1$ & $3$ & $2$ & $2$ & \S\ref{bin:f56}\\
+F6 & $(1,2,3,4,1^{[s]})$ & $s\ge2$ & $5$ & $5$ & $3$ & \S\ref{bin:f56}\\
+F7 & $(1,2,3,2,1^{[s]})$ & $s=2$ & $13$ & $22$ & $5$ & \S\ref{bin:f7}\\
+ & & $s\ge4$ & $14$ & $24$ & $5$ & \\
+F8 & $(1,2,3,3^{[u]})$ & $1\le u\le3$ & $3u$ & $4u-2$ & $2u$ & \S\ref{bin:f8}\\
+\midrule
+F9 & $(1,3,2,1^{[s]})$ & $s=0$ & $8$ & $9$ & $4,5$ & \S\ref{sec:basic}\\
+ & & $s\ge1$ & $18$ & $31$ & $5,6$ & Fig.~\ref{fig:row9}\\
+F10 & $(1,3,2^{[k-1]})$ & $k\ge3,\ k\not\equiv2\bmod 3$ & $6k-2$ & $12k-11$ & $k+3$ & \S\ref{subsec:twos-block}\\
+F11 & $(1,3,4)$ & & $8$ & $9$ & $4,5$ & \S\ref{sec:basic}\\
+ & $(1,3,5,7)$ & & $7$ & $6$ & $6$ & \S\ref{subsec:quadrics}\\
+F12 & $(1,3,6,1^{[s]})$ & $s\ge2$ & $10$ & $13$ & $6$ & \S\ref{subsec:ternarychain}\\
+\bottomrule
+\end{tabular*}
+\caption{Finite type in positive last degree. In F4, $a$ includes the initial
+two. In F10, $k$ is the last degree. Both indices correspond to $t+1$
+in \cite[Table~1, p.~4]{hilbertModalityOne2026}.}\label{tab:classification}
+\end{table}
+
+\begin{proof}
+The finite list follows from the geometric proof of
+\cite[Theorem~A.1, p.~91]{hilbertModalityOne2026}.
+Sections~\ref{sec:basic}--\ref{sec:higher} give the representatives
+and covers. For the integral assertion, all the normal forms can
+be chosen over $\mathbb Q$. Use roots among $0,1,\infty$ for
+binary cubics and choose a rational complement to the polar space
+in F12. In F10 work in the two branch generators of the split layer.
+In each layer the surviving coefficients normalize to one. Dual
+presentations use annihilators over $\mathbb Q$. Scaling a rational radical basis by a common
+denominator of its multiplication constants and adjoining $1$
+gives the required integral table.
+\end{proof}
+
+\begin{corollary}\label{cor:components}
+For every finite-type $H$ there is a unique closed orbit in the locus
+of laws with Hilbert function $H$. This locus is irreducible except
+for $(1,3,2,1^{[s]})$ with $s\ge1$, when it has two
+irreducible components. The same holds in the space of presentations.
+\end{corollary}
+\begin{proof}
+In either description of Section~\ref{sec:prelim} the group is irreducible
+(for substitutions, the invertible linear part is the only open condition).
+In a finite union of orbits the components are the closures of maximal
+orbits, and the closed orbits are the minimal ones. Each diagram has
+a single bottom vertex. Only Figure~\ref{fig:row9} has two top vertices.
+\end{proof}
+
+\paragraph{Relation to earlier work.}
+The earlier version \cite[\S\S3--5, 7]{finiteOriginal} proved the list,
+the counts in F1--F3, F5, F6, F9 and F10, and the asymptotic number of
+finite-type functions. It also gave normal forms in the other rows,
+in some cases leaving identifications among the representatives open.
+We use the geometric derivation of the list in \cite{hilbertModalityOne2026}
+to focus on separating classes and computing their closures. We study
+filtered algebras, extending beyond the graded case of \cite{Loginov2017}.
+Poonen \cite[Remark~1.8]{Poonen2008} asks for the deformation order
+at fixed small length. Here we fix $H$ and allow arbitrary length.
+
+Appendix~\ref{app:orders-literature} compares the special cases and
+specifies the inputs from these works.
+After computing dimensions in \S\ref{subsec:dimensions}, we ask how
+much of $H$ can be recovered from the diagram. At fixed length
+the pair $(c,b)$ determines the order, and just one of these counts
+together with the closed law-orbit dimension determines $H$
+(Theorems~\ref{thm:orders} and~\ref{thm:recognition}).

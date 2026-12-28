@@ -1,0 +1,15 @@
+name = "FiniteHilbert"
+version = "0.1.0"
+defaultTargets = ["FiniteHilbert"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "HilbertModality"
+git = "https://github.com/qiaoyikun/hilbert-modality-one.git"
+rev = "efa7e357e6b6e9725ddb5ba72b6b0ec88ba796db"
+subDir = "HilbertModality"
+
+[[lean_lib]]
+name = "FiniteHilbert"

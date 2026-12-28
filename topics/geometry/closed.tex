@@ -1,0 +1,156 @@
+\section{Closed orbits and the dimension bound}\label{sec:closed}
+
+In this section $D$ denotes a set of monomials in $x_1,\ldots,x_n$.
+Call it a \emph{shifted standard set} for $H$ if it is closed under
+divisors, contains exactly $h_i$ monomials of degree $i$ for each
+$i\ge0$ (with $h_i=0$ beyond $e$), and contains $x_ju$ whenever
+it contains $x_iu$ with $i<j$. The omitted monomials span an ideal $I_D$.
+
+The complement of $D$ defines a strongly stable ideal, equivalently
+a Borel-fixed monomial ideal in characteristic zero \cite{AlberelliLella}.
+We work in the fixed-function locus and allow nonlinear substitutions.
+
+\begin{theorem}\label{thm:closed}
+The quotients $A_D=\C[x_1,\ldots,x_n]/I_D$ for shifted standard sets
+give exactly the closed orbits in $\mathcal L_H$, without repetitions.
+Every class specializes to at least one of them.
+\end{theorem}
+\begin{proof}
+Give $x_i$ weight $b^n+b^{i-1}$ for $b=e+2$. Through degree $e$
+these weights separate monomials and order them first by degree.
+For each generating $n$-tuple let $F_t$ be the span of monomials
+of weight at least $t$. Maximize $\sum_{t\ge1}\dim F_t$ over these tuples
+in all specializations of the given class, including itself.
+The sum is bounded since $\m^{e+1}=0$.
+
+Reading in decreasing weight, retain each monomial independent of
+its predecessors. The resulting basis $D$ contains $1$ and is closed
+under divisors since multiplication preserves dependence on heavier
+terms. Words in $D$ of degree at least $i$ span $\m^i$. Scale each nonzero
+structure constant $uv\mapsto w$ by
+$z^{\mathrm{wt}(w)-\mathrm{wt}(u)-\mathrm{wt}(v)}$. The exponents
+are nonnegative. This basis change for $z\ne0$ gives $A_D$ at $z=0$,
+preserving $H$ and all $\dim F_t$.
+
+If $x_i u\in D$ but $x_j u\notin D$ for $i<j$, replace $x_j$ by
+$x_j+x_i$ in $A_D$. Every retained word keeps its leading term, so no
+rank decreases. At weight $\mathrm{wt}(x_j u)$ the new $x_j u$ has only
+lighter terms and its coefficient at $x_i u$ is the positive exponent
+of $x_j$ in $x_j u$. This increases the rank, a contradiction.
+
+Suppose $A_E\succeq A_D$ for shifted $D,E$. The basis determinant
+for $D$ is nonzero at the target, hence somewhere on the source
+orbit. This gives a substitution $g$ without constant terms taking $D$
+to a basis of $A_E$. The map on their span respects the degree
+filtrations and induces graded isomorphisms by equality of dimensions.
+
+For each $i$ take a nonzero linear form $p_i$ in $x_i,\ldots,x_n$
+such that the linear part of $g(p_i)$ lies in the span of
+$x_1,\ldots,x_i$. This imposes $n-i$ equations on $n-i+1$
+coefficients. If $w\in D\setminus E$ has degree $k$, then
+$w(p_1,\ldots,p_n)$ is nonzero and supported on $D$ by shifting.
+Its image in degree $k$ is zero, since every term comes from $w$
+by lowering indices and is therefore outside $E$. This contradicts
+injectivity. Hence $D=E$.
+
+Thus every specialization of a shifted quotient specializes back,
+so equals it by antisymmetry. Every closed class equals its shifted
+specialization.
+\end{proof}
+
+In two variables the replacements totally order each degree, giving
+a unique closed orbit even in positive modality. For $(1,3,3)$ one obtains
+exactly the two sets of quadrics in the introduction. Indeed $z^2$
+and $yz$ are forced, and one may add either $xz$ or $y^2$.
+
+\paragraph{Counting quadratic layers.}
+For $(1,n,q)$ there are $[z^q]\prod_{i=1}^n(1+z^i)$ closed classes.
+If $x_1x_n$ survives, all $n$ products with $x_n$ survive.
+Delete $x_n$ in this case. Otherwise no product with $x_1$
+survives and we delete $x_1$. Both steps are reversible, giving
+the recursion. Complementing subsets lets us assume $q\le N_2(n)/2$.
+The count is one for $q\le2$. For $3\le q\le n$ take $\{q\}$ and
+$\{1,q-1\}$. For $q>n$ one may include or omit $n$, as $1,\ldots,n-1$
+realize every sum through $N_2(n-1)$.
+
+\paragraph{Dimensions.}
+For any monomial quotient $A_D$, $p(A_D)$ counts pairs $(i,u)$
+with $1\le i\le n$, $1\ne u\in D$ for which some $t\in D$ satisfies
+$x_it\notin D$ and $ut\in D$. Indeed the coefficient of $u$ in
+$D'(x_i)$ for a derivation $D'$ must then vanish. In $D'(x_it)$ it
+contributes at $ut$ with positive multiplicity. No other replacement
+does so since $x_i\nmid u$ makes $i$ the unique negative coordinate
+of the exponent change. All other coefficients are free. For
+$(1,3,3,1)$ both sets above acquire only $z^3$ in degree three,
+giving dimensions $2$ and $4$, respectively.
+
+For $(1,n,q)$ reverse the recursion. At step $i$ insert a first
+variable with no surviving products ($\epsilon_i=0$), or a last one
+with all $i$ products surviving ($\epsilon_i=1$). If the constant
+runs have lengths $b_1,\ldots,b_s$, then
+$q=\sum_i i\epsilon_i$ and $p=\sum_{u<v}b_ub_v$.
+Indeed the sets of surviving partners are nested. Each unequal pair
+of sets contributes one. Insertion preserves previous distinctions
+and the new variable agrees exactly with those of the current run.
+Hence $p\le\binom n2$, with equality just for alternating bits.
+For $n\ge2$ exactly one closed class attains this maximum at each
+of $q=\lfloor n^2/4\rfloor$ and $q=\lfloor(n+1)^2/4\rfloor$.
+
+\paragraph{The smallest positive dimension.}
+The field and the full truncations $T$ of \S\ref{sec:prelim}
+have $p=0$. For every other $H$ the next theorem gives two tests
+on the sequence of integers $h_j$. Each test chooses its thresholds
+$c_j$ uniquely when it succeeds.
+
+\begin{theorem}\label{thm:sharp}
+Outside the field and full truncations, $p(A)\ge n-1$.
+At most two classes attain equality. To find them put $N_j=N_j(n)$.
+Choose one row of the following table for all degrees, using only
+the first row if $n=2$.
+\[
+\begin{array}{c|cc}
+ B &\text{standard monomials of degree }j & h_j\text{ when } c_j<j\\ \hline
+ \{x_1\} & x^\alpha,\quad \alpha_1\le c_j & N_j-N_{j-c_j-1}\\
+ \{x_1,\ldots,x_{n-1}\} & x^\alpha,\quad j-\alpha_n\le c_j & N_{c_j}
+\end{array}
+\]
+Take $0\le c_j\le j$, with $h_j=N_j$ for $c_j=j$.
+Whenever $c_j<j<e$, require $c_{j+1}<c_j$.
+Each successful row gives one class.
+\end{theorem}
+\begin{proof}
+Specialize to a shifted set. For some $t$ the set
+$S=\{x_i:x_it\in D\}$ is a nonempty proper final segment, since otherwise all
+single-letter replacements preserve membership and all nonempty
+degrees are full. The replacements from $B=S^c$ to $S$ contribute
+$|B||S|\ge n-1$ pairs. Equality forces the original orbit to be closed,
+one of the two blocks to be a singleton, and no further pairs.
+
+Thus letters within each block are interchangeable and replacing
+a letter of $B$ by one of $S$ preserves membership. The standard
+monomials in degree $j$ are exactly those with at most $c_j$ letters
+in $B$. Counting them gives the table by removing a power of $x_1$
+from the omitted words or a power of $x_n$ from the surviving ones.
+The counts strictly increase with $c_j$.
+If $c_j<j<e$, take $t$ of degree $j-1$ with $c_j$ letters in $B$.
+Then $x_1t$ is omitted, so $x_n^2t$ must also be omitted.
+This forces the strict decrease.
+
+Conversely the decrease ensures divisor closure. If $x_it$ is omitted,
+no product of $t$ with two letters survives. This is automatic when
+$j=\deg t+1\ge e$. Otherwise $c_j<j$, and $t$ has at least
+$c_j>c_{j+1}$ letters in $B$. Thus only the indicated linear replacements
+contribute. For $n>2$ the two rows have different sets of such pairs,
+so give distinct classes by Theorem~\ref{thm:closed}.
+\end{proof}
+
+For $H=(1,n,q)$ with $0<q<N_2$, equality occurs precisely for
+$q\in\{1,n,N_2-n,N_2-1\}$. Among these functions only $(1,3,3)$ gives two classes attaining the bound.
+
+More generally, after full growth the two tests on a partial last
+layer ask whether $h_e$ or $N_e-h_e$ equals some $N_j$ with $j<e$.
+Both occur for every $n\ge3$ by taking $e=n-1$ and
+$h_e=N_{n-2}=N_{n-1}/2$. The presentation space is then
+$\Gr(h_e,2h_e)$ since there are no earlier relations. Its dimension
+$h_e^2$ is at least $n^2$. Substitutions act through $\PGL_n$, so
+each orbit has dimension at most $n^2-1$. Hence the diagram is infinite.

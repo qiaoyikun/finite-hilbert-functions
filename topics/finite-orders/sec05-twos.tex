@@ -1,0 +1,159 @@
+\section{Three generators and two quadratic outputs}\label{sec:twos}
+
+Write $G_i=\m^i/\m^{i+1}$, $V=G_1$ and $e=\max\{i:G_i\ne0\}$.
+Primed letters denote new generators in the unprimed algebra.
+
+\input{../topics/finite-orders/twos-row9}
+
+\subsection{A block of twos}\label{subsec:twos-block}
+
+\begin{proposition}\label{rem:twos-counts}
+For $H=(1,3,2^{[k-1]})$ with $k\ge3$ and $k\not\equiv2\bmod 3$,
+there are $6k-2$ classes. The Hasse diagram has layers $p=2,\ldots,k$
+as shown below.
+\begin{center}
+\begin{tikzpicture}[x=11mm,y=-7mm,every node/.style={inner sep=1.5pt,font=\small},
+                    edge10/.style={->,>=stealth,draw=black!75,semithick}]
+\begin{scope}[y=-8.75mm]
+\node (a) at (0,0) {$22$};
+\node (b) at (0,1) {$21$};
+\node (c) at (-1,2) {$20$};
+\node (d) at (1,2) {$11$};
+\node (f) at (0,3) {$10$};
+\node (g) at (0,4) {$00$};
+\foreach \i/\j in {a/b,b/c,b/d,c/f,d/f,f/g} \draw[edge10] (\i) -- (\j);
+\node at (0,-.84) {$2\le p<k$};
+\end{scope}
+\begin{scope}[shift={(5,0)}]
+\node (a) at (0,0) {$22^+$};
+\node (b) at (-1,1) {$22^-$};
+\node (c) at (1,1) {$21$};
+\node (d) at (0,2) {$20^+$};
+\node (f) at (2,2) {$11$};
+\node (g) at (-1,3) {$20^-$};
+\node (h) at (1,3) {$10^+$};
+\node (i) at (0,4) {$10^-$};
+\node (j) at (2,4) {$00^+$};
+\node (l) at (1,5) {$00^-$};
+\foreach \i/\j in {a/b,a/c,b/d,c/d,c/f,d/g,d/h,f/h,g/i,h/i,h/j,i/l,j/l}
+  \draw[edge10] (\i) -- (\j);
+\node at (.5,-1.05) {$p=k$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+Join each vertex of layer $p<k$ to the same label in layer $p+1$,
+taking the $+$ choice whenever the label splits.
+\end{proposition}
+
+\begin{proof}
+\emph{One chart for all layers.}
+Quadratic multiplication has a radical line $\C z$ and a single
+binary relation modulo that line
+\cite[Lemma~10.4]{hilbertModalityOne2026}.
+Choose $x$ outside both factor lines and complete it to a basis
+$x,y$ modulo $z$. The words $x^i,x^{i-1}y$ span $G_i$ for $2\le i\le k$
+by division by the monic quadratic in $y$, hence form a basis.
+Write $y^2=A(x)y+D(x)$ with $A\in(x)$, $D\in(x^2)$. Complete the square by subtracting $A/2$ from
+$y$ and correct $z$ in $\m^2$ so that $xz=0$, using $x\m^2=\m^3$.
+Then $z\m^2=0$ and $yz,z^2$ lie in $\ker(x|_{\m^3})=\m^k$. Thus with
+$X=x^k$, $R=x^{k-1}y$ the relations are
+\begin{equation}\label{eq:twos-chart}
+ y^2=B(x)=\sum_{i=2}^k B_i x^i,\qquad
+ xz=0,\qquad yz=cR+dX,\qquad z^2=lR+mX .
+\end{equation}
+All coefficients in \eqref{eq:twos-chart} are free. Indeed monic division with the degree cutoff
+gives the binary basis above, and adjoining $z$ preserves associativity
+since every positive triple involving $z$ vanishes. Fixing nonzero minors makes
+these choices regular on a neighbourhood of any given presentation. Hence we can compute
+closures in this chart by Lemma~\ref{lem:slice}.
+
+Set $p=\min(\ord B,k)$, with $\ord 0=\infty$.
+For $p<k$ a unit multiple of $y$ gives $B=B_p x^p$ without changing
+$c,d,l,m$, by taking the unit with constant term one.
+
+\emph{Split layer $p=2$.}
+Put $\lambda^2=B_2$ and $u=y+\lambda x$, $v=y-\lambda x$ after the
+unit change. Then $uv=0$ and $u^k,v^k$ are proportional to
+$R+\lambda X,R-\lambda X$, respectively.
+For each sign assign the digit
+\[
+  2\ \text{if }m\pm\lambda l\ne0,\qquad
+  1\ \text{if }m\pm\lambda l=0\ne d\pm\lambda c,\qquad
+  0\ \text{otherwise}.
+\]
+Sort the digits in decreasing order. To justify this rule, observe that $uz=vz=cR+dX$.
+Subtract the appropriate multiples of $u^{k-1},v^{k-1}$ from $z$,
+leaving $vz=\gamma u^k$, $uz=\beta v^k$, $z^2=M u^k+L v^k$.
+The $+$ and $-$ digits test $(M,\gamma)$ and $(L,\beta)$, respectively.
+The shifts and scalings of \cite[\S10.2, (10.6)]{hilbertModalityOne2026}
+kill $\gamma$ when $M\ne0$ and $\beta$ when $L\ne0$, then normalize
+surviving entries to one.
+
+Up to exchange, the intrinsic factors force
+$u',v',z'$ to have linear parts $au+rz,bv+hz,fz$ with $abf\ne0$.
+Since $u'z',v'z'$ are terminal, $z'-fz\in\m^{k-1}$ by comparing both
+chains below degree $k$. Hence $a^k M'=f^2M$ and
+$a^k\gamma'=f(b\gamma+hM)$, and likewise on the other chain.
+This gives exactly the six unordered pairs of digits.
+
+\emph{Double layers $p\ge3$.}
+For $p<k$ normalize $B=x^p$ by scaling $y$. At $p=k$ put $\theta=B_k$.
+The comparison in \cite[\S10.3, Lemma~10.6 and (10.9)--(10.13)]{hilbertModalityOne2026}
+preserves $p$ and gives the following labels in the original chart.
+Only at $p=k$ do we use the last row, appending $+$ if the indicated
+expression is nonzero and $-$ if it vanishes.
+\[
+\setlength{\arraycolsep}{7pt}\begin{array}{l|cccccc}
+\text{Label} &22&21&20&11&10&00\\ \hline
+\text{Zero} &\text{---}&m&m,d&m,l&m,d,l&m,d,l,c\\
+\text{Nonzero} &m&dl&l&d&c&\text{---}\\
+\text{Sign test} &m\theta-d^2 &\text{---}&\theta&\text{---}&\theta&\theta
+\end{array}
+\]
+For clarity, the shears with tangent parts $x+uy+vz,y+hz,z$
+act after lifting by
+\[
+\begin{aligned}
+ m'&=m,\qquad l'=l-kum,\qquad d'=d+hm,\\
+ c'&=c+hl-(k+1)ud-kuhm-vm,\qquad \theta'=\theta+2hd+h^2m,
+\end{aligned}
+\]
+where the last formula is used only for $p=k$.
+For $m\ne0$ clear $l,d,c$ in that order, leaving $\theta-d^2/m$
+when present. For $m=0\ne d$ clear $\theta$ if present by $h$, then
+$c$ by $u$. If $m=d=0\ne l$, clear $c$ by $h$. The displayed tests
+are invariant under these operations and diagonal changes, which
+exhaust the action by the cited comparison.
+At $p=k$, scaling $y,z$ by $b,f$ multiplies $(m,l,d,c,\theta)$
+by $(f^2,f^2/b,fb,f,b^2)$. Each surviving pair has independent weights.
+For $p<k$ scale $x,y,z$ by $t^2,t^p,f$. The only possible pair is
+$d,l$ with weights $(p-2k,1),(-2k+2-p,2)$. Their determinant is
+$3p-2k-2\ne0$ by hypothesis. Thus every surviving nonzero entry
+can be set to one, using roots in $\C$.
+This proves the count $6(k-2)+10$.
+
+\emph{Closures.}
+For a double layer keep $B_i=0$ for $i<p$ and the equalities for the label, dropping all
+nonvanishing conditions. This gives the entire closure since the
+equations cut out a coordinate space, except for $22^-$ where
+$m\theta-d^2=0$ is irreducible. In particular
+$22^-$ specializes at $m=0$ exactly to $d=0$ with $l,c,\theta$ free.
+
+For the split layer work on the finite cover $\lambda^2=B_2$.
+For fixed ordered digits the two pairs
+$(m\pm\lambda l,d\pm\lambda c)$ are independent coordinates when
+$\lambda\ne0$, so closure there lowers either digit.
+At $\lambda=0$ a vanishing condition for just one sign gives
+$m=0$ or $d=0$ respectively, whereas vanishing for both signs forces
+$m=l=0$ or $d=c=0$. These conditions are sufficient. For a single
+equation set $m=\mp\lambda l$ or $d=\mp\lambda c$, and for two set
+both coefficients to zero. The resulting linear fibres over the $\lambda$-line form a vector bundle,
+so the required nonvanishing conditions hold on a dense open set.
+The projection is finite, hence closed. Thus the closure of each split
+label meets the double layers in the locus given by the equalities of
+its column, ignoring the sign test.
+The $B_i$ beyond the leading order are unrestricted throughout.
+Thus one may increase the layer and lower the label independently,
+with the indicated refinement at $k$. Removing transitive edges gives
+exactly the stated diagrams and joins.
+\end{proof}

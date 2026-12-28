@@ -1,0 +1,2611 @@
+import FiniteHilbert.Orders
+import FiniteHilbert.Geometry
+import FiniteHilbert.ByLength
+import FiniteHilbert.Counting
+import FiniteHilbert.ScalarProduct
+import FiniteHilbert.Parameter
+import FiniteHilbert.TensorEndpoint
+import FiniteHilbert.OpenClasses
+import FiniteHilbert.UnequalClosed
+import FiniteHilbert.DualModality
+import FiniteHilbert.OrbitTableCorrect
+import FiniteHilbert.SharpFamily
+import FiniteHilbert.SharpQuadratic
+import FiniteHilbert.QuadraticMaximum
+import FiniteHilbert.ProfileSharp
+import FiniteHilbert.PeakExceptions
+import FiniteHilbert.BoundaryFields
+import FiniteHilbert.AlgebraicBoundary
+import FiniteHilbert.PatternEmbedding
+import FiniteHilbert.UniformPatterns
+import FiniteHilbert.DualDiagram
+import FiniteHilbert.FlagRows
+import FiniteHilbert.FinitePaths
+import FiniteHilbert.PatternDimension
+import FiniteHilbert.RealBase
+import FiniteHilbert.OrbitComparison
+import FiniteHilbert.FlagOrbits
+import FiniteHilbert.FibrePartition
+import FiniteHilbert.TableFields
+import FiniteHilbert.NormalFormLists
+import FiniteHilbert.GenericDiagram
+import FiniteHilbert.DiagramSamples
+import FiniteHilbert.ArrowTest
+import FiniteHilbert.TerminalApplications
+import FiniteHilbert.RelationCalculator
+import FiniteHilbert.BinaryCard
+import FiniteHilbert.BinarySmall
+import FiniteHilbert.BinaryIntegralCriterion
+import FiniteHilbert.LongScalarRootInput
+import FiniteHilbert.LongScalarNeighbours
+import FiniteHilbert.LongScalarTotals
+import FiniteHilbert.LongScalarValueForm
+import FiniteHilbert.LongScalarFormShift
+import FiniteHilbert.FiveCalculator
+import FiniteHilbert.FiveFields
+import FiniteHilbert.MarkedEquation
+import FiniteHilbert.MomentReport
+import FiniteHilbert.AutomaticModel
+import FiniteHilbert.MarkIndex
+import FiniteHilbert.SharpMark
+import FiniteHilbert.GuaranteedMarks
+import FiniteHilbert.RationalProfile
+import FiniteHilbert.MarkTupleFields
+import FiniteHilbert.OddApplications
+import FiniteHilbert.UnmarkedTable
+import FiniteHilbert.UnmarkedSharp
+import FiniteHilbert.UnmarkedSimple
+import FiniteHilbert.BinaryIndex
+import FiniteHilbert.PairedAction
+import FiniteHilbert.DegreeDescent
+import FiniteHilbert.SexticHasse
+import FiniteHilbert.SplitValencies
+import FiniteHilbert.FieldIsomorphism
+import FiniteHilbert.FieldEquality
+import FiniteHilbert.ScalarClassification
+import FiniteHilbert.ScalarPatterns
+import FiniteHilbert.CompareTails
+import FiniteHilbert.SourceQueryProof
+import FiniteHilbert.OrderQuotient
+import FiniteHilbert.CompareOrders
+import FiniteHilbert.OrderDensity
+import FiniteHilbert.OrderCancellation
+import FiniteHilbert.AutomorphismDimension
+import FiniteHilbert.IsomLift
+import FiniteHilbert.RecognitionGeometry
+import FiniteHilbert.RecognitionChains
+import FiniteHilbert.IsoCounts
+import FiniteHilbert.SymmetryReport
+import FiniteHilbert.SymmetryCalculator
+import FiniteHilbert.AtomRigidity
+import FiniteHilbert.BinaryExactQuery
+import FiniteHilbert.ScalarExactQuery
+import FiniteHilbert.BinaryOrderShift
+import FiniteHilbert.TerminalMinima
+import FiniteHilbert.TerminalDeficit
+import FiniteHilbert.TerminalFiniteOrders
+import FiniteHilbert.TerminalMaximal
+import FiniteHilbert.ScalarCardinality
+import FiniteHilbert.ScalarOrderShift
+import FiniteHilbert.TerminalGeneric
+import FiniteHilbert.TerminalBinaryModality
+import FiniteHilbert.TerminalOpenCounts
+import FiniteHilbert.CubicPair
+import FiniteHilbert.CubicQuotient
+import FiniteHilbert.CubicLeibniz
+import FiniteHilbert.CubicPairOrbit
+import FiniteHilbert.SparseLevels
+import FiniteHilbert.SmallOrbits
+import FiniteHilbert.NonmaximalCounts
+import FiniteHilbert.BinarySubspaces
+import FiniteHilbert.TerminalIrreducible
+import FiniteHilbert.ChartConstructible
+import FiniteHilbert.ConjugateBasic
+import FiniteHilbert.ConstructibleParameters
+import FiniteHilbert.DenseChart
+import FiniteHilbert.DualIdealField
+import FiniteHilbert.ExtraParameters
+import FiniteHilbert.FiniteConjugates
+import FiniteHilbert.GeneratorChange
+import FiniteHilbert.GeneratorDescent
+import FiniteHilbert.GeneratorGrid
+import FiniteHilbert.IdealCardinality
+import FiniteHilbert.IdealPoints
+import FiniteHilbert.IdealSpectrum
+import FiniteHilbert.LocalCoordinates
+import FiniteHilbert.ManyConjugates
+import FiniteHilbert.MinimalPresentations
+import FiniteHilbert.PresentationField
+import FiniteHilbert.PresentationSpectrum
+import FiniteHilbert.UniqueIdeal
+import FiniteHilbert.WordCoordinates
+import FiniteHilbert.WordDescent
+import FiniteHilbert.ModalityByIdeals
+import FiniteHilbert.CubicRestriction
+import FiniteHilbert.TerminalHighDegree
+import FiniteHilbert.AllCubicPlanes
+import FiniteHilbert.AllHigherDegrees
+import FiniteHilbert.ManyQuadrics
+import FiniteHilbert.TerminalCubics
+import FiniteHilbert.HigherFormula
+import FiniteHilbert.TerminalSpectrum
+import FiniteHilbert.TerminalStratum
+import FiniteHilbert.TerminalOneIsos
+import FiniteHilbert.QuarticPanel
+import FiniteHilbert.TerminalReportProof
+import FiniteHilbert.TwoQuadrics
+import FiniteHilbert.UniformTerminal
+import FiniteHilbert.SignedIntegral
+import FiniteHilbert.SignedValencies
+import FiniteHilbert.SignedTopology
+import FiniteHilbert.SignedLifting
+import FiniteHilbert.SignedElementary
+import FiniteHilbert.PlaneCut
+import FiniteHilbert.PlanePanel
+import FiniteHilbert.PlaneComparison
+import FiniteHilbert.PlaneTables
+import FiniteHilbert.OptimalDepth
+import FiniteHilbert.LevelTests
+import FiniteHilbert.PlaneOptimal
+import FiniteHilbert.PencilOptimal
+import FiniteHilbert.PlaneTestRows
+import FiniteHilbert.PencilTestRows
+import FiniteHilbert.TensorEquivalence
+import FiniteHilbert.RegularClasses
+import FiniteHilbert.PencilRegularClasses
+import FiniteHilbert.LinearExtension
+import FiniteHilbert.SimilarityRanks
+import FiniteHilbert.PencilClassRanks
+import FiniteHilbert.SingularTest
+import FiniteHilbert.SingularTable
+import FiniteHilbert.SingularClasses
+import FiniteHilbert.FourSingularClass
+import FiniteHilbert.RestrictionOrder
+import FiniteHilbert.AdjoinImage
+import FiniteHilbert.SingularLocus
+import FiniteHilbert.SingularSection
+import FiniteHilbert.SingularBoundary
+import FiniteHilbert.SingularDiagram
+import FiniteHilbert.SegreUnique
+import FiniteHilbert.SegreClasses
+import FiniteHilbert.SegrePairing
+import FiniteHilbert.SegreRealize
+import FiniteHilbert.SegreAlgebras
+import FiniteHilbert.SegreClassification
+import FiniteHilbert.SegreScoreChange
+import FiniteHilbert.SegreTwelve
+import FiniteHilbert.SegrePatterns
+import FiniteHilbert.SegreSimple
+import FiniteHilbert.SegreParameter
+import FiniteHilbert.SegreLabels
+import FiniteHilbert.PencilEvaluation
+import FiniteHilbert.ProjectionRatios
+import FiniteHilbert.SegreRoots
+import FiniteHilbert.PencilDetLimit
+import FiniteHilbert.PencilOrderTest
+import FiniteHilbert.SegreFive
+import FiniteHilbert.PencilFrames
+import FiniteHilbert.ChainLabels
+import FiniteHilbert.QuadraticArcs
+import FiniteHilbert.PencilPiece
+import FiniteHilbert.TwinBlocks
+import FiniteHilbert.TwinSplit
+import FiniteHilbert.TwinMerge
+import FiniteHilbert.GramArcs
+import FiniteHilbert.TripleFrames
+import FiniteHilbert.TripleMerge
+import FiniteHilbert.SimpleCollision
+import FiniteHilbert.FourMerge
+import FiniteHilbert.SplitTriple
+import FiniteHilbert.SplitFour
+import FiniteHilbert.SplitThreeOne
+import FiniteHilbert.EssentialLimit
+import FiniteHilbert.TernarySectionTest
+import FiniteHilbert.OpenSections
+import FiniteHilbert.TwoSections
+import FiniteHilbert.PencilCore
+import FiniteHilbert.PencilCoreArrows
+import FiniteHilbert.SimpleOrder
+import FiniteHilbert.PencilOrderReduction
+import FiniteHilbert.SquareObstruction
+import FiniteHilbert.TernaryAdjugate
+import FiniteHilbert.CubicObstruction
+import FiniteHilbert.AdjugateSamples
+import FiniteHilbert.AdjugateRank
+import FiniteHilbert.RepeatedSpan
+import FiniteHilbert.EssentialSample
+import FiniteHilbert.CyclicSample
+import FiniteHilbert.PencilFixedOrder
+import FiniteHilbert.QuaternaryOrder
+import FiniteHilbert.PencilDeterminantMap
+import FiniteHilbert.PencilCyclic
+import FiniteHilbert.PencilAdjunction
+import FiniteHilbert.AdjoinStabilizer
+import FiniteHilbert.AdjoinSplitting
+import FiniteHilbert.AdjoinDimensions
+import FiniteHilbert.PencilActive
+import FiniteHilbert.TripleEigenvalue
+import FiniteHilbert.PencilFixedDimensions
+import FiniteHilbert.QuaternaryDimensions
+import FiniteHilbert.QuaternaryDrops
+import FiniteHilbert.IdealScores
+import FiniteHilbert.PencilRigidity
+import FiniteHilbert.QuaternaryCommon
+import FiniteHilbert.QuaternarySymmetry
+import FiniteHilbert.QuaternaryIdentifications
+import FiniteHilbert.IncomparableTests
+import FiniteHilbert.ProfileForcing
+import FiniteHilbert.QuaternaryPanel
+import FiniteHilbert.QuaternaryProbes
+import FiniteHilbert.QuaternaryForced
+import FiniteHilbert.QuaternaryDepth
+import FiniteHilbert.QuaternaryLevels
+import FiniteHilbert.QuaternaryLower
+import FiniteHilbert.PencilQuestions
+import FiniteHilbert.QuaternaryRecognition
+import FiniteHilbert.QuaternaryLabels
+import FiniteHilbert.QuaternarySamples
+import FiniteHilbert.QuaternaryOptimal
+import FiniteHilbert.QuaternarySuborders
+import FiniteHilbert.QuaternaryTestRows
+import FiniteHilbert.DeterminantQuartic
+import FiniteHilbert.PencilDeterminants
+import FiniteHilbert.PencilQuarticChart
+import FiniteHilbert.PencilQuarticValue
+import FiniteHilbert.GramEvaluation
+import FiniteHilbert.PencilLinearization
+import FiniteHilbert.PencilMovingModel
+import FiniteHilbert.ProjectionDescent
+import FiniteHilbert.PencilParameterAction
+import FiniteHilbert.FixedProjection
+import FiniteHilbert.SelectProducts
+import FiniteHilbert.QuadraticDescent
+import FiniteHilbert.PolarDescent
+import FiniteHilbert.QuaternaryFields
+import FiniteHilbert.QuaternaryRational
+import FiniteHilbert.PolarCoefficients
+import FiniteHilbert.PencilColumns
+import FiniteHilbert.PencilPivots
+import FiniteHilbert.PencilPivotSearch
+import FiniteHilbert.EncodeEntry
+import FiniteHilbert.PolarElimination
+import FiniteHilbert.PencilPolarTable
+import FiniteHilbert.PencilPivotCriterion
+import FiniteHilbert.QuaternaryMovingDescent
+import FiniteHilbert.IntegerPencils
+import FiniteHilbert.IntegerLinearization
+import FiniteHilbert.MovingMatrices
+import FiniteHilbert.IntegerBlocks
+import FiniteHilbert.RegularMatrices
+import FiniteHilbert.SingularPadding
+import FiniteHilbert.TernaryMatrices
+import FiniteHilbert.QuaternaryMatrices
+import FiniteHilbert.QuaternaryTables
+import FiniteHilbert.PolarInteger
+import FiniteHilbert.QuaternaryDescent
+import FiniteHilbert.QuaternaryIntegralLabels
+import FiniteHilbert.QuaternaryElementary
+import FiniteHilbert.MinorForms
+import FiniteHilbert.MinorCovariance
+import FiniteHilbert.MinorCoordinates
+import FiniteHilbert.MinorPolynomial
+import FiniteHilbert.MinorSamples
+import FiniteHilbert.RankPivot
+import FiniteHilbert.RankColumns
+import FiniteHilbert.FractionFreeRank
+import FiniteHilbert.MinorReadout
+import FiniteHilbert.QuaternarySubsets
+import FiniteHilbert.GramSubmatrix
+import FiniteHilbert.GramWidths
+import FiniteHilbert.FixedMinorRanks
+import FiniteHilbert.MinorLines
+import FiniteHilbert.MinorChoice
+import FiniteHilbert.BinaryMinorTests
+import FiniteHilbert.MinorQuadratics
+import FiniteHilbert.MinorCubics
+import FiniteHilbert.MinorWitness
+import FiniteHilbert.SingularMinorTypes
+import FiniteHilbert.MinorRootReadout
+import FiniteHilbert.SingularReadout
+import FiniteHilbert.QuarticSampling
+import FiniteHilbert.DeterminantProbe
+import FiniteHilbert.DeterminantInput
+import FiniteHilbert.DeterminantLabel
+import FiniteHilbert.RegularReadout
+import FiniteHilbert.GramIndependence
+import FiniteHilbert.QuaternaryDecoder
+import FiniteHilbert.QuaternaryRoundTrip
+import FiniteHilbert.ClearColumns
+import FiniteHilbert.GramRationalColumns
+import FiniteHilbert.QuaternaryAnswer
+import FiniteHilbert.MinorProfile
+import FiniteHilbert.TopMinorSystem
+import FiniteHilbert.TopQuarticClass
+import FiniteHilbert.RegularMinorCriterion
+import FiniteHilbert.SharedMinorTest
+import FiniteHilbert.SingularMinorCriterion
+import FiniteHilbert.QuaternaryMinorCriterion
+import FiniteHilbert.QuaternaryComparison
+import FiniteHilbert.MinorMonomials
+import FiniteHilbert.MinorFullSpace
+import FiniteHilbert.MinorZeroRows
+import FiniteHilbert.MinorDetLine
+import FiniteHilbert.MinorAlignment
+import FiniteHilbert.MinorRegular
+import FiniteHilbert.MinorSupport
+import FiniteHilbert.MinorCover
+import FiniteHilbert.MinorMatrices
+import FiniteHilbert.MinorLaplace
+import FiniteHilbert.FiveMinorPairs
+import FiniteHilbert.FiveMinorSmall
+import FiniteHilbert.FiveMinorFour
+import FiniteHilbert.FiveMinorTop
+import FiniteHilbert.FiveMinorSeparate
+import FiniteHilbert.FiveMinorConflict
+import FiniteHilbert.FiveMinorClasses
+import FiniteHilbert.SixMinorPairs
+import FiniteHilbert.SixMinorSmall
+import FiniteHilbert.SixMinorRank
+import FiniteHilbert.SixMinorEqual
+import FiniteHilbert.SixMinorKernel
+import FiniteHilbert.SixMinorClasses
+import FiniteHilbert.OperatorEvaluation
+import FiniteHilbert.OperatorRelations
+import FiniteHilbert.OperatorReduction
+import FiniteHilbert.OperatorQuotient
+import FiniteHilbert.SmithCutoff
+import FiniteHilbert.SmithIndex
+import FiniteHilbert.SmithSelection
+import FiniteHilbert.SmithAlternating
+import FiniteHilbert.SmithAttainment
+import FiniteHilbert.MultilinearGenerators
+import FiniteHilbert.MixedMinors
+import FiniteHilbert.OperatorIndex
+import FiniteHilbert.PolynomialCovectors
+import FiniteHilbert.OperatorMinors
+import FiniteHilbert.LocalMinorTest
+import FiniteHilbert.MinorRatio
+import FiniteHilbert.MinorNullity
+import FiniteHilbert.OperatorFrame
+import FiniteHilbert.MinorKernelVector
+import FiniteHilbert.OperatorPadding
+import FiniteHilbert.OperatorDescent
+import FiniteHilbert.OperatorHalf
+import FiniteHilbert.UpperMinorIndex
+import FiniteHilbert.MinorSimilarity
+import FiniteHilbert.MinorMember
+import FiniteHilbert.MinorFixedOutput
+import FiniteHilbert.RegularMinorSystems
+import FiniteHilbert.RegularMinorClasses
+import FiniteHilbert.UpperMinorClasses
+import FiniteHilbert.MinorWeight
+import FiniteHilbert.CommonMinorOrder
+import FiniteHilbert.MinorMinimum
+import FiniteHilbert.ProfileSupport
+import FiniteHilbert.ProfileRootTest
+import FiniteHilbert.NumericalMinors
+import FiniteHilbert.MinorRootSet
+import FiniteHilbert.RootOrderCriterion
+import FiniteHilbert.RootOrderClasses
+import FiniteHilbert.OperatorDegree
+import FiniteHilbert.OperatorRowSpace
+import FiniteHilbert.InvariantRows
+import FiniteHilbert.OperatorPivot
+import FiniteHilbert.OperatorCofactors
+import FiniteHilbert.RowReduction
+import FiniteHilbert.MinorRemainder
+import FiniteHilbert.RowSpaceCriterion
+import FiniteHilbert.RowFactors
+import FiniteHilbert.MinorRowLinear
+import FiniteHilbert.JointAvoidance
+import FiniteHilbert.OperatorRowTests
+import FiniteHilbert.LeadingFrame
+import FiniteHilbert.FrameSpectrum
+import FiniteHilbert.JointFrame
+import FiniteHilbert.OperatorFullSpan
+import FiniteHilbert.MinorRestriction
+import FiniteHilbert.LocalRestriction
+import FiniteHilbert.RatioRestriction
+import FiniteHilbert.MinorCompleteSeries
+import FiniteHilbert.MinorOrderInclusion
+import FiniteHilbert.CommonOrderSupport
+import FiniteHilbert.MinorInclusionTest
+import FiniteHilbert.BorderedOperator
+import FiniteHilbert.ReplacedRow
+import FiniteHilbert.NestedMinors
+import FiniteHilbert.NestedChoice
+import FiniteHilbert.ProductOrderBound
+import FiniteHilbert.MinorOrderConvex
+import FiniteHilbert.DiscreteSlopes
+import FiniteHilbert.WeightedSlopes
+import FiniteHilbert.InverseMinimum
+import FiniteHilbert.ExactMinorOrder
+import FiniteHilbert.OperatorMaximum
+import FiniteHilbert.FiniteMinorOrder
+import FiniteHilbert.MinorMaximum
+import FiniteHilbert.OrderedMinorSystems
+import FiniteHilbert.OrderAtSize
+import FiniteHilbert.SplitOrder
+import FiniteHilbert.SplitBlockLists
+import FiniteHilbert.SplitProfiles
+import FiniteHilbert.SplitSignature
+import FiniteHilbert.CyclicSignature
+import FiniteHilbert.MissingSizeRecords
+import FiniteHilbert.MissingSizeWitness
+import FiniteHilbert.LinearMinorSpace
+import FiniteHilbert.SelectedMinorSizes
+import FiniteHilbert.EssentialMinorSizes
+import FiniteHilbert.EssentialPolarSizes
+import FiniteHilbert.MinimumMinorSizes
+import FiniteHilbert.MinimumEndpoints
+import FiniteHilbert.LongPowerRule
+import FiniteHilbert.SmallMinorRule
+import FiniteHilbert.RootMultiplicityTable
+import FiniteHilbert.ShortOrderTable
+import FiniteHilbert.ShortPowerTable
+import FiniteHilbert.ShortSignatures
+import FiniteHilbert.MixedMinorTest
+import FiniteHilbert.MixedMinorClasses
+import FiniteHilbert.LocalQueryCount
+import FiniteHilbert.FiniteMixedTable
+import FiniteHilbert.SimpleMinorTest
+import FiniteHilbert.LocalBlockQueries
+import FiniteHilbert.FirstLocalQuery
+import FiniteHilbert.SinglePowerQuery
+import FiniteHilbert.SingleOrderQuery
+import FiniteHilbert.LocalQueryWitness
+import FiniteHilbert.RemoveBlockRoot
+import FiniteHilbert.ReplaceBlockRoot
+import FiniteHilbert.LocalBlockSeparation
+import FiniteHilbert.LocalBlockReadout
+import FiniteHilbert.FixedDeterminantFiber
+import FiniteHilbert.OmittedLocalQuery
+import FiniteHilbert.DeterminantFiberTable
+import FiniteHilbert.EssentialLocalQueries
+import FiniteHilbert.PolarLocalQueries
+import FiniteHilbert.RegularOnArc
+import FiniteHilbert.RegularRecordArc
+import FiniteHilbert.PresentedRatio
+import FiniteHilbert.PencilFromForms
+import FiniteHilbert.PencilFamily
+import FiniteHilbert.SumPresentations
+import FiniteHilbert.RatioDeformation
+import FiniteHilbert.TranslateDeformation
+import FiniteHilbert.ChainAtoms
+import FiniteHilbert.ChainHankel
+import FiniteHilbert.ChainConvolution
+import FiniteHilbert.FirstCancellation
+import FiniteHilbert.SecondCancellation
+import FiniteHilbert.MovingChains
+import FiniteHilbert.ChainMatrices
+import FiniteHilbert.PolynomialGram
+import FiniteHilbert.TransferFamily
+import FiniteHilbert.TransferAtZero
+import FiniteHilbert.TransferDeformation
+import FiniteHilbert.OptionalBlock
+import FiniteHilbert.TransferClasses
+import FiniteHilbert.ProfileDominance
+import FiniteHilbert.ProfileInterval
+import FiniteHilbert.EndpointBlocks
+import FiniteHilbert.ExtractEndpoints
+import FiniteHilbert.TransferProfile
+import FiniteHilbert.TransferMeasure
+import FiniteHilbert.TransferPaths
+import FiniteHilbert.TransferFactorization
+import FiniteHilbert.DominanceSpecialization
+import FiniteHilbert.StrictSpecialization
+import FiniteHilbert.FixedInputOrbit
+import FiniteHilbert.VectorPolynomialTest
+import FiniteHilbert.PolynomialValueDet
+import FiniteHilbert.LawMinorMap
+import FiniteHilbert.FixedMinorLimit
+import FiniteHilbert.FixedRecord
+import FiniteHilbert.FixedDeformation
+import FiniteHilbert.FixedTransfer
+import FiniteHilbert.FixedClosureCriterion
+import FiniteHilbert.FixedOutputChange
+import FiniteHilbert.FixedRegularTarget
+import FiniteHilbert.FixedMixedComparison
+import FiniteHilbert.FixedLimitClasses
+import FiniteHilbert.FixedStrictClasses
+import FiniteHilbert.FixedEssentialSizes
+import FiniteHilbert.FixedFiberOrder
+import FiniteHilbert.FixedRange
+import FiniteHilbert.FixedIntervals
+import FiniteHilbert.FixedLocalJump
+import FiniteHilbert.FixedLocalCovers
+import FiniteHilbert.ProfileMove
+import FiniteHilbert.NestedTransfers
+import FiniteHilbert.AdjacentTransfer
+import FiniteHilbert.ExtractBlockPair
+import FiniteHilbert.ProperSubmove
+import FiniteHilbert.IntermediateTransfer
+import FiniteHilbert.ProfileCovers
+import FiniteHilbert.BlockCoverRule
+import FiniteHilbert.FixedHasseRule
+import FiniteHilbert.FixedSixCovers
+import FiniteHilbert.RelativeSymmetric
+import FiniteHilbert.RelativeSeparation
+import FiniteHilbert.RelativeRootLift
+import FiniteHilbert.JointLawRoots
+import FiniteHilbert.JointClear
+import FiniteHilbert.JointRatioLimit
+import FiniteHilbert.RootPositions
+import FiniteHilbert.TrackedRoots
+import FiniteHilbert.LiftedPencilLimit
+import FiniteHilbert.JointMonicDivision
+import FiniteHilbert.JointOrderSum
+import FiniteHilbert.JointLawMinor
+import FiniteHilbert.JointMinorOrder
+import FiniteHilbert.TrackedOrders
+import FiniteHilbert.CollisionInequalities
+import FiniteHilbert.PackBlocks
+import FiniteHilbert.LongestBlocks
+import FiniteHilbert.RankedBlocks
+import FiniteHilbert.RankedCut
+import FiniteHilbert.CutMinorOrder
+import FiniteHilbert.MergeRows
+import FiniteHilbert.MergedLength
+import FiniteHilbert.RankedMerge
+import FiniteHilbert.MergedOrders
+import FiniteHilbert.CollisionDominance
+import FiniteHilbert.RootQuotient
+import FiniteHilbert.RootQuotientRank
+import FiniteHilbert.FactorPowerRank
+import FiniteHilbert.CyclicShiftRank
+import FiniteHilbert.RowPolynomial
+import FiniteHilbert.CyclicRecord
+import FiniteHilbert.RootFunctional
+import FiniteHilbert.RootPairing
+import FiniteHilbert.PowerCoordinates
+import FiniteHilbert.HankelPencil
+import FiniteHilbert.VariableHankel
+import FiniteHilbert.CarriedBlocks
+import FiniteHilbert.HankelRecord
+import FiniteHilbert.PolynomialRootPair
+import FiniteHilbert.MergedFamily
+import FiniteHilbert.MergedProjections
+import FiniteHilbert.TupleLawLimit
+import FiniteHilbert.TrackedMatch
+import FiniteHilbert.MergedImage
+import FiniteHilbert.CollisionSpecialization
+import FiniteHilbert.CollisionFactorization
+import FiniteHilbert.RegularCollisionOrder
+import FiniteHilbert.MergedOrder
+import FiniteHilbert.RootContraction
+import FiniteHilbert.ExceptionalRoot
+import FiniteHilbert.OrderedRootClosure
+import FiniteHilbert.AllowedCollision
+import FiniteHilbert.AllowedLimit
+import FiniteHilbert.MergeSupport
+import FiniteHilbert.RegularRecordOrder
+import FiniteHilbert.PolarCollisionOrder
+import FiniteHilbert.UpperCollision
+import FiniteHilbert.CollisionSupport
+import FiniteHilbert.FiniteCollisionTest
+import FiniteHilbert.TailLengths
+import FiniteHilbert.TailDominance
+import FiniteHilbert.TailEquality
+import FiniteHilbert.MonotoneCuts
+import FiniteHilbert.InjectiveCollision
+import FiniteHilbert.StableSupport
+import FiniteHilbert.SupportDrop
+import FiniteHilbert.AdjacentRootCount
+import FiniteHilbert.PureCollisionCovers
+import FiniteHilbert.CoverTails
+import FiniteHilbert.IsolateLabel
+import FiniteHilbert.SingleRootTarget
+import FiniteHilbert.IntermediateCollision
+import FiniteHilbert.CollisionCoverCriterion
+import FiniteHilbert.ReplacePartition
+import FiniteHilbert.LocalCoverInterval
+import FiniteHilbert.AlignedProfiles
+import FiniteHilbert.ProfileSums
+import FiniteHilbert.TransferSum
+import FiniteHilbert.SeparatingCounts
+import FiniteHilbert.LocalCoverSeparation
+import FiniteHilbert.OrderedCoverDescent
+import FiniteHilbert.StableCoverCriterion
+import FiniteHilbert.RegularHasseRule
+import FiniteHilbert.SupportSection
+import FiniteHilbert.NormalizedSupport
+import FiniteHilbert.RecordWords
+import FiniteHilbert.AlphabetRecords
+import FiniteHilbert.FiniteRegularLower
+import FiniteHilbert.DistinctRootTest
+import FiniteHilbert.RecordInequalities
+import FiniteHilbert.FiniteRecordTest
+import FiniteHilbert.RegularCandidates
+import FiniteHilbert.RegularQuotient
+import FiniteHilbert.RegularNodeEdges
+import FiniteHilbert.PolarRegularNodes
+import FiniteHilbert.RegularPaths
+import FiniteHilbert.ChangeOrderedCover
+import FiniteHilbert.OrderedCoverClasses
+import FiniteHilbert.QueryAlgebraCover
+import FiniteHilbert.FourSlopes
+import FiniteHilbert.FourNormalization
+import FiniteHilbert.NormalizedClass
+import FiniteHilbert.ChartQuartic
+import FiniteHilbert.ChartReadback
+import FiniteHilbert.CenteredParameter
+import FiniteHilbert.ChartFactors
+import FiniteHilbert.ChartSeparation
+import FiniteHilbert.ChartPairs
+import FiniteHilbert.ChartFiberCount
+import FiniteHilbert.DiagonalKernels
+import FiniteHilbert.DiagonalRecord
+import FiniteHilbert.DiagonalPencil
+import FiniteHilbert.DiagonalClasses
+import FiniteHilbert.DiagonalProducts
+import FiniteHilbert.DistinctDiagonal
+import FiniteHilbert.DiagonalChartCount
+import FiniteHilbert.RepeatedSlopes
+import FiniteHilbert.AffinePencilFibers
+import FiniteHilbert.CompanionAxes
+import FiniteHilbert.CompanionDirections
+import FiniteHilbert.CompanionOrbit
+import FiniteHilbert.CompanionChart
+import FiniteHilbert.CompanionInverse
+import FiniteHilbert.CompanionFibers
+import FiniteHilbert.CompanionFiberCount
+import FiniteHilbert.SharpPencilFibers
+import FiniteHilbert.AffinePencilLine
+import FiniteHilbert.SlopeSubfield
+import FiniteHilbert.SplitSpectrum
+import FiniteHilbert.RealSlopeEquation
+import FiniteHilbert.SlopeEquation
+import FiniteHilbert.SplitPolynomial
+import FiniteHilbert.RealSplitSpectrum
+import FiniteHilbert.PolynomialLawLine
+import FiniteHilbert.TwoPencilLines
+import FiniteHilbert.ScalarConjugates
+import FiniteHilbert.StableScalars
+import FiniteHilbert.PrimeOrbitPoint
+import FiniteHilbert.SlopeField
+import FiniteHilbert.SlopeDegree
+import FiniteHilbert.SlopeSquares
+import FiniteHilbert.SquaredCubic
+import FiniteHilbert.SlopeRadical
+import FiniteHilbert.SplitTwoTests
+import FiniteHilbert.QuadraticScalarDegree
+import FiniteHilbert.SlopeParity
+import FiniteHilbert.SlopeCubicDegree
+import FiniteHilbert.ExactSlopeDegree
+import FiniteHilbert.SquareReconstruction
+import FiniteHilbert.SlopePolynomials
+import FiniteHilbert.SlopeSplittingFields
+import FiniteHilbert.SlopeGalois
+import FiniteHilbert.ScalarPermutation
+import FiniteHilbert.SlopeSymmetricGroup
+import FiniteHilbert.IntegralSlopeCubic
+import FiniteHilbert.IntegralSlopeLine
+import FiniteHilbert.IntegralSlopeSquare
+import FiniteHilbert.IntegralSlopeDegree
+import FiniteHilbert.OrderedSlopeMatch
+import FiniteHilbert.SlopeFieldMatch
+import FiniteHilbert.FourthFixed
+import FiniteHilbert.FourthPoint
+import FiniteHilbert.FourthRecovery
+import FiniteHilbert.InfiniteSlopeFields
+import FiniteHilbert.ThreeSquarePoints
+import FiniteHilbert.SlopeFieldCriterion
+import FiniteHilbert.RationalSlopeDegrees
+import FiniteHilbert.StableRootSet
+import FiniteHilbert.CubicFieldCriterion
+import FiniteHilbert.FourthParameterLine
+import FiniteHilbert.SlopeFieldCardinality
+import FiniteHilbert.PolarSlopeCounts
+import FiniteHilbert.CyclicDominance
+import FiniteHilbert.CyclicRegularOrder
+import FiniteHilbert.SingletonTotals
+import FiniteHilbert.ExceptionTotals
+import FiniteHilbert.SimpleRegularOrder
+import FiniteHilbert.CyclicPair
+import FiniteHilbert.SimpleRegularCover
+import FiniteHilbert.RootPartitions
+import FiniteHilbert.PartitionBlocks
+import FiniteHilbert.ColumnPartition
+import FiniteHilbert.PartitionNodes
+import FiniteHilbert.PartitionCoordinates
+import FiniteHilbert.TwoRootEquality
+import FiniteHilbert.PartitionPairs
+import FiniteHilbert.RecoverPartitions
+import FiniteHilbert.CyclicPairRange
+import FiniteHilbert.PartitionLayerCounts
+import FiniteHilbert.CyclicPairCount
+import FiniteHilbert.SimpleRegularCount
+import FiniteHilbert.CountPartitionLists
+import FiniteHilbert.SimpleSmallCounts
+import FiniteHilbert.DescendingPartitions
+import FiniteHilbert.LocalProfileCuts
+import FiniteHilbert.PartitionProfiles
+import FiniteHilbert.PairResiduals
+import FiniteHilbert.OneRootLayer
+import FiniteHilbert.PairCollisionCover
+import FiniteHilbert.PartitionRowSum
+import FiniteHilbert.AddPartitions
+import FiniteHilbert.PartitionCollision
+import FiniteHilbert.PartitionOrder
+import FiniteHilbert.FixedMultiplicityCovers
+import FiniteHilbert.OneRootArrows
+import FiniteHilbert.PartitionProduct
+import FiniteHilbert.AlignPairPartitions
+import FiniteHilbert.TwoRootLayer
+import FiniteHilbert.TwoRootArrows
+import FiniteHilbert.DirectedCovers
+import FiniteHilbert.LayerEdgeCount
+import FiniteHilbert.ProductEdgeCount
+import FiniteHilbert.UnorderedEdgeCount
+import FiniteHilbert.TwoRootEdgeCount
+import FiniteHilbert.ColumnNeighbor
+import FiniteHilbert.BottomEdgeCount
+import FiniteHilbert.OneRootEdgeCount
+import FiniteHilbert.CyclicPairEdges
+import FiniteHilbert.SimpleRegularEdges
+import FiniteHilbert.PolarPartitionCounts
+import FiniteHilbert.PartitionTransfer
+import FiniteHilbert.TransferPartitionTarget
+import FiniteHilbert.TransferByUpperPart
+import FiniteHilbert.MarkedPartitionEdges
+import FiniteHilbert.PrescribedParts
+import FiniteHilbert.ConsecutiveParts
+import FiniteHilbert.ConsecutiveTriples
+import FiniteHilbert.MarkedSizeCount
+import FiniteHilbert.PartitionEdgeSums
+import FiniteHilbert.PartitionEdgeFormula
+import FiniteHilbert.RestrictedPartitions
+import FiniteHilbert.RestrictedRecurrence
+import FiniteHilbert.PartitionTableRow
+import FiniteHilbert.PartitionCountTable
+import FiniteHilbert.PartitionCountEdges
+import FiniteHilbert.CyclicPairCalculator
+import FiniteHilbert.SimplePencilCalculator
+import FiniteHilbert.RegularCountExamples
+import FiniteHilbert.PartitionNames
+import FiniteHilbert.MovePartitionParts
+import FiniteHilbert.PartitionChildren
+import FiniteHilbert.RegularKeys
+import FiniteHilbert.OneKeyList
+import FiniteHilbert.PairKeyList
+import FiniteHilbert.CyclicKeyList
+import FiniteHilbert.RegularNeighbors
+import FiniteHilbert.TwoRootNeighbors
+import FiniteHilbert.CyclicKeyArrows
+import FiniteHilbert.RegularKeyModel
+import FiniteHilbert.CyclicKeyModel
+import FiniteHilbert.SimpleKeyExtension
+import FiniteHilbert.SimpleKeyModel
+import FiniteHilbert.RegularKeyRows
+import FiniteHilbert.RegularKeyLengths
+import FiniteHilbert.RegularKeyPaths
+import FiniteHilbert.RegularDiagramCalculator
+import FiniteHilbert.PolarKeyModel
+import FiniteHilbert.RegularDiagramExamples
+import FiniteHilbert.RegularCommand
+import FiniteHilbert.RegularCommandSources
+import FiniteHilbert.RegularCommandResult
+import FiniteHilbert.RegularCommandRows
+import FiniteHilbert.RegularCommandLengths
+import FiniteHilbert.RegularCommandPaths
+import FiniteHilbert.RegularCommandTop
+import FiniteHilbert.WrittenRegularDiagram
+import FiniteHilbert.WrittenPolarDiagram
+import FiniteHilbert.QuaternaryRegularRows
+import FiniteHilbert.ProductResidue
+import FiniteHilbert.BezoutResidues
+import FiniteHilbert.WeightedProduct
+import FiniteHilbert.ShortRepresentative
+import FiniteHilbert.PolynomialCompression
+import FiniteHilbert.FixedRestriction
+import FiniteHilbert.SquareRestriction
+import FiniteHilbert.WeightedPencil
+import FiniteHilbert.CyclicCoordinates
+import FiniteHilbert.CyclicCompression
+import FiniteHilbert.SeparateSpectra
+import FiniteHilbert.RegularAway
+import FiniteHilbert.SeparatedCompression
+import FiniteHilbert.RegularDirection
+import FiniteHilbert.RegularDensity
+import FiniteHilbert.UniversalCompression
+import FiniteHilbert.InactiveBoundary
+import FiniteHilbert.PaddedFamily
+import FiniteHilbert.SmallPencilIdeals
+import FiniteHilbert.CyclicIdealSize
+import FiniteHilbert.AffineRestriction
+import FiniteHilbert.ResidualSpecialization
+import FiniteHilbert.QuadraticSystemArc
+import FiniteHilbert.LaurentRestriction
+import FiniteHilbert.ShortOrthogonality
+import FiniteHilbert.EvaluationVectors
+import FiniteHilbert.SparePoint
+import FiniteHilbert.CrossVectors
+import FiniteHilbert.CrossCombinations
+import FiniteHilbert.SingularBlockModel
+import FiniteHilbert.CrossBlockCompression
+import FiniteHilbert.CrossBlockLimit
+import FiniteHilbert.IndependentRelation
+import FiniteHilbert.IndependentCoordinates
+import FiniteHilbert.KernelRows
+import FiniteHilbert.KernelRowSelection
+import FiniteHilbert.KernelRowIsotropy
+import FiniteHilbert.KernelRowMap
+import FiniteHilbert.KernelRowIndependence
+import FiniteHilbert.NestedDimension
+import FiniteHilbert.RowComplement
+import FiniteHilbert.KernelExtension
+import FiniteHilbert.CrossBilinear
+import FiniteHilbert.RayResolution
+import FiniteHilbert.CrossMatrix
+import FiniteHilbert.CrossRecognition
+import FiniteHilbert.MixedProducts
+import FiniteHilbert.KernelResidual
+import FiniteHilbert.RegularComplement
+import FiniteHilbert.VaryComplement
+import FiniteHilbert.CyclicSingularLimit
+import FiniteHilbert.DeterminantChart
+import FiniteHilbert.CyclicDeterminantLimit
+import FiniteHilbert.CyclicAllCharts
+import FiniteHilbert.CyclicFullOrder
+import FiniteHilbert.SimpleFullCover
+import FiniteHilbert.SimpleFullBoundary
+import FiniteHilbert.CyclicMaximal
+import FiniteHilbert.CyclicEnvelope
+import FiniteHilbert.SmallSupportWeights
+import FiniteHilbert.ThreeRootSource
+import FiniteHilbert.MaximalPencilClasses
+import FiniteHilbert.CompressionMinors
+import FiniteHilbert.CompressionObstruction
+import FiniteHilbert.ThinProfile
+import FiniteHilbert.CyclicHyperplane
+import FiniteHilbert.UnpadRestriction
+import FiniteHilbert.CyclicEquivalences
+import FiniteHilbert.IntrinsicCyclicity
+import FiniteHilbert.CyclicFiberTop
+import FiniteHilbert.ExpandedDeterminant
+import FiniteHilbert.DeterminantComparison
+import FiniteHilbert.CyclicDeterminantSection
+import FiniteHilbert.DeterminantInsertion
+import FiniteHilbert.CollisionProfiles
+import FiniteHilbert.CyclicUpperSet
+import FiniteHilbert.CyclicIncoming
+import FiniteHilbert.CyclicLeast
+import FiniteHilbert.FullDeterminantInsertion
+import FiniteHilbert.CyclicIncomingCounts
+import FiniteHilbert.CyclicLiftLabels
+import FiniteHilbert.CyclicCommonArrows
+import FiniteHilbert.CyclicCommonCounts
+import FiniteHilbert.TwistedPencilEvaluation
+import FiniteHilbert.TwistedPencilRoots
+import FiniteHilbert.TwistedCyclicLift
+import FiniteHilbert.CyclicModuliFields
+import FiniteHilbert.RegularPencilFields
+import FiniteHilbert.RelabelDeterminant
+import FiniteHilbert.SegreTypeSpectrum
+import FiniteHilbert.RegularParameterDrop
+import FiniteHilbert.UniformCodeDimension
+import FiniteHilbert.CyclicCommonDimension
+import FiniteHilbert.PolynomialOrbitFamilies
+import FiniteHilbert.SegreLabelDomain
+import FiniteHilbert.SegreTypeConstructible
+import FiniteHilbert.SegreTypeSize
+import FiniteHilbert.SegreRelabelTypes
+import FiniteHilbert.SegreTypePartition
+import FiniteHilbert.SegreTypeWords
+import FiniteHilbert.FiniteSegreTypes
+import FiniteHilbert.SegreTypeUnions
+import FiniteHilbert.SegreFamilyDimension
+import FiniteHilbert.RealizePencilSupport
+import FiniteHilbert.RegularSupportStrata
+import FiniteHilbert.RegularTopDimension
+import FiniteHilbert.RegularFullSupport
+import FiniteHilbert.NoncyclicRegular
+import FiniteHilbert.RegularNonmaximal
+import FiniteHilbert.NonmaximalPencilCount
+import FiniteHilbert.FreeKernelRows
+import FiniteHilbert.FirstRowRelation
+import FiniteHilbert.ChangeKernelSlope
+import FiniteHilbert.FullRowSupport
+import FiniteHilbert.MinimalKernelFrame
+import FiniteHilbert.FrameRowRange
+import FiniteHilbert.LiftResidualKernel
+import FiniteHilbert.SpareSlopeIndependence
+import FiniteHilbert.ResidualIndependence
+import FiniteHilbert.SimultaneousExtension
+import FiniteHilbert.RowOfSymmetricForm
+import FiniteHilbert.MixedRowCorrection
+import FiniteHilbert.CorrectResidualProducts
+import FiniteHilbert.CorrectedCrossTerm
+import FiniteHilbert.ExactCrossProducts
+import FiniteHilbert.CrossCoordinateKernel
+import FiniteHilbert.CrossCoordinateEquivalence
+import FiniteHilbert.SplitMinimalFrame
+import FiniteHilbert.SingularBlockSplitting
+import FiniteHilbert.SingularDecomposition
+import FiniteHilbert.KroneckerForm
+import FiniteHilbert.KroneckerSum
+import FiniteHilbert.KroneckerMember
+import FiniteHilbert.KroneckerKernel
+import FiniteHilbert.KroneckerCorank
+import FiniteHilbert.MemberTransport
+import FiniteHilbert.OrthogonalNullity
+import FiniteHilbert.SingularBlockTest
+import FiniteHilbert.ConstantPencilRank
+import FiniteHilbert.SingleKroneckerBlock
+import FiniteHilbert.IntrinsicKroneckerBlock
+import FiniteHilbert.KroneckerOutput
+import FiniteHilbert.ChangeDecompositionOutputs
+import FiniteHilbert.AdjoinKroneckerBlock
+import FiniteHilbert.PermuteSingularBlocks
+import FiniteHilbert.MatchDecompositions
+import FiniteHilbert.IndependentMembers
+import FiniteHilbert.AdmissibleDecomposition
+import FiniteHilbert.KroneckerClasses
+import FiniteHilbert.KroneckerClassMatch
+import FiniteHilbert.FirstDependencyTest
+import FiniteHilbert.KroneckerRelations
+import FiniteHilbert.TransportKroneckerRelations
+import FiniteHilbert.OrthogonalRelations
+import FiniteHilbert.KroneckerBalance
+import FiniteHilbert.KroneckerRelationKernel
+import FiniteHilbert.KroneckerNodeVectors
+import FiniteHilbert.KroneckerBlockDefect
+import FiniteHilbert.SingularIndexFormula
+import FiniteHilbert.FiniteKroneckerTests
+import FiniteHilbert.KroneckerBasicRelation
+import FiniteHilbert.KroneckerOrthogonal
+import FiniteHilbert.OrthogonalSumRelations
+import FiniteHilbert.KroneckerBlockOrthogonal
+import FiniteHilbert.RecoverFromRelations
+import FiniteHilbert.RecoverRegularResidual
+import FiniteHilbert.ResidualCancellation
+import FiniteHilbert.UniqueRegularResidual
+import FiniteHilbert.KroneckerClassification
+import FiniteHilbert.KroneckerClassCriterion
+import FiniteHilbert.ConjugateResidual
+import FiniteHilbert.ConjugateKroneckerBlock
+import FiniteHilbert.TwistedDecomposition
+import FiniteHilbert.KroneckerModuliField
+import FiniteHilbert.EquivalentPairs
+import FiniteHilbert.ResidualChart
+import FiniteHilbert.UniqueScalarResidual
+import FiniteHilbert.DependentResidualField
+import FiniteHilbert.ResidualAlgebra
+import FiniteHilbert.KroneckerExtension
+import FiniteHilbert.ExtendedFamily
+import FiniteHilbert.ResidualCountBound
+import FiniteHilbert.FullResidualSpectrum
+import FiniteHilbert.SingularPencilDimension
+import FiniteHilbert.FullNonmaximalDimension
+import FiniteHilbert.SingularBlockCost
+import FiniteHilbert.SingularEquality
+import FiniteHilbert.AllPencilSpectrum
+import FiniteHilbert.NonsimpleDimension
+import FiniteHilbert.NonsimpleExtremal
+import FiniteHilbert.AffineOrthogonalSum
+import FiniteHilbert.KroneckerLawFamily
+import FiniteHilbert.PairFamilyGraph
+import FiniteHilbert.QuadraticTableDomain
+import FiniteHilbert.ExtensionGraph
+import FiniteHilbert.ExtensionDimension
+import FiniteHilbert.ExtendedSegreType
+import FiniteHilbert.ScalarPencilFamily
+import FiniteHilbert.KroneckerIndexSet
+import FiniteHilbert.IndexLocusDimension
+import FiniteHilbert.IndexLocusCount
+import FiniteHilbert.SmallSingularLists
+import FiniteHilbert.SmallRegularCounts
+import FiniteHilbert.LinearLawRank
+import FiniteHilbert.BoundedMemberRanks
+import FiniteHilbert.QuadraticNormalRank
+import FiniteHilbert.PencilNormalRank
+import FiniteHilbert.KroneckerActiveDimension
+import FiniteHilbert.PencilActiveBound
+import FiniteHilbert.StableRankIdeal
+import FiniteHilbert.StableNineDiagram
+import FiniteHilbert.BilinearRankWitness
+import FiniteHilbert.NormalRankByMinors
+import FiniteHilbert.NineRankLabels
+import FiniteHilbert.ThreeRankLabels
+import FiniteHilbert.StableThreeDiagram
+import FiniteHilbert.QuadraticClassClosure
+import FiniteHilbert.ClosedQuadraticRanks
+import FiniteHilbert.RectangularFamilyLimit
+import FiniteHilbert.ClosedAdjoin
+import FiniteHilbert.LocallyClosedRanks
+import FiniteHilbert.MinimalIndexList
+import FiniteHilbert.ExactRankSpectrum
+import FiniteHilbert.RankFiniteness
+import FiniteHilbert.SharpRankStability
+import FiniteHilbert.NearMinimalIndices
+import FiniteHilbert.FiniteRankLists
+import FiniteHilbert.FiniteRankCounts
+import FiniteHilbert.RankStratumMaximizers
+import FiniteHilbert.NormalRankSpectrum
+import FiniteHilbert.RankIdealDimension
+import FiniteHilbert.ExactRankCounts
+import FiniteHilbert.QuadraticNullity
+import FiniteHilbert.KroneckerRowMatrix
+import FiniteHilbert.IndexSpecialization
+import FiniteHilbert.LocallyClosedArrows
+import FiniteHilbert.LocallyClosedIndices
+import FiniteHilbert.ResidualGrowth
+import FiniteHilbert.ResidualSizeStrata
+import FiniteHilbert.IndexPartitions
+import FiniteHilbert.ResidualPartitionData
+import FiniteHilbert.ResidualPartitionLoci
+import FiniteHilbert.UniformIndexCount
+import FiniteHilbert.ResidualPartitionCounts
+import FiniteHilbert.RefinedPartitionCounts
+import FiniteHilbert.IndexColumn
+import FiniteHilbert.IndexPartitionRecurrence
+import FiniteHilbert.IndexPartitionTable
+import FiniteHilbert.SelectedPartitionCount
+import FiniteHilbert.PencilRankReport
+import FiniteHilbert.ExactRankQuery
+import FiniteHilbert.FeasibleIndexLength
+import FiniteHilbert.ResidualRankQuery
+import FiniteHilbert.PencilRankRequest
+import FiniteHilbert.ExtensionLimits
+import FiniteHilbert.KernelDimensionLift
+import FiniteHilbert.SimultaneousKernelLift
+import FiniteHilbert.RecoveredSubspaceDimension
+import FiniteHilbert.MovingRowRelations
+import FiniteHilbert.MovingQuadraticInputs
+import FiniteHilbert.MovingRelationComplement
+import FiniteHilbert.MovingResidualSection
+import FiniteHilbert.PolynomialResidualRecovery
+import FiniteHilbert.RepresentativeDecomposition
+import FiniteHilbert.TopologicalCancellation
+import FiniteHilbert.ExtensionHomeomorphism
+import FiniteHilbert.ExtensionOrder
+import FiniteHilbert.ScalarOutputLimit
+import FiniteHilbert.DependentResidualBottom
+import FiniteHilbert.LocallyClosedExtensions
+import FiniteHilbert.ExtensionHasse
+import FiniteHilbert.MergedGeometricMultiplicity
+import FiniteHilbert.GreatestOneRoot
+import FiniteHilbert.LeastRegularClass
+import FiniteHilbert.DependentResidualArrow
+import FiniteHilbert.IndexOrderType
+import FiniteHilbert.SmallRegularDiagrams
+import FiniteHilbert.RegularCoverNumbers
+import FiniteHilbert.AdjoinedBottomEdges
+import FiniteHilbert.IndexCoverCounts
+import FiniteHilbert.BalancedIndexTests
+import FiniteHilbert.BalancedIndexRigidity
+import FiniteHilbert.RestrictedRowEquations
+import FiniteHilbert.OrthogonalDefectBound
+import FiniteHilbert.SharpOrthogonalDefect
+import FiniteHilbert.RecoveredRadical
+import FiniteHilbert.RigidRecoveredSpace
+import FiniteHilbert.BalancedCongruence
+import FiniteHilbert.GenericLawNullity
+import FiniteHilbert.GenericRowDefects
+import FiniteHilbert.BalancedAffineLimits
+import FiniteHilbert.BalancedRestrictionLimit
+import FiniteHilbert.LimitOfCompletions
+import FiniteHilbert.BalancedResidualCut
+import FiniteHilbert.OrthogonalSumLimit
+import FiniteHilbert.CommonListLimit
+import FiniteHilbert.InverseImageCodimension
+import FiniteHilbert.LiftResidualPlane
+import FiniteHilbert.ResidualTransfer
+import FiniteHilbert.BalancedSublist
+import FiniteHilbert.ComplexIsotropicLine
+import FiniteHilbert.IsotropicEigenvector
+import FiniteHilbert.MultipleRootDirection
+import FiniteHilbert.RegularHyperplaneSlice
+import FiniteHilbert.RadicalFactor
+import FiniteHilbert.EigenlineReduction
+import FiniteHilbert.ResidualChoice
+import FiniteHilbert.RepeatedRootTransfer
+import FiniteHilbert.NonsimpleIndexRelation
+import FiniteHilbert.OrthogonalDimensionBound
+import FiniteHilbert.KernelInsideRestriction
+import FiniteHilbert.EigenvectorsInFlag
+import FiniteHilbert.RankSizeFlag
+import FiniteHilbert.RankSizeSupport
+import FiniteHilbert.TupleCoincidences
+import FiniteHilbert.LawRatioLimits
+import FiniteHilbert.ClosedDeterminantSupport
+import FiniteHilbert.CompressionSupportIdeal
+import FiniteHilbert.LimitCompressionBound
+import FiniteHilbert.RegularBlockHyperplane
+import FiniteHilbert.TranslateBlockRoots
+import FiniteHilbert.DisjointBlockRoots
+import FiniteHilbert.ExtendBlockCompression
+import FiniteHilbert.WitnessCompression
+import FiniteHilbert.SimpleResidualObstruction
+import FiniteHilbert.OneIndexCriterion
+import FiniteHilbert.FactoredRestrictionRank
+import FiniteHilbert.FullResidualFactor
+import FiniteHilbert.AdditionalEigenvectors
+import FiniteHilbert.ResidualRootInclusion
+import FiniteHilbert.PullbackResidualFactor
+import FiniteHilbert.ResidualRootCount
+import FiniteHilbert.SharpRestrictionBound
+import FiniteHilbert.AttainedRestrictionBound
+import FiniteHilbert.PresentedResidualChart
+import FiniteHilbert.MaximumRestrictionRoots
+import FiniteHilbert.ClosedRootBounds
+import FiniteHilbert.RootLossObstruction
+import FiniteHilbert.GreatestRegularSpectrum
+import FiniteHilbert.OneIndexAllResiduals
+import FiniteHilbert.RaiseDependentResidual
+import FiniteHilbert.JointRankLabels
+import FiniteHilbert.JointRankComparison
+import FiniteHilbert.JointRankRealization
+import FiniteHilbert.JointRankIsomorphism
+import FiniteHilbert.JointRankPrefix
+import FiniteHilbert.FourRankDiagram
+import FiniteHilbert.SevenRankDiagram
+import FiniteHilbert.EqualRankOrder
+import FiniteHilbert.UniqueRankStratum
+import FiniteHilbert.JointRankCoverCounts
+import FiniteHilbert.ExactRankLists
+import FiniteHilbert.ExactRankLabelTest
+import FiniteHilbert.ExactTwoDiagram
+import FiniteHilbert.ExactThreeDiagram
+import FiniteHilbert.ExactRankCoverCounts
+import FiniteHilbert.TransportListing
+import FiniteHilbert.PencilRankTables
+import FiniteHilbert.BasicRankListings
+import FiniteHilbert.JointRankListing
+import FiniteHilbert.ExactRankListing
+import FiniteHilbert.RankTableCorrectness
+import FiniteHilbert.RankTableAvailability
+import FiniteHilbert.RankDiagramQuery
+import FiniteHilbert.NamedRankTable
+import FiniteHilbert.RankKeyMeaning
+import FiniteHilbert.RankNamedBases
+import FiniteHilbert.MarkedRankListings
+import FiniteHilbert.NamedRankQuery
+import FiniteHilbert.WrittenRankDiagram
+import FiniteHilbert.RankOrderByCard
+
+/-!
+# Hilbert functions of finite type
+* `FiniteHilbert.classification_theorem` gives the list, orders and cardinalities.
+* `FiniteHilbert.Row.path_iff` and `FiniteHilbert.Row.arrow_iff` identify degenerations and covers.
+* `FiniteHilbert.law_corollary` and `FiniteHilbert.presentation_corollary` count components.
+* `FiniteHilbert.Presentation.correspondence` compares dimension, closures and irreducibility.
+* `FiniteHilbert.ScalarTail.scalar_tail` and `FiniteHilbert.ScalarTail.Chain.pure` treat a rank-one layer.
+* `FiniteHilbert.saturated` proves existence of finite saturated chains for arbitrary H.
+* `FiniteHilbert.Length.counting_by_length` and `Length.sparse_modalities` give the asymptotics.
+* `FiniteHilbert.Calculator.byLength_correct` certifies all six length totals.
+* `FiniteHilbert.Calculator.solve_correct` certifies every outcome of the executable query.
+* `FiniteHilbert.Calculator.printed_correct` certifies the adjacency list with string labels.
+* `FiniteHilbert.Nine.component_intersection` and `Nine.down_counts` describe both F9 components.
+* `FiniteHilbert.Row.hasLength_iff` and `Row.grade_iff` give chain lengths and rankability.
+* `FiniteHilbert.Moduli.parameter_criterion` is the local parameter lemma.
+* `FiniteHilbert.Moduli.specializes_iff` identifies the order on the common quotient.
+* `FiniteHilbert.PrincipalLayer.ideal_generator` and `Generator.product_iff` work in all characteristics.
+* `FiniteHilbert.DoubleDual.endpoint` and `DoubleDual.not_pure` show the endpoint obstruction.
+* `FiniteHilbert.PrincipalLayer.scalar_tail` gives the graded multiplication as a pure tensor.
+* `FiniteHilbert.boundary_dim_lt` bounds the whole boundary, in arbitrary modality.
+* `FiniteHilbert.Moduli.targetLaws` and `targetIdeals` identify boundary components with arrows.
+* `FiniteHilbert.Moduli.common_upper` and `common_lower` describe infinite diagrams.
+* `FiniteHilbert.Monomial.below` gives a monomial degeneration preserving the filtration.
+* `FiniteHilbert.Moduli.common_boundary` and `off_list_edges` give the infinite edge theorem.
+* `FiniteHilbert.Moduli.continuum_drop` and `drop_one_both` describe dimensions of covers.
+* `FiniteHilbert.Monomial.shifted_specialization` gives a strongly stable monomial ideal.
+* `FiniteHilbert.Monomial.closedEquiv` classifies closed orbits for arbitrary Hilbert functions.
+* `FiniteHilbert.Calculator.closedList_correct` gives all closed classes, including infinite loci.
+* `FiniteHilbert.Monomial.Quadratic.closed_formula` counts closed orbits in degree two.
+* `FiniteHilbert.pencil_large_cover` proves that a finite diagram can have a drop of at least two.
+* `FiniteHilbert.orbit_derivations` and `class_dimensions` compute dimensions by the Leibniz equations.
+* `FiniteHilbert.SymSq.monomial_dim` counts the quadratic orbit dimension by replacements.
+* `FiniteHilbert.Pencils.arrow_drops` singles out O4 to O7 as the only drop of two for each pencil.
+* `FiniteHilbert.intrinsic_dimensions` gives both dimensions using the unital algebra's derivations.
+* `FiniteHilbert.OneQuadric.unique_cover` realizes each drop from 1 to n − 1 exactly once.
+* `FiniteHilbert.Stretch.comparison_drop` identifies the dimension differences on the two chains.
+* `FiniteHilbert.Monomial.Table.presentation_dim` computes all monomial orbit dimensions.
+* `FiniteHilbert.Calculator.closedDimensions_correct` certifies the three dimensions for every closed class.
+* `FiniteHilbert.Presentation.lower_bound` proves the sharp h₁ − 1 lower bound outside full truncations and the field.
+* `FiniteHilbert.Monomial.unequal_closed` computes the two closed dimensions at (1,3,3,1).
+* `FiniteHilbert.SymSq.dualHomeomorph` and `dualOrderIso` identify complementary quadratic loci.
+* `FiniteHilbert.SymSq.DualPair.drop` preserves every orbit dimension drop under duality.
+* `FiniteHilbert.Moduli.LocallyPolynomial.compare` compares dimensions for arbitrary families.
+* `FiniteHilbert.SymSq.dual_modality` identifies all modality thresholds for complementary quadratics.
+* The three dimension formulas in `FiniteHilbert.Binary` give every F4 orbit dimension.
+* `FiniteHilbert.Variation.Chart.rank_eq` computes the dimension from differentiated relations.
+* F5, F6 and F8 have unit dimension drops. F11b has one drop of two.
+* The variation of the ternary pair computes all F12 orbit dimensions.
+* F7 has presentation dimension equal to the rank plus the number of trailing ones.
+* The two positive-tail F9 components meet in codimensions two and one.
+* F10 uses the same rank formula at every ordinary layer and one terminal table.
+* The three dimensions and the drops on all printed arrows are computed by `Calculator.dimensions?`.
+* `Row.large_bij` and `Row.drop_count` determine the multiplicity of every drop in every finite row.
+* `Row.pure_boundaries` characterizes gradability by equidimensional orbit boundaries in either model.
+* `Row.locus_dimensions` evaluates the two full loci and `Row.full_dimension_iff` detects full-dimensional subfamilies.
+* `Calculator.summary?_correct` checks counts, grading, and both extremal labels and dimensions without listing the graph.
+* `Monomial.Sharp.classification` classifies equality at dimension h₁ − 1, with an exact count of at most two.
+* `Monomial.Quadratic.classified` counts closed quadratic classes by weight and run lengths.
+* `Monomial.Quadratic.largest_count` characterizes the two layers attaining the upper bound.
+* `Calculator.closedProfile_correct` certifies all closed dimensions and their multiplicities.
+* `Length.Maxima.winner_iff` identifies every function with the most classes or covers of its length.
+* `Length.Maxima.common_iff` and `tradeoff` isolate exactly three lengths with no common maximizer.
+* `FiniteHilbert.Row.tableZ_correct` identifies an integral radical table for every vertex.
+* `FiniteHilbert.Calculator.tables?_correct` and `closedTables_correct` certify the sparse lists.
+* `FiniteHilbert.SparseTable.Represents.basis` recovers multiplication in the actual maximal ideal.
+* `SparseTable.Represents.integral_form` constructs an integral algebra with the specified complexification.
+* `Descent.finite_iff_forms` detects finite type over any fixed countable coefficient ring mapping to ℂ.
+* `Descent.common_boundary` separates the fields of definition of sources and strict specializations.
+* `Parameters.stratum_spectrum` measures all parameter counts on each orbit dimension stratum.
+* `Parameters.exactly_iff` identifies modality with the maximum number of parameters of definition.
+* `Parameters.modality_one` counts algebraic and one-parameter classes over any countable base.
+* `Parameters.common_lower` and `common_upper` give finite extensions for the two extreme strata.
+* `Uniform.constructible_closure` treats a fixed family of linear maps with arbitrary index set.
+* `Moduli.hasse_graph` proves constructibility for all pairs of tables representing a cover.
+* `Moduli.finite_valencies` bounds the possible incoming and outgoing counts at each H.
+* `Parameters.drop_one` and `count_eq_of_finite_sides` constrain parameter counts along covers.
+* `Diagrams.elementary` proves elementarity of the diagram over algebraic coefficients.
+* `Diagrams.uniform_patterns` realizes all patterns of fixed size over one finite extension.
+* `Parameters.classField_isLeast` gives the least algebraically closed field of definition.
+* `Parameters.table_spectrum` determines all transcendence degrees of tables in an orbit.
+* `Parameters.chain_relative_bound` bounds the joint parameters of every chain over its source.
+* `Parameters.finite_targets_iff` and `finite_sources_iff` detect finite valencies by field containment.
+* `Parameters.InvariantRelation.modality` compares modalities via conjugation and finite fibres.
+* `SymSq.dual_field` and `dual_count` match individual classes under quadratic duality.
+* `SymSq.two_relations_by_fields` gives the arithmetic proof for (1,4,8).
+* `Row.chain_iff` and `Calculator.chainProfile?_correct` count maximal chains by length.
+* `Flags.triangle_count` and `Flags.layers_count` give the Catalan and quartic formulas.
+* `Diagrams.pattern_spectrum` gives the joint parameter counts of any fixed incidence pattern.
+* `Diagrams.unit_drop_paths` and `path_alternative` count paths with a fixed source.
+* `Flags.length_dichotomy` and `level_spectrum` describe maximal chains on arbitrary loci.
+* `Parameters.Invariant.multisection` chooses finitely many rational planes for all classes.
+* `Parameters.code_injective` and `code_rank` recover each class and its parameter count.
+* `Parameters.mem_moduliField` identifies the field generated by the coefficients with the fixed field.
+* `Parameters.bounded_descent` bounds the degree needed to define a class over its field of moduli.
+* `Parameters.classOrbit_degree` and `classOrbit_continuum` count conjugate classes.
+* `Parameters.target_degree` and `source_degree` bound field degrees by finite valencies.
+* `Parameters.code_constructible_iff` and `code_hasse` describe the diagram in affine coordinates.
+* `Parameters.code_modality_exact` identifies the dimension of this constructible image.
+* `Parameters.distinct_twists` distinguishes field automorphisms on any infinite constructible family.
+* `Descent.finite_iff_proper` and `finite_iff_real` characterize finite type over any proper subfield.
+* `Parameters.modality_over` and `spectrum_over` describe parameter counts over every subfield.
+* `Parameters.zero_over` counts the classes over its algebraic closure on every infinite locus.
+* `Moduli.ConstructibleRel.modality_of_fibre_bound` compares loci via unmarked correspondences.
+* `Diagrams.pattern_over` recovers joint ranks from the image of ordered tuples of codes.
+* `Diagrams.path_dimension_bound` bounds the dimension of saturated paths from a fixed vertex.
+* `Parameters.real_obstruction` gives continuum many nonreal classes with zero transcendental parameters over ℝ.
+* `Parameters.modality_by_orbits` detects modality from conjugacy orbits at just one rank.
+* `Parameters.orbitsAt_equiv` counts those orbits at every attainable rank below the modality.
+* `Diagrams.patternOrbits_top` and `Flags.flagOrbits_top` extend this criterion to diagram patterns and chains.
+* `Projection.bounded_projection_iff` characterizes dimension by rational linear combinations.
+* `Parameters.modality_bounded_iff` gives uniformly finite fibres on classes with the optimal number of values.
+* `Parameters.separating_code` recovers classes of modality at most m from 2m+1 scalar values.
+* `Parameters.RespectsTwists.degree_sum` counts the classes in an independent fibre by field degrees.
+* `Parameters.modality_one_scalar` gives the single-parameter criterion.
+* `Parameters.LinearParameters.root_unique` identifies each class by m parameters and one simple root.
+* `Parameters.LinearParameters.primitive` describes its field of moduli. The new coordinates preserve constructible families, order and covers.
+* `Parameters.LinearParameters.top_factors` counts the top orbits by factoring one equation over the parameter field.
+* `Parameters.definedOver_iff` gives descent of constructible sets. The order and covers on tables admit tests over the prime field.
+* `Parameters.piecewiseRational_iff` characterizes rational formulas on a finite partition over any subfield.
+* `Parameters.LinearParameters.decode_rational` recovers the original coefficient invariant from parameters and one root.
+* `Codes.polynomial_fibres_iff` characterizes finite-valued relations by one monic equation and polynomial outputs.
+* `Parameters.LinearParameters.class_system` recovers the original class invariant by interpolation over the parameters.
+* `Parameters.modality_normal_forms_iff` characterizes modality by polynomial formulas for multiplication tables.
+* `Parameters.LinearParameters.table_root_form` gives a field of definition for each table root.
+* `Parameters.normal_forms_finite_rows` and `normal_forms_one_list` identify the two lists.
+* `Parameters.DefinedOver.generic_system` gives a common open set of constant size and rational formulas.
+* `Parameters.LinearParameters.common_open` and `line_diagram` also preserve the induced and ambient diagram data.
+* `Diagrams.Family.finite_strata` gives a finite partition by labelled diagram type.
+* `Diagrams.Family.common_samples` puts a sample of each type over one finite extension.
+* `Parameters.LinearParameters.line_anchored` preserves incidence with every closed vertex by name.
+* `Parameters.LinearParameters.pair_rule` compares pairs of fibres off a symmetric curve.
+* `Parameters.LinearParameters.PairRule.on_curve` locates unit drops and arrows with a finite side.
+* `Parameters.InvariantRelation.dimension_over` computes joint parameters on constructible relations.
+* `Parameters.arrow_dichotomy` gives the two possibilities for arrow dimension in modality one.
+* `Parameters.LinearParameters.PairRule.dimension_two` determines the case using one finite sample.
+* `TerminalQuartic.diagram` gives an infinite order isomorphism for
+  (1,2,3,4,1), with all covers, maximal chains and orbit dimensions.
+* `TerminalQuartic.Input.answer` certifies recognition over the rationals,
+  the integral table, dimensions, valencies and all outgoing arrows.
+* `Terminal.complementary` identifies the orders and the dimensions
+  of arbitrary presentation families in every complementary last degree.
+* `TerminalQuartic.Relation.classify_iff` recognizes the same vertices
+  for (1,2,3,4,4) by a single quartic equation.
+* `TerminalQuartic.Relation.answer` verifies the table, dimensions and
+  arrows for the single-relation quartic. `integral_iff` characterizes
+  the vertices with a finite free integral form.
+* `Terminal.Shape.ideal_dimension` computes the dimension of every full
+  last-layer locus via its graph charts.
+* `BinaryForms.relationDiagram` and `outputDiagram` give both binary
+  orders in all degrees. `both_modalities` computes the common modality.
+* Binary forms have explicit valencies. For split inputs, projective identifications,
+  isomorphism and both directions of specialization are computable over the coefficient field.
+* Terminal binary relations in arbitrary homogeneous coordinates, fields of definition,
+  and effective integral tables for both complementary algebras over rational inputs.
+* Descent by word charts and fixed ideals, integral tables on rational classes,
+  and preservation of every field of definition under terminal duality.
+* `LongScalar.modality` computes every long binary scalar tail by the affine
+  root classification and `LongScalar.parameters`, including degree zero.
+* For long binary scalar tails, `LongScalar.covers`, `LongScalar.unit`,
+  `LongScalar.source_dimension` and `LongScalar.orderIso` describe the
+  diagram, its grading, the parameters in each family of neighbours
+  and the effect of changing the length.
+* For long binary scalar tails, `LongScalar.descends`, `LongScalar.coefficient_field`
+  and `LongScalar.form_shift` describe descent for all subfields and lengths.
+* `LongScalar.answer_correct` tests two polynomials without factoring.
+  `LongScalar.unique_list` and `LongScalar.standard_table_iff` classify
+  the complex classes admitting integral models by normalized rational
+  lists and their canonical multiplication tables.
+* `LongScalar.Five.diagram` identifies the order at d = 5 with six distinguished
+  vertices and a projective line. `LongScalar.Five.onVertex_correct` recovers
+  the parameter of a rational input exactly.
+* `BinaryForms.Marked.compare` uses one fixed source factor for both diagrams.
+  `distinguished` gives descent when a multiplicity singles out a point.
+  `moduli` and `root_extension` give the exact field of moduli and a
+  common model over a controlled simple extension.
+* `BinaryForms.Marked.forget` projects the nonzero affine diagram to
+  the binary diagram. `lift_cover` and `lift_le` lift every outgoing
+  arrow and specialization from the specified source. `source_dimension`
+  gives d − j − 2 parameters for a nonempty family of sources at a two-point class.
+* `Moments.form_report` and `Moments.monic_report` compute the local data
+  of both terminal binary algebras without factoring the form.
+* `Moments.answer_correct` decides equality, specializations and covers.
+  `Moments.signature_complete` works across two coefficient fields.
+* `Moments.signature_arithmetic` recovers the field of moduli and the
+  parameter count from the same list of scalars.
+* `Moments.form_model` produces a complete invariant with one simple
+  root per marked class. `Moments.ModelTable.extension` gives models
+  of both algebras over the field of moduli with that root adjoined.
+  `Moments.ModelTable.tables_exist` constructs both integral tables at
+  each rational root.
+* `Moments.level_product` splits the marked equation by multiplicity.
+  `Moments.ModelTable.by_mark` detects models over any subfield when
+  some factor is linear. `Moments.automatic_tables` supplies both integral
+  multiplication tables for rational forms with at most four distinct points.
+
+* `Moments.marked_factor_orbits` identifies irreducible factors with
+  field-automorphism orbits of marks. `BinaryForms.worst_mark` and
+  `BinaryForms.worst_weight` give the sharp extension degrees for
+  unrestricted and prescribed markings.
+* `BinaryForms.rational_profile` attains all weight bounds simultaneously
+  with rational coefficients. `BinaryForms.rational_simple` gives
+  integral models of both unmarked algebras in every degree ≥ 5 while
+  each marking requires an extension of degree at least d.
+
+* `Moments.tuple_degree` counts simultaneous ordered markings.
+  `Moments.markGalois` identifies the Galois group with the full
+  product of symmetric groups on the individual multiplicity blocks
+  for independent support. `Moments.simpleGalois` gives the natural
+  action of the symmetric group on d letters in the simple case for d ≥ 5.
+
+* `Brackets.odd_factor` descends the unmarked algebras using an
+  odd orbit of marks which distinguish their points.
+  `Brackets.simple_odd` proves the costs 1, d and d! over the field
+  of moduli for zero, one and all markings of a simple independent
+  divisor of odd degree d ≥ 5.
+
+* `Moments.ModelTable.quadratic` gives the two unmarked models over
+  one extension of degree at most two. `BinaryForms.Ordered.odd_marks`
+  and `Moments.ModelTable.odd_root` remove the distinction hypothesis.
+  Odd degree or any odd multiplicity row gives an exact field test.
+
+* `BinaryForms.Ordered.all_descend_iff` classifies the multiplicity
+  patterns guaranteeing descent. The converse uses a real field of
+  moduli and the fixed point obstruction in `BinaryForms.Ordered.fixed_iff`.
+  Over a real subfield `BinaryForms.Ordered.simple_degrees` gives
+  costs 1 or 2, d, d! for independent simple support of size d ≥ 5.
+
+* `BinaryForms.Ordered.odd_extension_iff` proves descent from any
+  odd extension above the moduli field. `BinaryForms.Ordered.index`
+  shows that the minimum degree over the base is the field orbit
+  size or twice that size and divides every degree of definition.
+
+* `PairedAction` proves the rational sharpness in Corollary 8.10. Its two weighted
+  root sets have isomorphic Galois actions but give different answers to descent.
+
+* `DegreeDescent` characterizes all degrees of universal descent for real subfields.
+  `SexticHasse` interchanges two explicit sextic vertices with opposite descent.
+
+* `SplitValencies`, `FieldIsomorphism` and `FieldEquality` compare the induced orders
+  of split, defined, fixed and algebraic vertices in Theorem 8.7.
+
+* `HeavyOrder` and `HeavyField` give the sharp threshold for recovering the marked
+  class. `ScalarPatterns` and `ScalarClassification` count and classify the long
+  scalar model diagrams, including their least vertex.
+
+* `BinaryClassification` and `CompareTails` recover the degree and compare
+  the two families of unlabelled orders. `SourceQueryProof` counts simultaneous
+  upper covers and computes their parameter dimensions.
+
+* `OrderShape.criterion` recognizes the finite orders by vertex, cover and maximal
+  chain counts. `fixed_length` needs only the first two, and `count_types` counts the
+  quotient by order isomorphism at each algebra length.
+
+* `Inverse.solve_mem` and `solve_nodup` recover all functions from a prescribed
+  length, vertex count and cover count. `Inverse.sharp` isolates the two exceptional
+  triples. `Inverse.recovery_density` and `CountReduction.cancellation` prove
+  Corollary 7.3 and the period drop from twelve to three.
+
+* `automorphism_dimension` computes the dimension in arbitrary bases. For any
+  bilinear product, `LawIsom.firstOrderEquiv` gives all first-order lifts and
+  `LawIsom.variation_dimension` compares their dimension to the isomorphism locus.
+
+* `Recognition.determines_iff` gives the minimal subsets of the six measurements
+  that determine every finite-type Hilbert function. `Recognition.recover_iff`
+  and `Recognition.reject_iff` prove the six inverse queries in Theorem 7.4.
+
+* `Symmetry.by_counts` and `Symmetry.report_correct` classify all automorphisms
+  of the finite Hasse orders, including the exact swaps on printed labels.
+  `Symmetry.both_correct` counts isomorphisms with and without dimension labels.
+
+* `Symmetry.byLength_correct` counts all order isomorphisms at a given length.
+
+* `SourceQuery.exact_diagrams` and `scalar_exact_input` count the families with
+  exactly the prescribed arrows and determine their dimensions.
+  `BinaryForms.Common.high_atom` fixes the two-point labels in degree at least 14.
+
+* `BinaryForms.Common.allIsos` describes all terminal order isomorphisms.
+  `labels_iff`, `involution`, `full_cardinality` and `shifts` determine the
+  action on the two-point classes, the total cardinality and both dimension shifts.
+
+* `Terminal.Paired.dual_shifts` gives both dimension differences for a dual
+  pair in arbitrary degree. `Terminal.Paired.recognition` rules out even a
+  bijection preserving either absolute dimension for distinct profiles.
+
+* `Terminal.Shape.projective_bound` bounds every presentation orbit by
+  the dimension of PGL. `Terminal.Shape.deficit` gives the resulting lower
+  bound for modality without an assumption of finite type.
+
+* `Terminal.Shape.thresholds` proves Theorem 3.3 from three one-sided
+  estimates and the binary formula. `Terminal.Shape.order_iff` and `Terminal.Shape.counts`
+  recover the full finite terminal diagrams and both counts.
+
+* `Terminal.Shape.greatest_iff_finite` and `continuum_maximal` distinguish
+  greatest and maximal vertices on all full-growth terminal loci.
+
+* `LongScalar.Exact.factors` describes every order isomorphism of long
+  scalar tails. `full_dimensions` gives the shifts of all three labels.
+
+* `Terminal.Shape.peak` computes the largest orbit dimension. The
+  exact parameter interval there is `Terminal.Shape.generic_counts`.
+
+* `Terminal.Shape.binary_modality` covers every terminal binary
+  subspace. `Parameters.classOrbit_presentation` gives the dimension
+  added by field conjugation. `Terminal.Shape.open_generic` and
+  `open_models` count conjugacy orbits and models on arbitrary opens.
+
+* `Presentation.sparse_exact` only needs finite levels strictly below
+  the penultimate dimension. `Terminal.Shape.binary_witness` includes
+  the exceptional pencil without any binary upper estimate.
+
+* `Presentation.local_ranks` gives the exact transcendence degrees on every
+  open part of a presentation orbit. `minimum_count`, `many_at_rank` and
+  `stable_count` count ideals. `Terminal.Paired.opposite_field` identifies
+  the coordinate fields for dual ideals.
+
+* `Presentation.modality_by_open_ideals` permits an open condition
+  chosen separately on each presentation orbit.
+
+* `Terminal.Shape.restriction_exact` gives an upper bound matching the generic
+  contribution when the smaller last dimension satisfies the hyperplane criterion.
+
+* `Terminal.Shape.degree_four_up` and `cubic_planes` prove exact modality
+  by combining restriction with the parameter loss for invariant images.
+
+* `Terminal.Shape.degree_three_up` proves the terminal modality formula in every degree at least three. `Terminal.Cubic.plane_iff` gives the exact rank criterion for independent moving pairs.
+
+* `Terminal.Shape.higher_formula` is independent of the older modality-one bounds. `Terminal.Shape.higher_dense` proves the density criterion on every infinite terminal locus of degree at least three.
+
+* `Terminal.Shape.formula` computes the exact modality for all terminal
+  Hilbert functions. `Terminal.Shape.all_open_counts` gives the full range
+  of parameter counts on every nonempty open set.
+
+* `Terminal.Shape.direct_formula` gives a proof independent of the earlier
+  modality-one upper bounds. `full_dense` detects the dense conjugacy orbits
+  and `unique_stratum` identifies the unique maximizing dimension whenever
+  terminal modality is positive.
+
+* `Terminal.Shape.one_classification` reduces the terminal modality-one orders
+  to finite marked posets. `elementary_iff` classifies their elementary
+  subdiagrams. `TerminalQuartic.panel_optimal` gives the minimum number
+  of vertices for tests of any specified quantifier depth.
+
+* Compressed terminal profiles and certified counts and orbit extrema.
+
+* `Terminal.Quadrics.distinct_cost` bounds the parameters of the matrix
+  and two quadratic eigenspaces simultaneously.
+
+* `Terminal.Shape.uniform_formula` derives exact terminal modality with
+  one argument for all quadratic planes on at least four generators.
+
+* `BinaryPencil.diagram`, `covers`, `law_dimensions` and `integral_labels` classify the binary cubic pencils, with both closure orders, dimensions and integral tables.
+
+* `BinaryPencil.dual_fibers`, `quotient_arrows` and `square_criterion` describe the quartic quotient. `Input.answer` and `Input.dual_answer` certify cubic pencil queries.
+
+* `TernaryCubic.classes` and `outputs` classify the two ternary cubic profiles, with eight singular labels and a common specialization test.
+
+* `TernaryCubic.diagram` and `dualDiagram` give the complete plane cubic order. `Terminal.Flow.stabilizer_dimension` and `monomial_dimension` work for every terminal profile.
+
+* `TernaryCubic.Input.answer` classifies the two plane cubic profiles from ten rational coefficients.
+
+* `TernaryCubic.Input.tables_iff` identifies both integer tables on every rational cubic input.
+
+* `Terminal.Shape.depth_iff` characterizes all finite depth tests once the lower levels fit and there are two more moves than exceptional tops.
+
+* `TernaryCubic.Input.optimal` realizes both plane cubic minima by integral lower sets, in every depth.
+
+* `BinaryPencil.Sample.optimal` gives sharp integral tests, including the two-move criterion.
+
+* `BinaryPencil.Sample.panel_row` and `TernaryCubic.Input.panel_row` certify the cubic samples.
+
+* `SymSq.class_tensor` reduces arbitrary quadratic isomorphism to tensor equivalence.
+
+* `SymSq.regular_classes` tests regular systems by simultaneous similarity.
+
+* `RegularPencil.class_iff` treats regular pencils by projective similarity in any dimension.
+
+* `LinearLift.on_image` extends similarity on the images over any field.
+
+* `Operator.similar_iff` tests similarity by ranks of shifted powers through the dimension.
+
+* `RegularPencil.all_powers_iff` and `dual_ranks_iff` give the projective rank criterion for both profiles.
+
+* `SingularPencil.five_iff` detects singular pencils in dimension at most four.
+
+* `SingularPencil.Frame.table_four` splits the common orthogonal complement.
+
+* `SingularPencil.unique` and `dual_unique` give uniqueness for essential singular pencils.
+
+* `SingularPencil.FourVariables.point_iff` and `polar_iff` identify both classes.
+
+* `SymSq.restricts_iff` characterizes specialization by rectangular restrictions.
+
+* `SymSq.adjoin` embeds the order as a lower set and preserves covers.
+
+* `SingularPencil.lower` proves that singular pencils form a lower set.
+
+* `SingularPencil.FourVariables.singular_cases` separates the unique class without common radical.
+
+* `SingularPencil.FourVariables.below_iff` solves the comparisons to the essential singular class.
+
+* `SingularPencil.FourVariables.counts` gives nine singular classes and ten covers on each side.
+
+* `Segre.record` and `Segre.Records.unique` recover block lists by shifted nullities.
+
+* `Segre.class_iff` and `dual_iff` reduce regular isomorphism to projective matching.
+
+* `Segre.jordan_record` and `anti_jordan` give the anti-diagonal model for any block.
+
+* `Segre.realize` and `admits` give symmetric realization of the operators.
+
+* `Segre.admissible_iff` gives actual algebras for precisely the admissible block lists.
+
+* `Segre.classification` classifies regular pencils in all dimensions.
+
+* `Segre.Match.score_eq` gives the two invariant sums of squares.
+
+* `Segre.Four.discrete_injective` separates the twelve regular repeated-root classes.
+
+* `Segre.Four.exhaustive` reduces every admissible list of size four.
+
+* `Segre.Four.binary_eq` compares simple spectra with binary forms in any degree.
+
+* `Segre.Four.regular_classes` identifies the remaining family by its quartic parameter.
+
+* `Segre.Four.labels` and `dualLabels` give the two full sets of quaternary classes.
+
+* `Segre.evaluation` recovers the determinant from the block lengths and roots.
+
+* `Segre.ratio_limit` transports normalized polynomial identities across specializations.
+
+* `Segre.Roots.transform` transports the entire root tuple by a single projectivity.
+
+* `Segre.roots_le` proves that the determinant preserves specialization between regular pencils.
+
+* `Segre.Four.discrete_test` and `generic_test` bound regular comparisons by their quartics.
+
+* `Segre.Five.collision` gives distinct classes with both scores equal in size five.
+
+* `Segre.Four.Template.matrix` and `Fits.orbit` certify a regular pencil by a Jordan chain basis.
+* `Segre.Four.Fits.label` identifies the class of a moving repeated-root pencil by the scores.
+* `SymSq.Arc.le` specializes a polynomial family of quadratic laws from a cofinite set.
+* `Segre.Four.piece_roots` and `piece_block` treat the two basic changes of a length-two block.
+* `Segre.Four.twin_fits` concatenates the block lists of two such pieces.
+* `Segre.Four.split03` through `splitTen` prove five block splittings.
+* `Segre.Four.merge02` through `mergeNine` prove five root collisions.
+* `Segre.Four.pencil_arc` constructs polynomial families from the two Gram matrices.
+* `Segre.Four.tri_simple` gives the basis for a chain with three moving diagonal entries.
+* `Segre.Four.merge01`, `merge57`, `merge67` specialize to length-three chains.
+* `Segre.Four.generic_to_one` specializes the entire simple family to a single regular class.
+* `Segre.Four.merge14` and `merge24` merge two roots to one block of length four.
+* `Segre.Four.split15` splits the length-three block at a triple root.
+* `Segre.Four.split47` splits a four-block into a three-block and a singleton.
+* `Segre.Four.splitSeven` specializes a three-block and a singleton to two pairs.
+
+* `Segre.Four.seven_D` specializes the one-root symbol (31) to the essential singular point.
+* `Segre.Four.section_iff` reads comparisons with the ternary diagram by rectangular changes.
+* `Segre.Four.seven_open` and `eight_open` exhibit the two restrictions to the ternary open orbit.
+* `Segre.Four.ten_second` and `eleven_third` give the remaining generating ternary limits.
+* `Segre.Four.coreOrder` gives a finite order on the twenty-one fixed labels with 33 covers.
+* `Segre.Four.core_mono` realizes the entire finite order by algebra specializations.
+* `Segre.Four.generic_arrow` and `maximal` describe all simple comparisons and all maximal vertices.
+* `Segre.Four.separated_iff` reduces order reflection on the fixed part to four exclusions.
+
+* `Segre.Four.nine_excludes` preserves the square-member test on all ternary restrictions.
+* `Segre.Four.Presents.restriction` reads a ternary determinant from the adjugate.
+* `Segre.Four.ten_excludes` excludes the open ternary orbit below (22).
+* `Segre.Four.grid_poly` supplies polynomial tests by sampling entries of the adjugate.
+* `Segre.Four.Adjugates.test` gives a rank obstruction by factoring through the span of the adjugates.
+* `Segre.Four.three_span` and `eight_span` bound the adjugate span at two repeated-root types.
+* `Segre.Four.eight_excludes` and `three_excludes` use nonzero samples at the essential point and the four-block.
+* `Segre.Four.principal` gives the fixed lower ideal, with 21 vertices and 33 covers in the full order.
+* `Segre.Four.diagram` and `dualDiagram` give both full quaternary diagrams, with all cover relations.
+* `Segre.Four.determinant` is a monotone map from regular classes to quartics.
+* `Segre.Four.HasDet.greatest` puts each regular pencil below the cyclic pencil of the same determinant.
+* `Segre.Four.cyclic_iff` describes every lower ideal of a cyclic pencil, including the singular locus.
+
+* `SymSq.stabilizer_pull` characterizes the stabilizer after adjoining unused generators.
+* `SymSq.variationsEquiv` splits the infinitesimal orbit into two independent spaces.
+* `SymSq.adjoin_dimension` computes the increase in presentation dimension as the number of new generators times the active rank.
+* `Pencils.active_eq` recovers all eight ternary active ranks by testing translations.
+* `Segre.Four.nine_bound` bounds the dimension at the triple semisimple root by three rotations and two scalings.
+* `Segre.Four.fixed_dimension` gives the forced dimensions of the twenty-one fixed classes.
+* `Segre.Four.law_dimensions` computes the radical-law orbit and derivation dimensions on both orders.
+* `Segre.Four.drop_counts` counts the four covers of codimension two on each side.
+* `Symmetry.idealScore_rigid` tests rigidity by weighting each vertex by its principal ideal size.
+* `Segre.Four.core_rigid` proves rigidity of the whole fixed part without marking the common ideal.
+* `Segre.Four.lower_counts` counts the common and exceptional lower sets as 16 and 21.
+* `Segre.Four.automorphisms` identifies all order automorphisms with permutations of the simple parameters.
+* `Segre.Four.shifts` gives the uniform shifts under every identification of the dual orders.
+
+* `Diagrams.depth_profileTest` bounds the depth of a question about incomparability at given levels.
+* `Diagrams.Tests.force_level` forces every member of a finite layer by separating its profiles.
+* `Segre.Four.Panel.named_test` determines the sample size with the twenty-one fixed classes named.
+* `Segre.Four.Panel.recover` distinguishes the fixed classes and the moving family by five questions and the dimension.
+* `Segre.Four.Panel.fixed_required` forces all fixed classes at depth two.
+* `Segre.Four.Panel.tests_iff` characterizes every finite test of depth at least two for the two quaternary orders.
+* `Segre.Four.Panel.thin_optimal` gives an optimal eleven-class test at depth one.
+* `Segre.Four.Panel.minimal_lower` classifies the smallest lower tests at depth one.
+* `Segre.Four.five_needed` shows that five questions are necessary and sufficient.
+* `Segre.Four.Panel.recognizes_iff` describes exactly which lists of levels separate the classes up to symmetry.
+* `Segre.Four.Label.targets_correct` decodes the dimensions, principal ideals and immediate specializations of rational labels.
+* `Segre.Four.Sample.sample_spec` constructs samples with consecutive nonnegative parameters.
+* `Segre.Four.Sample.optimal` gives smallest samples with or without the lower set requirement.
+* `Segre.Four.Label.exact_rows` compares inherited arrows and covers of suborders.
+* `Segre.Four.Sample.panel_row` certifies dimension labels and all three kinds of targets in every sample row.
+
+* `Segre.Four.presented_quartic` identifies the product of four linear factors with its quartic presentation.
+* `Segre.detMap_apply` gives an order preserving determinant map in every pencil size.
+* `Segre.Four.det_chart` reads the quartic from a regular chart using five evaluations.
+* `Segre.Four.determinant_value` removes the invertibility condition on the first pencil member.
+* `Segre.Four.det_matrix` compares the intrinsic determinant with the usual symmetric matrices.
+* `Segre.Four.linear_det` constructs a sparse symmetric linearization over any commutative ring.
+* `Segre.Four.moving_model` represents each simple parameter without extracting roots.
+* `SymSq.form_of_projection` constructs a model over the fixed field from a fixed quadratic projection.
+* `Segre.Four.move_generic` computes the action of field automorphisms on the moving family.
+* `SymSq.form_of_kernel` normalizes the output vectors when the kernel is invariant.
+* `SymSq.products_from_table` selects minimal generators from any radical basis.
+* `SymSq.form_iff_kernel` characterizes fields of definition via a single invariant relation space.
+* `SymSq.DualPair.form_iff` shows that polar pairs have exactly the same fields of definition.
+* `Segre.Four.moduli_fields` computes the fields of moduli and parameter counts on both diagrams.
+* `Segre.Four.moving_form` gives the field criterion in the moving family and identifies all rational labels.
+* `SymSq.polar_weight` counts nondiagonal monomials twice in the relations.
+* `SymSq.Columns.Writes.relation` derives both polar equations from the integer product columns.
+* `SymSq.Columns.Writes.minor_exists` finds a nonzero determinant of two weighted columns.
+* `SymSq.Columns.Writes.pivots_some` proves the pivot search succeeds on any surjective pencil.
+* `IntegralTable.eval_encode` evaluates integer coefficients on any enumerated finite index type.
+* `SymSq.Columns.eliminate_sum` eliminates two pivots over the integers by a single determinant identity.
+* `SymSq.Columns.Writes.relation_correct` constructs the full integral table of the polar class in every size.
+* `SymSq.Columns.table_test` shows that failure of the table algorithm is equivalent to dependence.
+* `Segre.Four.moving_descent` gives models over the moduli field for both simple families.
+
+* `Segre.Four.MatrixPair.writes` recovers the ten integral product columns from symmetric matrices.
+* `Segre.Four.sparse_orbit` clears one common denominator in the moving pencil.
+* `Segre.Four.moving_integral` realizes all rational simple pencils, including zero and infinity.
+* `Segre.Four.twins_model` identifies the integral two-block representative.
+* `Segre.Four.regular_integral` verifies twelve integer pairs for the regular fixed classes.
+* `Segre.Four.extended_orbit` pads a ternary pencil by one radical generator.
+* `Segre.Four.ternary_integral` realizes the eight padded ternary classes over the integers.
+* `Segre.Four.Label.onto` proves every selected integer pair gives a surjective projection.
+* `Segre.Four.Label.integral` returns certified integral tables for both classes at a label.
+* `SymSq.DualPair.table_iff` transports integral representability under polarity in all sizes.
+* `Segre.Four.descends` proves descent to the field of moduli throughout both diagrams.
+* `Segre.Four.table_pair` characterizes the unique common label for each integral polar pair.
+* `Segre.Four.Panel.elementary_lower` characterizes elementary subsets by infinitude, lower closure and one point.
+
+* `SymSq.Minors.of_basis` reduces arbitrary minors to rows of distinct basis vectors.
+* `SymSq.Minors.width_eq` proves minor dimensions invariant under independent input changes.
+* `SymSq.Minors.Complete.span` recovers the whole minor system from one order per index set.
+* `SymSq.Minors.chart` computes the degree bound and the value at infinity of all minors.
+* `SymSq.Minors.Complete.width_eq` computes each binary minor width from a finite sample grid.
+* `ColumnRank.pivot` computes the dimension loss of eliminating a pivot.
+* `ColumnRank.space_pivot` transports a pivot through scalar extension.
+* `ColumnRank.count_eq` verifies division-free rank over any ring embedded in a field.
+* `SymSq.Minors.measure_eq` computes minor dimensions from exact sampled columns.
+* `Segre.Four.Probe.complete_triples` checks the row and column sets and sample points in size four.
+* `Segre.Four.Probe.map_read` identifies the submatrix entries with evaluations of the tensor.
+* `Segre.Four.Probe.width_three` measures both widths on integer or rational input.
+* `Segre.Four.Probe.fixed_width` proves the pair of widths for every pencil in each fixed orbit.
+* `SymSq.Minors.equivalent_lines` compares generators under projective coordinate changes.
+* `SymSq.Minors.select_spec` certifies selection of a nonzero sampled minor.
+* `Segre.Four.Probe.map_qrank` transports quadratic rank and the cubic Hessian across base change.
+* `Segre.Four.Probe.quadratic_distinct` distinguishes the two quadratic root types in arbitrary coordinates.
+* `Segre.Four.Probe.cubic_distinct` distinguishes the three cubic root types by the rank of the Hessian.
+* `Segre.Four.Probe.three_value` reads a generator from the upper left submatrix of each normal form.
+* `Segre.Four.Probe.cubic_type` identifies the quadratic and cubic lines on every singular orbit.
+* `Segre.Four.Probe.cubic_correct` recovers the root types of the first nonzero sampled columns.
+* `Segre.Four.Probe.singular_correct` decodes all nine singular classes directly from two symmetric matrices.
+* `Segre.Four.Probe.interpolate_eq` reconstructs the five binomial coordinates by evaluation.
+* `Segre.Four.Probe.map_det` computes the top minor by expansion along one row.
+* `Segre.Four.Probe.det_input_eval` certifies the entire determinant polynomial and its leading coefficient.
+* `Segre.Four.Probe.det_none` identifies the singular branch of the quartic test.
+* `Segre.Four.Probe.regular_correct` recovers every regular class with rational determinant label.
+* `Segre.Four.Probe.independent` checks the dimension of the output by exact column rank.
+* `Segre.Four.Probe.classify_iff` classifies arbitrary rational quaternary pencils over the complex field.
+* `Segre.Four.Probe.round_trip` reclassifies the two integral matrices of each rational label.
+* `SymSq.RationalColumns.writes` clears a least common denominator on any rational pencil.
+* `Segre.Four.Probe.input_writes` certifies the integral columns in the supplied coordinates.
+* `Segre.Four.Probe.answer_correct` verifies the four multiplication tables returned on valid input.
+* `SymSq.Minors.Matches.align` aligns one-dimensional minor spaces by changing a representative.
+* `Segre.Four.Probe.top_span` identifies the top minor system with the span of the determinant.
+* `Segre.Four.Probe.common_quartic` proves equal nonzero top data determine the same quartic class.
+* `Segre.Four.Probe.regular_unique` proves completeness on all regular pencils, even at transcendental parameters.
+* `SymSq.Minors.Matches.share` transfers a numerical test via one shared generator.
+* `Segre.Four.Probe.singular_unique` proves completeness on the singular locus.
+* `Segre.Four.Probe.classes_iff` classifies both complex diagrams by three minor dimensions and their lines.
+* `Segre.Four.Probe.compare_orbits` certifies the comparison of two matrix pairs by degeneration and covers.
+
+* `SymSq.Minors.Chart.expand` recovers a homogeneous binary minor as a sum of monomials.
+* `SymSq.Minors.hyperplane` identifies the span from a common zero and monomial witnesses.
+* `SymSq.Minors.zero_rows` bounds possible nonzero minors by row support.
+* `SymSq.Minors.det_span` identifies the last system with the span of the determinant.
+* `SymSq.Minors.Simultaneous.align` aligns every minor space by the same change of output coordinates.
+* `SymSq.Minors.regular_system` detects regularity of pencils in any number of variables.
+* `SymSq.Minors.det_cover` bounds a determinant by row and column supports.
+* `SymSq.Minors.system_cover` proves vanishing in all orders exceeding a cover of the support.
+* `SymSq.Minors.LinearPencil.block_eval` recovers the selected minors from a symmetric matrix of linear forms.
+* `SymSq.Minors.five_det` expands a five by five determinant along its first row.
+* `Segre.Five.MinorExample.block_eval` realizes two independent symmetric pencils on five variables.
+* `Segre.Five.MinorExample.lower` proves fullness through order three for both size-five pencils.
+* `Segre.Five.MinorExample.four` identifies the fourth system as the hyperplane vanishing at infinity.
+* `Segre.Five.MinorExample.right_line` computes the second determinant line in the shared coordinates.
+* `Segre.Five.MinorExample.separate` identifies every minor system individually by projective changes.
+* `Segre.Five.MinorExample.conflict` rules out simultaneous inclusion in orders four and five.
+* `Segre.Five.MinorExample.counterexample` separates classes with matching systems for both polarities in size five.
+* `Segre.Six.MinorExample.onto` realizes two singular pencils on six variables.
+* `Segre.Six.MinorExample.lower` proves fullness through order three for both singular pencils.
+* `Segre.Six.MinorExample.upper` bounds the order of every nonzero minor by four.
+* `Segre.Six.MinorExample.shared` identifies the whole sequence without changing coordinates.
+* `Segre.Six.MinorExample.inequivalent` detects a difference in common radicals.
+* `Segre.Six.MinorExample.counterexample` exhibits different singular algebras with identical minor spaces.
+
+* `PencilIndex.eval_mul` evaluates scalar multiples at a linear operator.
+* `PencilIndex.eval_lattice` sends a truncated relation into the image of the corresponding power.
+* `PencilIndex.mem_iff` identifies the kernel of evaluation modulo an image.
+* `PencilIndex.dimension` identifies the dimension of the truncated quotient with a nullity.
+* `PencilIndex.Cutoff.divides` bounds every Smith coefficient by the cutoff power.
+* `PencilIndex.Cutoff.product` expresses the quotient dimension as the order of a product.
+* `PencilIndex.Cutoff.select` bounds a partial product after completing the omitted factors.
+* `PencilIndex.Cutoff.weighted` controls all alternating forms on the polynomial lattice.
+* `PencilIndex.Cutoff.full_iff` shows that the index is attained by a determinant.
+* `PencilIndex.on_span` tests a multilinear map on any generating set.
+* `PencilIndex.Bound.mixed` expands mixed minors along the cutoff rows.
+* `PencilIndex.bound_iff` computes nullities from weighted coordinate minors.
+* `PencilIndex.eval_relation` extends a linear functional to polynomial vectors.
+* `PencilIndex.operator_iff` allows arbitrary vectors and covectors in the criterion.
+* `SymSq.Minors.local_iff` reads common divisibility in the chart at a finite point.
+* `SymSq.Minors.ratio_minor` expresses pencil minors as shifted operator minors.
+* `SymSq.Minors.nullity_anti` recovers local kernel inequalities from minor space inclusion.
+* `PencilIndex.nonzero` constructs a minor with nonzero constant term from a rank bound.
+* `PencilIndex.extra_vector` finds a kernel vector killed by all chosen covectors.
+* `PencilIndex.pad` enlarges a minor by exactly one factor of X.
+* `PencilIndex.AtOrder.down` deduces one smaller order from the preceding test.
+* `PencilIndex.upper_half` restricts the tests to the upper half in any characteristic.
+* `SymSq.Minors.upper_nullity` derives nullity inequalities from upper spaces alone.
+* `SymSq.Minors.similar_of_upper` recovers similarity from the upper spaces in one chart.
+* `SymSq.Minors.regular_member` detects every regular member from the top system.
+* `SymSq.Minors.congruent` recovers congruence without a prescribed regular chart.
+* `SymSq.Minors.simultaneous_iff` characterizes regular pencils in every size by one common change.
+* `SymSq.Minors.dual_classes_iff` transfers simultaneous recognition to the polar classes.
+* `SymSq.Minors.upper_dual` gives the upper-half test on classes in both polarities.
+* `SymSq.Minors.unweight` removes a known power from a local vanishing condition.
+* `SymSq.Minors.weighted_order` expresses the local test by an extended natural number.
+* `SymSq.Minors.minimum_formula` recovers each shifted nullity from an explicit minimum.
+* `Segre.sum_total_iff` uses the degree to test whether all roots are present.
+* `Segre.Records.similar_on_roots` tests similarity on just the first spectrum.
+* `SymSq.Minors.orders_iff` uses only the common local orders at the first list of roots.
+* `SymSq.Minors.det_support` identifies the at most n tested determinant roots.
+* `SymSq.Minors.root_systems` recovers all minor spaces from the upper orders at those roots.
+* `SymSq.Minors.numerical_dual` transfers finite root comparisons to both algebra classifications.
+
+* `PencilIndex.operator_degree` bounds the degree of every operator minor.
+* `PencilIndex.DualFrame.degree` detects a monic minor on each row frame.
+* `PencilIndex.StableRows.factor` identifies the minor span on an invariant row subspace.
+* `PencilIndex.pivot_minor` preserves every minor in the row reduction.
+* `PencilIndex.cofactor_dvd` propagates common factors by cofactor expansion.
+* `PencilIndex.reduce_rows` reduces a noninvariant frame by one row.
+* `PencilIndex.drop_degree` removes a prescribed top term with a monic minor.
+* `PencilIndex.row_iff` characterizes a fixed row span over any field.
+* `PencilIndex.row_local` tests common factors one root at a time.
+* `PencilIndex.linear_row` expresses one variable row as a polynomial-valued linear map.
+* `PencilIndex.joint` simultaneously avoids finitely many subspaces.
+* `PencilIndex.row_tests` selects rows detecting each attainable linear test.
+* `PencilIndex.frame_iff` recognizes independent rows from one leading coefficient.
+* `PencilIndex.DualFrame.spectrum` bounds possible common factors on a frame.
+* `PencilIndex.joint_frame` attains all common orders on a single frame.
+* `PencilIndex.full_span` characterizes the whole operator minor space by its orders.
+* `SymSq.Minors.Chart.eq_of_restrict` recovers a form from the regular affine chart.
+* `SymSq.Minors.local_line` translates local orders to divisibility on that chart.
+* `SymSq.Minors.ratio_image` identifies the restricted system with the operator span.
+* `SymSq.Minors.complete_series` proves completeness of the linear system with its common zeros.
+* `SymSq.Minors.system_eq_iff` compares a single size across pencils of different sizes.
+* `SymSq.Minors.order_off` confines every common zero to the determinant support.
+* `SymSq.Minors.inclusion_set` tests every inclusion on the roots of the containing pencil.
+
+* `PencilIndex.bordered` evaluates a column against the signed cofactor vector.
+* `PencilIndex.replaced_row` bounds a determinant after replacing one row.
+* `PencilIndex.nested_product` compares three sizes on nested row sets.
+* `PencilIndex.nested_choice` realizes two extremal orders with nested rows.
+* `PencilIndex.product_order` bounds the order of a product from two witnesses.
+* `PencilIndex.ExactOrder.convex` proves convexity of finite common orders over infinite fields.
+* `PencilIndex.ConvexOnRange.minimum` deduces a global minimum from its two neighbors.
+* `PencilIndex.ConvexOnRange.supporting` produces a supporting integral slope at every index.
+* `PencilIndex.MinimumPair.inverse` inverts the weighted minimum of a finite convex sequence.
+* `PencilIndex.exact_exists` constructs each finite common order at zero.
+* `PencilIndex.maximum_order` computes that order from kernels over any infinite field.
+* `SymSq.Minors.orderAt_exact` matches the common order with the shifted operator exponent.
+* `SymSq.Minors.maximum_formula` recovers individual common orders from shifted ranks.
+* `SymSq.Minors.ordered_upper` recovers all inclusions from the upper half.
+
+* `PencilIndex.MinimumPair.at_most` checks a bound on one size by all shifted powers.
+* `PencilIndex.MinimumPair.split_eq` locates the effect of splitting a two-block.
+* `Segre.MinorSharp.admissible` constructs two admissible block lists of equal size.
+* `Segre.MinorSharp.agree_later` isolates the first power at the only changed root.
+* `Segre.MinorSharp.split_signature` localizes the change to a single order in a single size.
+* `Segre.MinorSharp.cyclic_signature` shows that cyclic records agree below the determinant.
+* `Segre.MinorSharp.records` gives a pair of records for every required index.
+* `Segre.MinorSharp.witness` realizes each counterexample on two actual regular classes.
+* `SymSq.Minors.linear_change` shows that the linear entries match under any output change.
+* `SymSq.Minors.selected_iff` proves sufficiency of every superset of the required indices.
+* `SymSq.Minors.recognizes_iff` characterizes all recognizing sets of sizes.
+* `SymSq.Minors.recognizes_dual_iff` transfers necessity and sufficiency to polar classes.
+* `SymSq.Minors.minimum_polar_sizes` proves uniqueness and counts the minimum sizes on both sides.
+* `PencilIndex.MinimumPair.stop` computes the stable endpoint of the nullities.
+* `PencilIndex.MinimumPair.long_power_le` propagates the comparison beyond the local power cutoff.
+* `PencilIndex.MinimumPair.small_le` recovers lower orders by subtracting one until zero.
+* `SymSq.Minors.order_sum` sums top orders over the determinant support.
+* `SymSq.Minors.short_orders_iff` tests inclusion using at most half each local multiplicity.
+* `SymSq.Minors.short_powers_iff` tests inclusion by the corresponding short list of powers.
+* `PencilIndex.MinimumPair.short_powers` recovers the order sequence from a short list of powers.
+* `SymSq.Minors.mixed_congruence` permits either list independently at each root.
+* `SymSq.Minors.mixed_dual` uses this choice on the output and polar classes.
+* `SymSq.Minors.query_bound` counts the extra entries by local multiplicities.
+* `SymSq.Minors.table_congruence` reads precisely that finite set of entries.
+* `SymSq.Minors.simple_test` reduces the simple-root test to the determinant line.
+* `Segre.LocalTest.Contrast.not_perm` detects different local partitions by a truncated sum.
+* `Segre.LocalTest.first_contrast` isolates the first order or the only low-multiplicity query.
+* `Segre.LocalTest.single_power` isolates a shifted power by balancing two lengths.
+* `Segre.LocalTest.single_order` isolates a higher order at the prescribed multiplicity.
+* `Segre.LocalTest.contrast` supplies two partitions for either query type.
+* `Segre.LocalTest.rest_zero` removes precisely one root of the given block list.
+* `Segre.LocalTest.Shape.total_eq` keeps the determinant multiplicities under a local replacement.
+* `Segre.LocalTest.Contrast.separates` rules out every projective equivalence after replacement.
+* `Segre.LocalTest.foreign_entry` keeps all other entries fixed.
+* `Segre.LocalTest.build` realizes each modified record in the determinant fiber.
+* `Segre.LocalTest.omit_query` constructs witnesses for any omitted coordinate.
+* `Segre.LocalTest.class_of_table` identifies the algebra class on the prescribed determinant fiber.
+* `Segre.LocalTest.sharp_entry` changes exactly one numerical entry on that fiber.
+* `Segre.LocalTest.essential_polar` transfers the deletion criterion to the polar classes.
+
+* `Segre.Deformation.regular_often` keeps the first member regular off a finite set.
+* `Segre.Deformation.specialize` passes from a generic record to a closure relation.
+* `Segre.Deformation.ratio_records` reads the Jordan record from a presentation.
+* `Segre.Deformation.Pair.regular` transports the first pairing to the standard space.
+* `Segre.Deformation.PolynomialPair.le` uses a polynomial pair with varying presentations.
+* `Segre.Deformation.Presents.sum` adds an unchanged orthogonal summand to a presentation.
+* `Segre.Deformation.Deforms.sum` preserves a ratio deformation after taking direct sums.
+* `Segre.Deformation.Deforms.translate` translates the two ratios by one scalar.
+* `Segre.Deformation.power_atom` advances a chain, continuing by zero at the end.
+* `Segre.Deformation.anti_atoms` identifies the antidiagonal on reversed chain vectors.
+* `Segre.Deformation.conv_delta` evaluates convolution with an antidiagonal.
+* `Segre.Deformation.conv_long` cancels the apparent poles in the mixed entries.
+* `Segre.Deformation.conv_cross` cancels negative powers in the short block.
+* `Segre.Deformation.short_entry` computes the pairing of two moving short vectors.
+* `Segre.Deformation.moving_entry` evaluates all four parts of the shifted Gram matrix.
+* `Segre.Deformation.gram_curve` checks polynomial dependence in a single basis.
+* `Segre.Deformation.moving_presents` presents the generic pair by the original chains.
+* `Segre.Deformation.split_gram` splits the zero fiber into the two new chains.
+* `Segre.Deformation.jordan_deforms` transfers one unit between blocks at any fixed root.
+* `Segre.Deformation.single_record` includes length zero in the singleton convention.
+* `Segre.Deformation.transfer_le` specializes the algebra class with arbitrary fixed summands.
+* `Segre.Deformation.Dominates.totals` recovers all root multiplicities at fixed size.
+* `Segre.Deformation.Dominates.interval` isolates an interval of strict inequalities.
+* `Segre.Deformation.StrictInterval.blocks` locates both removable lengths by second differences.
+* `Segre.Deformation.StrictInterval.extract` removes the two endpoint lengths up to permutation.
+* `Segre.Deformation.StrictInterval.advance` keeps the increased profile below the target.
+* `Segre.Deformation.transfer_lt` decreases the sum of squares at every strict transfer.
+* `Segre.Deformation.Path.bound` bounds the number of strict transfers in a path.
+* `Segre.Deformation.path_iff` factors profile comparison over arbitrary root labels.
+* `Segre.Deformation.dominance_le` deduces algebra specialization from pointwise nullities.
+* `Segre.Deformation.dominance_lt` detects strict specialization after forgetting coordinates.
+
+* `SymSq.Fixed.Limit.trans` proves transitivity of the ordered orbit closure.
+* `SymSq.Fixed.PolyValue.closure` keeps polynomial values in a fixed subspace on the closure.
+* `SymSq.Fixed.PolyValue.det` takes determinants in an arbitrary complex algebra.
+* `SymSq.Fixed.read_polynomial` reads a function-valued minor polynomially on all laws.
+* `SymSq.Fixed.Limit.inclusion` forces minor inclusions for any number of outputs.
+* `SymSq.Fixed.Has.orbit` identifies an ordered orbit from the ratio record.
+* `SymSq.Fixed.of_deforms` turns a ratio deformation into an ordered limit.
+* `SymSq.Fixed.of_dominance` realizes every transfer path with fixed outputs.
+* `SymSq.Fixed.limit_iff` characterizes ordered limits by simultaneous inclusions.
+* `SymSq.Fixed.change_iff` changes the output basis on both systems.
+* `SymSq.Fixed.regular_target` needs a regular member only on the target.
+* `SymSq.Fixed.mixed_iff` chooses local inequalities independently at each root.
+* `SymSq.Fixed.Limit.polar` passes from ordered limits to both algebra orders.
+* `SymSq.Fixed.Limit.polar_strict_iff` detects strictness by a proper upper minor inclusion.
+* `SymSq.Fixed.decides_iff` identifies every indispensable minor size for comparison.
+* `SymSq.Fixed.fiber_iff` reads ordered limits from a finite table on one determinant fiber.
+* `SymSq.Fixed.Limit.range_le` proves that the range only shrinks in an ordered limit.
+* `SymSq.Fixed.between` confines the whole interval to the determinant fiber.
+* `SymSq.Fixed.exists_jump` isolates a single strict coordinate of the local table.
+* `SymSq.Fixed.query_cover` exhibits an ordered Hasse edge for every local coordinate.
+
+* `Segre.Deformation.Move.strict` excludes reverse dominance for a single transfer.
+* `Segre.Deformation.Move.nested` forces any first transition into the same interval.
+* `Segre.Deformation.Move.no_middle` precludes any strictly intermediate profile in the two adjacent cases.
+* `Segre.Deformation.pair_of_blocks` puts any chosen pair at the front, including length zero.
+* `Segre.Deformation.Move.proper` shows a strict gap at a missed endpoint.
+* `Segre.Deformation.Move.middle` finds a proper intermediate list when the cover rule fails.
+* `Segre.Deformation.profile_cover_iff` classifies covers in the profile order for arbitrary labels.
+* `Segre.Deformation.block_cover_iff` tests a cover by replacing a pair in a common list.
+* `SymSq.Fixed.covers_iff` characterizes Hasse edges of ordered regular pencils.
+* `SymSq.Fixed.six_split` checks the two ordered covers from the size-six list (4,2).
+
+* `BinaryForms.Relative.factor` factors a symmetric polynomial over a coefficient ring compatibly with specialization.
+* `BinaryForms.Relative.separate` separates every ordering of a missing fibre with one polynomial.
+* `BinaryForms.Relative.lift` lifts a joint limit of unordered tuples through the elementary symmetric map.
+* `Segre.Collision.joint_lift` lifts the roots while retaining the same limiting multiplication law.
+* `Segre.Collision.clear_joint` clears the common denominator of a polynomial evaluated on the graph of a rational map.
+* `Segre.Collision.graph_limit` lifts an algebra specialization to the graph wherever the target denominator is nonzero.
+* `Segre.Collision.positions` chooses a position for each distinct root of the source pencil.
+* `Segre.Collision.track` tracks the root tuple and the block record by the same projectivity.
+* `Segre.Collision.lifted` orders the target roots over an actual specialization of regular pencil classes.
+* `Segre.Collision.joint_dvd` specializes divisibility by a variable monic polynomial on a joint limit.
+* `Segre.Collision.order_sum` adds vanishing orders at distinct roots that coalesce.
+* `Segre.Collision.variable_eval` specializes the universal framed minor on the line $(X,-1)$.
+* `Segre.Collision.minor_sum` bounds every common order at the target by the sum contributed by a cluster.
+* `Segre.Collision.relabel_order` transports common orders under any injective relabelling of the support.
+* `Segre.Collision.necessary` proves simultaneous collision inequalities for every regular pencil specialization.
+* `Segre.Collision.Thin.pack_perm` packs equal labels into one block and proves that this fixes each row up to permutation.
+* `Segre.Collision.head_perm` extracts a longest block at each label as a common initial row.
+* `Segre.Collision.ranked_exists` sorts an arbitrary valid block list into nonincreasing rows at every root.
+* `Segre.Collision.Ranked.cut_eq` attains the nullity bound at a cut using the largest surviving block.
+* `Segre.Collision.Ranked.order` computes common minor orders by deleting the longest rows.
+* `Segre.Collision.Ranked.joined_perm` merges labels row by row and recovers the relabelled record in the injective case.
+* `Segre.Collision.total_mono` sums lengths over fibres and preserves componentwise inequalities.
+* `Segre.Collision.Ranked.merge` shows that the rowwise sums of local partitions stay sorted.
+* `Segre.Collision.Ranked.sum_orders` identifies the cluster order sums with the lengths below a cut of the merged rows.
+* `Segre.Collision.Ranked.bounds_iff` identifies all collision inequalities with dominance from the merged record.
+* `Segre.Collision.reduce_onto` projects one polynomial quotient onto another along a divisor.
+* `Segre.Collision.times_nullity` computes nullity from a monic common divisor and a Bézout identity.
+* `Segre.Collision.factor_nullity` treats all powers of a monic factor with coprime complement.
+* `Segre.Collision.companion_nullity` computes the shifted nullities of multiplication by X.
+* `Segre.Collision.row_degree` constructs the monic product for a row over an arbitrary coefficient ring.
+* `Segre.Collision.cyclic_record` identifies the quotient operator with one block per distinct root.
+* `Segre.Collision.residue_detects` detects every nonzero residue class by a monomial multiple.
+* `Segre.Collision.product_injective` proves nondegeneracy of the symmetric product pairing, including at repeated roots.
+* `Segre.Collision.power_entry` computes Hankel entries in a uniform power basis.
+* `Segre.Collision.hankel_injective` realizes the cyclic operator by two symmetric Hankel matrices.
+* `Segre.Collision.hankel_poly` gives global polynomial entries even when several roots coincide.
+* `Segre.Collision.Carries.standard` transports block records on abstract pairs to standard coordinates.
+* `Segre.Collision.row_carries` constructs a symmetric pair for a row with arbitrary collisions.
+* `Segre.Collision.varies_row` treats the simultaneous variation of two symmetric forms under a change of basis.
+* `Segre.Collision.Ranked.family` assembles the cyclic rows over a single parameter space.
+* `Segre.Collision.Ranked.projections` puts the whole family on the fixed input space.
+* `Segre.Collision.family_limit` sends multivariate tuple limits to algebra law limits.
+* `Segre.Collision.Positions.match_image` extracts the simultaneous fractional linear map on the support.
+* `Segre.Collision.Ranked.rep_image` recovers the original algebra class on the projective orbit.
+* `Segre.Collision.Ranked.merged_le` realizes an admissible rowwise merge as a specialization.
+* `Segre.Collision.Ranked.factor` factors a specialization through the class of the merged record.
+* `Segre.Collision.le_iff` characterizes algebra degeneration by a tuple limit and common minor orders.
+* `Segre.Collision.Ranked.limit_iff` compares block lists using the source tuple alone.
+* `BinaryForms.constant_limit` contracts a tuple to any constant tuple in its projective orbit closure.
+* `BinaryForms.collapse_image` constructs the homography with a single exceptional fibre.
+* `BinaryForms.ordered_limit_iff` characterizes all ordered projective limits by three explicit configurations.
+* `Segre.Collision.Allowed.limit` realizes every allowed assignment in the ordered projective closure.
+* `Segre.Collision.Positions.allowed` extracts an allowed assignment from a projective limit.
+* `Segre.Collision.Positions.joined` proves independence from values off the support.
+* `Segre.Collision.Ranked.regular_iff` decides the entire regular algebra order by maps of labels and partition dominance.
+* `Segre.Collision.polar_minor_iff` gives the common minor and partition tests on both sides of polarity.
+* `Segre.Collision.upper_bounds_iff` reduces the collision inequalities to upper-half sizes at source images.
+* `Segre.Collision.Ranked.support` recovers all target multiplicities and the exact support image.
+* `Segre.Collision.polar_finite_iff` decides regular specialization on both sides by a finite tuple and minor test.
+
+* `Segre.Collision.Ranked.merge_tails` preserves the total below each horizontal cut under arbitrary root mergers.
+* `Segre.Collision.Ranked.dominates_iff` tests dominance by all lengths left below the cuts.
+* `Segre.Collision.Ranked.tails_perm` recovers every block when the cut totals agree under dominance.
+* `Segre.Collision.Ranked.tails_mono` proves monotonicity of cut totals under regular specialization.
+* `Segre.Collision.Allowed.image_of_inj` realizes any injective permitted assignment by a projectivity on the support.
+* `Segre.Collision.Ranked.equal` identifies comparable classes with equal root counts and cut totals.
+* `Segre.Collision.support_loss` bounds the target of a proper collision by two distinct roots.
+* `Segre.Collision.RootStep.interval` excludes intermediate root counts at an adjacent drop.
+* `Segre.Collision.Ranked.collision_cover` proves the cover property at an adjacent drop with unchanged cut totals.
+* `Segre.Collision.Ranked.covBy_tails` factors a specialization through its rowwise merger to prove necessity.
+* `Segre.Collision.Ranked.isolate` isolates any one label and merges the rest to a second root.
+* `Segre.Collision.Ranked.single_iff` tests a one-root target by just the cut totals.
+* `Segre.Collision.Ranked.root_step` factors every drop from three or more roots to one through a two-root class.
+* `Segre.Collision.Ranked.pure_iff` classifies covers with a proper support drop by pure adjacent collisions.
+* `Segre.Collision.replace_profile` replaces one local partition while fixing all other profiles.
+* `Segre.Collision.local_interval` excludes any realizable intermediate local profile in a fixed-label cover.
+* `Segre.Collision.aligned_profiles` aligns supports and all local profiles under comparison at equal root count.
+* `Segre.Collision.local_strict` detects a strict comparison by a strict increase at some aligned root.
+* `Segre.Collision.move_sum` computes the change of any sum of local statistics under one transfer.
+* `Segre.Collision.separated_interval` uses two increasing indicators to force containment of intervals in a poset.
+* `Segre.Collision.strict_segment` forces a unit jump on each strict subinterval of a fixed-label cover.
+* `Segre.Collision.fixed_iff` proves that a fixed-label cover descends to a cover of algebras.
+* `Segre.Collision.Ranked.stable_iff` classifies covers at fixed root count by a single transfer after alignment.
+* `Segre.Collision.Ranked.polar_cover_iff` gives the complete Hasse rule for regular endpoints in both polar orders.
+* `Segre.Collision.Allowed.section_on` chooses a projective section on the image of each permitted map.
+* `Segre.Collision.normalized_support` normalizes every regular target onto the given source alphabet.
+* `Segre.Collision.record_word` encodes a positive block list by a word ending in a root letter.
+* `Segre.Collision.record_iff` enumerates all positive records of a fixed size on any finite alphabet.
+* `Segre.Collision.interval_finite` bounds regular lower sets and proves finiteness of full intervals above a regular target.
+* `Segre.Collision.distinct_iff` checks allowed assignments on distinct roots without repetitions.
+* `Segre.Collision.record_bounds_iff` computes the upper-half inequalities from the block labels and lengths alone.
+* `Segre.Collision.compare_eq` tests equality by two finite comparisons of records.
+* `Segre.Collision.point_onto` selects precisely the words representing regular classes below the source.
+* `Segre.Collision.node_eq` identifies duplicate words by comparison in both directions.
+* `Segre.Collision.node_edge` identifies the full Hasse edges and counts in the finite quotient.
+* `Segre.Collision.polar_node_cover` transports the same enumeration, counts and cover test across polarity.
+* `Segre.Collision.path_iff` generates all specializations to a regular target by elementary covers.
+* `Segre.Collision.chart_cover` identifies ordered and algebra covers in a common regular chart.
+* `Segre.Collision.ordered_polar_cover` proves the same statement for every ordered comparison with a regular target.
+* `Segre.Collision.query_polar_edge` realizes every indispensable local test coordinate on a cover in both algebra orders.
+
+* `Segre.Four.Chart.good_iff` tests distinctness in the three-point chart over any field of characteristic zero.
+* `Segre.Four.Chart.normalize_finite` sends four points into the finite chart using at most one transposition.
+* `Segre.Four.Chart.generic_normal` represents every simple quaternary class on the diagonal line.
+* `Segre.Four.Chart.not_null` evaluates both quartic invariants and rules out a common zero on the line.
+* `Segre.Four.Chart.generic_iff` recovers the class from the parameter of the determinant.
+* `Segre.Four.Chart.label_eq` clears the parameter equality even at infinity.
+* `Segre.Four.Chart.squares` factors the parameter equation into three pairs of opposite roots.
+* `Segre.Four.Chart.separate` separates these pairs away from the exceptional fibres.
+* `Segre.Four.Chart.mates_count` counts the distinct solutions over the given characteristic-zero field.
+* `Segre.Four.Chart.fiber_count` gives two slopes over zero and infinity and six elsewhere.
+* `Segre.Diagonal.kernel_rank` identifies the kernel of each positive shifted diagonal power with a coordinate space.
+* `Segre.Diagonal.record` reads the Segre record of a diagonal operator with arbitrary multiplicities.
+* `Segre.Diagonal.ratio_eq` constructs a symmetric pencil with the prescribed diagonal ratio.
+* `Segre.Diagonal.law_iff` tests orbit membership of the concrete diagonal product by its list of slopes.
+* `Segre.Diagonal.products` gives the multiplication table on the generator and output axes.
+* `Segre.Diagonal.injective_of_generic` excludes repeated slopes in every diagonal realization of a simple class.
+* `Segre.Four.Chart.family_count` counts actual orbit fibres on the finite-slope line.
+* `Segre.Four.Chart.bad_iff` identifies all repeated members with one fixed class.
+* `Segre.Four.Chart.family_orbit` classifies pairs on the whole affine line, including its three coincidences.
+* `Segre.Four.Chart.change_bijective` constructs an invertible radical basis change from direction scalings.
+* `Segre.Four.Chart.change_product` intertwines the two radical products under the direction condition.
+* `Segre.Four.Chart.scaled_orbit` absorbs nonzero multipliers into the inputs over the complex numbers.
+* `Segre.Four.Chart.companion_orbit` transports the companion family to finite slopes, including the pole.
+* `Segre.Four.Chart.to_good` identifies the companion parameters giving distinct directions.
+* `Segre.Four.Chart.companion_fiber` adds the missing harmonic parameter to the inverse image formula.
+* `Segre.Four.Chart.companion_count` counts the harmonic triple, equianharmonic pair and ordinary sextet.
+* `Segre.Four.Chart.six_bound` gives a common sharp bound of six for all orbit fibres on both lines.
+* `Segre.Four.Chart.family_poly` proves polynomiality of the radical law on the entire normalized line.
+* `Segre.Four.Chart.fiber_subset` shows that one rational normalized slope gives all the others over the same subfield.
+* `Segre.Four.Chart.split_all` tests split spectra over any subfield of the complex numbers.
+* `Segre.Four.Chart.real_root` solves the real root problem by a square identity and a sign change.
+* `Segre.Four.Chart.finite_label` clears the finite parameter equation without adding denominator roots.
+* `Segre.Four.Chart.Split.form` separates the requirements for a split spectrum and for a field of definition.
+* `Segre.Four.Chart.split_real` characterizes all simple classes admitting a split real representative.
+* `Segre.Four.Chart.line_modality` turns any polynomial line with finite orbit fibres into a modality lower bound.
+* `Segre.Four.Chart.line_infinite` checks the two complete lines using the companion definitions and exact fibre counts.
+
+* `Parameters.scalar_degree` computes the degree of a scalar from its finite orbit.
+* `Parameters.StableScalars.degree_dvd` partitions a finite stable set into orbits of uniform degree.
+* `Parameters.StableScalars.prime_point` finds a rational point when a prime extension degree misses the set cardinality.
+* `Segre.Four.Chart.single_slope` shows that every normalized slope generates the least split field.
+* `Segre.Four.Chart.degree_six` proves the degree divides six at every rational label.
+* `Segre.Four.Chart.squared_count` counts the centred squares, including the singleton exceptional sets.
+* `Segre.Four.Chart.cubic_iff` identifies the cubic roots with the centred squares.
+* `Segre.Four.Chart.radical_sq` extracts the quadratic radical and reconstructs the centred slope.
+* `Segre.Four.Chart.split_two` replaces a sextic root test by a quadratic and a cubic test.
+* `Segre.Four.Chart.twice_dvd` detects an even extension degree from a nonsplit square root.
+* `Segre.Four.Chart.degree_three` determines the factor two of the degree from the radical.
+* `Segre.Four.Chart.root_degree_iff` characterizes degrees one and two by the cubic root test.
+* `Segre.Four.Chart.finite_degree` computes the exact degree for a finite label and handles the exceptional fibres.
+* `Segre.Four.Chart.squared_recover` recovers one slope from two squared transforms off the exceptional labels.
+* `Segre.Four.Chart.sextic_roots` defines the ground-field polynomials and identifies both root sets.
+* `Segre.Four.Chart.cubic_splitting` identifies the least field as the cubic and sextic splitting fields in the ordinary case.
+* `Segre.Four.Chart.slope_card` proves the Galois property and counts the automorphisms.
+* `Parameters.StableScalars.full` gives the faithful action on a stable generating set and its surjectivity test.
+* `Segre.Four.Chart.six_permutations` identifies the degree-six group with S₃ and all smaller groups as cyclic.
+* `Segre.Four.Chart.rational_cases` restricts the monic integer slice to two possible rational-root cases.
+* `Segre.Four.Chart.integral_test` solves the cubic test at every integer multiple of one sixteenth.
+* `Segre.Four.Chart.integer_square` reduces the quadratic test to an integer square test.
+* `Segre.Four.Chart.integral_degree` classifies the degree at every integer multiple of one sixteenth.
+* `Segre.Four.Chart.Gives.rational` descends a simple parameter from an unordered stable configuration.
+* `Segre.Four.Chart.Gives.exact_field` recovers the full field of the points in the absence of a nontrivial ordered match.
+* `Segre.Four.Chart.fixed_finite` bounds the exceptional fourth points of a nonidentity match of triples.
+* `Segre.Four.Chart.fourth_finite` proves that a fixed class permits only finitely many fourth points.
+* `Segre.Four.Chart.fourth_recovery` keeps the full field of a stable triple outside a finite exceptional set.
+* `Segre.Four.Chart.infinite_classes` constructs infinitely many isomorphism classes for each stable triple.
+* `Segre.Four.Chart.opposite_classes` realizes any field generated by a square root using three points.
+* `Segre.Four.Chart.occurs_iff_infinite` shows that every field that occurs is realized infinitely often.
+* `Segre.Four.Chart.rational_infinite` gives exactly the four infinite degree strata over the prime field.
+* `Parameters.StableScalars.polynomial` constructs the monic separable polynomial of any finite stable set.
+* `Segre.Four.Chart.cubic_occurs` characterizes the least fields by monic separable cubics.
+* `Segre.Four.Chart.field_line` constructs a finite-fibre parameter map from the whole base field.
+* `Segre.Four.Chart.field_cardinality` counts the classes over each field and degree and identifies the outgoing cover.
+* `Segre.Four.Chart.polar_class` transfers these cardinalities, forms and outgoing arrows to the polar diagram.
+
+* `Segre.Collision.Thin.dominates` tests dominance from a cyclic record by totals alone.
+* `Segre.Collision.Thin.regular_iff` reduces the entire regular lower set of a cyclic pencil to its determinant.
+* `Segre.Collision.reduced_perm` recovers the blocks from a simple determinant.
+* `Segre.Collision.simple_weights` gives the two possible labelled masses after a collision.
+* `Segre.Collision.simple_le` identifies all regular targets below a simple spectrum.
+* `Segre.Collision.pair_le` identifies the regular targets from a cyclic two-root pencil.
+* `Segre.Collision.simple_cover` identifies the unique regular cover below a simple source in size at least three.
+* `Segre.Collision.parts_iff` reads all block multiplicities by a partition at each root.
+* `Segre.Collision.label_total` builds the blocks of one partition on an arbitrary label.
+* `Segre.Collision.label_admissible` excludes just the column partition from the one-root stratum.
+* `Segre.Collision.duo_rep` realizes every pair of partitions and every admitted single partition.
+* `Segre.Collision.duo_eq` makes the two chosen coordinates independent of their positions.
+* `Segre.Collision.duo_eq_iff` proves that exchange is the only possible ambiguity for two roots.
+* `Segre.Collision.unordered_apply` passes to the symmetric square when the masses agree.
+* `Segre.Collision.recover_duo` recovers the partitions of the prescribed masses.
+* `Segre.Collision.pair_range` splits the regular lower set into two disjoint ranges.
+* `Segre.Collision.duo_count_eq` counts the ranges using the ordinary partition number.
+* `Segre.Collision.cyclic_count` counts every regular descendant of a cyclic pair, including the source.
+* `Segre.Collision.simple_count` counts the regular lower set of a simple pencil and identifies the common part for distinct sources.
+* `Segre.Collision.partCount_eq` reuses binary-form multiplicity lists to compute partition numbers.
+* `Segre.Collision.generic_count` recovers eight regular classes below every smooth quaternary parameter and the first arrow.
+* `Segre.Collision.descending_ranked` puts each part into its own ranked row.
+* `Segre.Collision.Ranked.local_iff` compares the profiles at any two labels by all residual lengths.
+* `Segre.Collision.partProfile_iff` identifies partition dominance in the two coordinate systems.
+* `Segre.Collision.Ranked.duo_tail` adds the tails of the two root partitions.
+* `Segre.Collision.cross_order` orders the one-root layer and compares it with the two-root layer.
+* `Segre.Collision.cross_cover` detects a cover between the layers by equality at every cut.
+* `Segre.Collision.addRows_sorted` adds weakly decreasing lists using zero padding.
+* `Segre.Collision.tail_add` computes the tails of the sum partition.
+* `Segre.Collision.combined_iff` gives the unique outgoing edge from a pair to the one-root layer.
+* `Segre.Collision.partitionEdge_iff` defines the dominance covers with only a scoped order instance.
+* `Segre.Collision.FixedTotals.cover` reflects covers in a family containing every record of the specified multiplicities.
+* `Segre.Collision.one_arrow` identifies the one-root arrows with ordinary dominance covers.
+* `Segre.Collision.product_cover` identifies aligned covers with covers in the product order.
+* `Segre.Collision.duo_routes` finds the two possible alignments and detects equal weights.
+* `Segre.Collision.duo_order` compares two-root classes in the product or its exchange quotient.
+* `Segre.Collision.unordered_arrow` gives both directions of the arrow test even under exchange.
+* `Segre.Collision.count_inside` counts directed edges between actual elements of a range.
+* `Segre.Collision.layer_count` adds a layer with a single downward edge from each vertex.
+* `Segre.Collision.product_count` counts arrows in a product of finite posets.
+* `Segre.Collision.exchange_count` determines the stationary entry of every edge on unordered pairs.
+* `Segre.Collision.duo_edges` counts all internal arrows of the two-root layer.
+* `Segre.Collision.column_edge` finds the unique incoming arrow at the bottom column.
+* `Segre.Collision.count_delete_bottom` counts the loss of an arrow when the least vertex is removed.
+* `Segre.Collision.one_edges` shows that removing the scalar partition costs one arrow.
+* `Segre.Collision.cyclic_edges` counts all regular covers below a two-root cyclic source.
+* `Segre.Collision.simple_numbers` gives vertex and arrow totals below every simple source in size at least three.
+* `Segre.Collision.polar_simple` proves the same formulas in the polar lower set.
+
+* `Segre.Collision.transfer_iff` reads the two changed part sizes from a partition cover.
+* `Segre.Collision.Transfer.realize` constructs the unique result of a permitted transfer.
+* `Segre.Collision.transfer_part` decides which larger parts can move and forces the lower part.
+* `Segre.Collision.partEdges_sum` indexes arrows by the source partition and the larger part.
+* `Segre.Collision.prescribed_count` counts partitions containing a prescribed positive multiset.
+* `Segre.Collision.atPair_count` counts marks of one size or two consecutive sizes.
+* `Segre.Collision.triple_succ` counts three consecutive sizes, allowing zero as the last one.
+* `Segre.Collision.size_balance` cancels consecutive pairs and restores the triples.
+* `Segre.Collision.triple_shifts` splits the odd and even shifts and indexes the triples.
+* `Segre.Collision.partition_edge_formula` expresses dominance edge counts using just the partition numbers.
+* `Segre.Collision.restricted_base` gives the initial values for counting partitions by least permitted size.
+* `Segre.Collision.restricted_rec` proves the recurrence by removing one copy of the least allowed size.
+* `Segre.Collision.countRow_spec` verifies the update of one array row from left to right.
+* `Segre.Collision.table_spec` builds the full table of partition numbers through any given size.
+* `Segre.Collision.tableEdges_spec` evaluates all required edge counts by table lookup.
+* `Segre.Collision.pairStats_spec` computes both diagram counts for a cyclic pair of any positive weights.
+* `Segre.Collision.simpleStats_spec` evaluates the simple diagram counts, including size two.
+* `Segre.Collision.generic_numbers` verifies the numerical examples for the small regular diagrams.
+* `Segre.Collision.mem_names` lists exactly the decreasing partition names.
+* `Segre.Collision.MovesTo.name` computes a destination by two deletions and two ordered insertions.
+* `Segre.Collision.mem_children` lists exactly the lower dominance covers of a partition.
+* `Segre.Collision.duoKey_eq` identifies lexicographically normalized pairs with two-root classes.
+* `Segre.Collision.mem_oneKeys` omits the column by comparing list length with size.
+* `Segre.Collision.duoKeys_nodup` removes duplicate pairs before emitting any two-root key.
+* `Segre.Collision.mem_datumNodes` matches the two parts of the key list with the regular lower set.
+* `Segre.Collision.lower_pair` makes the paired outgoing list independent of root order.
+* `Segre.Collision.mem_duoNeighbors` passes from product moves to the two-root covers.
+* `Segre.Collision.lower_datum` identifies the full outgoing lists on both layers.
+* `Segre.Collision.descendKeys` descends the keys to actual classes when equality fibres coincide.
+* `Segre.Collision.cyclicKeyModel` certifies the cyclic table and identifies its top key.
+* `Segre.Collision.extendNodes` adjoins a new source and keeps all old labels.
+* `Segre.Collision.simpleKeyModel` certifies the simple list starting in size two.
+* `Segre.Collision.KeyModel.step` reads actual covers from the flattened adjacency table.
+* `Segre.Collision.KeyModel.lengths` counts vertices and edges by the lengths of the computed lists.
+* `Segre.Collision.KeyModel.path` recovers every specialization by directed paths.
+* `Segre.Collision.simpleDiagram_correct` proves correctness of the diagram and agreement with the fast counts.
+* `Segre.Collision.KeyModel.polar` transfers all the labels, edges, paths and counts to the polar side.
+* `Segre.Collision.equal_pair_sizes` checks the symmetric size-six example and the small printed rows.
+* `Segre.Collision.readRegular_valid` characterizes exactly the accepted numeric commands.
+* `Segre.Collision.RegCommand.realized` constructs an actual source for every valid input.
+* `Segre.Collision.RegCommand.sizes` identifies the list lengths with the fast counts for every input.
+* `Segre.Collision.RegCommand.edges_eq` maps each arrow to its pair of nested lists.
+* `Segre.Collision.RegCommand.distinct` checks that encoded lists still have no repetitions.
+* `Segre.Collision.RegCommand.lift_path` lifts paths in the encoded diagram.
+* `Segre.Collision.RegCommand.model` locates the source in the output.
+* `Segre.Collision.RegCommand.output` certifies the command outputs on classes, covers and paths.
+* `Segre.Collision.RegCommand.polar_output` gives the polar interpretation of the same printed lists.
+* `Segre.Collision.generic_written` interprets all eight encoded rows at every simple quaternary class.
+
+* `Segre.Compression.residue_multiple` preserves the residue under multiplication by an extra monic factor.
+* `Segre.Compression.residue_equal` compares low moments via a polynomial Bézout identity.
+* `Segre.Compression.weighted_injective` twists the product form by any unit of the quotient.
+* `Segre.Compression.recover_short` lifts reduced representatives across coprime quotients.
+* `Segre.Compression.compress_pair` compresses both members using a single input map.
+* `Segre.Compression.Cut.trans` composes rectangular restrictions while fixing the outputs.
+* `Segre.Compression.cut_iff` identifies the equal-size restriction closure with ordered degeneration.
+* `Segre.Compression.display_has` realizes the companion operator by a weighted symmetric pencil.
+* `Segre.Compression.cyclic_coordinates` chooses the weight of any cyclic pencil in advance.
+* `Segre.Compression.exact_compression` realizes a smaller cyclic pencil of coprime spectrum by exact restriction.
+* `Segre.Compression.separated_poly` deduces coprimeness from disjoint supports.
+* `Segre.Compression.regularAway_iff` tests spectral avoidance by regularity at finitely many slopes.
+* `Segre.Compression.cut_away` covers every smaller regular target whose spectrum avoids the source.
+* `Segre.Compression.regular_direction` gives cofinite regularity along a line of systems.
+* `Segre.Compression.regularAway_induction` reduces specialization-stable assertions to targets avoiding a finite set.
+* `Segre.Compression.every_cut` proves density of restrictions to every smaller size.
+* `Segre.Compression.adjoin_below` embeds every smaller diagram into a cyclic singular boundary.
+* `Segre.Compression.padded_family` gives a continuum of singular classes covering a single vertex.
+* `Segre.Compression.small_ideal` proves finiteness of all principal ideals through size four.
+* `Segre.Compression.ideal_finite_iff` proves the sharp size threshold for finite cyclic ideals.
+* `Segre.Compression.cut_affine` specializes a pullback while keeping a fixed summand.
+* `Segre.Compression.cut_residual` removes finitely many spectral exclusions on a residual block.
+* `Segre.Compression.cut_constant` extracts a constant term from a family of restrictions.
+* `Segre.Compression.cut_laurent` handles an input map with a pole and zero negative coefficients.
+* `Segre.Compression.short_orthogonal` annihilates all cross products with the residual quotient.
+* `Segre.Compression.evaluation_vectors` represents polynomial evaluation in both members.
+* `Segre.Compression.node_nonzero` evaluates the interpolation basis away from its nodes.
+* `Segre.Compression.cross_vectors` constructs all singular cross terms by interpolation.
+* `Segre.Compression.combine_cross` assembles the diagonal columns and the common column.
+* `Segre.Compression.cross_model` retains the singular block with an exact residual model.
+* `Segre.Compression.cross_separated` permits repeated blocks in the residual pencil.
+* `Segre.Compression.split_cut` allows every residual pencil without restrictions on its spectrum.
+* `Segre.Compression.independent_relation` extracts one relation with independent remaining terms.
+* `Segre.Compression.coordinates_surjective` realizes arbitrary values of independent functionals.
+* `Segre.Compression.ray_separate` separates vector values at distinct slopes.
+* `Segre.Compression.frame_exists` extracts the singular rows directly from the member kernels.
+* `Segre.Compression.Frame.row_zero` shows the selected kernel vectors are mutually isotropic.
+* `Segre.Compression.Frame.map_row` computes the pairing of their span with the input space.
+* `Segre.Compression.Frame.injective` shows the selected kernel vectors are independent.
+* `Segre.Compression.nested_dimension` computes the dimension of the complement in the common row kernel.
+* `Segre.Compression.complement_exists` splits the span of the kernel vectors inside the common row kernel.
+* `Segre.Compression.extend_values` prescribes linear maps on lifts and on the kernel separately.
+* `Segre.Compression.symmetric_ext` reduces a symmetric bilinear identity to three families of tests.
+* `Segre.Compression.resolve_rays` solves the product equations also on a repeated direction.
+* `Segre.Compression.cross_matrix` fits all entries of a symmetric matrix of pairs.
+* `Segre.Compression.cross_recognition` recognizes the block from its products on the kernel and its lifts.
+* `Segre.Compression.match_mixed` uses the complementary forms to match the mixed entries.
+* `Segre.Compression.Frame.mixed` computes what remains after subtracting the complementary pair.
+* `Segre.Compression.Frame.split` splits the singular block when the complementary members are regular.
+* `Segre.Compression.Frame.replace` varies the residual pair with the kernel rows fixed.
+* `Segre.Compression.singular_limit` places every singular target in the ordered closure of each cyclic pencil.
+* `Segre.Compression.determinant_chart` reads the multiplicity alternatives from the last minor space.
+* `Segre.Compression.determinant_iff` cuts out the ordered cyclic closure by proportionality of determinants.
+* `Segre.Compression.CyclicSystem.determinant` applies the determinant test in any output coordinates.
+* `Segre.Compression.cyclic_iff` describes every class below a cyclic pencil.
+* `Segre.Compression.simple_arrow` identifies the unique lower cover without a regularity assumption.
+* `Segre.Compression.polar_simple_arrow` transports the unique first arrow by polarity.
+* `Segre.Compression.max_of_three` proves maximality of cyclic classes with three or more roots.
+* `Segre.Compression.packed_strict` detects exactly when packing gives a strict generalization.
+* `Segre.Compression.small_weights` isolates the smaller mass of a two-root determinant.
+* `Segre.Compression.above_small` builds a three-root source of any smaller support in size at least three.
+* `Segre.Compression.maximal_iff` classifies the maximal algebra classes of all pencil sizes.
+* `Segre.Compression.Cut.inclusion` extends minor inclusion to rectangular restrictions.
+* `Segre.Compression.cut_bound` bounds the number of blocks from one separated restriction.
+* `Segre.Compression.thin_iff` recognizes one block per root by first nullities.
+* `Segre.Compression.hyperplane_iff` tests cyclicity by density of hyperplane restrictions.
+* `Segre.Compression.unpad` recovers smaller targets from common-radical limits.
+* `Segre.Compression.detector_iff` characterizes cyclicity by the determinant test and by the singular boundary.
+* `Segre.Compression.intrinsic_detector` proves the converse in any chart.
+* `Segre.Compression.fiber_top_iff` checks cyclicity on one nonzero determinant line.
+
+* `Segre.Determinants.roots_iff` recovers the full determinant multiset, including multiplicities.
+* `Segre.Determinants.comparison` compares a cyclic pencil with any regular target via the binary diagram.
+* `Segre.Determinants.section_exists` constructs cyclic lifts for arbitrary binary forms, including pure powers.
+* `Segre.Determinants.insertion` exhibits the Galois insertion for the regular pencil order.
+* `Segre.Determinants.profiles` bounds each local kernel after a collision.
+* `Segre.Determinants.upper` identifies cyclic pencils as an upper set isomorphic to the binary diagram.
+* `Segre.Determinants.incoming` identifies all covers entering the cyclic subset.
+* `Segre.Determinants.least_above` gives every pencil a least cyclic generalization.
+* `Segre.Determinants.full_finite_iff` finds the unique possible infinite fibre of the extended adjunction.
+* `Segre.Determinants.two_number` counts all incoming arrows at a cyclic pencil.
+* `Segre.Determinants.pair_incoming` matches the incoming counts with the existing partition labels.
+* `Segre.Determinants.shared_eq` identifies the pencil sources of several targets with common binary sources.
+* `Segre.Determinants.shared_count` counts the common upper covers and gives the sharp support bound.
+* `Segre.Determinants.twisted_det` computes the determinant after an automorphism of the ground field.
+* `Segre.Determinants.twisted_map` shows equivariance of the determinant on regular pencils.
+* `Segre.Determinants.twisted_lift` proves equivariance of the cyclic section and the extended adjunction.
+* `Segre.Determinants.lift_field` preserves moduli fields and closed fields for cyclic classes.
+* `Segre.Determinants.regular_field` identifies the closed class field of any regular pencil with that of its determinant.
+* `Segre.Determinants.realize_profile` changes determinant roots without changing any attached Jordan partition.
+* `Segre.Determinants.type_spectrum` realizes every available parameter count for each regular Segre type.
+* `Segre.Determinants.count_dichotomy` proves that a regular specialization retains all parameters or loses all of them.
+* `Segre.Determinants.dimension_of_available` reads dimension from a common spectrum over all countable bases.
+* `Segre.Determinants.shared_dimension` gives the dimension of all simultaneous incoming families.
+* `Segre.Determinants.constructible_of_family` proves constructibility from a polynomial family of law representatives.
+* `Segre.Determinants.on_domain` uses an open set of coordinates for the new root labels.
+* `Segre.Determinants.type_constructible` constructs each regular Segre type as a constructible set of classes.
+* `Segre.Determinants.type_finite_iff` gives singleton or continuum and the exact dimension of each type.
+* `Segre.Determinants.type_relabel` shows that relabeling preserves the entire type.
+* `Segre.Determinants.equal_of_inter` proves that two realized types with a common class coincide.
+* `Segre.Determinants.type_word` places every regular type on a finite grid of labels.
+* `Segre.Determinants.finite_types` bounds the number of actual sets of classes after removing duplicate words.
+* `Segre.Determinants.realize_constructible` proves constructibility of every relabeling-invariant condition.
+* `Segre.Determinants.family_dimension` computes the dimension from the largest possible support.
+* `Segre.Determinants.realize_support` realizes all possible support sizes by cyclic classes.
+* `Segre.Determinants.stratum_dimension` computes the dimension at an exact number of roots.
+* `Segre.Determinants.maximal_dimension` proves that the maximal locus attains the full regular dimension.
+* `Segre.Determinants.simple_record` forces a simple spectrum at full support and realizes all smaller supports of size at least two by noncyclic classes.
+* `Segre.Determinants.noncyclic_dimension` computes the sharp dimension outside the cyclic locus among regular classes.
+* `Segre.Determinants.nonmaximal_dimension` computes the dimension of the nonmaximal regular locus.
+* `Segre.Determinants.full_nonmaximal_finite` proves the finite threshold for all nonmaximal pencil classes.
+
+* `Segre.Compression.FreeRows.bound` bounds the length of an independent sequence of singular kernel rows.
+* `Segre.Compression.first_relation` selects the first dependence at integral slopes.
+* `Segre.Compression.RowRelation.fill` changes the slope of a relation at an omitted node.
+* `Segre.Compression.RowRelation.support` proves that the shortest relation uses every node.
+* `Segre.Compression.minimal_frame` constructs a frame with independence on the first nodes.
+* `Segre.Compression.Frame.range_row` realizes the annihilator of the kernel of the frame coordinates by selected rows.
+* `Segre.Compression.Frame.lift_kernel` lifts residual kernel vectors at every slope.
+* `Segre.Compression.FreeRows.spare_sum` shows that a sum in the spare kernel forces all summands to vanish.
+* `Segre.Compression.Frame.residual_independent` proves independence of the residual kernels, including singular complements.
+* `Segre.Compression.simultaneous_extension` extends linear prescriptions on independent subspaces over any field.
+* `Segre.Compression.row_iff` recognizes rows of symmetric forms by vanishing on the radical.
+* `Segre.Compression.correct_rows` corrects prescribed rows by multiples of a common functional.
+* `Segre.Compression.Frame.correct` matches the mixed products up to the spare coordinate.
+* `Segre.Compression.Frame.adjusted` computes the adjusted mixed products on the kernel.
+* `Segre.Compression.Frame.exact_cross` separates all products without assuming the complement regular.
+* `Segre.Compression.Frame.zero_coordinates` proves injectivity of the resulting coordinates.
+* `Segre.Compression.Frame.coordinate_equiv` upgrades the coordinates to a linear equivalence.
+* `Segre.Compression.Frame.split_off` splits off the block by a simultaneous congruence of both forms.
+* `Segre.Compression.split_singular` splits off a singular block with predetermined integral slopes.
+* `Segre.Compression.decomposition` iterates the splitting to a regular residual pair of possibly zero size.
+* `Segre.Kronecker.block_apply` defines the symmetric Kronecker block, including index zero.
+* `Segre.Kronecker.split_iff` identifies block splitting with ordered congruence of an orthogonal sum.
+* `Segre.Kronecker.leg_onto` proves full row rank of the rectangular part in every member.
+* `Segre.Kronecker.block_kernel` reads both kernel conditions from separate tests.
+* `Segre.Kronecker.block_nullity` computes the nullity of every nonzero member as one.
+* `Segre.Kronecker.Congruent.nullity_eq` transports nullities through ordered congruence.
+* `Segre.Kronecker.total_nullity` adds the number of singular blocks to each residual nullity.
+* `Segre.Kronecker.list_nonempty_iff` recognizes singularity by a nonempty list of blocks.
+* `Segre.Kronecker.constant_iff` characterizes constant rank by the absence of a regular summand.
+* `Segre.Kronecker.corank_one_iff` characterizes a single Kronecker block by constant corank one.
+* `Segre.Kronecker.intrinsic_block` extends this recognition to arbitrary finite-dimensional spaces.
+* `Segre.Kronecker.output_block` absorbs every invertible change of the two outputs on a singular block.
+* `Segre.Kronecker.change_decomposition` moves a change of outputs to the residual pair alone.
+* `Segre.Kronecker.realize_list` constructs pairs with prescribed singular blocks and regular residual.
+* `Segre.Kronecker.permute` permutes the index list of a decomposition without changing the pair.
+* `Segre.Kronecker.lift_equivalence` lifts equivalence of residuals through matching lists of blocks.
+* `Segre.Kronecker.surjective_iff` detects independent output forms via member nullities.
+* `Segre.Kronecker.list_onto` determines which decompositions have two independent outputs.
+* `Segre.Kronecker.presents_iff` realizes precisely the admissible block data on algebra classes.
+* `Segre.Kronecker.Presents.eq` proves equality of algebra classes from matching block data.
+* `Segre.Kronecker.free_iff` recognizes regular pairs by independence at the integral slopes.
+* `Segre.Kronecker.last_defect` detects regularity by one relation count in size one above the number of variables.
+* `Segre.Kronecker.Congruent.defect_eq` transports each relation space across an ordered congruence.
+* `Segre.Kronecker.split_defect` splits the relation space as a product for any orthogonal sum.
+* `Segre.Kronecker.balance_single` forms the sum of the first rows of a tuple of kernel vectors.
+* `Segre.Kronecker.block_defect_eq` identifies the relation space on one block with a kernel.
+* `Segre.Kronecker.basis_mem` places the first coordinate vectors in the image of the row sum.
+* `Segre.Kronecker.block_defect` computes the relation count for each individual block.
+* `Segre.Kronecker.multiplicity` reads each singular multiplicity by taking a second difference.
+* `Segre.Kronecker.tests_iff` bounds the required tests by half the size rounded up.
+* `Segre.Kronecker.basic_relation` exhibits the first nonzero relation and the span of its entries.
+* `Segre.Kronecker.perp_iff` transports the common orthogonal complement of all tested relation entries.
+* `Segre.Kronecker.sum_perp` splits this subspace across the summands.
+* `Segre.Kronecker.block_perp` identifies the complement on a block with its larger isotropic side.
+* `Segre.Kronecker.Recovers.adjoin` carries a residual presentation across a summand vanishing on the tested complement.
+* `Segre.Kronecker.recover_half` recovers the regular summand from the bounded relation spaces.
+* `Segre.Kronecker.Recovers.unique` cancels the radical of a restricted pair by comparing two linear sections.
+* `Segre.Kronecker.residual_eq` proves congruence of the regular residuals independently of the chosen decompositions.
+* `Segre.Kronecker.equivalent_iff` classifies symmetric pairs for both fixed and variable outputs.
+* `Segre.Kronecker.classification` classifies every algebra of Hilbert function (1,n,2) by singular indices and a regular residual.
+
+* `Segre.Kronecker.twist_singular` proves invariance of singularity and independence under conjugation.
+* `Segre.Kronecker.twist_block` conjugates standard blocks using their integral slopes.
+* `Segre.Kronecker.Presents.stabilizer` identifies the stabilizer of a class with that of its residual.
+* `Segre.Kronecker.Presents.count_eq` transfers moduli fields and parameter counts from independent residuals.
+* `Segre.Kronecker.Equivalent.independent` preserves independence through arbitrary changes of inputs and outputs.
+* `Segre.Kronecker.scalar_chart` puts any dependent regular pair in a scalar chart.
+* `Segre.Kronecker.dependent_iff` classifies dependent regular residuals by size alone.
+* `Segre.Kronecker.Presents.zero` proves absolute invariance and zero parameters for scalar and empty residuals.
+* `Segre.Kronecker.Presents.extends_iff` characterizes when the residual defines its own algebra class.
+* `Segre.Kronecker.extension_unique` gives a unique extension of every regular class by a prescribed list.
+* `Segre.Kronecker.extend_spectrum` preserves the entire parameter spectrum of an arbitrary regular family.
+* `Segre.Kronecker.singular_bound` bounds every singular class by the remaining regular size.
+* `Segre.Kronecker.full_residual_spectrum` attains the whole interval by extending simple residuals.
+* `Segre.Kronecker.singular_dimension` computes the code dimension of the singular locus in each nonempty size.
+* `Segre.Kronecker.full_nonmaximal_dimension` computes the dimension of all nonmaximal classes, including singular ones.
+* `Segre.Kronecker.cost_lower` bounds the size occupied by blocks in terms of their number and zero indices.
+* `Segre.Kronecker.singular_extremal` forces one zero index and a simple residual at positive equality.
+* `Segre.Kronecker.all_dimension` computes the spectrum and dimension on the full pencil quotient.
+* `Segre.Kronecker.nonsimple_dimension` computes the dimension outside the simple determinant stratum.
+* `Segre.Kronecker.nonmaximal_extremal` identifies the two possible types of positive extremal nonmaximal classes.
+* `Segre.Kronecker.join_eq` realizes orthogonal sum with a fixed symmetric pair by an affine map on laws.
+* `Segre.Kronecker.list_family` adjoins a list of singular blocks by a polynomial family.
+* `Segre.Kronecker.relation_of_family` recognizes constructible relations from joint families of representatives.
+* `Segre.Kronecker.table_domain` pulls constructible loci back to the coefficient space of pencils.
+* `Segre.Kronecker.extension_graph` proves constructibility of the extension relation and of images.
+* `Segre.Kronecker.extend_dimension` proves that extending a constructible regular family preserves dimension.
+* `Segre.Kronecker.extended_type_dimension` computes the dimension and cardinality for each extended Segre type.
+* `Segre.Kronecker.dependent_count` counts the possible scalar residual classes, including residual size zero.
+* `Segre.Kronecker.index_constructible` decomposes the locus for a prescribed list into disjoint constructible parts.
+* `Segre.Kronecker.index_dimension` finds the nonempty loci, their dimensions and parameter counts.
+* `Segre.Kronecker.index_card` counts finite loci for prescribed indices and proves the continuum case.
+* `Segre.Kronecker.small_singular` determines the possible singular lists in size three.
+* `Segre.Kronecker.regular_small` counts the regular classes in sizes zero through three.
+* `Segre.Kronecker.closed_rank_bound` carries a linear rank bound through arbitrary law closures.
+* `Segre.Kronecker.rankAtMost.restricts` transports simultaneous bounds on all members under rectangular restriction.
+* `Segre.Kronecker.normal_adjoin` defines normal rank on classes and proves its monotonicity and stability.
+* `Segre.Kronecker.Presents.normal` reads the normal rank from the length of the singular list.
+* `Segre.Kronecker.Presents.active` identifies the common radical with the contribution of zero indices.
+* `Segre.Kronecker.Presents.tight` bounds the active dimension and residual size and tests equality.
+* `Segre.Kronecker.rank_range` stabilizes the normal rank ideals with their induced orders and ambient covers.
+* `Segre.Kronecker.nine_arrow` identifies the stable diagram of nine vertices and ten ambient covers.
+* `Segre.Kronecker.identity_minor` witnesses bilinear rank by dual lists with identity pairing matrix.
+* `Segre.Kronecker.rank_by_minors` tests normal rank by the vanishing of the next system of minors.
+* `Segre.Kronecker.rank_label` labels all nine vertices by their normal ranks.
+* `Segre.Kronecker.three_range` isolates the three singular ternary pencils inside the eight-class diagram.
+* `Segre.Kronecker.three_arrow` proves the three-vertex diagram with its two ambient covers in every size at least three.
+* `Segre.Kronecker.coordinate_closure` computes arbitrary closures using quadratic representatives alone.
+* `Segre.Kronecker.normal_closed` proves closedness of the normal and active rank bounds for quadratic systems.
+* `Segre.Kronecker.rectangular_limit` transports arbitrary families of limits across rectangular restrictions.
+* `Segre.Kronecker.adjoin_embedding` proves that adjoining inactive generators is a closed embedding for every output dimension.
+* `Segre.Kronecker.rank_constructible` proves local closedness for prescribed normal rank and active dimension.
+* `Segre.Kronecker.Fits.short` uses indices zero and one to realize the largest possible regular residual.
+* `Segre.Kronecker.rank_stratum_dimension` computes the dimension, admissibility and parameter spectrum at fixed ranks.
+* `Segre.Kronecker.rank_stratum_finite` decides finiteness and gives the continuum alternative at fixed ranks.
+* `Segre.Kronecker.rank_range_iff` proves sharp stabilization and gives a homeomorphism of the rank ideals.
+* `Segre.Kronecker.near_minimal` classifies lists with excess at most one over the minimum sum.
+* `Segre.Kronecker.finite_lists` finds the two possible lists on finite joint rank strata.
+* `Segre.Kronecker.rank_card` counts every finite joint rank stratum, including dependent residuals.
+* `Segre.Kronecker.rank_stratum_max` identifies the indices and residual type of positive maximizers.
+* `Segre.Kronecker.exact_dimension` determines the exact normal rank locus and its parameter spectrum.
+* `Segre.Kronecker.ideal_finite` computes the dimension and cardinality alternatives for each rank ideal.
+* `Segre.Kronecker.exact_card` counts the finite normal rank strata and identifies the infinite cases.
+* `Segre.Kronecker.closed_nullity` proves closedness of lower bounds on an intrinsic nullity.
+* `Segre.Kronecker.row_kernel` represents simultaneous relation spaces by a matrix linear in the pencil.
+* `Segre.Kronecker.excess_le` proves the row deficit inequalities for all specializations.
+* `Segre.Kronecker.stratum_arrow` proves that Hasse arrows within the joint rank stratum are ambient arrows.
+* `Segre.Kronecker.index_arrow` proves local closedness of index loci and the ambient cover test.
+* `Segre.Kronecker.residual_growth` bounds the tests and proves even growth of the residual at constant rank.
+* `Segre.Kronecker.residual_arrow` recovers residual size from one defect at fixed rank and identifies the covers.
+* `Segre.Kronecker.pad_unique` indexes singular multisets by ordinary partitions padded with zeros.
+* `Segre.Kronecker.Compatible.realize` tests whether the rank, residual size and index sum are compatible.
+* `Segre.Kronecker.Compatible.union` decomposes each residual locus by partitions and identifies the active dimension.
+* `Segre.Kronecker.Compatible.count_selected` counts the contribution of any subcollection of index partitions.
+* `Segre.Kronecker.Compatible.card` gives the restricted partition formula, dimension and continuum criterion.
+* `Segre.Kronecker.Compatible.refined_card` refines the partition count by the number of active variables.
+* `Segre.Kronecker.removeColumn` removes a column from a partition of prescribed length.
+* `Segre.Kronecker.partition_step` proves the recurrence for the number of bounded-length partitions.
+* `Segre.Kronecker.lengthCount_spec` evaluates the recurrence by a verified array update.
+* `Segre.Kronecker.Compatible.selected_iff` computes the length selection and tests nonemptiness by its count.
+* `Segre.Kronecker.report_correct` specifies the three possible answers on arbitrary constructible families.
+* `Segre.Kronecker.rankQuery_spec` certifies both modes of the normal rank query on algebra classes.
+* `Segre.Kronecker.Compatible.fitsLength` decides existence of a given active dimension by arithmetic alone.
+* `Segre.Kronecker.residualQuery_spec` certifies both residual size queries and avoids enumeration in infinite cases.
+* `Segre.Kronecker.RankRequest.correct` interprets the parsed arguments and output on the class quotient.
+
+* `Segre.Kronecker.extension_limit` carries closures of arbitrary regular families through fixed singular blocks.
+* `Segre.Kronecker.move_kernel_bound` lifts vectors into subspaces satisfying a kernel dimension bound.
+* `Segre.Kronecker.move_tests` reduces an arbitrary set of linear tests to finitely many at the given point.
+* `Segre.Kronecker.perp_dimension` finds the codimension of the common orthogonal complement of the row entries.
+* `Segre.Kronecker.move_relations_at` moves relations of each length on a fixed-index locus.
+* `Segre.Kronecker.moving_restriction` restricts laws along polynomially moving input maps.
+* `Segre.Kronecker.move_perp` moves the common orthogonal complement of the bounded relations.
+* `Segre.Kronecker.move_section` extends a residual section linearly from its moving basis vectors.
+* `Segre.Kronecker.recover_family` recovers the residual by polynomial restriction around any chosen pencil.
+* `Segre.Kronecker.Extends.realize` recovers the same residual orbit on every representative of an extension.
+* `Segre.Kronecker.Extends.closure_iff` cancels singular blocks in the closure of an arbitrary family.
+* `Segre.Kronecker.extend_homeomorph` identifies the subspace topology on every extended regular family.
+* `Segre.Kronecker.extend_orderIso` identifies the order on every extended regular family.
+* `Segre.Kronecker.scalar_pull` retains a single nonsingular member by a rank-one output map.
+* `Segre.Kronecker.dependent_le` puts the dependent residual below the full index locus.
+* `Segre.Kronecker.extend_locallyClosed` proves local closedness of the locus of independent extensions.
+* `Segre.Kronecker.Extends.arrow_iff` cancels fixed singular blocks in ambient Hasse arrows.
+* `Segre.Kronecker.merge_admissible` preserves the largest geometric multiplicity under rowwise merging.
+* `Segre.Kronecker.greatest_one_root` finds the greatest one-root specialization of an arbitrary regular class.
+* `Segre.Kronecker.regular_upper` identifies the regular locus as the principal upper set of the near-column class.
+* `Segre.Kronecker.dependent_arrow` identifies the unique same-index arrow into a dependent residual.
+* `Segre.Kronecker.index_order_positive` identifies each index order with a regular order with an optional bottom.
+* `Segre.Kronecker.regular_range` isolates the regular diagrams on two and three generators.
+* `Segre.Kronecker.regular_edges_small` counts covers of regular classes in sizes at most three.
+* `Segre.Kronecker.withBot_edges` counts the extra cover when a finite order has a least element.
+* `Segre.Kronecker.index_ambient_edges` counts all ambient arrows with both endpoints in a finite fixed-index locus.
+* `Segre.Kronecker.balanced_iff` recognizes balanced indices from two defects.
+* `Segre.Kronecker.BalancedAt.rigid` recovers the list and a residual of size at most one from two bounds.
+* `Segre.Kronecker.OrthogonalTo.kernel` identifies the equations for row relations on a restricted subspace.
+* `Segre.Kronecker.OrthogonalTo.support` bounds the dimension of relations supported on an orthogonal subspace.
+* `Segre.Kronecker.OrthogonalTo.perp` locates every row entry when the balanced bound is sharp.
+* `Segre.Kronecker.recovered_radical` bounds the dimension of the radical of the recovered restriction.
+* `Segre.Kronecker.stable_space` recovers the same indices and subspace on a family with fixed restriction.
+* `Segre.Kronecker.balanced_congruence` deduces input congruence for pairs agreeing on that subspace.
+* `Segre.Kronecker.generic_nullity` bounds nullity generically along a polynomial curve.
+* `Segre.Kronecker.curve_defects` controls all bounded row defects simultaneously along a curve.
+* `Segre.Kronecker.balanced_limit` places an affine space of completions in the ordered closure.
+* `Segre.Kronecker.balanced_embedding` transports the criterion along any embedding.
+* `Segre.Kronecker.lift_completion` lifts an ordered limit through a fixed restriction map.
+* `Segre.Kronecker.balanced_cut` proves the balanced criterion for a limit of residual pullbacks.
+* `Segre.Kronecker.join_limit` preserves ordered limits under orthogonal sum.
+* `Segre.Kronecker.append_limit` lifts an ordered limit through a common list of blocks.
+* `Segre.Kronecker.comap_exact` computes codimension under a surjective map and bounds it in general.
+* `Segre.Kronecker.lift_plane` lifts a plane in a residual to a restriction of the full pair.
+* `Segre.Kronecker.Presents.transfer` compares two classes by a cut of the target residual.
+* `Segre.Kronecker.balance_pair` balances a sublist while keeping the residual.
+* `Segre.Kronecker.isotropic_line` finds an isotropic line on a complex space of dimension at least two.
+* `Segre.Kronecker.ker_to_line` finds an isotropic vector in a repeated eigenspace.
+* `Segre.Kronecker.isotropic_root` locates an isotropic direction at a multiple determinant root.
+* `Segre.Kronecker.regular_slice` splits off the radical on the orthogonal hyperplane.
+* `Segre.Kronecker.radical_factor` factors the restricted pair through a complement.
+* `Segre.Kronecker.eigenline_reduction` reduces a pencil along an isotropic eigenline.
+* `Segre.Kronecker.tiny_unique` chooses a residual representative and proves uniqueness in size zero or one.
+* `Segre.Kronecker.raise_index` trades a repeated root for the increment of a single index.
+* `Segre.Kronecker.nonsimple_below` specializes a unique small residual to every nonsimple extension.
+* `Segre.Kronecker.orthogonal_radical_bound` bounds an orthogonal subspace enlarged by the radical.
+* `Segre.Kronecker.radical_inside` places a nonzero radical vector inside a prescribed subspace.
+* `Segre.Kronecker.support_in_flag` bounds distinct roots by independent eigenvectors in one subspace.
+* `Segre.Kronecker.rank_size_flag` finds an orthogonal flag in a restriction of normal-rank size.
+* `Segre.Kronecker.compression_support` bounds the determinant support of each regular compression.
+* `Segre.Kronecker.elementary_support` specializes coincidence patterns of unordered tuples.
+* `Segre.Kronecker.law_ratio_limit` tests ratios on a family of laws where the denominator is nonzero.
+* `Segre.Kronecker.support_limit` passes determinant support bounds to arbitrary limits.
+* `Segre.Kronecker.support_lower` proves that all regular compression bounds define closed lower sets.
+* `Segre.Kronecker.support_obstruction` obstructs specialization by a single regular compression.
+* `Segre.Kronecker.trim_node` exhibits a regular hyperplane of each singular block with prescribed roots.
+* `Segre.Kronecker.translated_trim` moves the roots of a block independently of the other summands.
+* `Segre.Kronecker.ShowsRoots.sum` keeps the union of two sets of roots and chooses disjoint nodes.
+* `Segre.Kronecker.extend_compression` extends a compression through a singular block.
+* `Segre.Kronecker.witness_compression` realizes the residual roots and one extra root per unit of index sum.
+* `Segre.Kronecker.no_growth_simple` excludes residual growth with a simple target spectrum.
+* `Segre.Kronecker.tiny_raise_iff` decides when a single singular index can be raised upstairs.
+* `Segre.Kronecker.FactorsOn.kernel` bounds the kernel of a factored restriction by its codimension.
+* `Segre.Kronecker.FactorsOn.full` proves that a regular restriction of maximal size retains the entire residual.
+* `Segre.Kronecker.FactorsOn.away` locates eigenvectors at additional roots in the kernel.
+* `Segre.Kronecker.FactorsOn.support` bounds the number of extra roots and preserves the original support.
+* `Segre.Kronecker.pullback_factor` factors a restriction on the inverse image of the recovered space.
+* `Segre.Kronecker.Equivalent.root_count` makes the residual support count independent of the regular chart.
+* `Segre.Kronecker.Presents.sharp_support` bounds the determinant support of every restriction over one orbit.
+* `Segre.Kronecker.Presents.support_iff` attains the sharp bound with one explicit restriction.
+* `Segre.Kronecker.Presents.in_chart` normalizes the residual without changing the class.
+* `Segre.Kronecker.max_roots_le` computes the maximum number of roots from the singular indices and residual.
+* `Segre.Kronecker.root_closed` proves closedness of lexicographic bounds on normal rank and root count.
+* `Segre.Kronecker.root_loss` bounds the loss of distinct residual roots at fixed normal rank.
+* `Segre.Kronecker.simple_iff_top` identifies a greatest regular class by its simple spectrum.
+* `Segre.Kronecker.raise_record_iff` tests one index increase for an arbitrary residual.
+* `Segre.Kronecker.dependent_below_raised` places the dependent class below the unique raised class.
+* `Segre.Kronecker.RankLabel.Marks.mem` locates each label in the union of the two index loci.
+* `Segre.Kronecker.RankLabel.Marks.le_iff` compares marked classes by their labels.
+* `Segre.Kronecker.RankLabel.Marks.unique` proves uniqueness of every realized label.
+* `Segre.Kronecker.RankLabel.diagram_on` transports the comparison table to the algebra quotient.
+* `Segre.Kronecker.Fits.pair_lists` recovers both possible lists at feasible joint ranks.
+* `Segre.Kronecker.Fits.four_diagram` identifies the four classes at residual bound two.
+* `Segre.Kronecker.Fits.seven_diagram` identifies the seven classes at residual bound three.
+* `Segre.Kronecker.equalRankOrder` identifies the equal-rank order by padding a regular pencil.
+* `Segre.Kronecker.Fits.no_edges` excludes internal covers at residual bound zero or one.
+* `Segre.Kronecker.rank_ambient_edges` counts the ambient covers at fixed joint ranks.
+* `Segre.Kronecker.exact_pair_lists` lists the two possibilities at ranks two and three with free active dimension.
+* `Segre.Kronecker.RankLabel.exact_diagram` removes precisely the dependent label at exact small rank.
+* `Segre.Kronecker.exact_two_diagram` realizes the three exact rank two vertices.
+* `Segre.Kronecker.exact_three_diagram` realizes the six exact rank three vertices.
+* `Segre.Kronecker.exact_ambient_edges` counts all covers in the finite exact-rank levels.
+* `Segre.Kronecker.Listed.move` transports an executable listing across an order isomorphism.
+* `Segre.Kronecker.rank_sizes` checks the sizes of the seven tables.
+* `Segre.Kronecker.regular_listed` lists the regular binary and ternary orders.
+* `Segre.Kronecker.joint_listed` selects the correct table for both ranks.
+* `Segre.Kronecker.exact_listed` selects the correct table for exact normal rank.
+* `Segre.Kronecker.Listed.correct` certifies counts, ambient edges and paths on a class space.
+* `Segre.Kronecker.RankReport.graph_iff` tests finiteness using the count report.
+* `Segre.Kronecker.rankQuery_correct` certifies the returned normal-rank table on the actual classes.
+* `Segre.Kronecker.NamedTable.correct` keeps a specified interpretation of the keys throughout the proof.
+* `Segre.Kronecker.RankLabel.named` matches printed names to the two-list classification.
+* `Segre.Kronecker.equal_named` proves the meaning of each padded regular key.
+* `Segre.Kronecker.joint_named` identifies the keys at all finite joint ranks.
+* `Segre.Kronecker.rankQuery_certificate` certifies the names and order together for every normal-rank result.
+* `Segre.Kronecker.readRank_diagram` recovers the labelled table from the strings sent to the printer.
+* `Segre.Kronecker.rankFamily_iso_iff` classifies all finite rank orders up to isomorphism by cardinality.
+
+The statements and the correspondence with the manuscript are in STATEMENTS.md and README.md.
+-/

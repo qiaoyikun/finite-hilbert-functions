@@ -1,0 +1,112 @@
+\section{Two ternary families and the orbit dimensions}\label{sec:higher}
+
+\subsection{One relation through degree three}\label{subsec:quadrics}
+
+\begin{proposition}\label{ter:prop-full-cubic-endpoint}
+The seven classes for $(1,3,5,7)$ form the chain
+\[
+ E_3\longrightarrow E_{2,1}\longrightarrow E_{2,0}
+ \longrightarrow E_{1,3}\longrightarrow E_{1,2}
+ \longrightarrow E_{1,1}\longrightarrow E_{1,0}.
+\]
+\end{proposition}
+
+\begin{proof}
+A lift $q+f$ of the unique quadratic relation has three independent
+linear multiples, accounting for the entire cubic kernel. Thus it generates
+the ideal in the truncation through degree three. Write $q=\sum_{i=1}^r x_i^2$.
+Quadratic changes of the $x_i$ add arbitrary cubics in $(x_1,\ldots,x_r)$
+to $f$. The residual form $\bar f$ on the radical of $q$ is intrinsic
+up to coordinates and scale, since changing the lift adds a multiple of
+$q$ and every linear equivalence preserves the radical. All changes on
+the radical are available. Thus $E_{r,j}$ is specified by $r$ and the
+number $j$ of distinct linear factors of $\bar f$, with $j=0$ for zero.
+For $r=3$ we omit the second index. Transitivity on triples of points of
+$\PP^1$ gives the list.
+
+At fixed rank, colliding roots and scaling to zero give the indicated
+arrows. To reach $E_{2,1}$ take $x^2+y^2+t z^2+z^3$ as $t\to0$.
+To reach $E_{1,3}$ from $E_{2,0}$ take $x^2+t y^2+yz(y-z)$.
+In both families the kernel dimension stays constant. These arrows
+already order all seven classes.
+\end{proof}
+
+\subsection{A full quadratic layer and a one-dimensional tail}\label{subsec:ternarychain}
+
+\begin{proposition}\label{gen:chain-finite}
+For $H=(1,3,6,1^{[s]})$, $s\ge2$, there are ten classes. The diagram shows the covers.
+\begin{center}
+\begin{tikzpicture}[x=1.7cm,y=.57cm,inner sep=2pt,>=stealth]
+\foreach \n/\a/\b/\x/\y in {s/S/1/0/0,a/S/0/1/1,b/D/1/1/-1,c/D/0/2/1,
+  d/T/2/2/-1,e/T/1/3/0,f/T/0/4/1,g/O/2/4/-1,h/O/1/5/0,i/O/0/6/0}
+  \node (\n) at (\x,\y) {$\a_{\b}$};
+\foreach \i/\j in {s/a,s/b,a/c,a/d,b/c,b/d,c/e,d/e,e/f,e/g,f/h,g/h,h/i}
+  \draw[->,preaction={draw=white,line width=2.6pt,-}] (\i) -- (\j);
+\end{tikzpicture}
+\end{center}
+\end{proposition}
+
+\begin{proof}
+The proof of \cite[Lemma~13.3, (13.1)]{hilbertModalityOne2026}
+gives a cover by ten labels. We check necessity of the transformations
+as well, to separate the labels and compute their closures.
+Put $e=s+2$ and choose $x$ with $x^e\ne0$, possible by polarization.
+Then $x^3,\ldots,x^e$ span $\m^3$ and are independent by their orders.
+The cubic product in the associated graded ring is a cube $\ell^3$
+since its product with the nonzero linear map from degree three to
+degree four is symmetric in all four arguments. Lift $E=\ker\ell$
+so that $x^2E=0$, using $x^2\m^2=\m^4$. Multiplying by $x$ now gives
+\[
+ xuv=B(u,v)x^e,\qquad uvw=C(u,v,w)x^e\qquad (u,v,w\in E).
+\]
+Indeed both products belong to the kernel of $x$ on $\m^3$.
+Conversely, all symmetric pairs occur. Keep the monomials of degree
+at most two and $x^3,\ldots,x^e$ as a basis, prescribing these cubic
+products and setting every word of length at least four involving $E$
+to zero. This is consistent since $x^e\m=0$.
+
+For $x'=ax+\tau$ and $u'=Pu$ modulo $\m^2$, with $a\ne0$,
+$\tau\in E$ and $P\in\GL(E)$, the transformation is
+\[
+ C'=a^{-e}P^*C,\qquad B'=a^{-e}P^*(aB+C(\tau,-,-)).
+\]
+Indeed $(x')^2u'=0$ forces the pure $x$ correction in $u'$ to start
+in order $e-2$, with coefficient
+$-a^{-2}(2aB(\tau,Pu)+C(\tau,\tau,Pu))$.
+That term alone suffices. Corrections in the other two products vanish
+since $2e-3>e$. These formulas also compute closures in the space of
+pairs. Near any given ideal one can keep $x$ fixed, frame $E$ locally
+and subtract multiples of $x^2,\dots,x^{e-2}$ to kill $x^2E$.
+These operations are regular by constant rank, and the converse table
+is polynomial in the pair.
+
+Use coordinates $Y,Z$ on $E$. The letters $S,D,T,O$ denote cubics
+with three, two, one or zero distinct factors, taking $O$ to mean zero.
+Translations remove from $B$ the polar space of $C$.
+For $S,D$ this space has dimension two, and the subscript records
+whether the remaining class is zero or nonzero. Indeed $a=t^3$,
+$P=t^e I$ fix $C$ and multiply $B$ by $t^{3-e}$. For $T$ normalize
+$C=Y^3$. Modulo $Y^2$ the triangular changes preserving the line
+$\C Y$ give $B=Z^2,YZ,0$ for subscripts $2,1,0$, respectively,
+distinguished by restriction to $\ker Y$ and then by vanishing modulo
+$Y^2$. For $O$ use $\rank B$. These are ten distinct classes.
+
+Within each letter the subscripts descend by specialization, using
+$YZ+t Z^2$ for $T_2\to T_1$. For changes of letter the following
+pairs give the remaining covers as $t\to0$.
+\[
+\begin{array}{c|cc@{\qquad}c|cc}
+ & C & B && C & B\\ \hline
+ S_i\to D_i & Z(Y^2+tZ^2)&i Z^2 &
+ S_0\to T_2 &Y^3+tZ^3&Z^2\\
+ D_1\to T_2 &Y^2(Y+tZ)&Z^2&
+ D_0\to T_1 &Y^2(Y+tZ)&YZ\\
+ T_1\to O_2 & tY^3&YZ&
+ T_0\to O_1 & tY^3&Y^2
+\end{array}
+\]
+Finally, the dimensions of the pair orbits are $7,6,5,4,3,2,0$
+by columns. Indeed the cubic contributes $4,3,2,0$ for $S,D,T,O$
+and the choices of $B$ have the dimensions just described.
+Distinct orbits of equal dimension cannot specialize to each other.
+\end{proof}

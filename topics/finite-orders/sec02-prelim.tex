@@ -1,0 +1,68 @@
+\section{The degeneration order}\label{sec:prelim}
+
+On $\C^{\sum_{i>0}h_i}$ let $\mathcal L_H$ be the commutative
+associative nilpotent products with $\dim\m^j=\sum_{i\ge j}h_i$.
+These rank conditions are locally closed. Adjoining $1$ identifies
+basis-change orbits with $X(H)$. Order them by $A\succeq B$ if
+$O_B\subseteq\overline{O_A}$ in the Zariski topology, writing
+$A\to B$ for a cover. Even in the full space of products, intermediate
+laws retain $H$. The rank of each word map $\m^{\otimes j}\to\m$
+can only fall under specialization and agrees at the endpoints.
+Each proper boundary has smaller dimension than its orbit, so a
+strict chain has length at most the drop in dimension.
+The modality, used in \S\ref{sec:counting}, is the maximum of
+$\dim U_j-j$ over nonempty strata $U_j$ of $j$-dimensional orbits.
+
+\paragraph{Chain lengths.}
+In Proposition~\ref{thm:pencils} maximal paths have length four
+through $O_7$ and five otherwise. Elsewhere count levels from zero
+at the bottom, adding one per upward edge. In F4 use $e+2-i,e+1-i$
+on $U_i,V_i$ and $2a+1-r-k$ on $(r,k)$. In F10 start at $0,\ldots,5$
+in the last layer and add one per step back along matching labels.
+The ranks of maximal vertices give $L(H)$. A grading here increases
+by one on each upward cover and need not be constant on maximal
+vertices. In Figure~\ref{fig:row9}, $R_2$ has rank six and $S_1$
+has rank five.
+
+\paragraph{Presentations.}
+For the field take $n=0$ and $Y_H$ to be a point. Otherwise lift a basis of
+$V=\m/\m^2$ to write $A=T/J$ with $T=\C[x_1,\ldots,x_n]/(x_1,\ldots,x_n)^{e+1}$,
+$n=h_1$, $\mathfrak n=(x_1,\ldots,x_n)T$ and $J\subseteq\mathfrak n^2$.
+The ideal condition and the dimensions of $J\cap\mathfrak n^i$ define
+a locally closed Grassmannian locus $Y_H$. Isomorphisms lift to
+substitutions in $\Aut(T)$ with invertible linear part. Indeed lift the
+generator images arbitrarily. The resulting substitution is invertible
+on each graded piece, hence on $T$.
+
+\begin{lemma}[Computing closures in coordinates]\label{lem:slice}
+The orders on $\mathcal L_H$ and $Y_H$ agree on classes.
+In any regular family admitting a local section up to isomorphism
+near a law of $B$, $A\succeq B$ iff some parameter of $B$ lies
+in the closure of the parameters of $A$.
+\end{lemma}
+\begin{proof}
+Use continuity in one direction and apply the section near the limit
+in the other. Near a law fix generators modulo $\m^2$ and take the
+kernel of word evaluation. Near an ideal fix a quotient basis of
+words and compute their products. Both are regular by constant-rank
+elimination. For projective markings with closed incidence, take
+closures upstairs and project by properness.
+\end{proof}
+
+\paragraph{Orbit dimensions.}
+For $d=\dim\m$ and $r_A=\dim\operatorname{Der}_{\C}(A,A)$
+the orbit dimensions in $\mathcal L_H$ and $Y_H$ are
+$d^2-r_A$ and $p(A)=nd-r_A$. Differentiating a minimal vanishing
+power shows that derivations preserve $\m$. At an isomorphism $g$
+the lifts over the dual numbers are exactly $g(1+\epsilon D)$ with
+$D$ a derivation. Thus the orbit map has rank $d^2-r_A$, equal in
+characteristic zero to the dimension of its image. Its fibres are
+translates of $\Aut(A)$, so $\dim\Aut(A)=r_A$. The open set of
+generators in $\m^n$ maps onto the presentation orbit. Two tuples
+give the same kernel precisely when a unique automorphism carries
+one to the other. Thus its fibres also have dimension $r_A$.
+In particular dimension drops agree.
+
+A single representative per class need not detect closures.
+When reduction in a word basis never lowers degree, words of
+length at least $i$ span $\m^i$.

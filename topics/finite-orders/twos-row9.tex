@@ -1,0 +1,164 @@
+\subsection{A single two followed by ones}
+
+\begin{proposition}\label{rem:twos-binary-count}
+All $H=(1,3,2,1^{[s]})$ with $s\ge1$ have the same eighteen-element
+poset, shown in Figure~\ref{fig:row9}.
+\end{proposition}
+
+\begin{proof}
+We put the two cubic types of \cite[\S10.1, Lemma~10.3]{hilbertModalityOne2026}
+in a common family so that the passage between them is visible.
+Choose $x$ with $X=x^e\ne0$ by polarization. The powers
+$x^3,\ldots,x^e$ form a basis of $\m^3$ by their orders.
+Lift $E=\ker(x^2:V\to G_3)$ and a generator $w$ of
+$\ker(x:G_2\to G_3)$. Adjust $w$ by $\m^3$ to get $xw=0$,
+then the lifts of $v\in E$ by $\m^2$ to get $xv=a(v)w$.
+Thus $x^2E=0$. Since $x$ kills $w\m\subset\m^3$, we obtain
+\begin{equation}\label{eq:row9}
+ xv=a(v)w,\quad wv=p(v)X,\quad
+ uv=Q(u,v)w+a(u)p(v)x^{e-1}+T(u,v)X .
+\end{equation}
+Indeed $x(uv)=a(u)p(v)X$. Here $a,p\in E^*$,
+$Q,T\in\Sym^2 E^*$, $(a,Q)\ne0$ and $a\otimes p,Q\otimes p$
+are symmetric, by surjectivity in degree two and associativity.
+
+Conversely these conditions suffice. Use $1,x,\ldots,x^e,w$ and a basis
+of $E$, with truncated powers, \eqref{eq:row9} and other products zero.
+The only mixed triples to check are $xuv$ and $uvv'$,
+which give the two symmetry conditions. Since $(a,Q)\ne0$,
+$w\in\m^2$, and $\m^j=\langle x^j,\ldots,x^e\rangle$ for $j\ge3$.
+These tables compute specializations as well. Locally on the ideal
+stratum keep $x$ fixed, choose frames for the two kernels and lift by
+solving the preceding constant-rank systems. The resulting parameters
+are regular. In the reverse direction the tables give ideals regularly
+by taking the kernel of evaluation on the generators. Thus closure
+can be tested on the parameter sets for the individual classes.
+
+\emph{Fourteen classes with $p=0$.}
+This locus is intrinsic since $\Soc A\cap\m^2$ has dimension two here
+and one elsewhere, by testing $w,X$ in the kernel of $x$.
+The cubic is a cube, so $E$ is intrinsic. For $x'=\alpha x+\tau$,
+$v'=Pv$ modulo $\m^2$ and $w'=l w+\zeta X$, the transformations are
+\[
+ lQ'=P^*Q,\qquad la'=P^*(\alpha a+Q(\tau,-)),\qquad
+ \alpha^e T'=P^*T-\zeta Q'.
+\]
+Indeed $(x')^2v'=0$ forces the pure $x$ correction in $v'$ to have
+order at least $e-1$, leaving $u'v'=(Pu)(Pv)$.
+Conversely, take $x'=\alpha x+\tau$ and add
+$\alpha^{-1}(\zeta a'(v)-T(\tau,Pv))x^{e-1}$ to $Pv$.
+This realizes every choice of $\alpha,l\ne0$, $\tau\in E$,
+$P\in\GL(E)$ and $\zeta\in\C$.
+
+Use dual coordinates $Y,Z$ on $E$ and identify forms with polynomials.
+The following entries list $T$ in the order of the subscripts.
+\[
+\begin{array}{c|cc|l}
+ \text{classes} & Q & a & T\\ \hline
+ R_2,R_1,R_0 & YZ &0&Y^2+Z^2,\ Y^2,\ 0\\
+ A_2,A_1,A_0 & Y^2& Z & Z^2,\ YZ,\ 0\\
+ B_2,B_1,B_0 & Y^2& 0 & Z^2,\ YZ,\ 0\\
+ C_g,C_t,C_h,C_a,C_0 & 0 & Y &Y^2+Z^2,\ YZ,\ Z^2,\ Y^2,\ 0
+\end{array}
+\]
+For rank two, remove $a$ and the cross term of $T$. Independent
+scalings and exchange of the axes leave the number of isotropic lines
+of $Q$ on which $T$ is nonzero. For rank one, remove the $Y$ component
+of $a$ and the $Y^2$ term of $T$. Whether $a|_{\ker Q}$ vanishes
+distinguishes $B$ from $A$. The substitutions
+$Z\mapsto dY+cZ$, $c\ne0$, with $l=1$, $\alpha=c^{-1}$ and a suitable
+$\tau$, send $(T_{22},T_{12})$ to
+$(c^{e+2}T_{22},c^{e+1}(T_{12}+dT_{22}))$. This gives the three
+types, separated by the restrictions to $\ker Q\times\ker Q$ and
+$\ker Q\times E$. For $Q=0$ all triangular changes preserving $\C a$
+are available. A shear clears the cross term if $T_{22}\ne0$ and
+clears $T_{11}$ if $T_{22}=0\ne T_{12}$. After scaling, rank and
+vanishing on $\ker a\times\ker a$ distinguish the five entries.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=2.75cm,y=-1.08cm,inner sep=2pt,
+  edge9/.style={->,>=stealth,draw=black!75,semithick,
+  preaction={draw=white,line width=2.9pt,-}}]
+ \foreach \n/\i/\j/\x/\y in {
+ R2/R/2/1.1/0,
+ R1/R/1/0.48/1,A2/A/2/1.63/1,S1/S/1/3.28/1,
+ R0/R/0/0/2,A1/A/1/1/2,B2/B/2/2/2,D1/D/1/3/2,S0/S/0/4/2,
+ A0/A/0/0.42/3,Cg/C/g/1.54/3,B1/B/1/2.61/3,D0/D/0/3.65/3,
+ Ch/C/h/0.85/4,B0/B/0/1.94/4,Ct/C/t/3.08/4,
+ Ca/C/a/1.94/5,C0/C/0/1.94/6}
+   \node (\n) at (\x,\y) {$\i_{\j}$};
+ \foreach \i/\j in {R2/R1,R2/A2,R1/R0,R1/A1,A2/A1,A2/B2,
+ S1/B2,S1/D1,S1/S0,R0/A0,R0/Cg,A1/A0,A1/Cg,A1/B1,
+ B2/Cg,B2/B1,D1/Cg,D1/D0,S0/B1,S0/D0,
+ A0/Ch,A0/B0,Cg/Ch,Cg/Ct,B1/B0,B1/Ct,D0/Ct,
+ Ch/Ca,B0/Ca,Ct/Ca,Ca/C0}
+   \draw[edge9] (\i) -- (\j);
+\end{tikzpicture}
+\caption{The degeneration order for $(1,3,2,1^{[s]})$, $s\ge1$.
+The closures of $R_2,S_1$ have 14 and 12 classes and 23 and 18 covers,
+respectively. They meet in the irreducible closure of $B_2$, with
+eight classes and ten covers.}\label{fig:row9}
+\end{figure}
+
+\emph{Four classes with $p\ne0$.}
+Symmetry gives $p=\rho Y$, $a=bY$, $Q=dY^2$ with $\rho\ne0$.
+For $y,z$ dual to $Y,Z$, adding multiples of $w$ to $y,z$ kills
+$T(y,E)$. Normalize $z^2=\epsilon X$, $\epsilon=0,1$.
+Then $xz=yz=0$ and the subscript $\epsilon$ is intrinsic since the
+socle is spanned by $X$ and, only for $\epsilon=0$, by $z$ as well.
+Indeed $w$ detects the $y$ component, and $x$ then detects the
+powers below $X$.
+
+For $e=3$ the cubic on $\langle x,y\rangle$ is
+$u^3+3b\rho uv^2+d\rho v^3$. It has two essential variables,
+so multiplication pairs this plane perfectly with $G_2$ into $\C X$.
+Thus the cubic determines the products in $G_2$ by contraction.
+Any correction $F$ to these products in $\C X$ can be killed by
+adding to each lift $v$ the vector in $G_2$ representing
+$-F(v,-)/2$ under this pairing. This preserves the products with $z$.
+By root multiplicities the two possibilities are $D_\epsilon$ for
+$d^2+4b^3\rho=0$ and $S_\epsilon$ otherwise.
+
+For $e\ge4$ the cubic is a cube. Here $D_\epsilon$ means $d=0$ and
+$S_\epsilon$ means $d\ne0$, distinguished by the rank of the map
+$\Sym^2 E\to G_2$. In the first case scale $y$ to give $y^2=x^{e-1}$
+and take $w=xy$. In the second case replace $x$ by $x'=x-(b/d)y$.
+Now $x'y=-(b^2\rho/d)x^{e-1}$, so adding a combination of
+$(x')^{e-2},(x')^{e-1}$ to $y$ gives $x'y'=0$.
+The cube remains $d\rho X$, since mixed words of length at least
+four vanish and $3(e-2)>e$. Scale to $(y')^3=X=(x')^e$ and take
+$w'=(y')^2$. These reductions give one class for each label.
+
+\emph{The covers.}
+For $p=0$ the following closed conditions describe the entire closures
+relative to $(a,Q)\ne0$. In each row a line $L\subset E$ is existentially
+quantified. Write $q_L$ for $Q(L,E)=0$, $t_L$ for $T(L,E)=0$,
+and $t_{LL}$ for $T(L,L)=0$.
+\[
+\begin{array}{c|l@{\qquad}c|l}
+ R_2 & \text{all} & C_g & Q=0\\
+ R_1 & Q(L,L)=0,\ t_{LL} & C_t & Q=0,\ a(L)=0,\ t_{LL}\\
+ R_0 & \dim\langle Q,T\rangle\le1 & C_h & Q=0,\ t_L\\
+ A_2 & q_L & C_a & Q=0,\ a(L)=0,\ t_L\\
+ A_1 & q_L,\ t_{LL} & C_0 & Q=T=0\\
+ A_0 & q_L,\ t_L & B_i & \text{conditions of }A_i
+                       \text{ with }a(L)=0
+\end{array}
+\]
+Indeed each incidence condition is linear of constant rank over
+$\PP(E)$, hence has irreducible closed image by projectivity,
+after restriction to our open set. The $R_0$ locus is the irreducible
+rank-at-most-one matrix locus. In each case the indicated class is
+dense by the normal forms, taking generic coefficients.
+
+For $S_\epsilon,D_\epsilon$ allow $\rho=0$ in the aligned expressions
+$p=\rho Y$, $a=bY$, $Q=dY^2$, retaining $T|_{\ker Y\times\ker Y}=0$
+only for subscript zero. For $D$ impose also $d^2+4b^3\rho=0$
+when $e=3$, or $d=0$ when $e\ge4$. These conditions are independent
+of the scale of $Y$ and again have closed irreducible image by projection
+from the incidence over $\PP(E^*)$. Indeed in the cubic equation case
+$b\ne0$ and one solves for $\rho$. The named class is open dense in
+each image. In particular the $D$ boundary at $\rho=0$ always has $Q=0$.
+Comparing these closed sets gives precisely Figure~\ref{fig:row9}.
+\end{proof}

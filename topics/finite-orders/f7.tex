@@ -1,0 +1,116 @@
+\subsection{A pencil of cubic relations (F7)}\label{bin:f7}
+
+\begin{proposition}\label{prop:f7}
+Let $H=(1,2,3,2,1^{[s]})$, $e=3+s$, with $e=5$ or $e\ge7$.
+There are thirteen classes for $e=5$ and fourteen for $e\ge7$.
+For $e=5$ omit $D'$ and the two dashed arrows.
+\begin{center}
+\begin{tikzpicture}[x=2.25cm,y=-.98cm,inner sep=2pt,
+  fseven/.style={->,>=stealth,draw=black!85,
+  preaction={draw=white,line width=2.6pt,-}}]
+ \foreach \n/\lab/\x/\y in {
+  a/O_*/0/0,b/C_*/-1.62/1,d/R_*/-.10/1,c/O_+/1.58/1,
+  e/D_*/-2.18/2,f/C_+/-.78/2,h/R_+/.65/2,g/O_0/2.12/2,
+  i/D'/-2.18/3,j/D_w/-.78/3,k/C_0/.65/3,l/R_0/2.12/3,
+  m/D_v/0/4,n/D_0/0/5}
+    \node (\n) at (\x,\y) {$\lab$};
+ \foreach \i/\j in {a/b,a/c,a/d,b/e,b/f,d/e,d/h,c/f,c/g,c/h,
+                     e/j,f/j,f/k,g/j,g/k,g/l,h/l,h/j,j/m,k/m,l/m,m/n}
+    \draw[fseven] (\i) -- (\j);
+ \draw[fseven,dashed] (e) -- (i);
+ \draw[fseven,dashed] (i) -- (m);
+\end{tikzpicture}
+\end{center}
+\end{proposition}
+
+\begin{proof}
+\emph{Coordinates.}
+We put the four leading types of \cite[\S6.1, pp.~29--30]{hilbertModalityOne2026}
+in one family so as to compare their boundaries.
+Choose $x$ with $x^e\ne0$ and take $y$ on the intrinsic line
+from the start of \S\ref{sec:binary}, with $b=4$ there.
+Since $x^3y\in\m^5$, subtract a polynomial of order at least two from
+$y$ to get $x^3y=0$. Put $X=x^e$. Take $r$ lifting a generator of the kernel of
+$x:\m^3/\m^4\to\m^4/\m^5$. Then $x^3,r$ are independent modulo
+$\m^4$, and we can arrange $xr=0$ since $x\m^4=\m^5$. Then $yr=dX$, since $x$ kills $yr$.
+Multiplying the three mixed cubics by $x$ in turn gives
+\begin{equation}\label{eq:f7}
+ \begin{aligned}
+ x^2y&=a r+uX,\\
+ xy^2&=b r+ad x^{e-1}+vX,\\
+ y^3&=c r+bd x^{e-1}+wX .
+ \end{aligned}
+\end{equation}
+Here $Q=(a,b,c)\ne0$ by generation. Conversely
+keep all words through degree two, $x^3,\ldots,x^e$ and $r$.
+The mixed quartics in order of increasing $y$-exponent are
+$(0,ad,bd,cd)X$, and every higher mixed word vanishes. These
+rules agree with every multiple of \eqref{eq:f7} by $x,y$ and
+with $xr=0$, $yr=dX$, so the two multiplication operators commute.
+Since $1$ generates this space under them, it is a quotient with
+the asserted basis and powers. All choices are regular locally by
+Lemma~\ref{lem:slice}.
+
+\emph{Orbit tests.}
+The tangent changes $x'=Ax+By$, $y'=Cy$ modulo $\m^2$, $AC\ne0$,
+act on $[a:b:c]$ by triangular congruence of
+$\left(\begin{smallmatrix}a&b\\ b&c\end{smallmatrix}\right)$.
+They all lift by correcting $y'$ as above. Completing the square gives
+\[
+\begin{array}{c|cccc}
+ &O&C&R&D\\ \hline
+ \text{condition}&c(ac-b^2)\ne0& c\ne0,\ ac=b^2&c=0,\ b\ne0&b=c=0\\
+ Q\text{ after normalization}&(1,0,1)&(0,0,1)&(0,1,0)&(1,0,0).
+\end{array}
+\]
+Since $\ker(x|_{\m^3})=\langle r,X\rangle$, we have $d=0$ exactly
+when $\dim(\Soc A\cap\m^3)=2$. In every case $y\mapsto y+t x^{e-2}$
+varies $u$ freely and $r\mapsto r+tX$ translates $(u,v,w)$ along $Q$.
+
+For $d=0$, this socle plane fixes $r$ up to scale and addition of $X$.
+Mixed quartics vanish, and $(x')^3y'=0$ forces the pure $x$ correction
+of $y'$ to start at degree $e-2$, affecting only $u$. Thus $(v,w)$
+modulo $(b,c)$ transforms by the same triangular rule as $(b,c)$
+up to scale. For $O,C,R$ the test is
+therefore $cv-bw\ne0$ (subscript $+$) or $cv-bw=0$ (subscript $0$).
+Common scaling of the generators has weight $3-e$ on the residual
+coefficient. For $D$, the shear $x\mapsto x+By$ sends $v$ to $v+Bw$.
+The three classes $D_w,D_v,D_0$ correspond respectively to
+$w\ne0$, $w=0\ne v$, and $w=v=0$.
+
+When $d\ne0$, common scaling normalizes the nonzero mixed quartic
+coefficient after fixing $Q$, since $4-e\ne0$.
+Add to $x$ a multiple of $y^2$ in types $O,C$, of $xy$ in $R$
+or of $x^2$ in $D$. For a multiple $t$ this adds
+$tcd,tbd,(2-e)td$ to $v$ in the respective cases and preserves $w$.
+In the last case one must also expand the term $d(x')^{e-1}$.
+For $c\ne0$ the freedom in $r$ removes $w$, and in type $R$
+the change $y\mapsto y+txy$ adds $3tbd$ to $w$. This gives one
+class $L_*$ for each $L=O,C,R$.
+
+In type $D$ take $a=1$. For $e\ge7$ the pure correction in $y'$
+starts in degree $e-3$ or higher by $(x')^3y'=0$. Hence
+$(y')^3=C^3wX$, since $xy^3=y^4=0$ and $3(e-3)>e$.
+The weights of $d,w$ under diagonal changes are $(2-e,2)$ and
+$(-e,3)$, with determinant $6-e$. This gives $D_*$ for $w\ne0$
+and $D'$ for $w=0$. At $e=5$ the change
+\[
+ x'=x+By,\qquad y'=y-3Bd\,x^2
+\]
+gives $(x')^3y'=0$ and $(y')^3=(w-9Bd^2)X$.
+Thus $D_*$ comprises the entire $d\ne0$ fibre at $D$.
+
+\emph{Closures.}
+Over the projective plane of $Q$ the open type $O$ specializes to
+$C,R$, both specializing to $D$. In the $d\ne0$ part, all other
+coordinates are free except for $D'$ and the complementary open
+condition at $D$. Passing to $d=0$ therefore gives all classes over
+the corresponding base closures, with $w=0$ retained for $D'$.
+For $d=0$ the only extra boundary calculation concerns $cv=bw$.
+At $D$, the closure from $O_0$ allows every $(v,w)$, since
+$cv-bw=0$ is irreducible and $O$ is open dense on it.
+From $C_0$ it requires $w=0$, as $c=b^2/a$ near $D$ gives
+$w=bv/a$ on $C_0$. From $R_0$ it again requires $w=0$.
+Every $v$ occurs in both limits. These conditions give the diagram
+after removing transitive arrows.
+\end{proof}

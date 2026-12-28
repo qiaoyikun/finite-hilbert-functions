@@ -1,0 +1,284 @@
+\section{Parameters and infinite diagrams}\label{sec:parameters}
+
+Again let $D=\dim\m$. For the rest of the paper fix a countable
+subfield $k\subset\C$ and put $\Gamma_k=\Aut(\C/k)$. Other subfields
+$L\subseteq\C$ may have arbitrary cardinality.
+Write $\bar L$ for algebraic closure in $\C$ and $d_k(A)$ for the
+least $r$ allowing a form over $\overline{k(t_1,\ldots,t_r)}$
+for some $t_1,\ldots,t_r\in\C$. Field automorphisms act on
+representatives by applying them to all coefficients. A complete
+invariant takes the same value on two laws exactly when the laws
+are isomorphic. We call its values codes for the classes.
+
+Existence of a constructible code for an orbit relation also follows
+from Poizat's elimination of imaginaries \cite[Theorem~7.1]{Marker}.
+We give a construction using finitely many tables per class.
+
+\begin{theorem}\label{thm:parameters}
+There is a complete $\Aut(\C)$-equivariant invariant
+$c:\mathcal L_H\to\C^N$ with constructible graph. If the locus of
+$j$-dimensional orbits has dimension $j+s$, its image has dimension $s$. On it $d_k(A)=\operatorname{trdeg}_k k(c(A))$
+takes exactly the values $0,\ldots,s$. For $s>0$ countably infinitely many
+classes have value zero and $|\C|$ have each positive value.
+
+For $X(H)\ne\varnothing$ the modality $\mu=\max s$ equals
+$\max d_k$. There are $\mu$ rational linear combinations of $c$ with
+uniformly finite fibres on classes. For each $r$, $\mu=r$ exactly
+when the classes with $d_k=r$ form a finite nonempty union of
+$\Gamma_k$-orbits.
+\end{theorem}
+\begin{proof}
+\emph{Selecting finitely many representatives.}
+A decreasing sequence of nonempty constructible subsets of $\C^m$
+has nonempty intersection. For $m=1$ the sets are finite or cofinite,
+and $\C$ is uncountable. In higher dimension, project away the last
+coordinate. By constructibility of images and induction, some point
+lies in every projection. Apply the one-dimensional case to the
+fibres at that point. Taking complements shows that a countable
+constructible cover of a constructible set has a finite subcover.
+
+Call a set obtained by fixing some coordinates to rational values a
+cut. Every nonempty constructible set meets some cut in a nonempty
+finite set. Indeed, cut the projection inductively. Over the resulting
+finite set of points, leave the last coordinate free if every fibre
+is finite. Otherwise choose a rational value in a cofinite fibre.
+
+For any fixed cut, the condition that it meet the orbit of a bilinear
+law on $\C^D$ in a nonempty finite set is constructible. The orbit
+relation is the image of the action graph, and one can test nonemptiness
+and dimension zero on the fibres. There are only countably many cuts,
+so finitely many suffice for all laws. For each orbit take the union
+$S_A$ of its finite intersections with these cuts, discarding infinite
+intersections. Membership varies constructibly. The tests
+$|S_A|\le b$ are constructible by projection, so one bound $B_D$
+works for every law.
+
+Use the coefficients of $\prod_{x\in S_A}(Z-\sum_{i=0}^{D^3-1}x_iT^i)$
+as $c(A)$, ordering the entries of each law $x$ and padding the
+coefficient array with zeros to fixed size. Factorization recovers
+$S_A$. Projecting away an enumeration gives a constructible graph.
+Equivariance is immediate and the fibres are orbits, giving the dimension.
+
+\emph{Fields.}
+For any subfield $L$ put $\Gamma_L=\Aut(\C/L)$.
+Matching transcendence bases over $L$ and extending
+to algebraic closures conjugates independent tuples of equal length
+and extends embeddings of finite extensions. Thus $\C^{\Gamma_L}=L$ and every transcendental element has $|\C|$
+conjugates (all of $\C\setminus\bar L$, using a disjoint translate
+of $\bar L$ if $|\bar L|=|\C|$). An $L$-form
+forces $c(A)\in L^N$. Conversely each selected law is algebraic over
+$k(c(A))$ since its conjugates lie in $S_A$. Adjoining the unit
+gives a model over $\overline{k(c(A))}$. Taking a transcendence
+basis of $k(c(A))$ over $k$ proves the equality for $d_k$.
+
+\emph{Counting parameters.}
+Any $s$-dimensional constructible set admits a rational linear
+projection to $\C^s$ with finite fibres. In larger ambient dimension
+choose a nonzero vanishing polynomial and a rational direction where
+its top part is nonzero. Every parallel line meets the set finitely.
+Project along it and repeat. Fibre sizes are uniformly bounded as
+above. On a $\Gamma_k$-stable set this preserves coordinate rank over
+$k$, since each point has finitely many conjugates over its projection.
+
+Apply this to the whole image and to each orbit-dimension stratum,
+both $\Gamma_k$-stable. In dimension $s$ the projection contains
+a principal open $g\ne0$. Choose $r\le s$ entries independent over
+$k$ and the coefficients of $g$, completing in $k$ off its zeros.
+For $r<s$ varying one $k$-entry cofinitely gives infinitely many
+orbits. For $r=s$ all independent tuples are conjugate, so one
+finite fibre meets every such orbit. Algebraic tuples are countable,
+and each positive rank gives $|\C|$ conjugates.
+\end{proof}
+
+\paragraph{Conjugate families.}
+For arbitrary subsets, dimension means the dimension of the Zariski
+closure. Any nonempty union $S$ of $j$-dimensional orbits has dimension $j+\dim c(S)$.
+Indeed, in the stratum of dimension-$j$ orbits, the inverse image of
+$\overline{c(S)}$ contains $S$ and has dimension at most $j+\dim c(S)$.
+Conversely $\overline S$ intersected with the stratum is an invariant
+constructible superset of $S$. Its image has dimension $\dim S-j$.
+
+In particular, the union of all conjugates of $O_A$ under $\Gamma_k$
+has dimension $j(A)+d_k(A)$. To see this, the equations of bounded
+degree vanishing on $\Gamma_k c(A)$ have a basis over $k$ by row
+reduction and invariance. Its closure is therefore the locus defined
+by all $k$-polynomials vanishing at $c(A)$, of dimension $d_k(A)$.
+
+On an irreducible locus there is at most one dense conjugacy orbit
+of classes. Whether a $k$-polynomial vanishes on the code is constant
+on a conjugacy orbit. If this test distinguished two dense orbits, its zero and
+nonzero sets would be disjoint dense constructible sets, each
+containing a nonempty open. Thus the codes satisfy the same
+relations over $k$. Extending the resulting isomorphism of generated
+fields to $\C$ identifies the conjugacy orbits.
+
+For example, suppose $Y_H$ is irreducible of dimension $a$ and put
+$P=\max p(A)$. The code is constructible on presentations by the
+local word charts of Lemma~\ref{lem:slice}. Thus the preceding argument
+with $p$ in place of $j$ shows that a conjugacy orbit of classes
+is dense in $Y_H$ exactly when
+\[
+ p(A)=P,\qquad d_k(A)=a-P .
+\]
+Indeed a dense union meets the open stratum of largest orbits and has
+dimension $a$. Conversely these two equalities give full dimension.
+The parameter count on that stratum gives existence, and the polynomial
+test gives uniqueness. This uses only the dimension of the open
+stratum and makes no assumption on the modality of smaller strata.
+
+Every nonempty open subset of that stratum realizes the same parameter
+counts. Saturate the open set under both $\Aut(T)$ and $\Gamma_k$.
+The result is open of dimension $a$, with stable code image of
+dimension $a-P$. Theorem~\ref{thm:parameters} applies to this image.
+Finitely many translates cover the saturation by Noetherianity.
+Each translate realizes the same number of classes of each rank as
+the original open. Thus all infinite cardinalities persist, and
+when $a=P$ the stratum is one orbit by irreducibility.
+
+For a presentation $J$ of $A$, the coordinates of all words in any
+word basis generate the same field $k(J)$ over $k$ by rational basis change.
+It contains $M=k(c(A))$. Apply the same argument over $M$ on the
+irreducible presentation orbit. Each nonempty open realizes precisely
+$d_k(A)\le\operatorname{trdeg}_k k(J)\le d_k(A)+p(A)$, with the
+same multiplicities as in Theorem~\ref{thm:parameters} after shifting
+by $d_k(A)$. For a $k$-form, varying generators over $k$ realizes
+$k(J)=k$ on each open by density.
+
+\begin{corollary}\label{cor:infinite}
+Suppose $X(H)$ is infinite.
+\begin{enumerate}[label=(\roman*)]
+\item For each proper subfield $L\subsetneq\C$, there are $|\C|$
+classes without an $L$-form.
+\item There are $|\C|$ classes of the same orbit dimension and
+with $d_k=1$ whose sets of proper specializations coincide.
+This common set is finite, nonempty and defined over one finite
+extension of $k$. Each of its maximal elements receives $|\C|$ arrows.
+\end{enumerate}
+In particular there are exactly $|\C|$ classes and $|\C|$ covers.
+\end{corollary}
+\begin{proof}
+The constructible image of $c$ is infinite, so some coordinate
+has cofinite image. The image
+outside $L$ has size $|\C|$, by cardinality if $|L|<|\C|$ and by taking
+a disjoint translate of $L$ otherwise. These values exclude an $L$-form. For
+$L=\mathbb R$ these classes even differ from their conjugates.
+
+Take the least orbit dimension attained by
+infinitely many classes. By Theorem~\ref{thm:parameters} there are
+$|\C|$ with $d_k=1$ there, and the finitely many lower classes all
+have $d_k=0$. Adjoin the coefficients of their tables over $\bar k$.
+Since only finitely many classes are closed, $|\C|$ sources share a nonempty set of
+proper specializations and cover every maximal member of that set.
+There are at most $|\C|$ pairs of classes.
+\end{proof}
+
+\paragraph{Comparison with the finite case.}
+If $X(H)$ is finite, every class admits a finite free $\mathbb Z$-form
+by \cite[Theorem~1.1]{finiteOrders}. By extension of scalars it then
+admits an $L$-form for every subfield $L$. Together with
+Corollary~\ref{cor:infinite}(i) this yields, for any fixed proper
+$L\subsetneq\C$, the equivalences
+\[
+ \begin{aligned}
+ X(H)\text{ is finite}
+ &\iff \text{every class has a finite free $\mathbb Z$-form}\\
+ &\iff \text{every class has an $L$-form}.
+ \end{aligned}
+\]
+Only this comparison uses the finite classification.
+
+\paragraph{Counting neighbours.}
+The incoming and outgoing valencies of a class count its immediate
+sources and immediate targets, respectively.
+
+\begin{theorem}\label{thm:valencies}
+At fixed $H$ the pairs of laws representing a specialization, and
+those representing a cover, form constructible sets. Only finitely
+many pairs of incoming and outgoing valencies occur, each on a
+constructible union of orbits. Every infinite valency is $|\C|$.
+\end{theorem}
+\begin{proof}
+Let $F_t:V\to W$ be any family of linear maps of finite-dimensional
+complex vector spaces. We claim that the
+condition $y\in\overline{\{F_t x:t\in T\}}$ is constructible in $(x,y)$.
+As functions on $T$, take the coordinates of $(F_t x,1)$ together
+with the entries of $F_t$ as auxiliary variables. In each degree order
+the monomials first by increasing auxiliary degree, then
+lexicographically. Mark a monomial if its function lies in the span
+of earlier ones. Each mark is a constructible condition on $x$,
+by projecting the linear dependences with leading coefficient one.
+Even for arbitrary $T$ only finitely many equations are needed.
+All evaluations in degree $d$ lie in the fixed finite-dimensional
+span of products of at most $d$ entries of $F_t$.
+Multiplication preserves marks, so by Dickson's lemma finitely many
+generate them at each $x$. Where those generators stay marked,
+no new mark appears. Indeed, the unmarked monomials of each degree
+give a basis, and the span is fixed since all matrix entries are
+included. Countably many lists suffice, hence finitely many by the
+cover argument in Theorem~\ref{thm:parameters}.
+
+On each piece require, for each marked generator of auxiliary
+degree zero, a dependence on earlier monomials that holds also
+at $(y,1)$. This is again constructible
+by projection. It is necessary by closure and sufficient by
+homogenization. Indeed, multiplication and elimination reduce any
+homogeneous relation in the output coordinates to a relation among
+unmarked monomials, hence to zero.
+
+Apply this to changes of basis. Exclude equality of classes and
+project away strict intermediates to get covers. In the coordinates
+$c$ both relations remain constructible. Each fibre is finite or
+has cofinite coordinate projection. Dimension and tests for $m$
+distinct points give a countable constructible partition by
+valencies, hence a finite one.
+\end{proof}
+
+\begin{corollary}\label{cor:algebraic}
+Let $B_D$ be the uniform bound on the size of the finite selection
+in the proof of Theorem~\ref{thm:parameters}. The field of moduli
+$M_A$, defined as the fixed field of the stabilizer of the class
+of $A$ in $\Aut(\C/k)$, equals $k(c(A))$. A form exists over an
+extension of $M_A$ of degree at most $B_D$, and $K_A=\overline{M_A}$ is the
+least algebraically closed field of definition containing $k$.
+In a chain of $m$ proper specializations from $A$ to
+$B$, the classes together require at most $j(A)-j(B)-m$ parameters over $K_A$, allowing algebraic extensions. In particular
+$d_k(B)-d_k(A)$ is at most this number.
+There are finitely many arrows out of $A$ exactly when
+$K_C\subseteq K_A$ for every $C$ with $A\to C$. The analogous
+criterion for incoming arrows uses $C\to A$.
+
+The classes with a $\bar k$-form constitute a countable elementary
+substructure of $X(H)$ for the order, covers and predicates for
+orbit dimension. Given $m$, one finite extension of $k$ suffices
+to realize every occurring pattern of these relations on $m$ vertices, with
+both valencies in $X(H)$ prescribed as well.
+\end{corollary}
+\begin{proof}
+The stabilizer fixes exactly $M_A$ by Theorem~\ref{thm:parameters}.
+A selected law has at most $|S_A|\le B_D$ conjugates over $M_A$,
+giving the degree bound by separability and hence the assertion on $K_A$.
+
+Let $A=A_0\succ A_1\succ\cdots\succ A_m=B$ and set $K_0=K_A$,
+$K_i=\overline{K_{i-1}(c(A_i))}$. Each $K_i$ carries a model of
+$A_i$ by the finite selection argument. The boundary of $O_{A_{i-1}}$
+is stable under conjugation over $K_{i-1}$ and contains every
+conjugate of $O_{A_i}$. The dimension formula for conjugate families gives
+\[
+ j(A_i)+\operatorname{trdeg}_{K_{i-1}}K_i
+ \le j(A_{i-1})-1 .
+\]
+Adding the inequalities gives the bound on the joint field $K_m$,
+and hence the one on $d_k(B)$.
+
+If a neighbour has a coordinate of $c$ outside $K_A$, conjugating it
+over $K_A$ gives $|\C|$ neighbours. The converse follows
+from countability of $K_A$ and Theorem~\ref{thm:valencies}.
+
+By Theorem~\ref{thm:valencies} and projection, formulas with named
+vertices over $\bar k$ give constructible sets stable over $\bar k$.
+Each nonempty such set contains a point over $\bar k$. Indeed a
+rational cut as in Theorem~\ref{thm:parameters} leaves a finite
+nonempty invariant subset, whose points have algebraic coordinates.
+This proves elementarity by the Tarski--Vaught criterion. The argument includes tuples with prescribed valencies.
+Adjoin the entries of one witness per pattern.
+\end{proof}

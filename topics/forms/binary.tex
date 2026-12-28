@@ -1,0 +1,167 @@
+\section{Binary divisors and their degeneration orders}\label{sec:basic}
+
+In \S\ref{bin:f56} a second one-dimensional layer forced the line
+spanned by $y$ modulo $\m^2$. If the algebra ends at the first such
+layer, the full projective group acts. The same action describes
+algebras with just one relation in the final layer.
+
+For $d\ge2$ consider a binary algebra full through degree $d-1$
+and zero above degree $d$. The only datum is a subspace
+$J_d\subset\Sym^d V$ of relations. If the last dimension is $d$,
+this is a line. If it is one, $J_d$ is a hyperplane and its
+annihilator in $\Sym^d(V^*)$ is a line. We use the perfect pairing
+determined by
+\[
+ B(f,(ax+by)^d)=f(a,b).
+\]
+Annihilation intertwines basis changes with their inverse transposes.
+Higher substitutions act trivially in degree $d$. Consequently the
+two spaces are identified after choosing dual bases, with the same
+presentation orbit dimensions and closures. The identification is rational over
+$\mathbb Q$ in both directions, so it also respects forms and the
+field of moduli. The points of the projective space of binary forms
+are effective divisors on $\PP^1$, including multiplicities.
+
+In this section $d$ denotes the projective degree. The bound $n$
+in the comparison below is independent of $d$ and corresponds to
+a tail starting in degree $n+2$ in Theorem~\ref{prop:bin-scalar-F}.
+In the affine diagram write $B_j^{\mathrm{aff}}=[z^j]$ to distinguish
+it from the projective classes $B_j$ below. A divisor is split over
+$L$ when all its support points belong to $\PP^1(L)$.
+We use the language of order, covers and orbit dimensions within
+each fixed diagram. An elementary subdiagram is one in which every
+first-order formula with parameters in that subdiagram has the same
+truth value as in the full diagram. Comparisons of orders across
+different Hilbert functions forget the dimension labels.
+
+\begin{theorem}[Binary forms]\label{thm:binary-forms}
+Fix $d\ge2$ and the two Hilbert functions
+\[
+ H'=(1,2,\ldots,d,d),\qquad H''=(1,2,\ldots,d,1).
+\]
+\begin{enumerate}[label=(\roman*)]
+\item Both diagrams parametrize effective degree-$d$ divisors on
+$\PP^1$ up to projectivity.
+With $s$ distinct points the presentation orbit dimension is $\min(s,3)$.
+Write $P$ for the pure power and $B_k$ for the pair of multiplicities
+$k,d-k$ with $1\le k\le\lfloor d/2\rfloor$. The covers are
+\[
+ B_k\longrightarrow P,\qquad
+ A\longrightarrow B_k\quad\text{if $s(A)\ge3$ and some multiplicity is $k$ or $d-k$.}
+\]
+Maximal chains have $\min(d,3)$ vertices, the modality is
+$\max(0,d-3)$ and corresponding classes have equal fields of moduli.
+
+\item For common immediate sources of $B_j$ with
+$\varnothing\ne J\subseteq\{1,\ldots,\lfloor d/2\rfloor\}$ and $j\in J$, put
+$w=\sum_{j\in J}j$ and $t=|J|+d-w$. There are none if $w>d$ or
+$t<3$, one for $w\le d$ and $t=3$, and continuum many with $t-3$
+parameters otherwise.
+
+\item Over any subfield $L$ the classes admitting $L$-forms are those
+of binary forms over $L$. They give an elementary subdiagram
+with the induced covers. Each multiplicity pattern contributes
+one vertex for $s\le3$ and $|L|$ otherwise. Split forms alone
+give an isomorphic diagram. Its order determines precisely $d$
+and, for $d\ge4$, $|L|$.
+
+\item For $0\le n<d$ homogenize the nonzero classes of
+Theorem~\ref{prop:bin-scalar-F} with bound $n$ and forget infinity.
+This map is onto exactly for $d=n+1$. It embeds the order exactly
+for $d\ge2n$, then preserving fields of moduli and definition.
+With zero restored, the scalar classes admitting $L$-forms also
+give an elementary subdiagram. Its order is determined up to
+isomorphism precisely by $n$ and, when $n\ge3$, $|L|$.
+Keeping presentation dimensions also records the length of the
+tail of ones, the dimension at $O$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{Orbit dimensions and boundaries.}
+Ordered supports of the same size at most three are projectively
+equivalent. Three distinct points and their images fix a projectivity.
+Forgetting the order has finite fibres, giving $\min(s,3)$ for the
+orbit dimension. For $d\ge3$ the three-dimensional orbits fill an
+open set in $\PP^d$ and only finitely many smaller orbits occur.
+For $d=2$ the whole diagram is finite.
+
+For the boundary rule compare \cite[Proposition~2.1]{AluffiFaber}.
+Properness of $(\PP^1)^d\to\PP^d$ lifts limits to ordered factors
+$[u_i]\leadsto[v_i]$. The equations $\det(Mu_i,v_i)=0$ admit
+a common nonzero matrix $M$ at the limit, since the incidence with
+$[M]\in\PP^3$ is closed and projects properly. In rank two this preserves the class. In rank
+one all points off the kernel coalesce and coincidences persist.
+Conversely $z\mapsto tz$ contracts everything except infinity.
+Placing one or no support point there gives all the indicated limits.
+The two-point orbits are incomparable by dimension. Thus a divisor
+with at least three support points covers precisely the indicated
+two-point divisors. For $d\ge3$ every two-point class has a source,
+obtained by splitting a multiplicity greater than one into two parts.
+Every proper target has a split representative over any $L$.
+
+\emph{Forms over a subfield.}
+An $L$-form gives a relation line over $L$, using the annihilator
+in the hyperplane case.
+Normalize one coefficient to one. All then lie in $L$. Conversely
+choose an $L$-direction off the divisor and write
+$f=\sum_{i=0}^d\binom di t_ix^{d-i}y^i$, $t_0=1$.
+The pairing $B(f,(ax+by)^d)=f(a,b)$ gives dual products
+$x^{d-i}y^i=t_ix^d$. In degree $d$ omit $x^d$ on the first side
+and keep only $x^d$ on the second. For rational $t_i$ a common
+denominator $M$ gives integral parameters $M^it_i$ by replacing
+$y$ by $y/M$ and $My$, respectively.
+
+For $s\ge4$ vary one point over $L$, fixing the others there.
+Three fixed images determine a projectivity, giving finite fibres
+and hence $|L|$ split classes, the upper bound by counting coefficients.
+Matching patterns preserves strict order and dimensions. Swap a
+missing witness with a split vertex of its pattern avoiding the named
+vertices. This proves elementarity since for $s\le3$ all classes split.
+
+\emph{Marking a point.}
+Write $f=\prod_i(X+u_iY)$ after choosing coordinates off the
+support. In the coordinate $u=-X/Y$ the support consists of the $u_i$.
+Moving $a=u_i$ to infinity by $z=-1/(u-a)$ and normalizing
+$f(1-az,z)$ as in \S\ref{bin:f56} gives a canonical coefficient vector.
+Indeed a projectivity between two marked divisors becomes an
+affine map once both marks have been sent to infinity. Conversely
+the canonical polynomial recovers the marked divisor by homogenizing
+to degree $d$. Thus one matching vector suffices to identify unmarked
+classes, and a projectivity gives a match at every point.
+
+For the comparison, send $F$ to $X^d F(Y/X)$.
+Homogenization adds weight $d-r$ at infinity to degree $r$,
+so the image consists of divisors with some weight $\ge d-n$.
+Indeed any such point can be moved to infinity. Simple roots test
+surjectivity. For $d<2n$ the powers $z^n,z^{d-n}$ coincide in
+the image. Now let $d\ge2n$. If there are two eligible marks, both
+have weight $d/2$ and a projectivity exchanges them.
+The image of $B_j^{\mathrm{aff}}$ is $B_j$ for
+$j>0$, and the image of $B_0^{\mathrm{aff}}$ is $P$.
+A nonpower of degree $r$ acquires the extra multiplicity $d-r$.
+Its outgoing labels are therefore exactly $r$ and its finite root
+multiplicities, by part (i). Thus each outgoing cover lifts to the
+affine diagram with zero removed. Lifting saturated chains proves
+order reflection, and uniqueness of the marked class gives injectivity.
+Equivariance gives equal fields of moduli, and homogenization
+and descent in \S\ref{bin:f56} give the same fields of definition.
+
+\emph{Common sources and recovery of the order.}
+Each prescribed label $j$ needs a distinct point of weight at
+least $j$. Taking those weights and $d-w$ simple points attains
+the bound $t$. Equality forces this pattern. Fixing three points
+leaves $t-3$ parameters up to finite choices. The upper covers
+of $P$ number $m=\lfloor d/2\rfloor$. For $m\ge2$ a distinct pair
+has a unique common source exactly for $d=2m$ and indices $m-1,m$.
+For $m=1$ count the vertices. Thus the order recovers $d$.
+
+Choose any homogenizing degree $d\ge\max(2,2n)$. Deleting a largest
+weight recovers the finite-root pattern, so the same swaps and
+counts apply, fixing $O$.
+Its unique upper cover has $n$ upper covers. For $n\ge3$ three
+simple finite roots already give $|L|$ classes, while for $n\le2$
+every pattern is a singleton. Matching patterns proves the converse.
+The only orders common to both families are the chains with two
+or three vertices. Indeed, in a scalar diagram the bottom has one
+upper cover. Thus a matching projective diagram has $d=2$ or $3$.
+\end{proof}

@@ -1,0 +1,72 @@
+\subsection{Closed classes and parameters}
+
+\paragraph{Orbits of laws and ideals.}
+For a complex algebraic group acting on a variety,
+\cite[Proposition~1.11 and Lemma~1.14]{BrionActions}
+give the orbit dimension from the stabilizer, strict dimension
+drop on the boundary, and openness of the largest-orbit stratum.
+These apply within each of our two locally closed loci.
+Lemma~\ref{lem:slice} compares their orders and computes the
+shift in dimension by counting choices of generators.
+
+The replacement rule on the \emph{omitted} monomials is strong
+stability in the convention $x_1>\cdots>x_n$
+\cite[Introduction and Definition~1.1]{AlberelliLella}.
+In characteristic zero this expresses invariance under triangular
+linear changes. On a Hilbert scheme of projective subschemes with
+fixed Hilbert polynomial, Fl{\o}ystad \cite[Theorem~C.1]{FloystadShift}
+characterizes closed linear orbits by Borel-fixed ideals, with a
+unique such representative in characteristic zero. Our finite-colength
+homogeneous ideals all define the empty projective scheme.
+Theorem~\ref{thm:closed} treats instead ideals of $T$ and the entire
+substitution group. The weight limit stays in the prescribed Hilbert
+function, and the basis determinant separates distinct shifted sets
+even under specialization. Counting the forbidden substitutions
+then gives Theorem~\ref{thm:sharp}. The nonlinear substitutions
+account for the strict decrease of the thresholds.
+
+For $(1,3,3)$ the relations form a net of conics. Emsalem and
+Iarrobino's 1977 work, translated and updated with Abdallah
+\cite[Theorems~1--3 and Table~1]{AEI}, already describes the
+specializations in this example over $\C$. The bottom two nets
+are $\Sym^2\langle x,y\rangle$ and $x\langle x,y,z\rangle$,
+the complements of the two lists in \S\ref{sec:prelim}.
+Here every algebra is graded up to isomorphism since $\m^3=0$.
+The smoothings in \cite[\S7]{AEI} allow the algebra to leave this
+locus.
+
+\paragraph{What the code supplies.}
+Quantifier elimination over algebraically closed fields identifies
+definable sets with constructible sets. Poizat's elimination of
+imaginaries gives a definable quotient for a definable equivalence
+relation \cite{PoizatImaginary}, as stated in
+\cite[Theorems~3.3 and~7.1]{Marker}. In Theorem~\ref{thm:parameters}
+we encode an actual finite selection of multiplication tables.
+Its size bounds the degree of a field of definition over the field
+of moduli. A constructible invariant need not be a morphism.
+
+Johnson \cite[Theorem~10.2.1(1),(3), p.~150]{JohnsonFields}
+gives definability of Zariski closure and dimension in definable
+families in affine space. This also applies to the arbitrary family
+in the proof of Theorem~\ref{thm:valencies}. Replace the set of matrices
+by its Zariski closure before evaluating at $x$. Continuity leaves the
+closure of the image unchanged for each fixed $x$. We give a direct
+linear algebra proof and pass to covers by eliminating intermediate
+classes. The common lower set in Corollary~\ref{cor:infinite} uses
+finiteness of the closed classes. The joint bound in
+Corollary~\ref{cor:algebraic} charges a dimension drop at each
+strict step, including steps that introduce no parameters.
+The sole input from \cite[Theorem~1.1]{finiteOrders} is the
+integral model in the finite-case comparison.
+
+\paragraph{Modality and conjugacy.}
+The revised companion \cite[Lemma~E.1, Proposition~E.2 and
+Corollary~E.3]{hilbertModalityOne2026} already constructs codes for
+presentations from orbit equations. Its formulas (E.1)--(E.3)
+give the transcendence degree, the dimension of a union of conjugates
+and the range on an open subset of one orbit. The existence of a
+dense conjugacy orbit there requires $\dim Y_H-\max p\le
+\operatorname{trdeg}_k\C$ when $Y_H$ is irreducible. In
+\S\ref{sec:parameters} the countability of $k$ makes this automatic.
+Our finite selection in law coordinates also counts classes at
+each rank and gives simultaneous fields for finite patterns.

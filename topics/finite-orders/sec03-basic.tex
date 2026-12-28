@@ -1,0 +1,95 @@
+\section{Rank and pencils}\label{sec:basic}
+
+Let $d\ge2$ and $H_q=(1,N_1(n),\ldots,N_{d-1}(n),q)$.
+For $q+r=N_d(n)$ with $q,r>0$ the presentation space of $H_q$
+is the Grassmannian of $r$-planes in $\Sym^d V$ since there
+are no lower relations. Each nonempty presentation chart consists
+of graphs of maps to a fixed $q$-dimensional complement, hence
+has dimension $rq$. Taking $J^\perp$ identifies it with the
+presentation space of $H_r$ on $V^*$. Higher substitutions act
+trivially and $g$ acts on the dual by $(g^{-1})^*$. This
+isomorphism preserves orbit closures and presentation orbit dimensions.
+Writing $D_i=\dim\m$ for $H_i$, we have $D_r-D_q=r-q$. By
+\S\ref{sec:prelim}, passage from $H_q$ to $H_r$ changes the automorphism
+and law orbit dimensions by $n(r-q)$ and $(r-q)(D_r+D_q-n)$, respectively.
+
+\begin{proposition}\label{prop:rank}
+The field and each full truncation (F1) give one point.
+The diagrams for (F2) and (F3) are the chains
+$n-1\to\cdots\to0$ and $n\to\cdots\to1$, respectively.
+In both chains the successive orbit dimension drops are $1,2,\ldots,n-1$.
+\end{proposition}
+\begin{proof}
+In (F1) equality of dimensions gives $A=T$. In (F2) choose
+$x^e\ne0$ by polarization, where $e=s+1$. Then $x^2,\ldots,x^e$
+form a basis of $\m^2$. Lift the kernel of multiplication by $x$
+from $V$ to $\m^2/\m^3$ to a space $E\subset\m$ with $xE=0$,
+using $x\m^2=\m^3$. Thus
+\[
+ uv=B(u,v)x^e\quad (u,v\in E),\qquad
+ \rank B=n-\dim\Soc A .
+\]
+Indeed $\ker(x|_{\m^2})=\C x^e$ and $\Soc A=\C x^e\oplus\ker B$.
+Every symmetric $B$ gives a table since all mixed triples vanish.
+Congruence gives one class per rank. The socle dimension can only
+increase, and scaling one diagonal entry to zero gives each cover.
+For $s=1$ multiplication on $V$, valued in the line $\C x^2$,
+is a bilinear form of rank $1+\rank B$, so duality gives
+(F3) with labels increased by one.
+
+Put $m=n-1$. At label $i$ in (F2) and $i+1$ in (F3) we have
+\[
+ p_2=ms+N_2(m)-N_2(m-i),\qquad
+ p_3=N_2(n)-N_2(m-i)-1.
+\]
+Indeed $p_3$ is $p_2$ at $s=1$. In (F2) a derivation has arbitrary $D(x)=\alpha x+w$ with
+$w\in E+\m^2$. For $u\in E$ one has
+\[
+ D(u)=Su+\tfrac{e\alpha}2 u-B(w_E,u)x^{e-1}+\lambda(u)x^e,
+\]
+where $w_E$ is the $E$-component of $w$, $\lambda\in E^*$ is arbitrary
+and $S$ is skew for $B$. These are exactly the equations obtained
+from $xu=0$ and $uv=B(u,v)x^e$. For $B=\operatorname{diag}(I_i,0)$,
+the first $i$ rows of $S$ consist of a skew-symmetric block and a
+zero block. The remaining rows are arbitrary. Thus $S$ contributes
+$\binom i2+(m-i)m$ parameters, giving $p_2$.
+\end{proof}
+
+\begin{proposition}\label{thm:pencils}
+The functions $(1,3,2)$ and $(1,3,4)$ have isomorphic eight-element
+posets. Each pair spans the pencil with the indicated
+label in
+\cite[\S2.2]{Goel2023}.
+\[
+\begin{array}{c@{\ \ }l@{\qquad}c@{\ \ }l}
+ O_1 &(x^2+y^2,x^2+z^2)&O_5 &(x^2,y^2+xz)\\
+ O_2 &(x^2+y^2,xz) &O_6 &(x^2,y^2)\\
+ O_3 &(x^2,yz)&O_7 &(xy,xz)\\
+ O_4 &(x^2+yz,xz)&O_8 &(x^2,xy)
+\end{array}
+\]
+\begin{center}
+\begin{tikzpicture}[x=1.5cm,y=.63cm, every node/.style={inner sep=2pt},
+                    >={Stealth[length=1.45mm]}]
+\foreach \i/\x/\y in {1/0/0,2/1/0,3/2/1,4/2/-1,5/3/1,6/4/1,7/4/-1,8/5/0}
+ \node (p\i) at (\x,\y) {$O_{\i}$};
+\foreach \i/\j in {1/2,2/3,2/4,3/5,4/5,4/7,5/6,6/8,7/8}
+ \draw[->] (p\i) -- (p\j);
+\end{tikzpicture}
+\end{center}
+\end{proposition}
+\begin{proof}
+By duality we use the pencil $J^\perp$ for $(1,3,2)$ and $J$
+for $(1,3,4)$. Apply the classification and closure diagram
+of pencils of plane conics \cite[Theorems~2.2.3, 2.2.5 and Figure~1]{Goel2023}.
+For example $O_4$ specializes to $O_7$ via
+$\langle t x^2+yz,xz\rangle$, while $O_5$ cannot do so, since containing
+a square is closed.
+
+In label order $O_1,\ldots,O_8$ the presentation dimensions are
+$8,7,6,6,5,4,4,3$. Indeed $O_7$ is specified by a common factor
+and a plane of linear forms excluding it, while for $O_8$ the plane
+contains it. This gives dimensions $4$ and $3$. Both five-step paths
+exhaust the gap from $3$ to $\dim\PGL_3=8$. Thus only $O_4\to O_7$
+drops by two.
+\end{proof}

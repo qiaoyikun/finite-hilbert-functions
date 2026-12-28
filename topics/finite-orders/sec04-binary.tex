@@ -1,0 +1,301 @@
+\section{Two generators}\label{sec:binary}
+
+Work in $T=\C[x,y]/(x,y)^{e+1}$ and put $S_j=\C[x,y]_j$.
+Two observations will be useful. A relation $F$ of order $d$ alone
+leaves $d$ dimensions in every degree $d,\ldots,e$, since the leading
+forms of its multiples are exactly the multiples of its leading form.
+Also, if $h_b=\cdots=h_e=1$ with $e>b$, the leading kernels from $b$
+on are $yS_{j-1}$ in suitable coordinates. Indeed the degree-$(b+1)$
+product is the degree-$b$ product times a nonzero linear form $\ell$.
+Symmetry forces the degree-$b$ product to vanish whenever one argument
+lies in $\ker\ell=\C y$. Multiplication gives the rest. This line is
+intrinsic, and $x^b,\ldots,x^e$ form a basis of $\m^b$.
+
+\subsection{One quadratic relation (F4)}\label{bin:f4}
+
+Write $a=t+1$ for the number of twos \emph{including} $h_1$, so
+$H=(1,2^{[a]},1^{[s]})$ and $e=a+s$.
+
+\begin{proposition}\label{prop:binary-quad}
+The counts and covers in (F4) are as follows.
+\begin{enumerate}[label=(\roman*)]
+\item For $s=0$ there are $a$ classes in the chain
+$2\to3\to\cdots\to e+1$.
+\item For $s=1$ there are $2a+1$ classes. The two chains
+\[
+ U_2\to U_3\to\cdots\to U_e,\qquad
+ V_2\to V_3\to\cdots\to V_e\to V_{e+1}
+\]
+are joined by the covers $U_i\to V_i$ for $2\le i\le e$.
+\item For $s\ge 2a-2$ there are $a(a+3)/2$ classes, indexed by
+\[
+ 1\le r\le a,\qquad 1\le k\le r+1 .
+\]
+A cover increases one coordinate by one, subject to these bounds.
+\end{enumerate}
+\end{proposition}
+
+For $a=3$ the finite diagrams at $s=1$ and $s=4$ are shown below.
+For $s=2,3$ the quotient by $(y^2,x^3y,x^{4+s})$ realizes $H$.
+Both diagrams are infinite by Table~\ref{tab:classification}.
+\begin{center}
+\begin{tikzpicture}[x=1.53cm,y=-.83cm,inner sep=2pt,>=stealth]
+\foreach \i in {2,3,4} {
+  \node (u\i) at (\i,0) {$U_{\i}$};
+  \node (v\i) at (\i,1) {$V_{\i}$};
+  \draw[->] (u\i) -- (v\i);
+}
+\node (v5) at (5,1) {$V_5$};
+\foreach \i/\j in {2/3,3/4} {
+  \draw[->] (u\i) -- (u\j);
+  \draw[->] (v\i) -- (v\j);
+}
+\draw[->] (v4) -- (v5);
+\begin{scope}[shift={(6.6,-.5)}]
+\foreach \r/\k in {1/1,1/2,2/1,2/2,2/3,3/1,3/2,3/3,3/4}
+  \node (g\r\k) at (\k-1,\r-1) {$(\r,\k)$};
+\foreach \i/\j in {11/12,21/22,22/23,31/32,32/33,33/34,11/21,12/22,21/31,22/32,23/33}
+  \draw[->] (g\i) -- (g\j);
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{proof}
+\emph{Short tails.}
+For $s=0,1$ lift the quadratic relation to $F$. By the dimension
+observation the only further datum is, when $s=1$, a line $L$ killed
+in the top degree of $T/(F)$. Choose a direction in which the
+quadratic coefficient is nonzero and make it the $y$-axis. After
+scaling, remove terms divisible by $y^2$ above degree two by
+subtracting multiples of $F$ degree by degree (divide each homogeneous
+error by the monic quadratic part in $y$). Completing the square gives
+\[
+ F=y^2-g(x),\qquad g\in(x^2),\qquad
+ L=\langle u x^e+v x^{e-1}y\rangle\quad(s=1).
+\]
+These operations are regular locally, with $F$ chosen by linear
+elimination. Any such data give $H$. Put $d=\min(\ord g,e+1)$.
+A unit change of $x$ gives $g=x^d$ with $x^{e+1}=0$.
+For a fixed principal ideal, $d-1$ is the dimension of
+$T/(F,F_x,F_y,(x,y)^e)$, invariant by the chain rule even with the
+cutoff. This proves (i), since increasing the order is precisely the
+closure relation on $g$.
+
+For $s=1$ write $g_2=[x^2]g$. The type is $V$ if $u^2=g_2v^2$ and
+$U$ otherwise. Indeed $V$ means $L$ has a nonzero linear annihilator
+for the product in degree $e+1$ of $\C[x,y]/(y^2-g_2x^2)$, an
+intrinsic condition on the leading data. In the split case $d=2$
+the two types are single orbits $V_2,U_2$ by independent scalings
+and interchange of the two branches. For $d>2$, replacing $F$ by
+another lift amounts, up to a unit, to adding a multiple of the
+displayed top relation. Completing the square again changes only
+$[x^e]g$, by an arbitrary multiple of $u$. Hence the indices are
+$d$ for $V$ and $\min(d,e)$ for $U$. For $d>2$ in type $V$ we already have
+$L=\langle x^{e-1}y\rangle$. In type $U$ we can arrange
+$L=\langle x^e\rangle$ since the flow of
+$2y\partial_x+g'(x)\partial_y$ fixes $F$ and induces arbitrary shears
+$x\mapsto x+c y$ on the tangent space. Its exponential is finite,
+as the derivation raises weight for weights $(2,3)$ when $d>2$.
+This proves completeness.
+
+The type $V$ condition is closed, and the order conditions
+$\ord g\ge i$ are closed for the indicated indices in each chain.
+In particular a limit of $U_i$ in type $V$ has index at least $i$.
+Conversely the two split orbits are dense in their respective
+parameter sets (on $V$ let $g_2=(u/v)^2$). Within $g_2=0$ one can
+increase the order freely and let $u$ tend to zero, retaining any
+top coefficient for $U_e$. This gives exactly (ii).
+
+\emph{Long tails.}
+Take the intrinsic $y$-line for $b=a+1$. The leading quadric is
+divisible by $y$, so has shape $y(y-cx)$ after choosing the complement
+$x$ away from its factors. Subtract a polynomial of order at least
+two from $y$ to make $x^ay=0$, using the power basis of $\m^{a+1}$.
+The surviving words up to degree $a$ are the pure powers of $x$
+and $x^iy$ for $0\le i<a$. Thus the full relations are
+\[
+ x^{e+1}=x^ay=0,\qquad y^2=p(x)y+q(x),\qquad
+ p\in(x)/(x^a),\quad q\in(x^{s+1})/(x^{e+1}).
+\]
+The bound on $q$ follows by multiplying by $x^a$.
+Conversely, over $R=\C[x]/(x^{e+1})$ the monic equation gives a free
+module on $1,y$ in which $x^aRy$ is an ideal. Reduction preserves or
+raises degree, proving the assertion for every $p,q$.
+
+Set
+\[
+ r=\min(\ord p,a),\qquad k=\min(\ord q-s,r+1),
+ \qquad \ord 0=\infty .
+\]
+For $k=r+1$ we may take $q=0$. Indeed if $p\ne0$, solve
+$pD+D^2=q$ successively with $D\in(x^{s+1})$ and replace $y$ by
+$y+D$ (here $s\ge a$). If $p=0$ the assertion already holds.
+For $k\le r$ take $q=x^{s+k}$, and in every case take $p=x^r$
+modulo $x^a$. To see this when both are nonzero write
+$p=x^rP$, $q=x^jQ$ with units $P,Q$ and $j=s+k>2r$. Set
+$X=xU$, $Y=yU^r/P$ with $U^{j-2r}=Q/P^2$. A single nonzero term
+requires only a unit scaling of $y$.
+
+We check that arbitrary generator changes preserve both indices.
+In the target write the new generators as $X=xA+By$, $Y=Cy+D$
+with coefficients in $R$, $A,C$ units and $D\in(x^2)$. Let
+$p',q'$ be their relation coefficients. The product $X^ay$ is
+pure and belongs to $x^{a-1}qR$, by expanding and using the square
+relation (each reduction to a pure term uses $q$). The pure part
+of $X^a$ is $x^a$ times a unit. Thus $X^aY=0$ gives $D\in(x^s)$,
+and $D\in(x^{s+1})$ if $q\in(x^{s+2})$. Comparing the $y$ parts of
+$Y^2=p'(X)Y+q'(X)$ gives
+\[
+ Cp=p'(xA+Bp)\pmod{x^a},
+\]
+since $D,q$ vanish modulo $x^a$. This gives $r\ge r'$ and equality
+by the inverse change. Also $k=1$ exactly when the socle has dimension
+one, by testing $y$ on $\ker x=\langle x^e,x^{a-1}y\rangle$.
+For $k,k'\ge2$ the pure parts give
+\[
+ C^2 q\equiv q'(xA)\pmod{x^{s+r+1}}.
+\]
+Indeed $D^2$ and $p'(xA)D$ disappear, and the other pure corrections
+are divisible by $x^{r-1}q$ from $p'(X)Y$ or by $x^s q$ from
+$q'(X)$. Hence $k=k'$.
+
+All choices up to the pair $(p,q)$ can be made regularly on a
+neighbourhood of each presentation, by fixing a permissible $x$,
+choosing a local basis of the intrinsic line and solving in the
+displayed word basis. Thus the two indices can only increase in a
+limit. Conversely the locus for $(r,k)$ is dense in the product
+of the linear spaces $\ord p\ge r$ and $\ord q\ge s+k$. Every
+coordinatewise increase occurs. This proves (iii).
+\end{proof}
+
+In (iii) the Gorenstein classes are precisely the column $k=1$.
+These are the $a$ regular-case models of Elias and Valla
+\cite[Theorem~4.3, arXiv version]{EliasValla2011}, with their
+$(s,t)=(e,a)$ and model index $r-1$. Indeed $e\ge 2a$ and
+$e-a+1>2(a-1)$ exclude their exceptional equality. The upper
+bound on $r$ includes $r=a$, where $x^ay=0$ removes the mixed term.
+
+\subsection{A tail of ones after full growth (F5 and F6)}\label{bin:f56}
+
+\begin{proposition}\label{prop:scalar-finite}
+For $H=(1,2,\ldots,d,1^{[s]})$ in F5 or F6 the diagrams are
+\[
+ \mathrm{F5}:\quad z\to1\to0,\qquad
+ \mathrm{F6}:\quad z(z-1)\to\{z^2,z\}\to1\to0 .
+\]
+Here braces denote two incomparable vertices.
+\end{proposition}
+\begin{proof}
+If $d=e=3$, use the dual binary cubic. The three labels denote
+the patterns $(111),(21),(3)$, respectively. Projectivities are
+transitive on ordered triples of distinct points. Colliding the
+roots in succession gives the chain.
+
+Otherwise $e=d+s-1>d$. On the chart $x^e\ne0$ subtract a unique
+linear combination of $x,\ldots,x^s$ from the other generator
+to obtain $x^{d-1}y=0$. Then $y\m^d=0$ and $y\m^{d-1}\subseteq\C x^e$.
+The remaining relations of degree $d$ are encoded by
+\[
+ y^2(x+zy)^{d-2}=F(z)x^e,\qquad \deg F\le d-2 .
+\]
+All coefficients are free, since positive multiples simply kill
+higher words involving $y$. These coefficients and the subtracted
+ones are regular chart coordinates. A second adapted pair has linear
+parts $\alpha(x+ay),\alpha by$ with $\alpha b\ne0$, and gives
+$\alpha^{d-e}b^2F(a+bz)$. To check this, replace one factor at a time by its linear part.
+One of $y$ and its adapted replacement remains and annihilates
+the product of the correction with the other $d-2$ factors. Conversely we can choose $\alpha$
+for any nonzero scalar and correct the second generator by a multiple
+of the $s$th power of the first to restore the vanishing relation,
+since $(x+ay)^{d-1}y\in\C x^e$.
+
+Thus we need affine changes and scaling on polynomials of degree at
+most one or two. The displayed representatives exhaust the root
+patterns. The double-root and linear orbits both have dimension two. The
+distinct-root orbit is open dense in the quadratic case. The limits
+$(1+tz)^j\to1$ and $t\to0$ give the last two steps.
+\end{proof}
+
+\input{../topics/finite-orders/f7}
+
+\subsection{A single cubic relation (F8)}\label{bin:f8}
+
+\begin{proposition}\label{prop:bin-cubic}
+For $e=u+2$, $1\le u\le3$, there are $3u$ classes. The covers are
+\[
+ S\to D_4\to\cdots\to D_{e+1},\qquad
+ T_4\to\cdots\to T_{2e-2},\qquad
+ D_i\to T_i\quad(4\le i\le e+1).
+\]
+A chain with equal end indices consists of a single vertex.
+\end{proposition}
+
+\begin{proof}
+The ideal is principal, generated by $F=f+F_4+F_5$ with $f$ cubic,
+omitting degrees above $e$. Generators differ by units. The squarefree
+case $S$ is open dense and a single orbit. Indeed the coprime quadratic
+partials of $f$ span all forms in degree $j\ge4$ after multiplication
+by forms of degree $j-2$, by the single Koszul syzygy. Thus successive
+substitutions remove all errors.
+
+On the complement write $f=y^2(px+qy)$, marking the unique repeated
+factor. This is legitimate also for closure calculations since the
+incidence with that factor in $\PP^1$ projects properly and bijectively.
+Use the coefficients
+\[
+ F_4=A x^4+B x^3y+\cdots,\qquad
+ F_5=C x^5+E x^4y+\cdots .
+\]
+For $p\ne0$ the models $D_i$ have equation $xy^2+x^i=0$ through
+degree $e$. The first nonzero test in the list
+\[
+ A,\qquad 4pC-B^2
+\]
+gives $i=4,5$ respectively. Use only tests through degree $e$,
+taking $i=e+1$ when all vanish. Indeed replace $px+qy$ by a coordinate.
+For leading form $xy^2$ its partials remove all terms containing $y$
+in each higher degree. When $A=0$, completing the square by
+$y\mapsto y-Bx^2/(2p)$ gives pure fifth coefficient
+$C-B^2/(4p)$ in the original coordinates. The other quartic corrections
+leave that coefficient unchanged. The vanishing of $A$ is intrinsic
+by restriction of the quartic to $y=0$, since both cubic partials
+vanish there. When $A=0$, the weight-five part for weights $(1,2)$ is
+$x(py^2+Bx^2y+Cx^4)$, transported by $x\mapsto ax$,
+$y\mapsto by+cx^2$ up to a common scalar. For $A\ne0$, replacing
+$x$ by $x(1+cx)$ in the normalized equation and dividing by $1+cx$
+clears the pure fifth coefficient. Diagonal scalings normalize the first
+nonzero coefficient.
+
+For $p=0$ take $f=y^3$. The models $T_i$ add to $f$ the successive terms
+\[
+ \begin{array}{c|ccccc}
+ i&4&5&6&7&8\\ \hline
+ \text{term}&x^4&x^3y&x^5&x^4y&0
+ \end{array}
+\]
+with the entry at $i=2e-2$ always interpreted as zero for the given
+cutoff. Remove all higher terms divisible by $y^2$ by successive
+corrections of $y$. This preserves $A,B$. In the resulting
+coordinates the first nonzero
+coefficient among $A,B,C,E$ selects the model, again omitting absent
+degrees. For $A\ne0$ a shear of $x$ kills $B$ and quadratic changes
+of $x$ clear both fifth coefficients. For $A=0$, $B\ne0$, the shear
+$x\mapsto x+\tau y$ followed by removal of the quartic $y^2$ terms
+changes $C$ to $C-B^2\tau$, since the pure quadratic correction
+of $y$ is $-B\tau x^2$. Then $x\mapsto x+cx^2$ clears $E$.
+When $A=B=0$ a shear kills $E$ if $C\ne0$. Scalings finish in
+every case. These tests distinguish the classes because the quartic modulo
+$y^2$ transforms by the linear part up to scale, and once the quartic
+vanishes the quadratic correction of $y$ must be divisible by $y$
+to keep it zero. The fifth part modulo $y^2$ then obeys the same
+linear rule.
+
+Within each cubic type the tests give the indicated chains by
+successive vanishing of free coefficients in normalized coordinates.
+To pass from $p\ne0$ to $p=0$, $D_4$ is dense in the repeated-root
+locus, and $D_5$ when present is dense there subject to $A=0$.
+For $e=5$ the closure of $D_6$ imposes $A=4pC-B^2=0$, hence
+$A=B=0$ at $p=0$. Every such point occurs by taking $p\to0$ and
+$B^2=4pC$ with the other coefficients fixed. This proves all the
+crossings and excludes further covers.
+\end{proof}

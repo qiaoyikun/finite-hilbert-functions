@@ -1,0 +1,104 @@
+\section{Degeneration at fixed Hilbert function}\label{sec:prelim}
+
+There are infinitely many isomorphism classes with Hilbert function
+$(1,3,3)$, but only two closed classes. In suitable generators
+$x,y,z$ their surviving quadratic monomials are
+\[
+ \{xz,yz,z^2\}\qquad\text{and}\qquad\{y^2,yz,z^2\}.
+\]
+In each case the remaining quadrics and all cubics vanish.
+These two orbits occupy the bottom row in the classical diagram
+of nets of conics \cite[Table~1]{AEI}.
+Which classes can occur at the bottom of a degeneration diagram?
+How many parameters can a specialization acquire, and over which
+fields can one realize the resulting classes?
+
+Theorems~\ref{thm:closed} and~\ref{thm:sharp} answer the first
+question and single out the smallest possible positive orbit dimensions.
+Theorem~\ref{thm:parameters} and Corollary~\ref{cor:algebraic} relate
+the second question to the dimensions lost along a chain.
+For instance, an arrow dropping just one dimension cannot introduce
+a transcendental parameter. In \S\S\ref{bin:f56}--\ref{sec:descent}
+we compute whole diagrams in two generators. Here a distinguished
+point on the projective line converts projective equivalence into
+affine equivalence. Choosing such a point on the divisor can cost
+a larger field extension than defining the algebra itself.
+
+\paragraph{Two spaces of representatives.}
+Let $A$ be a commutative unital local Artinian $\C$-algebra of finite
+dimension, with maximal ideal $\m$. Write
+\[
+ H=H_A=(1,h_1,\ldots,h_e),\qquad h_i=\dim_\C\m^i/\m^{i+1},
+ \qquad n=h_1,\quad D=\dim_\C\m=\sum_{i=1}^e h_i .
+\]
+Here $e$ is the last nonzero degree, $n=0$ for the field, and
+$a^{[s]}$ denotes $s$ repetitions of $a$. Put
+$N_i(n)=\binom{n+i-1}{i}$ for $n\ge1$.
+Fix a realizable $H$ and let $X(H)$ be the set of isomorphism
+classes, without chosen generators.
+
+On $\C^D$ let $\mathcal L_H$ be the locus of commutative associative
+nilpotent products with $\dim\m^i=\sum_{j\ge i}h_j$ for $i\ge1$.
+The ranks of the word maps make this locus locally closed.
+Adjoining a unit identifies its $\GL_D$-orbits with $X(H)$.
+Write $A\succeq B$ if the orbit $O_B$ lies in the Zariski closure
+of $O_A$ in $\mathcal L_H$, and $A\to B$ for a cover, that is,
+a proper specialization with no strict intermediate class.
+Throughout, closedness and boundaries are relative to the given locus.
+Every proper step lowers $j(A)=\dim O_A$
+\cite[Proposition~1.11]{BrionActions}. Thus comparable classes
+are joined by a finite saturated chain even when $X(H)$ is infinite.
+
+Alternatively, lift a basis of $V=\m/\m^2$ and present $A=T/J$ with
+\[
+ T=\C[x_1,\ldots,x_n]/(x_1,\ldots,x_n)^{e+1},
+ \qquad J\subseteq\mathfrak n^2,\quad
+ \mathfrak n=(x_1,\ldots,x_n)T .
+\]
+The ideal condition and the prescribed dimensions of
+$J\cap\mathfrak n^i$ define a locally closed Grassmannian locus $Y_H$.
+The orbits of $\Aut(T)$ are the same classes, since an isomorphism
+lifts to a substitution with invertible linear part. Write $p(A)$
+for the dimension of this presentation orbit.
+
+\begin{lemma}\label{lem:slice}
+The two spaces give the same order. With $r_A=\dim_\C\operatorname{Der}_\C(A,A)$,
+\[
+ j(A)=D^2-r_A,\qquad p(A)=nD-r_A .
+\]
+\end{lemma}
+\begin{proof}
+Near a law, fix generators modulo $\m^2$ and take the kernel of word
+evaluation. Near an ideal, fix a quotient basis of words and compute
+their products. Both maps are regular on suitable open sets by
+constant rank, and each preserves the class. Applying them near a
+limit gives both implications for closure.
+
+Every derivation preserves $\m$, since $u^r=0\ne u^{r-1}$ forces
+$u^{r-1}\delta(u)=0$, so $\delta(u)$ cannot be a unit. Hence the Lie algebra
+of the stabilizer of the law is the derivation space. In characteristic
+zero its dimension equals that of the group, giving the first formula.
+The open set of generating tuples in $\m^n$ maps onto the presentation
+orbit with fibres isomorphic to $\Aut(A)$, giving the second.
+\end{proof}
+
+\paragraph{Fields and parameters.}
+For $L\subseteq\C$, an $L$-form is an $L$-algebra whose scalar
+extension is isomorphic to $A$. Such a form is local with residue
+field $L$. Indeed its semisimple quotient is a product of finite
+separable extensions, and becomes $\C$ after base change.
+Choosing generators over $L$ gives a presentation over $L$.
+Conversely an ideal fixed by $\Aut(\C/L)$ is defined over $L$,
+as is seen by row reduction in a word basis, and gives an $L$-form.
+
+For a constructible union $U$ of orbits define its modality by
+\[
+ \mu(U)=\max_{j:\,U_j\ne\varnothing}(\dim U_j-j),\qquad
+ U_j=\{x\in U:\dim O_x=j\}.
+\]
+We use this for nonempty $U$. The strata are constructible by fibre
+dimension. The two models give the same modality. Indeed one can
+adjoin a generating tuple to each law or a radical basis to each
+presentation, obtaining the same space with relative dimensions
+$nD$ and $D^2$, respectively. The difference cancels the shift in
+Lemma~\ref{lem:slice}. We call $\mu(\mathcal L_H)$ the modality of $H$.
